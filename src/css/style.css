@@ -1297,21 +1297,23 @@ footer {
   padding: 12px 24px;
   background: rgba(17, 24, 39, 0.95);
   backdrop-filter: var(--glass-blur);
-  border-bottom: 1px solid var(--border-color);
-  position: relative;
-  z-index: 1001;
+  border-top: 1px solid var(--border-color);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10002;
   font-family: var(--font-body);
   transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
-              margin-top 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-              height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+              transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   overflow: hidden;
-  box-shadow: var(--shadow-sm);
-  animation: slideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-@keyframes slideDown {
+@keyframes slideUp {
   from {
-    transform: translateY(-100%);
+    transform: translateY(100%);
   }
   to {
     transform: translateY(0);
@@ -1320,11 +1322,7 @@ footer {
 
 .smart-banner.dismissed {
   opacity: 0;
-  margin-top: -64px;
-  height: 0;
-  padding-top: 0;
-  padding-bottom: 0;
-  border-bottom-width: 0;
+  transform: translateY(100%);
   pointer-events: none;
 }
 
