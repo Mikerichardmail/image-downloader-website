@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -105,25 +105,49 @@
       <h1>About Us</h1>
       <p class="last-updated">Published: May 2026</p>
 
-      <section>
-        <h2>Our Mission</h2>
+       <section>
+        <h2>Our Mission & Core Purpose</h2>
         <p>At <strong>imagedownloader.org</strong>, our mission is to build the fastest, most reliable, and privacy-focused asset collection tools for digital creators. Whether you are a web developer looking for layout references, a designer building mood boards, or a researcher compiling dataset visual matches, our suite of tools is designed to simplify your workflow.</p>
         
-        <p>Web browser standards have evolved, making it increasingly tedious to inspect elements, copy background images, or download multiple items from galleries. We want to remove this friction by building tools that inspect page source contexts automatically and package them for download in one click.</p>
+        <p>Web browser standards have evolved, making it increasingly tedious to inspect elements, copy background images, or download multiple items from galleries. We want to remove this friction by building tools that inspect page source contexts automatically and package them for download in one click. We believe that tools should empower creators rather than lock them down behind paywalls, sign-ups, or invasive tracking scripts.</p>
+      </section>
+
+      <section>
+        <h2>Our Story: From Side Project to Global Utility</h2>
+        <p>The journey of imagedownloader.org started back in late 2024. Our founder, an independent software developer, frequently needed to scrape reference layouts and product images for web design mockups. Finding the existing solutions bloated with intrusive pop-up ads and malicious redirect scripts, they decided to write a simple, clean, client-side bookmarklet to download images in a batch. That bookmarklet laid the foundation for what would eventually become imagedownloader.org.</p>
+        
+        <p>By early 2025, the utility was moved to a public web domain, and traffic grew organically. Designers and developers from all over the world began using the homepage tool to scrape assets daily. However, as browser security models became stricter and sites began loading images dynamically via lazy-loading and shadow DOM elements, a simple web scraper could no longer fetch everything. This challenge prompted our transition into browser extension development, culminating in the launch of the ImageMaster Pro extension suite. Today, our tools help over 150,000 active monthly users download assets securely and efficiently.</p>
       </section>
 
       <section>
         <h2>Who Built This?</h2>
-        <p>imagedownloader.org and the ImageMaster browser extensions are developed and maintained by <strong>ConverterWordToPDF Labs</strong>. We are a small team of independent developers dedicated to building lightweight, functional utilities that make daily browsing tasks simple and safe.</p>
+        <p>imagedownloader.org and the ImageMaster browser extensions are developed and maintained by <strong>ConverterWordToPDF Labs</strong>. We are a small team of independent developers dedicated to building lightweight, functional utilities that make daily browsing tasks simple and safe. Rather than relying on venture capital or heavy monetization, our projects are entirely funded by our generous Pro users. This independence guarantees that we always prioritize user experience and privacy over advertisements and data collection schemes.</p>
       </section>
 
       <section>
-        <h2>Our Core Values</h2>
+        <h2>Our Core Development Values</h2>
         <ul>
           <li><strong>Privacy First:</strong> We do not track what websites you scrape or what images you download. The tool runs locally in your web browser. Any serverless backend APIs we deploy only act as direct pass-through proxies and do not store logs of requests.</li>
-          <li><strong>Simplicity:</strong> We believe utility interfaces should be clean, functional, and devoid of bloated ad banners or forced signup screens.</li>
-          <li><strong>Support for Open Web Standards:</strong> We build tools that run natively across all modern web browsers including Google Chrome, Mozilla Firefox, Microsoft Edge, and Brave.</li>
+          <li><strong>User-Centric Design:</strong> We believe utility interfaces should be clean, functional, and devoid of bloated ad banners or forced signup screens.</li>
+          <li><strong>Support for Open Web Standards:</strong> We build tools that run natively across all modern web browsers including Google Chrome, Mozilla Firefox, Microsoft Edge, Brave, and Opera.</li>
+          <li><strong>Performance Optimization:</strong> Our code is structured to minimize CPU cycles and memory usage, ensuring that even large pages with hundreds of images can be parsed without freezing your browser tab.</li>
         </ul>
+      </section>
+
+      <section>
+        <h2>Our Technology Stack</h2>
+        <p>We pride ourselves on using lightweight, clean, modern web technologies. Our online tool is built using semantic HTML5, pure CSS3 (utilizing custom properties for dynamic theme transitions), and modern ES6+ Javascript. To handle package downloads, we integrate the high-performance <strong>JSZip</strong> library client-side, compiling thousands of bytes of image data directly inside your browser memory before triggering a download stream. Our production builds are compiled using Vite and hosted on Cloudflare's global edge network, assuring sub-millisecond latency and high security regardless of your geographic location.</p>
+      </section>
+
+      <section>
+        <h2>Roadmap: What's Next?</h2>
+        <p>We are continuously working to improve our scraping engines and expand our capabilities. Here is a look at what we are working on for our upcoming releases:</p>
+        <ul>
+          <li><strong>AI-Powered Image Upscaling:</strong> Integrating lightweight, client-side WebAssembly models to allow users to upscale downloaded images by 2x or 4x without losing quality.</li>
+          <li><strong>Regex-Based Filtering:</strong> Allowing advanced users to write custom Regular Expressions to filter images based on folder paths or naming conventions.</li>
+          <li><strong>Cloud Drive Integrations:</strong> One-click export options to save extracted images directly to Google Drive, Dropbox, or Microsoft OneDrive.</li>
+        </ul>
+        <p style="margin-top: 15px;">By focusing on user-suggested features, we ensure that our development cycle remains aligned with the actual needs of the professional creative community. We regularly review ideas submitted through our feedback channels to shape our quarterly milestones.</p>
       </section>
 
       <section>

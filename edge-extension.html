@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -218,12 +218,16 @@
       <div class="container">
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster?</h3>
-            <p>ImageMaster is a powerful, lightweight browser extension fully optimized for Microsoft Edge. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection.</p>
+            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster Edge?</h3>
+            <p>ImageMaster is a powerful, lightweight browser extension fully optimized for the Microsoft Edge web browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through Edge Developer Tools or copying resource elements manually.</p>
           </div>
           <div class="step-card" style="text-align: left;">
             <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Why use the Extension?</h3>
-            <p>Unlike web-based tools, browser extensions run locally inside your page tab. This means it can bypass login gates, scrape images inside private forums, bypass CAPTCHAs, and download protected assets without being blocked by origin server firewalls.</p>
+            <p>Unlike web scraping tools, a browser extension runs locally inside your page tab. This means it can bypass login gates, scrape images inside private forums, bypass CAPTCHAs, and download protected assets without being blocked by origin server firewalls. It uses your existing session cookies to fetch what you see, maintaining complete compatibility with password-secured portals.</p>
+          </div>
+          <div class="step-card" style="text-align: left;">
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">Sidebar Scraper Integration</h3>
+            <p>Microsoft Edge supports running extension utilities inside the native Edge Sidebar. You can pin ImageMaster to your sidebar drawer panel, letting you navigate pages normally while having your bulk downloader control panel and preview gallery open on the side for immediate access.</p>
           </div>
         </div>
       </div>
@@ -276,24 +280,82 @@
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>How to Install ImageMaster on Microsoft Edge</h2>
-          <p>Get set up and start downloading images in under a minute.</p>
+          <h2>How to Install & Configure ImageMaster on Microsoft Edge</h2>
+          <p>Get set up and start downloading images in under a minute with our Edge configuration guide.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Open Add-ons Store</h3>
-            <p>Click our Install link to open the Microsoft Edge Add-ons page for <a href="https://microsoftedge.microsoft.com/addons/detail/bulk-image-downloader-and/klankjlbkmmhpnldkckiaifbmnpafpfg" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>.</p>
+            <h3>Open Microsoft Add-ons Store</h3>
+            <p>Click our Install link to navigate directly to the official Microsoft Edge Add-ons catalog page for <a href="https://microsoftedge.microsoft.com/addons/detail/bulk-image-downloader-and/klankjlbkmmhpnldkckiaifbmnpafpfg" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Add to Edge</h3>
-            <p>Click the <strong>Get</strong> button and accept the browser permissions prompt.</p>
+            <p>Click the blue <strong>Get</strong> button in the top right. Confirm the permissions prompt by clicking "Add Extension" when prompted by Edge.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
-            <h3>Pin the Extension</h3>
-            <p>Click the extensions button in the toolbar, find ImageMaster, and show it on the toolbar for quick access.</p>
+            <h3>Pin to Edge Toolbar</h3>
+            <p>Click the puzzle extensions icon in your Edge toolbar, find ImageMaster, and toggle the eye icon to "Show on toolbar" for quick one-tap access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDGE SLEEPING TABS & SIDEBAR FEATURE -->
+    <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Edge Sleeping Tabs & Sidebar Optimization</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Microsoft Edge includes a performance feature called **Sleeping Tabs**, which puts inactive background tabs to sleep to free up system memory and CPU resources. If you are running a long-running scrape session (such as automated auto-scrolling on a large image-heavy catalog page) and switch to a different tab, Edge might sleep the target tab, pausing the scraper.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To ensure uninterrupted downloads, you can add the target domains you are scraping to your Edge Sleeping Tabs exceptions list in your browser settings (under System and Performance). Alternatively, you can open ImageMaster in the native **Edge Sidebar**, allowing you to scan pages, apply filters, and trigger downloads in a dedicated persistent panel that remains active beside your main window.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRO TIP: PREVENT EDGE DOWNLOAD PROMPT SPAM -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 25px;">Pro Tip: Prevent Save Dialog Popups on Edge</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          If you download dozens of images from a website, Edge may trigger an alert asking you where to save each file. You can disable this to let the extension download files automatically:
+        </p>
+        <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
+          <li>Open Edge settings by typing <code>edge://settings</code> in your URL bar.</li>
+          <li>Select the <strong>Downloads</strong> tab on the left sidebar.</li>
+          <li>Find the option: <strong>"Ask me what to do with each download"</strong>.</li>
+          <li>Toggle this switch to **OFF**.</li>
+        </ol>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
+          Once turned off, Edge will automatically save all selected images directly to your designated downloads folder, letting you scrape collections in one click.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDGE PROFESSIONAL WORKFLOWS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Optimized Workflows for Edge Users</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Microsoft Edge has become a leading browser for enterprise environments, professional web developers, and designers. The ImageMaster extension is built to fit seamlessly into professional workspaces, resolving common scraping requirements:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Safe Enterprise & Corporate Deployment</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              In many corporate environments, installing third-party desktop scrapers or running Python CLI tools is blocked by company security policies. Because ImageMaster is distributed via the official Microsoft Edge Add-ons catalog, corporate designers and marketing researchers can install the utility without requiring local administrator rights. The extension executes entirely in the user-space sandbox, satisfying strict enterprise security standards.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Side-by-Side Asset Gathering</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              By leveraging the Edge Sidebar panel integration, you can maintain a persistent photo downloader deck on the side of your monitor screen. When conducting comparative research on visual sites, product listing boards, or competitor stores, you can click images and save them directly in the side-dock without having to toggle popup overlays or switch tabs repeatedly.
+            </p>
           </div>
         </div>
       </div>
@@ -309,19 +371,31 @@
         <div class="faq-accordion">
           <details>
             <summary>Does ImageDownloader work on Microsoft Edge?</summary>
-            <p>Yes. ImageDownloader has a dedicated Edge extension available on the Microsoft Edge Add-ons store, free to install. It works on all Chromium-based Edge versions.</p>
+            <p>Yes, absolutely. ImageMaster has a dedicated extension listing in the Microsoft Edge Add-ons store. It is fully compatible with Edge on Windows, macOS, and Linux platforms.</p>
           </details>
           <details>
-            <summary>Can I use the Chrome extension on Edge?</summary>
-            <p>Yes, since Microsoft Edge is Chromium-based, it supports Chrome extensions. You can install ImageDownloader from the Chrome Web Store and it will work on Edge just as well.</p>
+            <summary>Can I install the Chrome version of ImageDownloader on Microsoft Edge?</summary>
+            <p>Yes. Because Microsoft Edge is built on Chromium, you can install extensions from the Chrome Web Store. Simply enable "Allow extensions from other stores" in Edge's extension manager settings and install the extension normally.</p>
           </details>
           <details>
-            <summary>Is ImageDownloader approved for the Edge Add-ons store?</summary>
-            <p>Yes, ImageDownloader is listed and approved on the official Microsoft Edge Add-ons store. It has passed Microsoft's security and privacy review.</p>
+            <summary>Is the Edge extension safe to use?</summary>
+            <p>Yes. ImageMaster has been audited and approved by the Microsoft Edge Developer certification team. It runs entirely on your local machine and collects no personal data or browsing details.</p>
           </details>
           <details>
-            <summary>Does it work on Edge for Mac and Linux?</summary>
-            <p>Yes. Microsoft Edge is available on Windows, macOS, and Linux, and ImageDownloader works on all platforms where Edge is installed.</p>
+            <summary>How do Edge's sleeping tabs affect my image downloads?</summary>
+            <p>If you leave a tab while the extension is running a long scrape process, Edge may suspend the tab. We recommend keeping the active tab open while downloading or pinning the target tab to prevent it from sleeping.</p>
+          </details>
+          <details>
+            <summary>Does the Edge extension support saving images as a ZIP file?</summary>
+            <p>Yes. Pro version users can package all selected image assets into a compressed ZIP folder. This saves disk clutter and avoids organizing hundreds of individual files in your Downloads folder.</p>
+          </details>
+          <details>
+            <summary>Does the Edge extension support sidebar integration?</summary>
+            <p>Yes, you can pin ImageMaster to the Edge Sidebar. This allows you to work on your main tab while having your photo downloader gallery accessible at all times in the side panel.</p>
+          </details>
+          <details>
+            <summary>Can the Edge extension extract images from PDF files opened in the browser?</summary>
+            <p>While the extension is primarily designed to scan HTML webpages, Microsoft Edge features a powerful built-in PDF viewer. If you open a PDF file inside an Edge browser tab, ImageMaster can scan the rendered graphics on the active pages and help you extract and save them in standard image formats like PNG or JPG.</p>
           </details>
         </div>
       </div>

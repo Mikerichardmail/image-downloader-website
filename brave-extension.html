@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -218,12 +218,16 @@
       <div class="container">
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster?</h3>
-            <p>ImageMaster is a powerful, lightweight browser extension fully optimized for the Brave Browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection.</p>
+            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster Brave?</h3>
+            <p>ImageMaster is a powerful, lightweight browser extension fully optimized for the Brave web browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through developer panels or copying source paths manually.</p>
           </div>
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Brave Shields & Privacy</h3>
-            <p>Unlike web scraping scripts that can trigger tracking blocker protections, ImageMaster processes everything locally on your machine. It respects Brave's ad-blocking shields and never transmits your browsing logs to external trackers.</p>
+            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Brave Shields & Privacy Compatibility</h3>
+            <p>Unlike web scraping tools that can trigger tracking blocker protections, ImageMaster processes everything locally on your machine. It respects Brave's ad-blocking shields and never transmits your browsing logs to external trackers, aligning perfectly with Brave's strict user privacy philosophy. By running directly within your client session, the extension allows you to bypass typical scraper blockages, delivering a smooth asset collection experience without security compromise.</p>
+          </div>
+          <div class="step-card" style="text-align: left;">
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">Secure Sandboxed execution</h3>
+            <p>Brave's security architecture enforces strict sandbox rules for all active extension scripts. ImageMaster executes entirely in the local tab space without requesting secondary process permissions, ensuring that your computer remains fast, secure, and protected against digital exploits.</p>
           </div>
         </div>
       </div>
@@ -276,24 +280,82 @@
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>How to Install ImageMaster on Brave</h2>
-          <p>Get set up and start downloading images in under a minute.</p>
+          <h2>How to Install & Configure ImageMaster on Brave Browser</h2>
+          <p>Get set up and start downloading images in under a minute with our Brave quick-start guide.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Open Web Store</h3>
-            <p>Click our Install link to open the Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>.</p>
+            <h3>Open the Chrome Web Store</h3>
+            <p>Click our direct install link to open the Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>. Brave natively supports all Chromium-compatible extensions.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Add to Brave</h3>
-            <p>Click the <strong>Add to Brave</strong> button and accept the browser permissions prompt.</p>
+            <p>Click the <strong>Add to Brave</strong> button in the top right. Review the permissions pop-up and confirm the installation. Brave will configure the files automatically.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
             <h3>Pin the Extension</h3>
-            <p>Click the extensions (puzzle) icon in Brave's top bar, find ImageMaster, and pin it for quick access.</p>
+            <p>Click the puzzle extensions icon in Brave's top bar (next to the Shields icon), find ImageMaster, and click the pin icon for quick one-tap access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAVE SHIELDS & PRIVACY FEATURES -->
+    <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Brave Shields & Tracker Protection</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          The Brave Browser is celebrated for its built-in security features, specifically **Brave Shields**. Shields actively block cross-site tracking scripts, scripts, and invasive ads. Sometimes, standard remote URL scrapers run into security limits when attempting to read website DOM lists due to Brave's script restrictions.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Because the ImageMaster extension runs client-side directly within your active tab, it operates behind Brave Shields. This means it inherits your active logins, ignores Shields blocks, and scans webpage assets directly from the page layout. Toggling Brave Shields off is rarely required, ensuring a completely safe, tracker-free bulk downloading experience.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRO TIP: PREVENT BRAVE DOWNLOAD DIALOG SPAM -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 25px;">Pro Tip: Prevent Save Dialog Popups on Brave</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          By default, Brave may open a file explorer window to ask you where to save every individual image downloaded. To prevent this and allow automated one-click saving, you must toggle a setting in your Brave settings:
+        </p>
+        <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
+          <li>Open your Brave settings page (type <code>brave://settings</code> in the address bar).</li>
+          <li>Scroll down and select the <strong>Downloads</strong> section in the left navigation.</li>
+          <li>Locate the option labeled <strong>"Ask where to save each file before downloading"</strong>.</li>
+          <li>Toggle this option <strong>OFF</strong>.</li>
+        </ol>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
+          Once turned off, Brave will automatically export all selected images straight to your default downloads directory in one swift operation.
+        </p>
+      </div>
+    </section>
+
+    <!-- BRAVE ADVANCED WORKFLOWS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Optimized Workflows for Brave Users</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Brave has quickly become the browser of choice for privacy-conscious developers, digital designers, and Web3 enthusiasts. The ImageMaster extension integrates with Brave's specialized features to support advanced workflows:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Scraping Assets for Web3 and NFT Projects</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              For builders and designers in the blockchain and crypto spaces who need to compile galleries of NFT art assets or layout resources from decentralized applications (dApps), security is paramount. Online scrapers can expose active wallet addresses or session tokens. Because ImageMaster runs entirely offline inside your browser sandbox, you can bulk download creative assets safely without compromising your cryptographic keys.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Shield-Compliant Web Auditing</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              When conducting design audits or competitor reviews, you want to see websites as regular users see them. Brave Shields can block traditional scraping scripts from running on the page. ImageMaster reads the static document object model parsed by Brave's Blink engine, enabling you to extract product variants, background graphics, and media assets without triggering shield blocking warnings.
+            </p>
           </div>
         </div>
       </div>
@@ -309,19 +371,31 @@
         <div class="faq-accordion">
           <details>
             <summary>Is ImageDownloader free for Brave Browser?</summary>
-            <p>Yes, ImageDownloader is completely free to install and use on Brave Browser. There is no premium tier, no subscription, and no account required. Simply install it from the Chrome Web Store and start downloading images immediately.</p>
+            <p>Yes, the standard version of ImageMaster is completely free to install and use on Brave Browser. There are no subscriptions, daily scan limits, or hidden fees. Simply install it from the Chrome Web Store and start downloading images immediately.</p>
           </details>
           <details>
             <summary>Does the extension work with Brave Shields turned on?</summary>
-            <p>Yes. ImageDownloader is fully compatible with Brave's aggressive ad-blocking shields. Since the extension parses loaded elements on your side, it works perfectly alongside Brave's security filters.</p>
+            <p>Yes. ImageMaster is fully compatible with Brave's aggressive ad-blocking shields. Since the extension parses loaded elements on your side, it works perfectly alongside Brave's security filters.</p>
           </details>
           <details>
             <summary>How do I install ImageDownloader on Brave Browser?</summary>
-            <p>Visit the Chrome Web Store, search for "ImageDownloader," and click "Add to Chrome" (or "Add to Brave"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
+            <p>Visit the Chrome Web Store, search for "ImageMaster," and click "Add to Chrome" (or "Add to Brave"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
           </details>
           <details>
             <summary>Is ImageDownloader safe to use on Brave?</summary>
             <p>Yes. Following Brave's strict privacy standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.</p>
+          </details>
+          <details>
+            <summary>Does the extension support Brave Private Windows with Tor?</summary>
+            <p>Yes, but you must enable it in the extension settings. Open <code>brave://extensions</code>, locate ImageMaster, click "Details," and toggle the "Allow in Private" switch to ON. Note that downloads in Tor windows operate under strict isolation guidelines.</p>
+          </details>
+          <details>
+            <summary>Can I download images in bulk as a ZIP file on Brave?</summary>
+            <p>Yes. Pro version users can export all selected visual assets packaged into a compressed ZIP folder. This prevents your downloads folder from being cluttered with hundreds of individual files.</p>
+          </details>
+          <details>
+            <summary>Does the Brave extension support IPFS (InterPlanetary File System) media assets?</summary>
+            <p>Yes, absolutely. Brave Browser features native IPFS support for decentralized web browsing. If you navigate to an IPFS gateway URL (e.g. `ipfs://` protocol paths) or view content nodes directly in Brave, ImageMaster can scan the rendered pages and extract any decentralized graphics, artwork, or photos just as it would on standard HTTP sites.</p>
           </details>
         </div>
       </div>

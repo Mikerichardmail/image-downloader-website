@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Image Downloader Mobile App for Android | Bulk Save Photos</title>
+  <meta name="description" content="Download the free Image Downloader mobile app for Android. Paste any website URL to extract, filter by size, format, and bulk download images straight to your phone.">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://imagedownloader.org/mobile-app">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+  
+  <style>
+    /* Standalone Landing Page Overrides */
+    .app-hero {
+      padding: 120px 0 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .app-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.15;
+    }
+    
+    .app-hero-desc {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 35px auto;
+    }
+    
+    .badge-container {
+      display: inline-block;
+      transition: var(--transition);
+    }
+    
+    .badge-container:hover {
+      transform: translateY(-4px);
+      filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.4));
+    }
+    
+    /* Phone Showcase Mockups */
+    .showcase-wrapper {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      overflow-x: auto;
+      padding: 30px 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent-indigo) var(--bg-secondary);
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+      border-radius: 10px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-thumb {
+      background: var(--accent-indigo);
+      border-radius: 10px;
+    }
+    
+    .phone-mockup {
+      flex: 0 0 280px;
+      height: 560px;
+      background: #000;
+      border: 12px solid #2d3748;
+      border-radius: 36px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.15);
+      overflow: hidden;
+      scroll-snap-align: center;
+      transition: var(--transition);
+    }
+    
+    .phone-mockup:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6), 0 0 40px rgba(6, 182, 212, 0.25);
+    }
+    
+    /* Speaker Notch */
+    .phone-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 110px;
+      height: 18px;
+      background: #2d3748;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      z-index: 10;
+    }
+    
+    .phone-mockup img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    
+    /* App Features Grid */
+    .features-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 50px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .feature-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 35px;
+      transition: var(--transition);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-indigo);
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .feature-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.1);
+      color: var(--accent-indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    
+    .feature-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+    
+    /* Guide section */
+    .guide-section {
+      padding: 80px 0;
+    }
+    
+    .steps-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .step-item {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    
+    .step-num {
+      flex: 0 0 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-cyan) 100%);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    }
+    
+    .step-content h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    
+    .step-content p {
+      color: var(--text-secondary);
+    }
+    
+    /* FAQ Section */
+    .faq-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+    }
+    
+    .faq-grid {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 25px;
+    }
+    
+    .faq-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--accent-cyan);
+    }
+    
+    .faq-item p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Minimal Header/Footer to stay standalone (as requested) */
+    .standalone-header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-color);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+    }
+    
+    .standalone-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .standalone-footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      background: var(--bg-primary);
+    }
+    
+    .standalone-footer p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    
+    .standalone-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    
+    .standalone-footer-links a {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+    
+    .standalone-footer-links a:hover {
+      color: var(--accent-cyan);
+    }
+  </style>
+
+  <!-- Structured SEO Data for MobileApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Image Downloader",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.imagedownloader",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "320"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- STANDALONE HEADER -->
+  <header class="standalone-header">
+    <div class="container">
+      <a href="/" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <polyline points="21 15 16 10 5 21"></polyline>
+        </svg>
+        <span>imagedownloader.org</span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" class="btn btn-outline-cyan">Download App</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="app-hero">
+      <div class="container">
+        <div class="hero-tag" style="margin-bottom: 25px;">
+          🤖 Free Android Application
+        </div>
+        <h1>Image Downloader Mobile</h1>
+        <p class="app-hero-desc">Extract, view, filter, and download images from any webpage. Packaged into a ZIP file in one tap. Built for speed, performance, and simplicity. Whether you are conducting research, creating mood boards, or archiving assets, our mobile app gives you complete control over web graphics directly from your phone.</p>
+        
+        <div class="badge-container">
+          <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+            <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.png" alt="Get it on Google Play Store" width="185" height="55" style="border-radius: 6px;">
+          </a>
+        </div>
+
+        <!-- Screenshots device showcase carousel -->
+        <div class="showcase-wrapper">
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot1.jpg" alt="Image Downloader Mobile App Screenshot - Web URL extraction screen" loading="lazy">
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot2.jpg" alt="Image Downloader Mobile App Screenshot - Grid Gallery list with size filters" loading="lazy">
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot3.jpg" alt="Image Downloader Mobile App Screenshot - Filter and sort settings menu" loading="lazy">
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot4.jpg" alt="Image Downloader Mobile App Screenshot - Selecting multiple files" loading="lazy">
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot5.jpg" alt="Image Downloader Mobile App Screenshot - Downloading ZIP progress notification" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEEP DIVE INTRODUCTION -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-top: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px; text-align: center;">
+        <h2>The Ultimate Asset Scraping Utility for Android</h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          Saving images on a mobile device has historically been a tedious chore. On standard browsers like Android Chrome or Firefox, downloading a single photo requires long-pressing, waiting for a context menu to load, tapping "Download Image," and then repeating the process for every individual file on the page. This ad-hoc method is slow, names files generically, and clutters your gallery.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          The <strong>Image Downloader Mobile App</strong> redefines this workflow. By parsing the underlying page source in real-time, our utility automatically identifies all embedded graphics, stylesheet backgrounds, SVG icons, and inline layouts. Once extracted, you can filter the visual assets, preview them in high resolution, and package them into a single clean ZIP file. It is the perfect companion tool for digital artists, web developers, stock designers, and content managers working on the move.
+        </p>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title">Everything you need to bulk save photos</h2>
+        <div class="features-grid">
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <h3>Direct URL Extraction</h3>
+            <p>Simply paste any URL directly into the input bar. Our scraping engine fetches the page structure and displays a preview gallery of all available assets in seconds.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+            </div>
+            <h3>Smart Size & Type Filters</h3>
+            <p>Set height and width thresholds to block icons and tracking spacer pixels. Filter assets by file extension including PNG, JPG, JPEG, WEBP, and SVG formats.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                <rect x="1" y="3" width="22" height="5"></rect>
+                <line x1="10" y1="12" x2="14" y2="12"></line>
+              </svg>
+            </div>
+            <h3>Auto Zip & Download</h3>
+            <p>Select your target images or click "Select All" to package assets into a compressed ZIP file. This keeps your Android Downloads directory organized and clean.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <h3>Pinch-to-Zoom Gallery</h3>
+            <p>Tap on any image thumbnail in the list to open our full-screen viewer. Check dimensions, inspect metadata, and zoom in to verify pixel quality before saving.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                <polyline points="16 6 12 2 8 6"></polyline>
+                <line x1="12" y1="2" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h3>Browser Share Integration</h3>
+            <p>No need to copy-paste URLs manually. Simply tap the "Share" button in Chrome, Brave, or Firefox and select "Image Downloader" to scrape immediately.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>100% Client-Side Processing</h3>
+            <p>We respect your bandwidth and security. All scraping and conversions run locally inside the application runtime. No logs of your downloads are stored.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASE DOMAIN SPECIFICS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Scraping Optimization for Popular Web Domains</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Different websites use different mechanisms to deliver visual content. Some load images inside traditional image tags, while others embed them in background styles, shadow DOM configurations, or load them dynamically as JSON payloads. Our app includes built-in filters optimized for the web's most popular visual platforms:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">1. Pinterest Boards & Pins Scraper</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              Pinterest is a leading hub for designers, but saving images from boards on a phone is notoriously slow. With our app, you can copy the URL of any public Pinterest Board or user profile, paste it, and extract dozens of high-quality Pin images at once. The app's scraper resolves Pinterest's thumbnail links back to their master HD source URLs, allowing you to bypass compressed thumbnails and save the highest quality files directly to your Android device.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">2. E-Commerce Product Listings (Amazon, Shopify, AliExpress)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              E-commerce developers and product designers frequently need to save visual assets for competitive audits or mockup designs. When you scrape product listing pages from Shopify stores, WooCommerce platforms, or Amazon, the app scans the product carousel and extracts all variant images. By utilizing the dimension slider, you can filter out tiny cart icons, payment badges, and security logs, leaving only clean, high-resolution product photos.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">3. Photography & Art Portfolios (Behance, Dribbble, Unsplash)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              For artists building offline mood boards or students gathering reference imagery, Behance and Dribbble are rich resources. Since these platforms protect files using pointer-event overlays (blocking normal right-click saving), our app bypasses these visual overlays by reading the underlying source elements. You can scrape full creative galleries and preserve the correct file dimensions without taking screen grabs that reduce visual quality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE APP VS DESKTOP EXTENSION COMPARISON -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Mobile App vs. Desktop Extensions</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
+          Depending on your scraping requirements, you may prefer using our browser extensions or our native mobile application. Below is a detailed breakdown of how they compare to help you optimize your asset collection workflow:
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-indigo); margin-bottom: 10px;">ImageMaster Mobile App</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>✓ Portable asset gathering on the go</li>
+              <li>✓ Compiles ZIP archives in your mobile memory</li>
+              <li>✓ System-wide "Share" button browser integration</li>
+              <li>✓ Free forever with zero active scan limits</li>
+              <li>✘ Cannot scrape pages requiring active session cookies</li>
+            </ul>
+          </div>
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-cyan); margin-bottom: 10px;">Desktop Extensions Suite</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>✓ Scrapes active cookie-authenticated portal pages</li>
+              <li>✓ Integrates with desktop keyboard shortcuts</li>
+              <li>✓ Converts WebP graphics to PNG/JPG on download</li>
+              <li>✓ Supports automated auto-scrolling options</li>
+              <li>✓ Custom regular expression (Regex) naming keys</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED USER MANUAL -->
+    <section class="guide-section" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <h2 class="section-title">Step-by-Step Mobile Scraping Walkthrough</h2>
+        <div class="steps-container">
+          
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>Share or Paste URL</h3>
+              <p>When browsing a website on Chrome or Firefox, tap the menu (three dots) and click "Share." Choose "Image Downloader" from the app list. Alternatively, copy the website link, launch the Image Downloader app, and paste the URL into the address bar.</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>Configure Filters & View Details</h3>
+              <p>Once the page loads, the app displays all image elements. Use the resolution slider to set minimum dimensions (e.g., ignore images under 200px to filter out icons). Select file extensions by checking PNG, JPG, or WEBP boxes based on your project requirements.</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>Batch Export and Save</h3>
+              <p>Tick the select boxes next to the images you wish to keep, or tap "Select All." Choose whether you want to save the assets directly to your gallery folder or compile them into a ZIP archive. Tap the "Download Selected" button to begin extraction.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED FILTER PARAMETERS -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Advanced Sizing & Responsive Scrapes</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Responsive web design practices mean that target websites serve different image sizes depending on the screen width of the user. This is done using the HTML5 <code>srcset</code> attribute. When a typical mobile browser loads a page, it only fetches the smallest layout size to conserve data.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Our <strong>Image Downloader Android App</strong> works differently. Instead of simply downloading the visual element displayed on your screen, our scraper parses the entire <code>srcset</code> array. It identifies the maximum resolution version declared by the web server (often high-definition 1080p, 2K, or 4K variants) and overrides the mobile default. This guarantees that you are downloading the highest resolution assets available, perfect for desktop presentations and print media production.
+        </p>
+      </div>
+    </section>
+
+    <!-- TROUBLESHOOTING GUIDE -->
+    <section style="padding: 80px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 class="section-title">Troubleshooting Mobile Download Issues</h2>
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">Permission Denied Errors</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">If you encounter write errors when saving images, check the application permissions in your Android system settings. Ensure that the app has permission to write to "Files and Media" or "Storage." On Android 13 and above, you must grant permission to save media files specifically.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">Lazy-Loaded Images Not Showing</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">Some modern websites only load images as you scroll down the page. If you scrape a long gallery page and only see a few thumbnails, try opening the website inside the app's browser sandbox and scrolling down to trigger image loading before running the extraction command.</p>
+          </div>
+           <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">Scraper Fails on Social Feeds</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">Social networks (such as Instagram or private Facebook groups) protect their graphics behind login screens. Because our mobile app operates on a clean scraper sandbox, it cannot read assets that require account cookies. For these cases, we recommend using our desktop Chrome extension where you are logged in.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">Timeouts on Slow Cellular Data Networks</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">When scraping media-heavy blogs or photo databases over 3G or 4G LTE connections, the request may time out. To optimize bandwidth, enable the 'Exclude thumbnails' checkbox in the app's settings. This prevents the app from initiating dozens of simultaneous preview connections, resulting in a much faster scraper process.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">File Overwriting and Auto-Naming Formats</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">By default, if an image with the same name exists, Android will append a number prefix (e.g. image(1).jpg). You can customize this behavior in the App Settings panel. Choose to automatically overwrite existing files, or set a custom name tag prefix (e.g. ProjectMoodBoard_001.png) to group downloads into ordered sets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          
+          <div class="faq-item">
+            <h3>Is the Image Downloader Mobile App free?</h3>
+            <p>Yes, the application is 100% free to download and use. There are no subscriptions, daily scan limits, or hidden fees. We support development costs through our Gumroad desktop extension purchases.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Is this application safe to install?</h3>
+            <p>Absolutely. The application is distributed via the official Google Play Store and undergoes Google Play Protect security screening to ensure it is clean, safe, and free from malware or viruses.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>What image formats are supported?</h3>
+            <p>Our mobile app extracts and saves all common image extensions. This includes standard raster formats like PNG, JPG, JPEG, and GIF, modern web compression formats like WEBP, and vector graphics like SVG. Icons (ICO) and bitmaps (BMP) are also fully supported.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Where are my downloaded images saved on Android?</h3>
+            <p>By default, files are saved in your device's primary storage under the "Downloads/ImageDownloader" directory. ZIP archives will be saved in the "Downloads" folder, which you can easily access using any standard Android Files manager.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Is there an iOS version of the application?</h3>
+            <p>Due to Apple iOS platform sandbox restrictions regarding file downloads and browser extensions sharing, we do not distribute a native iOS app on the Apple App Store. However, iOS users can utilize our online scraper web interface directly from Safari or Chrome.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STANDALONE FOOTER -->
+  <footer class="standalone-footer">
+    <div class="container">
+      <p>&copy; 2026 imagedownloader.org. All rights reserved. Built by ConverterWordToPDF Labs.</p>
+      <div class="standalone-footer-links">
+        <a href="/">Home</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms-of-service">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

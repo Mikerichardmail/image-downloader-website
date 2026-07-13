@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -251,11 +251,15 @@
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
             <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster?</h3>
-            <p>ImageMaster is a powerful, lightweight browser extension designed specifically for the Google Chrome web browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection.</p>
+            <p>ImageMaster is a powerful, lightweight browser extension designed specifically for the Google Chrome web browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through Chrome Developer Tools, looking up stylesheets, or copying resource elements manually.</p>
           </div>
           <div class="step-card" style="text-align: left;">
             <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Why use the Extension?</h3>
-            <p>Unlike web scraping tools, a browser extension runs locally inside your page tab. This means it can bypass login gates, scrape images inside private forums, bypass CAPTCHAs, and download protected assets without being blocked by origin server firewalls.</p>
+            <p>Unlike web scraping tools, a browser extension runs locally inside your page tab. This means it can bypass login gates, scrape images inside private forums, bypass CAPTCHAs, and download protected assets without being blocked by origin server firewalls. It uses your existing session cookies to fetch what you see, maintaining complete compatibility with password-secured portals.</p>
+          </div>
+          <div class="step-card" style="text-align: left;">
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">Privacy-Focused Scraping</h3>
+            <p>Unlike online web scrapers that require you to submit target URLs to their remote databases, our Chrome extension executes all scans locally on your computer. We never store logs of the websites you scan, your searches, or the visual assets you save, assuring complete security and privacy for your daily research tasks.</p>
           </div>
         </div>
       </div>
@@ -304,28 +308,96 @@
       </div>
     </section>
 
-    <!-- INSTALLATION GUIDE -->
+    <!-- INSTALLATION & SETUP GUIDE -->
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>How to Install ImageMaster on Chrome</h2>
-          <p>Get set up and start downloading images in under a minute.</p>
+          <h2>How to Install & Configure ImageMaster on Google Chrome</h2>
+          <p>Get set up and start downloading images in under a minute with our quick-start walkthrough.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Open Web Store</h3>
-            <p>Click our Install link to open the Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>.</p>
+            <h3>Open the Chrome Web Store</h3>
+            <p>Click our direct install link to navigate to the official Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>. Make sure you are using Google Chrome or a Chromium-based browser.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
-            <h3>Add to Chrome</h3>
-            <p>Click the <strong>Add to Chrome</strong> button and accept the browser permissions prompt.</p>
+            <h3>Add the Extension</h3>
+            <p>Click the prominent blue <strong>Add to Chrome</strong> button in the top right. Review the permissions pop-up and confirm the installation. The browser will handle the setup automatically in seconds.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
-            <h3>Pin the Extension</h3>
-            <p>Click the puzzle icon in the top right, find ImageMaster, and click the pin icon for quick access.</p>
+            <h3>Pin the Extension icon</h3>
+            <p>Click the puzzle-shaped extensions icon on your Chrome toolbar (located to the right of your address bar). Find <strong>ImageMaster</strong> in the drop-down menu and click the pin icon for quick one-tap access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE CHROME PERMISSIONS EXPLAINED -->
+    <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Chrome Web Store Permissions Disclaimer</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          When installing ImageMaster on Google Chrome, the browser displays a standard permission alert: <em>"Read and change all your data on the websites you visit."</em> While this message can sound alarming, it is a technical default generated by Chrome for any extension that needs to interact with the DOM elements of your active tab.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To scan and extract images, our extension must read the image source paths (<code>src</code> attributes) and background style variables on the active webpage. We guarantee that this inspection occurs entirely client-side inside your browser tab sandbox. We do not monitor your keystrokes, intercept form entries, capture active cookies, or send your browsing history to external servers. Your data remains 100% private.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRO TIP: CONFIGURE DOWNLOAD FOLDERS -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 25px;">Pro Tip: Prevent Chrome Save Dialog Spam</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          A common frustration when downloading images in bulk is when Chrome opens a file save dialog explorer window for every single image. If you attempt to download 100 images, this results in 100 pop-up alerts.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To avoid this and allow automated one-click saving, you must toggle a setting in your Chrome preferences:
+        </p>
+        <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
+          <li>Open your Chrome settings page (type <code>chrome://settings</code> in the address bar).</li>
+          <li>Navigate to the <strong>Downloads</strong> section in the left sidebar.</li>
+          <li>Find the option labeled <strong>"Ask where to save each file before downloading"</strong>.</li>
+          <li>Toggle this option <strong>OFF</strong>.</li>
+        </ol>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
+          Once disabled, Chrome will automatically export all your extracted images directly into your default downloads folder in one clean batch operation. Alternatively, Pro users can download everything packaged into a single ZIP archive to keep the downloads folder organized.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL WORKFLOWS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Professional Scraper Workflows on Google Chrome</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Chrome is the preferred web browser for millions of digital professionals. The ImageMaster extension is built to fit seamlessly into expert creative and technical development workflows, resolving common scraping challenges:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">UI/UX Design Asset Collection</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              When starting a new UI/UX project, designers frequently construct mood boards or compile icon kits from layout references. Rather than manually inspecting CSS files to locate background images or downloading vector SVG elements individually, designers can use ImageMaster to fetch all graphical elements from the webpage. With the built-in size filter, you can ignore tracking icons and download only target layout photos, vector illustrations, and brand color blocks in a clean batch download.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">E-Commerce Variant Auditing</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              E-commerce store owners, drop-shippers, and marketing managers need to download catalog variants from suppliers or competitor storefronts. When scanning Shopify, Amazon, or WooCommerce pages, ImageMaster's scraping engine parses the product gallery, automatically resolving thumbnail files back to their master HD source URLs. This enables users to save product listings in their maximum resolution, ready to be uploaded to target listing databases or used in promotional materials.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Academic & Data Science Datasets</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              Researchers and data scientists training computer vision models frequently require large visual datasets. Hand-collecting hundreds of reference images from academic blogs or database tables is impractical. By leveraging the auto-scroll feature of ImageMaster Pro, researchers can automatically load lazy-loaded image lists on infinite scroll feeds, select the entire dataset, and compile all files into a structured ZIP archive directly from Chrome's page sandbox.
+            </p>
           </div>
         </div>
       </div>
@@ -341,35 +413,39 @@
         <div class="faq-accordion">
           <details>
             <summary>Is ImageDownloader free for Chrome?</summary>
-            <p>Yes, ImageDownloader is completely free to install and use on Google Chrome. There is no premium tier, no subscription, and no account required. Simply install it from the Chrome Web Store and start downloading images immediately.</p>
+            <p>Yes, the standard version of ImageMaster is completely free to install and use on Google Chrome. There is no subscription, and no user registration is required. You can scan pages, filter assets, and download files immediately upon installation from the Chrome Web Store.</p>
           </details>
           <details>
             <summary>How do I install ImageDownloader on Chrome?</summary>
-            <p>Go to the Chrome Web Store and search for "ImageDownloader," or click the Install button on this page. Click "Add to Chrome" and confirm the permissions. The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
+            <p>Go to the Chrome Web Store and search for "ImageMaster," or click the Install button on this page. Click "Add to Chrome" and confirm the permissions. The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
           </details>
           <details>
             <summary>Can I download images in bulk with the Chrome extension?</summary>
-            <p>Yes. Click the ImageDownloader icon on any webpage to see a grid of all images on that page. You can select individual images or click "Select All," then download them all at once. The images are saved to your device as a ZIP file.</p>
+            <p>Yes. Click the ImageMaster icon on any webpage to see a grid of all images on that page. You can select individual images or click "Select All," then download them all at once. The images are saved to your device as a ZIP file.</p>
           </details>
           <details>
-            <summary>What image formats does ImageDownloader support?</summary>
-            <p>ImageDownloader supports all major image formats including JPG/JPEG, PNG, WebP, GIF, SVG, and BMP. It detects and downloads all images on the page regardless of format.</p>
+            <summary>What image formats does the Chrome extension support?</summary>
+            <p>ImageMaster supports all major image formats including JPG/JPEG, PNG, WebP, GIF, SVG, and BMP. It detects and downloads all images on the page regardless of format.</p>
           </details>
           <details>
             <summary>Is the Chrome extension safe? Does it collect my data?</summary>
-            <p>ImageDownloader is safe to use. It only activates when you click the icon — it does not run in the background or track your browsing. It does not collect, store, or share any personal data. The extension has been reviewed and approved by the Chrome Web Store.</p>
+            <p>ImageMaster is safe to use. It only activates when you click the icon — it does not run in the background or track your browsing. It does not collect, store, or share any personal data. The extension has been reviewed and approved by the Chrome Web Store.</p>
           </details>
           <details>
             <summary>Why can't I download images from some websites?</summary>
-            <p>Some websites block access to their images using security policies (CSP headers) or serve images from protected CDNs. In these cases, ImageDownloader may not be able to access the image files directly. We recommend only downloading images you have permission to use.</p>
+            <p>Some websites block access to their images using security policies (CSP headers) or serve images from protected CDNs. In these cases, ImageMaster may not be able to access the image files directly. We recommend only downloading images you have permission to use.</p>
           </details>
           <details>
-            <summary>Does ImageDownloader download images in full resolution?</summary>
-            <p>Yes. ImageDownloader downloads the original image file served by the website, which is typically full resolution. It does not compress or resize images during download.</p>
+            <summary>Does the extension work in Chrome's Incognito mode?</summary>
+            <p>Yes, but you must enable it manually in your Chrome extension settings. Open <code>chrome://extensions</code>, find ImageMaster, click "Details," and toggle the "Allow in Incognito" switch to ON. This allows you to scrape images inside private tabs.</p>
           </details>
           <details>
-            <summary>Can I filter images by size before downloading?</summary>
-            <p>Yes. ImageDownloader lets you filter images by minimum width and height, so you can skip small icons and buttons and only download the large, high-quality images you need.</p>
+            <summary>How do I filter out small icons and tracking pixels?</summary>
+            <p>The extension includes width and height sliders at the top of the interface. Move the sliders to set a minimum resolution threshold (such as 300px). The gallery grid will instantly hide any assets below this size, filtering out tracking pixels and small interface elements.</p>
+          </details>
+          <details>
+            <summary>Does the Chrome extension support downloading from password-protected pages?</summary>
+            <p>Yes, absolutely. Because the ImageMaster extension runs client-side directly within your active browser tab, it utilizes your existing cookie authorizations and logged-in states. This allows you to scrape images from private dashboards, school portals, and member-only galleries that remote website scraper URLs are blocked from accessing.</p>
           </details>
         </div>
       </div>

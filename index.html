@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -465,6 +465,113 @@
       </div>
     </section>
 
+    <!-- USER MANUAL & DOMAIN GUIDE -->
+    <section style="padding: 80px 0; background: var(--bg-primary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">The Comprehensive Web Image Scraping Manual</h2>
+        <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px; font-size: 1.05rem;">
+          In the modern digital landscape, visual content is a cornerstone of branding, web development, research, and communication. Whether you are a web designer constructing mood boards, a product owner conducting variant audits, or an AI researcher gathering datasets for computer vision models, manually right-clicking and saving individual images is a major bottleneck. 
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 30px; font-size: 1.05rem;">
+          The <strong>Image Downloader</strong> utility on <strong>imagedownloader.org</strong> is engineered to eliminate this manual workflow. By parsing webpage HTML document models in real-time, our tool identifies every embedded image path, layout background style, and vector icon. This guide details how to leverage our online engine and browser extensions to optimize your asset collection workflow.
+        </p>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">1. Step-by-Step Bulk Download Workflow</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To begin scraping, navigate to the top of our homepage, paste the target website link into the URL input bar, and click <strong>Extract Images</strong>. Our remote parsing nodes will retrieve the page content, inspect all element tags, and compile a responsive preview gallery grid of all visual elements within seconds.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Once the preview grid loads, you can use our dynamic controls to refine your download list:
+        </p>
+        <ul style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8; margin-bottom: 25px;">
+          <li><strong>Resolution Filtering:</strong> Move the width and height sliders to establish a minimum size threshold (e.g. 300px). This instantly filters out tracking pixels, divider lines, and interface icons, leaving only high-quality photos.</li>
+          <li><strong>Keyword Search:</strong> Type specific words into the search input. The grid will dynamically filter filenames and image alt attributes, letting you locate target assets immediately.</li>
+          <li><strong>Format Selection:</strong> Toggle PNG, JPG, or WEBP checkboxes to target only preferred file formats.</li>
+        </ul>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">2. Bypassing Cross-Origin (CORS) Blockages</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Web security protocols, specifically **Cross-Origin Resource Sharing (CORS)**, restrict websites from loading files from other domains unless explicit permission headers are sent. When using online web tools to scrape images, CORS blockages can cause preview elements to render blank or block download scripts.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Our browser extensions solve this security challenge. Because extensions execute client-side directly within your active browser tab, they inherit your browser's cross-origin trust permissions. This enables the extension to read and download images from any CDN or third-party host without triggering CORS errors, providing access that traditional online scrapers cannot match.
+        </p>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">3. Optimizing for E-Commerce and Social Media Domains</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Different platforms structure their visual media assets in unique ways. ImageMaster includes built-in resolvers optimized for the web's most popular visual platforms:
+        </p>
+        <div style="display: flex; flex-direction: column; gap: 20px; margin: 20px 0;">
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-indigo); margin-bottom: 8px;">Shopify & WooCommerce Platforms</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              Online stores often display variants of products in small thumbnail carousels, while serving original high-definition files in the background. Our scraper detects e-commerce image patterns and automatically swaps out thumbnail source paths for the primary high-resolution files, allowing you to save master product photos in one click.
+            </p>
+          </div>
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-indigo); margin-bottom: 8px;">Pinterest, Behance & Dribbble boards</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              Creative portfolio sites protect visual files by disabling standard context menus or placing transparent pointer-event cover divs over images. ImageMaster bypasses these layers by scanning the HTML elements directly. This allows designers to download layout examples and mood board templates in high quality.
+            </p>
+          </div>
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-indigo); margin-bottom: 8px;">Social Media Feeds (Instagram, Twitter/X)</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              Social networks hide their images behind login portals and write-protect scripts. Since our browser extensions run within your authenticated tab session, you can open the extension popup while browsing your feed and extract the loaded graphics immediately.
+            </p>
+          </div>
+        </div>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">4. Dynamic JavaScript & Lazy-Loaded Content</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Many modern websites use dynamic rendering frameworks (like React, Vue, or Angular) and implement **lazy loading** to optimize initial load times. Under a lazy-loading setup, images are only loaded from the server as the user scrolls down the page.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          If you run a scraper on a lazy-loaded page immediately upon opening it, you will only capture the top-most images. To solve this, our Pro Extension features an **Auto-Scroll** utility. Once activated, it automatically scrolls down the page at a controlled rate, triggering all lazy-load hooks and compiling the entire gallery of images for download.
+        </p>
+        
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">5. Format Conversion: WebP to JPG/PNG</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Modern web standards encourage sites to serve images in Google's **WebP** format due to its superior compression. However, many editing programs and offline databases still require traditional JPG or PNG files.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          ImageMaster features a built-in client-side format converter. Free users can drag and drop downloaded WebP images into the app's converter pane to convert them to JPG or PNG files. Pro users can enable automated bulk conversion, which translates WebP graphics to PNG/JPG on the fly during the download process.
+        </p>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">6. Intellectual Property & Copyright Compliance</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          When utilizing an image downloader to compile visual resources from across the web, it is essential to understand that downloading an asset does not grant you ownership or licensing rights. Bypassing right-click protection scripts or downloading images from Google search index databases does not substitute for obtaining legal permission from creators.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Before incorporating downloaded visuals into commercial websites, marketing flyers, client presentations, or social media campaigns, verify the asset's license:
+        </p>
+        <ul style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8; margin-bottom: 25px;">
+          <li><strong>Creative Commons Zero (CC0):</strong> Visuals marked as CC0 or public domain can be used freely for both personal and commercial projects without requiring attribution.</li>
+          <li><strong>Attribution Needed (CC-BY):</strong> You are free to use and modify the file, but you must provide credit to the original creator.</li>
+          <li><strong>Non-Commercial (CC-NC):</strong> Visual assets are restricted to personal or educational projects only; they cannot be utilized to generate profit.</li>
+        </ul>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">7. Post-Download Image Optimization Tips</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Extracting files is merely the first phase of the design workflow. Placing large, uncompressed 10MB camera assets directly onto a web server causes server load delays and hurts SEO rankings. Once you have bulk saved your visual resources, apply these optimization strategies:
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          <strong>Resize to fit dimensions:</strong> If an image container on your landing page is only 400px wide, do not serve a 4000px wide asset. Downscale the file using standard image editors before deploying it to production.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          <strong>Run compression algorithms:</strong> Run your image batches through client-side lossy compressors to strip out metadata headers and optimize file size without sacrificing noticeable visual quality.
+        </p>
+
+        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-top: 40px; margin-bottom: 15px;">8. Troubleshooting CDN & Firewall Security Blocks</h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Some websites restrict traffic requests using security layers like Cloudflare, Akamai, or AWS Shield. If you paste a URL into our online web tool and receive an empty list or error code, the target site's firewall is likely blocking the automated query.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To scrape these protected websites, switch to our browser extension. Because the extension runs inside your local browser tab instance, it routes traffic through your human-verified IP address. This bypasses automated firewall challenges and CAPTCHA locks, ensuring that you can save visual assets without being blocked.
+        </p>
+      </div>
+    </section>
+
     <!-- FAQ SECTION -->
     <section class="faq-section">
       <div class="container">
@@ -504,6 +611,14 @@
           <details>
             <summary>How do I download images from a URL?</summary>
             <p>Go to imagedownloader.org, paste the webpage URL into the input box, and click "Extract Images". Our image downloader will scan the page and show you every image found. Select the ones you want and click download — it's completely free and requires no signup.</p>
+          </details>
+          <details>
+            <summary>Does this online image downloader work on mobile devices?</summary>
+            <p>Yes, absolutely. The web utility on imagedownloader.org is fully responsive and runs on iOS Safari, Android Chrome, and other mobile web platforms. Additionally, for Android users seeking system-wide share sheet integration, we offer a dedicated native Android application available for free download on the Google Play Store.</p>
+          </details>
+          <details>
+            <summary>How does the ZIP compression option function?</summary>
+            <p>When you trigger a bulk download, instead of requesting your browser to initiate dozens of separate file downloads, our client-side utility uses a compression engine to pack all selected image files into a single ZIP archive. Your browser then receives a single file named `images.zip`, saving you from approving dozens of separate file downloads.</p>
           </details>
         </div>
       </div>

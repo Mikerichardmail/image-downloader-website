@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -225,12 +225,16 @@
       <div class="container">
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">Firefox Optimized</h3>
-            <p>Our Firefox Addon is specifically optimized for Mozilla's Gecko layout engine. It consumes minimal memory and integrates directly into the browser's context menus, allowing you to bulk download images on any tab in just one click.</p>
+            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">Firefox Gecko Optimized</h3>
+            <p>Our Firefox Addon is built from the ground up to integrate with Mozilla's Gecko layout engine. It consumes minimal RAM, launches instantly without slowing down your active tabs, and integrates with your native browser context menus, allowing you to bulk download images on any website in just one click.</p>
           </div>
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Strict Security Standards</h3>
-            <p>Following Mozilla's strict security guidelines, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the addon.</p>
+            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Mozilla Security Standards</h3>
+            <p>We comply fully with Mozilla's strict addon policies. All image inspection, compilation, and compression functions execute locally inside your browser's client-side sandbox. We do not use remote telemetry, tracking trackers, or external servers, keeping your downloads 100% private.</p>
+          </div>
+          <div class="step-card" style="text-align: left;">
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">Intelligent Resolution Sorting</h3>
+            <p>Gecko's rendering pipeline allows our addon to scan through both traditional page tags and background CSS rules with high precision. You can sort images by size, filter out tiny tracking files, and instantly identify the highest resolution assets available on the webpage.</p>
           </div>
         </div>
       </div>
@@ -282,24 +286,85 @@
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>How to Setup on Firefox</h2>
-          <p>Get started with the Firefox Addon in three easy steps.</p>
+          <h2>How to Setup & Configure ImageMaster on Firefox</h2>
+          <p>Get started with the official Firefox Add-on in under 60 seconds with our setup guide.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Go to AMO</h3>
-            <p>Click our install link to visit the official <a href="https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/" target="_blank" style="color: var(--accent-cyan);">Firefox Add-ons (AMO)</a> listing.</p>
+            <h3>Go to Firefox AMO</h3>
+            <p>Click our direct install link to visit the official <a href="https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/" target="_blank" style="color: var(--accent-cyan);">Firefox Add-ons (AMO)</a> repository page for ImageMaster.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Add to Firefox</h3>
-            <p>Click the blue <strong>Add to Firefox</strong> button. Click 'Add' on the browser's permission prompt.</p>
+            <p>Click the blue <strong>Add to Firefox</strong> button. Review the permissions drop-down and click 'Add' on the browser's native setup prompt.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
             <h3>Scrape Images</h3>
-            <p>Open any website, click the ImageMaster extension icon in the toolbar, and start scraping.</p>
+            <p>Navigate to any webpage, click the puzzle extensions icon on your Firefox toolbar, select ImageMaster, and pin it to your toolbar for easy access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIREFOX PRIVACY & TRACKING SHIELDS -->
+    <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Firefox Strict Tracking Protection Compatibility</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Mozilla Firefox includes powerful built-in security features known as **Enhanced Tracking Protection (ETP)**. When set to "Strict," Firefox may block cross-site cookie exchanges or third-party image CDNs (such as Pinterest CDN or Instagram CDN), which can prevent standard web scrapers from resolving HD images.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          Because our Firefox add-on runs client-side inside your active browser tab, it is fully compatible with ETP. However, if you experience blocked thumbnails or empty grid elements on complex platforms, you can click the shield icon located to the left of the Firefox address bar and temporarily toggle Enhanced Tracking Protection **OFF** for that specific website. This allows the extension to retrieve and resolve the files without any security blockages. Toggling it off for a trusted site is completely safe and won't affect your global security preferences.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRO TIP: CONFIGURE FIREFOX DOWNLOAD DIALOGS -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 25px;">Pro Tip: Prevent Firefox Download Prompt Spam</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          By default, Firefox is configured to ask you "What should Firefox do with this file?" for every single file downloaded from an extension. If you attempt to download a batch of 50 images, this defaults to 50 individual prompt windows popping up on your screen.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To allow seamless, silent bulk downloading on Firefox, adjust your browser preferences:
+        </p>
+        <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
+          <li>Open your Firefox settings by typing <code>about:preferences</code> in the address bar.</li>
+          <li>Scroll down to the <strong>Files and Applications</strong> section.</li>
+          <li>Find the settings list for **Downloads**.</li>
+          <li>Ensure that the checkbox for **"Always ask you where to save files"** is **unchecked**.</li>
+        </ol>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
+          With this option disabled, Firefox will silently download all selected images directly into your primary Downloads directory in one clean batch operation.
+        </p>
+      </div>
+    </section>
+
+    <!-- FIREFOX DESIGN WORKFLOWS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Optimized Workflows for Firefox Power Users</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Firefox has long been a favorite browser for developers, open-source advocates, and power users. The ImageMaster addon is tailored to support advanced browser features unique to the Firefox ecosystem:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Support for Firefox Multi-Account Containers</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              Firefox Container Tabs let you isolate your browsing activity into colored tabs (e.g., Work, Personal, Shopping). Our addon runs seamlessly inside container sessions. This allows you to scrape variants from multiple social profiles or client dashboards simultaneously without cookie cross-contamination, a key efficiency boost for digital marketing teams.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Gecko Page Inspector Integration</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              Firefox Developer Edition users can leverage ImageMaster in parallel with Firefox's advanced inspector tools. If a website embeds graphics inside dynamic styles or SVG markup, the addon scans the DOM nodes parsed by Gecko and returns them in a visual list, saving developers from manually copying raw code strings from the inspector console.
+            </p>
           </div>
         </div>
       </div>
@@ -315,23 +380,31 @@
         <div class="faq-accordion">
           <details>
             <summary>Is ImageDownloader available for Firefox?</summary>
-            <p>Yes! ImageDownloader is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It works on all versions of Firefox including Firefox ESR.</p>
+            <p>Yes! ImageMaster is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It is fully optimized for Firefox and receives regular updates to keep compatibility with the latest browser versions.</p>
           </details>
           <details>
             <summary>Does the Firefox addon have the same features as Chrome?</summary>
-            <p>Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same image grid view, bulk download, size filtering, ZIP export, and format support on Firefox.</p>
+            <p>Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same responsive image grid preview, bulk zip download option, width/height resolution sliders, and format selectors on Firefox.</p>
           </details>
           <details>
             <summary>Is the Firefox addon safe and approved by Mozilla?</summary>
-            <p>Yes. ImageDownloader has been reviewed and approved by Mozilla's addon review team. It collects no personal data and only activates when you click the icon. Your browsing history is never accessed or stored.</p>
+            <p>Yes. ImageMaster undergoes review by Mozilla's security and policy teams before every release. It collects no personal data, runs entirely client-side, and only activates when you click the extension icon in your toolbar.</p>
           </details>
           <details>
             <summary>How do I install ImageDownloader on Firefox?</summary>
             <p>Click the "Add to Firefox" button on this page or visit the Firefox Add-ons store. Click "Add to Firefox," approve the permissions, and the extension will appear in your toolbar within seconds.</p>
           </details>
           <details>
-            <summary>Does it work on Firefox for Android?</summary>
-            <p>Firefox for Android supports a limited set of extensions. Check the Firefox Add-ons store page for ImageDownloader to see the latest Android compatibility status.</p>
+            <summary>Can I use my Pro Lifetime license key on both Chrome and Firefox?</summary>
+            <p>Yes! Our Pro Lifetime license key is cross-platform. When you buy Pro, the license key sent to you can be used to activate Pro features on up to 5 concurrent browsers, regardless of whether they are Google Chrome, Mozilla Firefox, Microsoft Edge, or Brave.</p>
+          </details>
+          <details>
+            <summary>Does it work inside Firefox Private Windows?</summary>
+            <p>Yes, but you must grant the extension permission to run in private windows. Open the Firefox menu, go to "Add-ons and themes" (or type <code>about:addons</code>), select ImageMaster, and check the option labeled "Allow in Private Windows."</p>
+          </details>
+          <details>
+            <summary>Can I set a keyboard shortcut to open the addon in Firefox?</summary>
+            <p>Yes, Firefox allows you to define custom key bindings for any addon. To configure this, open <code>about:addons</code> in your address bar, click the gear icon in the top right of the extensions dashboard, and select "Manage Extension Shortcuts." From there, locate ImageMaster and assign your preferred hotkey combination (e.g. Ctrl+Shift+I).</p>
           </details>
         </div>
       </div>

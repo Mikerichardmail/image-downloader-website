@@ -22,6 +22,7 @@ function getHtmlInputs() {
     uninstall: resolve(__dirname, 'uninstall.html'),
     imagedownloader: resolve(__dirname, 'image-downloader.html'),
     imagedownloaderonline: resolve(__dirname, 'image-downloader-online.html'),
+    mobileapp: resolve(__dirname, 'mobile-app.html'),
   };
 
   const blogDir = resolve(__dirname, 'blog');

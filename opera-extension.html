@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -223,12 +223,16 @@
       <div class="container">
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster?</h3>
-            <p>ImageMaster is a powerful, lightweight browser extension fully compatible with the Opera Browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection.</p>
+            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">What is ImageMaster Opera?</h3>
+            <p>ImageMaster is a powerful, lightweight browser extension fully compatible with the Opera Browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through Opera Developer Tools or copying resource elements manually.</p>
           </div>
           <div class="step-card" style="text-align: left;">
             <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">Opera Integration & Performance</h3>
-            <p>Opera runs on the Chromium rendering engine, allowing you to install ImageMaster directly from the Chrome Web Store. The extension works perfectly alongside Opera's unique workspace organization and native ad block features, running fully offline for maximum privacy.</p>
+            <p>Opera runs on the Chromium rendering engine, allowing you to install ImageMaster directly from the Chrome Web Store. The extension works perfectly alongside Opera's unique workspace organization and native ad block features, running fully offline for maximum privacy. By running directly within your client session, the extension allows you to bypass typical scraper blockages, delivering a smooth asset collection experience.</p>
+          </div>
+          <div class="step-card" style="text-align: left;">
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">Opera Workspaces Compatibility</h3>
+            <p>Opera features unique Workspaces that let you organize tabs for work, hobbies, or shopping. ImageMaster is fully compatible with workspaces. It scans only the active tab in your current focus workspace, preventing any background memory leak or cross-tab cookie clutter, giving you a clean, compartmentalized scraping workflow.</p>
           </div>
         </div>
       </div>
@@ -281,24 +285,82 @@
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>How to Install ImageMaster on Opera</h2>
-          <p>Get set up and start downloading images in under a minute.</p>
+          <h2>How to Install & Configure ImageMaster on Opera Browser</h2>
+          <p>Get set up and start downloading images in under a minute with our Opera browser configuration guide.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Open Web Store</h3>
-            <p>Click our Install link to open the Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>.</p>
+            <h3>Open the Chrome Web Store</h3>
+            <p>Click our direct install link to open the Chrome Web Store page for <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>. Modern Opera natively supports all Chromium-based extensions.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Add to Opera</h3>
-            <p>Click the <strong>Add to Opera</strong> (or **Add to Chrome**) button and accept the browser permissions prompt.</p>
+            <p>Click the prominent <strong>Add to Opera</strong> (or **Add to Chrome**) button. Confirm the browser setup prompt to approve the extension installation.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
             <h3>Pin the Extension</h3>
-            <p>Click the extension (cube) icon in Opera's top-right toolbar, find ImageMaster, and pin it for quick accessibility.</p>
+            <p>Click the cube-shaped extensions menu icon in Opera's top-right toolbar, locate ImageMaster, and pin it for quick one-click accessibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPERA BATTERY SAVER & CHROMIUM COMPATIBILITY -->
+    <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Opera Battery Saver & Engine Compatibility</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          The Opera Browser includes a native **Battery Saver** feature designed to extend laptop battery life by capping background CPU cycles and throttling inactive processes. If you are scraping a massive page list with hundreds of image items in infinite scroll and have Opera Battery Saver turned on, the scraper script might experience sluggish loading or rendering delays.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          For heavy bulk download tasks, we recommend temporarily toggling Opera's Battery Saver mode **OFF** to allow the extension to use maximum network threads. Because modern Opera is built on the Google Chromium base engine, the extension executes client-side with native speed, delivering identical performance to the Chrome version.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRO TIP: PREVENT OPERA DOWNLOAD DIALOG SPAM -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 25px;">Pro Tip: Prevent Save Dialog Popups on Opera</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
+          To prevent Opera from asking you where to save every individual image in a bulk download, you must adjust your download preferences:
+        </p>
+        <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
+          <li>Open your Opera settings (click the Opera logo in the top-left and select Settings, or press <code>Alt+P</code>).</li>
+          <li>Scroll down and expand the **Advanced** settings section.</li>
+          <li>Locate the **Downloads** category.</li>
+          <li>Disable the setting labeled: <strong>"Ask where to save each file before downloading"</strong>.</li>
+        </ol>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
+          Once disabled, Opera will silently save your scraped collections directly to your default Downloads folder, ensuring a smooth, single-click scraping workflow.
+        </p>
+      </div>
+    </section>
+
+    <!-- OPERA DESIGN WORKFLOWS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Optimized Workflows for Opera Users</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          Opera is known for introducing innovative features like Workspaces, integrated sidebar messengers, and specialized gaming setups. The ImageMaster extension is built to coordinate with these workflows:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Full Opera GX Gaming Edition Compatibility</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              For gaming content creators, streamer designers, and wiki writers using **Opera GX**, memory management is critical. Opera GX lets you restrict RAM and CPU utilization. ImageMaster is optimized to execute scraping tasks within these constraints. You can gather high-quality gaming wallpapers, concept art, and database sprites without triggering performance warnings or browser freezes. It runs incredibly light on system threads, respecting whatever hardware cap you have set in your GX Control panel.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">Workspace-Isolated Asset Boards</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              By separating client projects, research, and personal browsing into distinct Opera Workspaces, you keep your browser tabs uncluttered. ImageMaster runs locally on a per-tab basis, meaning it only scans the active tab within your currently selected workspace context. This isolates your visual research and ensures variant lists remain clean and focused on your active project, helping you organize files with ease.
+            </p>
           </div>
         </div>
       </div>
@@ -314,7 +376,7 @@
         <div class="faq-accordion">
           <details>
             <summary>Is ImageDownloader free for Opera Browser?</summary>
-            <p>Yes, ImageDownloader is completely free to install and use on Opera. There is no premium tier, no subscription, and no account required. Simply install it from the Chrome Web Store and start downloading images immediately.</p>
+            <p>Yes, the standard version of ImageMaster is completely free to install and use on Opera. There are no subscriptions, daily scan limits, or hidden fees. Simply install it from the Chrome Web Store and start downloading images immediately.</p>
           </details>
           <details>
             <summary>Can I install Chrome Web Store extensions in Opera?</summary>
@@ -322,11 +384,23 @@
           </details>
           <details>
             <summary>How do I install ImageDownloader on Opera Browser?</summary>
-            <p>Visit the Chrome Web Store, search for "ImageDownloader," and click "Add to Opera" (or "Add to Chrome"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
+            <p>Visit the Chrome Web Store, search for "ImageMaster," and click "Add to Opera" (or "Add to Chrome"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.</p>
           </details>
           <details>
             <summary>Is ImageDownloader safe to use on Opera?</summary>
             <p>Yes. Following Opera's strict safety standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.</p>
+          </details>
+          <details>
+            <summary>Does it work inside Opera's Private Windows?</summary>
+            <p>Yes, but you must enable it in the extension settings page. Open <code>opera://extensions</code>, find ImageMaster, click "Details," and check the option labeled "Allow in private mode." This allows you to scrape images inside private tabs.</p>
+          </details>
+          <details>
+            <summary>Can I export all images as a compressed ZIP file on Opera?</summary>
+            <p>Yes. Pro version users can package all selected image assets into a compressed ZIP folder. This saves disk clutter and avoids organizing hundreds of individual files in your Downloads folder.</p>
+          </details>
+          <details>
+            <summary>Can I set a keyboard shortcut to open the extension in Opera?</summary>
+            <p>Yes, absolutely. Opera allows you to define custom keyboard shortcuts for all installed extensions. To configure this, open <code>opera://extensions/shortcuts</code> in your address bar, locate ImageMaster in the list, and type your desired hotkey combination (e.g. Ctrl+Shift+I) to assign it.</p>
           </details>
         </div>
       </div>

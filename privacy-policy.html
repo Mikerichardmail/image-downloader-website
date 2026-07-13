@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -95,65 +95,136 @@
       <p class="last-updated">Last Updated: July 13, 2026</p>
 
       <section>
-        <p>At <strong>imagedownloader.org</strong>, we take the privacy of our users seriously. This Privacy Policy applies to all of our products and services, including:</p>
-        <ul style="margin: 12px 0 0 24px; line-height: 2;">
-          <li>The <strong>imagedownloader.org website</strong></li>
-          <li>The <strong>Image Downloader Android app</strong> (package ID: <code>com.imagedownloader</code>, available on Google Play)</li>
-          <li>The <strong>ImageMaster browser extensions</strong> for Chrome, Firefox, Edge, Brave, and Opera</li>
+        <h2>Introduction and Scope of this Policy</h2>
+        <p>At <strong>imagedownloader.org</strong>, we take the privacy and security of our users extremely seriously. This Privacy Policy is designed to provide complete transparency regarding the collection, use, processing, and protection of data across all of our digital utility products. This policy applies to all services offered by ConverterWordToPDF Labs, including:</p>
+        <ul style="margin: 12px 0 20px 24px; line-height: 1.8; color: var(--text-secondary);">
+          <li>The <strong>imagedownloader.org website</strong> (including the online scraper and tools)</li>
+          <li>The <strong>Image Downloader Android application</strong> (package ID: <code>com.imagedownloader</code>, distributed via the Google Play Store)</li>
+          <li>The <strong>ImageMaster browser extensions</strong> (available on the Chrome Web Store, Firefox Add-ons repository, Microsoft Edge Add-ons, Opera Add-ons catalog, and Brave compatible distributions)</li>
+        </ul>
+        <p>By using our website, installing our browser extensions, or downloading our Android app, you agree to the terms described in this Privacy Policy. If you do not agree with any terms within this document, please cease using our products and uninstall the software applications from your devices.</p>
+      </section>
+
+      <section>
+        <h2>1. No Personal Data Collection (Data Minimization)</h2>
+        <p>Our core business model and software architecture are built around the principle of strict data minimization. We believe that the safest way to protect user data is to avoid collecting it in the first place. Consequently, our website, Android app, and browser extensions do not collect, monitor, store, or transmit any personally identifiable information (PII). We do not require you to create a user account, register your email address, or provide any login credentials to use our free image downloading services.</p>
+        <p style="margin-top: 10px;">All image extraction processes, file resolution calculations, dimensions inspections, file extensions filtering, and ZIP package compiling occur locally on your machine or mobile device. Because these actions are executed client-side inside your web browser or local app cache, we have no technical means of accessing or viewing what sites you scrape, what search terms you enter, or what graphics you choose to download.</p>
+      </section>
+
+      <section>
+        <h2>2. Android App — Data Handling & Play Protect Compliance</h2>
+        <p>The <strong>Image Downloader Android app</strong> (com.imagedownloader) is designed to run securely within the Android sandboxed runtime environment. In strict accordance with the Google Play Developer Program Policies, we guarantee the following:</p>
+        <ul style="margin: 12px 0 20px 24px; line-height: 1.8; color: var(--text-secondary);">
+          <li><strong>No Invasive System Access:</strong> The app does not request access to your contacts list, device camera, microphone, GPS location coordinates, call history, or SMS messages.</li>
+          <li><strong>Local Storage Isolation:</strong> The app requests storage write permissions solely to write downloaded images or ZIP files to your device's designated "Downloads" directory. It does not read, modify, or scan any other files on your phone.</li>
+          <li><strong>Zero Tracking:</strong> The app contains no third-party tracking SDKs, device fingerprinting hooks, or personalized advertising trackers.</li>
+          <li><strong>Proxy Scraper Requests:</strong> When you input a website URL in the app, the URL is processed by our serverless APIs purely as a proxy to fetch the HTML source code. This network request is executed in real-time, and the URL is immediately discarded from server memory. We do not store log records of the scraped URLs or your IP address.</li>
+          <li><strong>Local Preferences Retention:</strong> Any configuration settings you toggle (such as default filters or sorting states) are stored locally in your device's SharedPreferences storage and never uploaded to any remote server.</li>
         </ul>
       </section>
 
       <section>
-        <h2>1. No Personal Data Collection</h2>
-        <p>Our website, Android app, and browser extensions do not collect, monitor, store, or transmit any personal data. All image scanning, scraping, size detection, and packaging (ZIP compiling) functions are executed locally on your device. The URLs you submit to our online downloader are processed in real-time solely to bypass origin CORS blocks and are never logged or saved to any database.</p>
-      </section>
-
-      <section>
-        <h2>2. Android App — Data Handling</h2>
-        <p>The <strong>Image Downloader Android app</strong> (com.imagedownloader) does not collect, store, or share any personal information. Specifically:</p>
-        <ul style="margin: 12px 0 0 24px; line-height: 2;">
-          <li>The app does <strong>not</strong> access your contacts, camera, microphone, location, or any personal files.</li>
-          <li>The app does <strong>not</strong> track your activity or browsing history.</li>
-          <li>The app does <strong>not</strong> display personalised advertising.</li>
-          <li>Any URLs you enter are sent to our backend solely to fetch and return image assets. They are <strong>never</strong> logged or stored.</li>
-          <li>User preferences (e.g. dismissed banners) are stored <strong>locally</strong> on your device only.</li>
+        <h2>3. Browser Extensions — Sandbox & Security Scopes</h2>
+        <p>The ImageMaster browser extensions operate entirely within the local web browser page context sandbox. The extension interacts directly with the DOM (Document Object Model) of the active tab to find image elements. Key data handling practices include:</p>
+        <ul style="margin: 12px 0 20px 24px; line-height: 1.8; color: var(--text-secondary);">
+          <li><strong>No Browsing History Logging:</strong> Our extensions do not monitor or transmit your browsing history, active tabs, bookmark files, or keystrokes to any server. Your browsing session remains private.</li>
+          <li><strong>Local Storage API Usage:</strong> Toggled options, dimension filter values, and Pro license registration keys are saved locally via the browser's <code>chrome.storage.local</code> or Firefox equivalent APIs. This data is never synchronized with external servers unless you voluntarily initiate a manual backup.</li>
+          <li><strong>Zero Interception of Authentication Tokens:</strong> The extension does not read or intercept active cookies, login session tokens, or transaction payloads. All web scraper interactions are strictly passive and read-only.</li>
         </ul>
-        <p style="margin-top: 12px;">This app complies with the <strong>Google Play Developer Program Policies</strong> and applicable data privacy laws.</p>
       </section>
 
       <section>
-        <h2>3. Browser Extensions — Data Handling</h2>
-        <p>The ImageMaster browser extensions for Chrome, Firefox, Edge, Brave, and Opera run entirely in your local browser tab sandbox. Our extensions do not track your browsing history, monitor keystrokes, log active cookies, or send information about the pages you visit to any external servers. Your settings and preferences are saved locally on your device via standard browser storage APIs.</p>
+        <h2>4. Explanation of Permissions Requested</h2>
+        <p>To perform bulk image downloads, our extensions and mobile application require specific technical permissions from the operating system or browser host. Below is a detailed breakdown of why these scopes are requested:</p>
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.9rem; text-align: left; color: var(--text-secondary);">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--border-color); color: var(--text-primary);">
+              <th style="padding: 10px; font-weight: 600;">Permission Scope</th>
+              <th style="padding: 10px; font-weight: 600;">Associated System</th>
+              <th style="padding: 10px; font-weight: 600;">Purpose & Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 10px; font-family: monospace;">activeTab</td>
+              <td style="padding: 10px;">Chrome / Edge / Firefox Extension</td>
+              <td style="padding: 10px;">Allows the extension to read the image elements (src attributes) on the page you are currently viewing when you click our toolbar icon.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 10px; font-family: monospace;">downloads</td>
+              <td style="padding: 10px;">Chrome / Edge / Firefox Extension</td>
+              <td style="padding: 10px;">Triggers the browser's native download manager to save the selected images or ZIP archive files directly to your local computer.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 10px; font-family: monospace;">storage</td>
+              <td style="padding: 10px;">Chrome / Edge / Firefox Extension</td>
+              <td style="padding: 10px;">Allows saving your custom settings, preferences (e.g. dark mode toggle), and your Pro license key on your local drive.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 10px; font-family: monospace;">WRITE_EXTERNAL_STORAGE</td>
+              <td style="padding: 10px;">Android Operating System</td>
+              <td style="padding: 10px;">Allows the mobile application to export compiled ZIP archives and downloaded photos into your mobile device's shared downloads storage.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 10px; font-family: monospace;">INTERNET</td>
+              <td style="padding: 10px;">Android Operating System</td>
+              <td style="padding: 10px;">Allows the application to perform standard HTTP requests to fetch page sources and load images for previewing.</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
 
       <section>
-        <h2>4. Permissions We Request</h2>
-        <p>Our browser extensions and Android app request only the minimum permissions required to function. These permissions are used exclusively to scan the active page or URL for downloadable images and to save files to your device. No permission is used to collect data about you.</p>
+        <h2>5. Secure Payment Processing (Gumroad Integration)</h2>
+        <p>Purchases of the ImageMaster Pro Lifetime license key are handled securely by <strong>Gumroad, Inc.</strong>. During checkout, Gumroad collects and processes transaction data. Please be aware of the following security divisions:</p>
+        <p style="margin-top: 10px;"><strong>No Financial Data Access:</strong> All payment credentials, credit card numbers, billing addresses, and bank accounts are encrypted and processed by Gumroad. ConverterWordToPDF Labs never receives, views, or stores your credit card details.</p>
+        <p style="margin-top: 10px;"><strong>Licensing Record Keeping:</strong> We receive only basic transaction details from Gumroad, including your email address, purchase date, payment reference ID, and country. This information is used strictly to authenticate your license key and to provide priority support services.</p>
+        <p style="margin-top: 10px;">For details on how Gumroad manages payment data security, please refer to the <a href="https://gumroad.com/privacy" target="_blank" style="color: var(--accent-indigo); text-decoration: underline;">Gumroad Privacy Policy</a>.</p>
       </section>
 
       <section>
-        <h2>5. Third-Party Payments (Gumroad)</h2>
-        <p>Transactions for purchasing an ImageMaster Pro license key are processed securely by <strong>Gumroad</strong>. When buying Pro, Gumroad handles your name, email address, and billing details. We do not have access to, nor do we store, your credit card details or bank account information. You can review <a href="https://gumroad.com/privacy" target="_blank" style="color: var(--accent-indigo); text-decoration: underline;">Gumroad's Privacy Policy</a> for more details.</p>
+        <h2>6. Cookies, Cloudflare Web Analytics, and Site Scripts</h2>
+        <p>Our website utilizes Cloudflare Web Analytics to monitor aggregate traffic statistics. Cloudflare Web Analytics is a privacy-first service that does not track individual users across different web domains. It does not write tracking cookies to your machine, nor does it log personal profiles. The dashboard statistics we receive only show anonymous indicators, such as total daily page views, visitor regions, default operating systems, and browser configurations.</p>
+        <p style="margin-top: 10px;">We do not deploy invasive marketing tracking scripts, such as Google Ads tracking pixels, Meta pixels, or other cross-site retargeting mechanisms. Furthermore, our site code contains no third-party banner advertisements, maintaining a clean and completely secure scraping workspace.</p>
       </section>
 
       <section>
-        <h2>6. Cookies and Web Analytics</h2>
-        <p>Our website uses minimal server analytics (Cloudflare Web Analytics) to monitor aggregate traffic statistics such as daily visitor counts, general regions, and device types. These systems do not track individual users across different domains or compile personal profiles. We do not use third-party advertising tracking pixels (such as Google Ads or Meta Pixel).</p>
+        <h2>7. GDPR Compliance Statement (General Data Protection Regulation)</h2>
+        <p>If you are a resident of the European Economic Area (EEA), you are protected by the General Data Protection Regulation (GDPR). We are committed to full compliance with these regulations. Our legal basis for processing data is your voluntary consent (when using our website, installing our extensions, or providing an email during a Gumroad checkout) and our legitimate interest in delivering a secure and functional tool.</p>
+        <p style="margin-top: 10px;">Under the GDPR, you have the following rights regarding data privacy:</p>
+        <ul style="margin: 12px 0 20px 24px; line-height: 1.8; color: var(--text-secondary);">
+          <li><strong>Right of Access:</strong> You can request a summary of any data we hold about you. For most users, this will contain only the license registration email and Gumroad transaction ID.</li>
+          <li><strong>Right to Rectification:</strong> You can request updates to your licensing records (such as changing the license email address).</li>
+          <li><strong>Right to Erasure (Right to be Forgotten):</strong> You can request that we permanently delete your license key database record. Note that this will deactivate your license key.</li>
+          <li><strong>Right to Restriction and Portability:</strong> You have the right to request restriction of processing or download a copy of your purchase receipt.</li>
+        </ul>
+        <p style="margin-top: 10px;">Because our software utilities do not collect personal data, we do not have logs, history records, or user accounts to delete or provide. If you wish to delete your local app cache, you can do so easily by resetting your browser extension settings or clearing your Android app data storage. For licensing records, please submit your request to our DPO at admin@imagedownloader.org.</p>
       </section>
 
       <section>
-        <h2>7. Children's Privacy</h2>
-        <p>Our website, Android app, and browser extensions are not directed at children under 13. Since none of our products collect personal data, we are fully compliant with COPPA (Children's Online Privacy Protection Act) guidelines. The Android app is rated for all audiences on Google Play.</p>
+        <h2>8. CCPA Compliance Statement (California Consumer Privacy Act)</h2>
+        <p>For California residents, the California Consumer Privacy Act (CCPA) provides specific rights regarding personal data. We comply with all CCPA standards. Specifically, we declare that:</p>
+        <ul style="margin: 12px 0 20px 24px; line-height: 1.8; color: var(--text-secondary);">
+          <li>We **do not sell** any personal data collected from our users.</li>
+          <li>We **do not share** your browsing metadata, scraping history, or transaction email records with advertising networks, data brokers, or third-party corporate entities.</li>
+          <li>You have the right to request disclosure of what personal information we collect, which is restricted to Gumroad transaction records.</li>
+          <li>You have the right to non-discrimination, meaning we will never deny service or charge different prices if you exercise your privacy rights.</li>
+        </ul>
       </section>
 
       <section>
-        <h2>8. Changes to this Policy</h2>
-        <p>We may update this Privacy Policy from time to time to reflect changes to our products or applicable laws. Any updates will be posted directly to this page at <strong>https://imagedownloader.org/privacy-policy</strong> with the revised date shown at the top.</p>
+        <h2>9. Children's Privacy Protection (COPPA & GDPR Article 8)</h2>
+        <p>Protecting the safety and privacy of young children online is of paramount importance to us. Our website, Android app, and browser extensions are designed for a general audience and are not targeted at or marketed to children under the age of 13. Since our software contains no tracking cookies, does not collect personal data, and has no user registration, we are in full compliance with the Children's Online Privacy Protection Act (COPPA) and GDPR Article 8 specifications. If a parent or guardian discovers that a child has provided us with an email during a purchase transaction, please contact us immediately, and we will delete the corresponding record from our licensing database.</p>
       </section>
 
       <section>
-        <h2>9. Contact Us</h2>
-        <p>If you have any questions or concerns regarding this Privacy Policy or how your data is handled, please contact us at <a href="#" class="email-obfuscated" data-name="admin" data-domain="imagedownloader" data-tld="org" style="color: var(--accent-cyan); font-weight: 600;">admin@imagedownloader.org</a>.</p>
+        <h2>10. Changes to this Privacy Policy</h2>
+        <p>We reserve the right to modify or update this Privacy Policy at any time. Any changes will be posted directly to this page (<strong>https://imagedownloader.org/privacy-policy</strong>). We will also update the "Last Updated" date at the top of this document. We encourage users to check this page periodically to remain informed about how we protect user privacy.</p>
+      </section>
+
+      <section>
+        <h2>11. Contact Information</h2>
+        <p>If you have any questions, compliance concerns, or comments regarding this Privacy Policy, please reach out to our team via email at <a href="#" class="email-obfuscated" data-name="admin" data-domain="imagedownloader" data-tld="org" style="color: var(--accent-cyan); font-weight: 600;">admin@imagedownloader.org</a>. We read every inquiry and will respond within 24 to 48 business hours.</p>
       </section>
     </article>
   </main>
