@@ -6,7 +6,7 @@
   "main": "index.html",
   "scripts": {
     "dev": "wrangler dev",
-    "build": "vite build",
+    "build": "vite build && node C:\\Users\\Dell\\.gemini\\antigravity\\brain\\1ce9c6d9-783a-4519-9be9-71b8cb403d27\\scratch\\inline_css.js",
     "test": "node --test test.cjs",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",

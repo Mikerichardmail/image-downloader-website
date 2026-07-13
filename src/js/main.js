@@ -1035,7 +1035,7 @@ function initAppDownloadPopup() {
         <span>Download images from any website — free!</span>
         <div class="app-popup-badge">
           <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="app-popup-play-link" aria-label="Get it on Google Play" rel="noopener" target="_blank">
-            <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.png" alt="Get it on Google Play" loading="lazy">
+            <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.png" alt="Get it on Google Play" loading="lazy" width="185" height="55">
           </a>
         </div>
       </div>
