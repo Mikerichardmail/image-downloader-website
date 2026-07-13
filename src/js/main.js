@@ -52,6 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
   personalizeHomepageCTA();
   initFloatingAddonPromo();
   initEmailObfuscation();
+  initAppDownloadPopup();
 });
 
 // Setup Mobile Menu Toggle
@@ -1003,5 +1004,54 @@ function initEmailObfuscation() {
         el.textContent = email;
       }
     }
+  });
+}
+
+// Mobile App Download Popup Banner
+// Shows a "Get it on Google Play" banner to Android mobile visitors
+// Remembers if dismissed (won't show again for 3 days)
+function initAppDownloadPopup() {
+  // Only show on Android mobile devices
+  const isAndroid = /android/i.test(navigator.userAgent);
+  const isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (!isAndroid && !isMobile) return;
+
+  // Don't show if dismissed within the last 3 days
+  const dismissedAt = localStorage.getItem('appPopupDismissed');
+  if (dismissedAt && Date.now() - Number(dismissedAt) < 3 * 24 * 60 * 60 * 1000) return;
+
+  // Build the popup HTML
+  const popup = document.createElement('div');
+  popup.id = 'app-download-popup';
+  popup.setAttribute('role', 'dialog');
+  popup.setAttribute('aria-label', 'Download our Android app');
+  popup.innerHTML = `
+    <div class="app-popup-card">
+      <div class="app-popup-icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+      </div>
+      <div class="app-popup-text">
+        <strong>Image Downloader App</strong>
+        <span>Download images from any website — free!</span>
+        <div class="app-popup-badge">
+          <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="app-popup-play-link" aria-label="Get it on Google Play" rel="noopener" target="_blank">
+            <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.png" alt="Get it on Google Play" loading="lazy">
+          </a>
+        </div>
+      </div>
+      <button class="app-popup-close" id="app-popup-close-btn" aria-label="Close">&#x2715;</button>
+    </div>
+  `;
+
+  document.body.appendChild(popup);
+
+  // Slide up after a short delay
+  setTimeout(() => popup.classList.add('visible'), 1500);
+
+  // Close button
+  document.getElementById('app-popup-close-btn').addEventListener('click', () => {
+    popup.classList.remove('visible');
+    localStorage.setItem('appPopupDismissed', Date.now());
+    setTimeout(() => popup.remove(), 500);
   });
 }

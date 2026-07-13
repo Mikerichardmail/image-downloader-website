@@ -1087,6 +1087,30 @@ footer {
   color: var(--text-secondary);
 }
 
+/* Google Play Badge */
+.footer-app-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-app-badge a {
+  display: inline-flex;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.9;
+}
+
+.footer-app-badge a:hover {
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+.footer-app-badge img {
+  height: 40px;
+  width: auto;
+}
+
 /* --- LEGAL & INFO PAGES --- */
 .page-content {
   padding: 140px 0 80px 0;
@@ -1850,3 +1874,112 @@ footer {
     font-size: 1.1rem;
   }
 }
+
+/* --- MOBILE APP DOWNLOAD POPUP BANNER --- */
+#app-download-popup {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  padding: 16px;
+  transform: translateY(110%);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+#app-download-popup.visible {
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.app-popup-card {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.97) 0%, rgba(30, 20, 60, 0.97) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  border-radius: 20px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 -4px 40px rgba(99, 102, 241, 0.25), 0 8px 40px rgba(0,0,0,0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.app-popup-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent-indigo), var(--accent-cyan));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(99,102,241,0.4);
+}
+
+.app-popup-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.app-popup-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-popup-text strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.app-popup-text span {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.app-popup-badge img {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+.app-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: background 0.2s, color 0.2s;
+  padding: 0;
+}
+
+.app-popup-close:hover {
+  background: rgba(255,255,255,0.15);
+  color: var(--text-primary);
+}
+
