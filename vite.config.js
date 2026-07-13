@@ -77,8 +77,7 @@ export default defineConfig({
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
   </style>
-  <link rel="preload" href="${cssUrl}" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="${cssUrl}"></noscript>`;
+  <link rel="stylesheet" href="${cssUrl}">`;
             }
           }
           return fullMatch;

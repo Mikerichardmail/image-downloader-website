@@ -80,7 +80,7 @@ function setupMobileMenu() {
     const dropdownTrigger = navLinks.querySelector('.dropdown-trigger');
     if (dropdown && dropdownTrigger) {
       dropdownTrigger.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768) {
+        if (window.matchMedia('(max-width: 768px)').matches) {
           e.preventDefault();
           dropdown.classList.toggle('open');
         }
@@ -518,7 +518,7 @@ function detectBrowser() {
 
 // Check if mobile device viewport
 function isMobile() {
-  return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth <= 768;
+  return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.matchMedia('(max-width: 768px)').matches;
 }
 
 // Get browser's original brand SVG icon from official/Wikimedia CDN
