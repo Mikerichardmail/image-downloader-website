@@ -1093,12 +1093,14 @@ footer {
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
+  margin-top: 32px;
 }
+
 
 .footer-app-badge a {
   display: inline-flex;
   transition: transform 0.2s ease, opacity 0.2s ease;
-  opacity: 0.9;
+  opacity: 0.95;
 }
 
 .footer-app-badge a:hover {
@@ -1107,9 +1109,10 @@ footer {
 }
 
 .footer-app-badge img {
-  height: 40px;
+  height: 55px;
   width: auto;
 }
+
 
 /* --- LEGAL & INFO PAGES --- */
 .page-content {
