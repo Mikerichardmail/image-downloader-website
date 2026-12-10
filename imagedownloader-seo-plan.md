@@ -6,10 +6,10 @@
 
 **Domain:** imagedownloader.org  
 **Product:** Free web-based bulk image downloader + paid Chrome & Firefox browser extension (ImageMaster Pro)  
-**Monetisation:** Gumroad one-time purchase — ~~$99~~ $5.99 promo  
+**Monetisation:** Gumroad one-time purchase — ~~$99~~ $9.99 promo  
 **Gumroad:** https://adshieldpro.gumroad.com/l/rrsgqp  
 **Chrome Extension:** https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm  
-**Firefox Extension:** https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/  
+**Firefox Extension:** https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/  
 **Contact:** admin@imagedownloader.org  
 **Extension name on Chrome:** Image Downloader - ImageMaster  
 **Developer:** ConverterWordToPDF Labs  
@@ -171,7 +171,7 @@ imagedownloader.org/
     },
     {
       "@type": "Offer",
-      "price": "5.99",
+      "price": "9.99",
       "priceCurrency": "USD",
       "name": "Pro Lifetime"
     }
@@ -184,7 +184,7 @@ imagedownloader.org/
 1. Hero — H1, subheadline, Chrome Store install button (primary CTA)
 2. Extension screenshots/preview gallery
 3. Free feature list
-4. Pro feature list with Gumroad CTA ($5.99 promo highlighted)
+4. Pro feature list with Gumroad CTA ($9.99 promo highlighted)
 5. Step-by-step install guide (numbered list — good for featured snippets)
 6. Who it's for — designers, developers, marketers, e-commerce sellers, researchers
 7. Privacy & security section (no tracking, local processing)
@@ -258,10 +258,10 @@ imagedownloader.org/
 **Search intent:** Commercial — user is ready to buy
 
 **`<title>`**  
-`ImageMaster Pro — $5.99 Lifetime License | imagedownloader.org`
+`ImageMaster Pro — $9.99 Lifetime License | imagedownloader.org`
 
 **Meta description**  
-`Get ImageMaster Pro for just $5.99 — one-time payment, lifetime updates. Unlimited bulk downloads, ZIP export, HD resolvers, and more. Regular price $99.`
+`Get ImageMaster Pro for just $9.99 — one-time payment, lifetime updates. Unlimited bulk downloads, ZIP export, HD resolvers, and more. Regular price $99.`
 
 **`<h1>`**  
 `One Price. Lifetime Access.`
@@ -277,7 +277,7 @@ imagedownloader.org/
   "description": "Professional bulk image downloader extension for Chrome and Firefox. Lifetime license with unlimited downloads, ZIP export, HD resolvers, and auto-scroll.",
   "offers": {
     "@type": "Offer",
-    "price": "5.99",
+    "price": "9.99",
     "priceCurrency": "USD",
     "availability": "https://schema.org/InStock",
     "url": "https://adshieldpro.gumroad.com/l/rrsgqp"
@@ -286,7 +286,7 @@ imagedownloader.org/
 ```
 
 **Page Sections (in order)**
-1. Hero — H1, promo urgency banner (~~$99~~ → $5.99 limited time)
+1. Hero — H1, promo urgency banner (~~$99~~ → $9.99 limited time)
 2. Free vs Pro feature comparison table
 3. Pro feature deep-dive — each feature explained in 2–3 sentences
 4. Gumroad buy button (large, prominent)
@@ -830,7 +830,7 @@ These questions target Google featured snippets. Use the most relevant ones per 
 
 **Pro/Pricing questions (Pricing page)**
 - What is included in ImageMaster Pro?
-- How long does the $5.99 promo last?
+- How long does the $9.99 promo last?
 - What does lifetime updates mean?
 - Does Pro work on both Chrome and Firefox?
 - How do I receive the extension after purchase?

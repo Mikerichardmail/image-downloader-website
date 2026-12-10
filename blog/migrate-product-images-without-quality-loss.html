@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Migrate Product Images Without Quality Loss (2026 Guide) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to migrate product images without quality loss across Shopify, WooCommerce & Magento. Keep master pixels, color, and URLs—try our free tool." />
+  <meta name="keywords" content="migrate product images without quality loss, ecommerce image migration, shopify image migration, woocommerce product images, preserve image quality migration, bulk product image download" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/migrate-product-images-without-quality-loss" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Migrate Product Images Without Quality Loss (2026 Guide)" />
+  <meta property="og:description" content="Learn how to migrate product images without quality loss across Shopify, WooCommerce & Magento. Keep master pixels, color, and URLs—try our free tool." />
+  <meta property="og:image" content="https://imagedownloader.org/og/migrate-product-images-without-quality-loss.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/migrate-product-images-without-quality-loss" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Migrate Product Images Without Quality Loss (2026 Guide)" />
+  <meta name="twitter:description" content="Learn how to migrate product images without quality loss across Shopify, WooCommerce & Magento. Keep master pixels, color, and URLs—try our free tool." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/migrate-product-images-without-quality-loss.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Migrate Product Images Without Quality Loss",
+        "item": "https://imagedownloader.org/blog/migrate-product-images-without-quality-loss"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Migrate Product Images Without Quality Loss (2026 Guide)",
+    "description": "Learn how to migrate product images without quality loss across Shopify, WooCommerce & Magento. Keep master pixels, color, and URLs—try our free tool.",
+    "image": "https://imagedownloader.org/og/migrate-product-images-without-quality-loss.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Migrate Product Images Without Quality Loss",
+  "description": "Learn how to migrate product images without quality loss across Shopify, WooCommerce & Magento. Keep master pixels, color, and URLs—try our free tool.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Extract Unresized Origin Masters",
+      "text": "Export master product images from backend storage, Admin APIs, or strip CDN resize parameters (?width=, _480x480) instead of scraping storefront thumbnails."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Normalize Color Profiles and Orientation",
+      "text": "Convert CMYK or Display P3 assets to sRGB while keeping true sRGB masters untouched, and losslessly bake EXIF orientation tags into pixels before stripping metadata."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ingest Masters via Staging Bucket, API, or CLI",
+      "text": "Upload untouched JPEG or PNG masters using Shopify GraphQL/CSV, WooCommerce WP-CLI with raised quality filters, or Magento pub/media import directories."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Verify Pixel Parity and Map 301 Redirects",
+      "text": "Run an automated pixel-dimension and HTTP 200 audit across all migrated SKUs and configure 301 redirects or updated Merchant Center feeds."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you migrate product images without quality loss?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Extract uncropped origin masters via admin APIs, object storage, or by stripping CDN resize parameters rather than saving storefront thumbnails. Normalize non-sRGB profiles to sRGB, bake EXIF orientation into pixels, ingest untouched masters via CSV, API, or CLI, and verify pixel parity post-import."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do migrated product images look blurry or washed out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Blurriness comes from importing low-resolution CDN thumbnails (such as ?width=480 instead of the 2048px+ master) and double-compressing lossy JPEGs through a second platform encoder. Washed-out colors occur when ImageMagick or libvips strips Display P3 or CMYK ICC profiles without converting to sRGB first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I extract full-resolution product images without FTP or backend access?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. On unsigned CDNs like Shopify, WooCommerce, or Imgix, strip resize query parameters or filename suffixes (_480x480, -300x300) to fetch the master, or parse srcset and JSON-LD Product schema. For multi-page catalogs, imagedownloader.org and its Chrome and Firefox extensions resolve high-res URLs into ZIP archives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I convert product images to WebP before migrating to a new platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually no. Upload untouched JPEG or lossless PNG masters and let the destination CDN (Shopify CDN, Cloudflare Images, Fastly IO) serve WebP or AVIF dynamically via Accept headers. Pre-converting legacy JPEGs into lossy WebP triggers a second lossy re-encode on import."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I prevent rotated photos and broken shopping feeds after migration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bake EXIF orientation tags (values 1–8) into pixels before stripping metadata so portrait shots stay upright. Protect Google Shopping, Meta Catalog, and Google Images traffic by mapping legacy asset paths with 301 redirects or pushing updated image_link feeds at launch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I verify that every migrated image kept its original resolution?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run an automated audit script with Sharp or ImageMagick identify to compare source and destination naturalWidth, naturalHeight, file size, and colorspace across every SKU, paired with HTTP 200 checks to catch broken links or upscaled thumbnails."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">E-Commerce &amp; Migration &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Migrate Product Images Without Quality Loss: Complete Technical Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: Migrate Product Images Without Quality Loss</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To <strong>migrate product images without quality loss</strong>, extract uncropped origin masters (via platform APIs, object storage, or stripping CDN resize parameters like <code>?width=</code> and <code>_480x480</code>) instead of saving storefront thumbnails. Normalize color profiles to sRGB, bake EXIF orientation, ingest untouched masters via CSV/API or CLI, and verify pixel parity.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-product-images-degrade" style="color: #06b6d4; text-decoration: none;">1. Why Product Images Degrade During Store Migrations</a></li>
+      <li><a href="#extracting-master-originals" style="color: #06b6d4; text-decoration: none;">2. Step 1: Extracting Master Originals from Legacy Storefronts &amp; CDNs</a></li>
+      <li><a href="#format-color-and-compression-pipeline" style="color: #06b6d4; text-decoration: none;">3. Step 2: Color Profiles, Formats, and Lossless Staging Rules</a></li>
+      <li><a href="#platform-migration-workflows" style="color: #06b6d4; text-decoration: none;">4. Step 3: Platform Workflows (Shopify, WooCommerce, Magento, BigCommerce)</a></li>
+      <li><a href="#migration-pipeline-comparison" style="color: #06b6d4; text-decoration: none;">5. Product Image Migration Methods Comparison Table</a></li>
+      <li><a href="#post-migration-qa-verification" style="color: #06b6d4; text-decoration: none;">6. Step 4: Automated Verification, Redirects, and CDN Cache Checks</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-product-images-degrade" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Product Images Degrade During Store Migrations</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When teams set out to <strong>migrate product images without quality loss</strong>, the real culprit behind blurry zoom views is rarely the destination server—it is a chain of silent downscaling, double-compression, and color-profile stripping between the legacy storefront and the new media library.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Pulling URLs from rendered product HTML instead of canonical origin storage triggers four compounding failures:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Generational Loss (Double Re-Encoding):</strong> Downloading a CDN-compressed <code>q=75</code> JPEG or WebP derivative and uploading it to a new platform that runs another <code>q=80</code> encode introduces mosquito noise around labels and smears fabric texture.</li>
+      <li><strong>Accidental Thumbnail Ingestion:</strong> Basic scrapers read fallback <code>&lt;img src&gt;</code> URLs (often <code>480px</code>–<code>600px</code>) while skipping <code>2048w</code> <code>srcset</code> entries, <code>data-zoom-image</code> attributes, or JSON-LD <code>Product.image</code> arrays.</li>
+      <li><strong>ICC Profile Shifts:</strong> Studio photos exported in Display P3, Adobe RGB, or CMYK lose saturation if a thumbnailer strips ICC headers without converting pixels to sRGB first.</li>
+      <li><strong>Aspect Ratio Clipping:</strong> Importing <code>1:1</code> square catalogs into a <code>4:5</code> theme with <code>crop=center</code> slices off packaging and collar details.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Before migrating assets, align your team on <a href="/blog/jpg-vs-png-vs-webp" style="color: #38bdf8;">JPG vs PNG vs WebP</a> codec behavior and <a href="/blog/how-to-compress-images-without-losing-quality" style="color: #38bdf8;">how to compress images without losing quality</a> so you only transform assets once at the destination edge.
+    </p>
+  </section>
+
+  <section id="extracting-master-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Step 1: Extracting Master Originals from Legacy Storefronts &amp; CDNs</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Quality preservation begins at extraction. Always pull from the highest-authority tier you can access.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Tier A: Origin Storage &amp; Admin API Exports</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Shopify:</strong> Query Admin GraphQL (<code>MediaImage.image.url</code> without transform arguments) or strip CDN resize flags from CSV exports per our <a href="/blog/shopify-image-backup-guide" style="color: #38bdf8;">Shopify image backup guide</a>.</li>
+      <li><strong>WooCommerce / WordPress:</strong> Sync <code>wp-content/uploads/</code> via <code>rsync</code>, excluding generated thumbnails matching <code>-[0-9]+x[0-9]+\.(jpg|png|webp)$</code>. For files ending in <code>-scaled.jpg</code> (WordPress's 2560px cap), fetch the unscaled sibling file when present on disk.</li>
+      <li><strong>Magento 2 / OpenCart:</strong> Archive <code>pub/media/catalog/product/</code> while excluding <code>pub/media/catalog/product/cache/</code>, which holds resized and watermarked derivatives.</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Tier B: Stripping CDN Resize Parameters &amp; Bulk Browser Extraction</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      If you only have CSVs with transformed CDN URLs, strip resize parameters on unsigned CDNs to request the original master before downloading:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>function toMasterImageUrl(rawUrl) {
+  const u = new URL(rawUrl);
+  if (u.hostname.includes('cdn.shopify.com')) {
+    const v = u.searchParams.get('v');
+    u.search = v ? `?v=${v}` : '';
+    u.pathname = u.pathname.replace(/_(\d+x\d*|master|grande|compact)(_crop_\w+)?(?=\.\w+$)/i, '');
+    return u.toString();
+  }
+  ['w', 'h', 'width', 'height', 'fit', 'crop', 'q', 'quality', 'auto', 'fm', 'dpr'].forEach((k) =&gt;
+    u.searchParams.delete(k)
+  );
+  u.pathname = u.pathname.replace(/(\/image\/(?:upload|fetch))\/[^/]+(\/v\d+\/)/, '$1$2');
+  return u.toString();
+}</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Verify normalized URLs with <code>curl -sI -H "Accept: image/jpeg,image/png,*/*"</code> to avoid edge <code>auto=format</code> WebP substitution and confirm <code>Content-Length</code> exceeds the thumbnail payload.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      <strong>Edge Case — Signed URLs &amp; Lazy-Loaded Galleries:</strong> If the legacy store uses HMAC-signed CDN URLs (<code>?sig=</code>, <code>?Policy=</code>, or Cloudinary <code>/s--HASH--/</code>), editing query parameters triggers <code>HTTP 403 Forbidden</code>. Instead, read the largest uncropped candidate from <code>srcset</code>, <code>data-zoom-image</code>, or JSON-LD schema, and throttle automated fetchers to 5–10 concurrent requests with exponential backoff on <code>HTTP 429</code> responses.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      When you lack SSH or API credentials—such as authorized distributor portals or JS-rendered storefronts—use the <a href="/image-downloader" style="color: #38bdf8;">imagedownloader.org online tool</a> (or the <a href="/" style="color: #38bdf8;">imagedownloader.org homepage</a>), or install the <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Add-on</a>. Filter by minimum pixel dimensions (<code>&gt;= 1200px</code>) to drop UI icons, resolve full-size <code>srcset</code> candidates, and export clean ZIP archives. For multi-URL queues, check <a href="/pricing" style="color: #38bdf8;">Pro bulk extraction plans</a>.
+    </p>
+  </section>
+
+  <section id="format-color-and-compression-pipeline" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Step 2: Color Profiles, Formats, and Lossless Staging Rules</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Once masters sit in local staging or an object bucket, avoid blind batch compression before import. Every unnecessary encode step degrades fine detail before the destination platform builds its responsive sizes.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Normalize Non-sRGB Profiles Without Touching Clean Masters</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Inspect staged assets first, and convert <em>only</em> CMYK, Adobe RGB, or Display P3 files to <strong>sRGB IEC61966-2.1</strong> while leaving true sRGB JPEGs untouched byte-for-byte:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>magick identify -format "%f | %wx%h | %[colorspace] | %[profile:icc] | Orient:%[orientation]\n" staging/*.jpg
+magick input-p3.jpg -auto-orient -profile /usr/share/color/icc/colord/sRGB.icc -quality 95 output-srgb.jpg</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Bake EXIF Orientation &amp; Preserve Source Formats</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>EXIF Orientation Lock:</strong> Portrait shots with EXIF Orientation <code>6</code> or <code>8</code> rotate sideways if an importer strips EXIF headers before rotating. Run lossless rotation (<code>exiftran -ai *.jpg</code> or <code>jpegtran -perfect</code>) so pixels sit upright with zero re-compression.</li>
+      <li><strong>Skip Premature WebP Conversion:</strong> Upload untouched high-bitrate JPEG or PNG masters and let the destination CDN transcode WebP/AVIF on demand via <code>Accept</code> headers.</li>
+      <li><strong>Keep Alpha Transparency:</strong> Stage cutout product photos in lossless PNG or lossless WebP rather than flattening onto white JPEGs.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px; margin-bottom: 0;">
+      <p style="color: #e5e7eb; line-height: 1.7; margin: 0;">
+        <strong>Staging Manifest &amp; Deduplication Tip:</strong> Rename masters deterministically (<code>sku-1042-navy-front.jpg</code>) and log <code>old_url &rarr; staged_path &rarr; sha256</code> in a CSV manifest. Hashing prevents filename collisions across legacy date folders and identifies shared lifestyle or swatch photos across variants so you only ingest each master binary once.
+      </p>
+    </div>
+  </section>
+
+  <section id="platform-migration-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Step 3: Platform Workflows (Shopify, WooCommerce, Magento, BigCommerce)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Each e-commerce engine enforces different upload caps and default compression settings. Configure the target importer before running full catalog ingestion.
+    </p>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <h3 style="font-size: 19px; color: #38bdf8; margin-top: 0; margin-bottom: 10px;">Shopify (CSV &amp; GraphQL <code>stagedUploadsCreate</code>)</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 0;">
+        Shopify allows up to 20 MB and 25 megapixels (<code>5000&times;5000</code>). For CSV imports, host cleaned masters in an S3 or Cloudflare R2 bucket over public HTTPS rather than linking to a legacy domain about to expire, and populate both <code>Image Src</code> and <code>Variant Image</code> plus <code>Image Alt Text</code> columns. For API migrations, upload binaries via <code>stagedUploadsCreate</code> and attach them with <code>productCreateMedia</code>, piloting 5 SKUs first to verify variant image ordering and gallery positions.
+      </p>
+    </div>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <h3 style="font-size: 19px; color: #38bdf8; margin-top: 0; margin-bottom: 10px;">WooCommerce (WP-CLI + Quality Filter Overrides)</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 10px;">
+        WordPress defaults to JPEG quality <code>82</code> and caps dimensions at <code>2560px</code>. Raise those limits in a temporary mu-plugin, ingest via <code>wp media import</code> to prevent PHP timeouts, and run <code>wp media regenerate --only-missing</code> if theme thumbnail dimensions change later:
+      </p>
+      <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 14px; overflow-x: auto; color: #e2e8f0; font-size: 13px; line-height: 1.5; margin-bottom: 0;"><code>add_filter('jpeg_quality', fn() =&gt; 92);
+add_filter('wp_editor_set_quality', fn() =&gt; 92);
+add_filter('big_image_size_threshold', fn() =&gt; 4096);</code></pre>
+    </div>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 0;">
+      <h3 style="font-size: 19px; color: #38bdf8; margin-top: 0; margin-bottom: 10px;">Magento 2 &amp; BigCommerce</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 0;">
+        In Magento 2, place masters in <code>var/import/images/</code>, run CSV import, and execute <code>php bin/magento catalog:images:resize</code> in CLI workers while keeping raw files intact in <code>pub/media/catalog/product/</code>. Ensure Magento's Fastly IO or <code>view.xml</code> dimensions match your theme grid so product pages never upscale <code>600px</code> gallery caches. On BigCommerce, upload masters via WebDAV into <code>product_images/import</code> and map exact filenames in your V3 Catalog API or CSV payload so ingestion bypasses external HTTP timeouts.
+      </p>
+    </div>
+  </section>
+
+  <section id="migration-pipeline-comparison" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Product Image Migration Methods Comparison Table</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Compare extraction and ingestion strategies by quality retention, throughput, and operational risk:
+    </p>
+    <div style="overflow-x: auto; margin-top: 16px; margin-bottom: 16px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 12px 14px; color: #38bdf8;">Migration Method</th>
+            <th style="padding: 12px 14px;">Quality Preservation</th>
+            <th style="padding: 12px 14px;">Scale &amp; Speed</th>
+            <th style="padding: 12px 14px;">Best For</th>
+            <th style="padding: 12px 14px;">Primary Risk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Object Storage / SFTP Sync</td>
+            <td style="padding: 12px 14px;">100% Bit-Exact Masters</td>
+            <td style="padding: 12px 14px;">100k+ files (Very Fast)</td>
+            <td style="padding: 12px 14px;">WooCommerce, Magento, PIMs</td>
+            <td style="padding: 12px 14px;">Syncing <code>cache/</code> thumbnails</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Admin API / Cleaned CSV URLs</td>
+            <td style="padding: 12px 14px;">Master Res (when stripped)</td>
+            <td style="padding: 12px 14px;">1k–50k SKUs (Rate-limited)</td>
+            <td style="padding: 12px 14px;">Shopify, BigCommerce, SaaS</td>
+            <td style="padding: 12px 14px;">Leaving <code>?width=</code> or <code>_480x480</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Bulk Extractor (<a href="/" style="color: #38bdf8;">imagedownloader.org</a>)</td>
+            <td style="padding: 12px 14px;">Resolves <code>srcset</code> &amp; Max Res</td>
+            <td style="padding: 12px 14px;">Hundreds of URLs / ZIPs</td>
+            <td style="padding: 12px 14px;">No backend access / Portals</td>
+            <td style="padding: 12px 14px;">Signed URLs capped at preview</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Naive DOM <code>&lt;img src&gt;</code> Scrape</td>
+            <td style="padding: 12px 14px;">Low (Double-Lossy Thumbs)</td>
+            <td style="padding: 12px 14px;">Fast setup, poor output</td>
+            <td style="padding: 12px 14px;">Avoid in production</td>
+            <td style="padding: 12px 14px;">Blurry zoom &amp; missing variants</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 14px; font-weight: 600;">Temporary CDN Origin Proxy</td>
+            <td style="padding: 12px 14px;">Matches Origin Response</td>
+            <td style="padding: 12px 14px;">Instant launch bridge</td>
+            <td style="padding: 12px 14px;">Zero-downtime URL swaps</td>
+            <td style="padding: 12px 14px;">Broken links when origin expires</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="post-migration-qa-verification" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Step 4: Automated Verification, Redirects, and CDN Cache Checks</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Spot-checking a handful of pages misses silent downscaling on long-tail SKUs. Run an automated pixel-and-header audit against staging and complete our <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">website migration image QA checklist</a> before flipping DNS.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>node -e "
+import('sharp').then(async ({ default: sharp }) =&gt; {
+  const res = await fetch('https://staging.example.com/media/sku-101.jpg');
+  const meta = await sharp(Buffer.from(await res.arrayBuffer())).metadata();
+  console.log({ status: res.status, format: meta.format, width: meta.width, height: meta.height, space: meta.space });
+});"</code></pre>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>Flag Dimension &amp; Ratio Drops:</strong> Alert whenever a migrated master falls below <code>1000px</code> wide, shrinks relative to the source manifest, or shifts aspect ratio by more than 2%. Also validate decoded image headers so zero-byte or HTML error pages never slip through as <code>.jpg</code> files.</li>
+      <li><strong>Verify DOM Rendering Ratios:</strong> On staging templates, confirm rendered product cards satisfy <code>naturalWidth &gt;= renderedWidth * devicePixelRatio</code> so Retina shoppers never see upscaled gallery frames.</li>
+      <li><strong>Protect SEO &amp; Merchant Feeds:</strong> Map legacy image paths (<code>/wp-content/uploads/</code>, <code>/media/catalog/</code>) with HTTP <code>301</code> redirects and submit updated Google Shopping and Meta <code>image_link</code> feeds immediately at launch so Shopping ads avoid disapprovals.</li>
+      <li><strong>Inspect Edge Delivery:</strong> Confirm DevTools responses return <code>image/webp</code> or <code>image/avif</code> with <code>Vary: Accept</code> and <code>Cache-Control: public, max-age=31536000</code>.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion" style="display: flex; flex-direction: column; gap: 14px;">
+      
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">How do you migrate product images without quality loss?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Extract uncropped origin masters via admin APIs, object storage, or by stripping CDN resize parameters rather than saving storefront thumbnails. Normalize non-sRGB profiles to sRGB, bake EXIF orientation into pixels, ingest untouched masters via CSV, API, or CLI, and verify pixel parity post-import.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Why do migrated product images look blurry or washed out?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Blurriness comes from importing low-resolution CDN thumbnails (such as ?width=480 instead of the 2048px+ master) and double-compressing lossy JPEGs through a second platform encoder. Washed-out colors occur when ImageMagick or libvips strips Display P3 or CMYK ICC profiles without converting to sRGB first.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Can I extract full-resolution product images without FTP or backend access?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Yes. On unsigned CDNs like Shopify, WooCommerce, or Imgix, strip resize query parameters or filename suffixes (_480x480, -300x300) to fetch the master, or parse srcset and JSON-LD Product schema. For multi-page catalogs, imagedownloader.org and its Chrome and Firefox extensions resolve high-res URLs into ZIP archives.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Should I convert product images to WebP before migrating to a new platform?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Usually no. Upload untouched JPEG or lossless PNG masters and let the destination CDN (Shopify CDN, Cloudflare Images, Fastly IO) serve WebP or AVIF dynamically via Accept headers. Pre-converting legacy JPEGs into lossy WebP triggers a second lossy re-encode on import.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">How do I prevent rotated photos and broken shopping feeds after migration?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Bake EXIF orientation tags (values 1–8) into pixels before stripping metadata so portrait shots stay upright. Protect Google Shopping, Meta Catalog, and Google Images traffic by mapping legacy asset paths with 301 redirects or pushing updated image_link feeds at launch.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">How do I verify that every migrated image kept its original resolution?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Run an automated audit script with Sharp or ImageMagick identify to compare source and destination naturalWidth, naturalHeight, file size, and colorspace across every SKU, paired with HTTP 200 checks to catch broken links or upscaled thumbnails.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

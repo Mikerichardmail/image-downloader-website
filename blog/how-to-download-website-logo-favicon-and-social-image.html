@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Download Website Logo, Favicon, and Social Image (SVG, ICO, OG) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to download website logo favicon and social image files—SVGs, ICOs, manifests, and OG cards—via DevTools, CLI, or imagedownloader.org. Try it now!" />
+  <meta name="keywords" content="how to download website logo favicon and social image, download website logo svg, extract favicon from website, download og image, website brand assets downloader" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-download-website-logo-favicon-and-social-image" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Download Website Logo, Favicon, and Social Image (SVG, ICO, OG)" />
+  <meta property="og:description" content="Learn how to download website logo favicon and social image files—SVGs, ICOs, manifests, and OG cards—via DevTools, CLI, or imagedownloader.org. Try it now!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-website-logo-favicon-and-social-image.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-download-website-logo-favicon-and-social-image" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Download Website Logo, Favicon, and Social Image (SVG, ICO, OG)" />
+  <meta name="twitter:description" content="Learn how to download website logo favicon and social image files—SVGs, ICOs, manifests, and OG cards—via DevTools, CLI, or imagedownloader.org. Try it now!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-website-logo-favicon-and-social-image.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Download Website Logo, Favicon, and Social Image",
+        "item": "https://imagedownloader.org/blog/how-to-download-website-logo-favicon-and-social-image"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Download Website Logo, Favicon, and Social Image (SVG, ICO, OG)",
+    "description": "Learn how to download website logo favicon and social image files—SVGs, ICOs, manifests, and OG cards—via DevTools, CLI, or imagedownloader.org. Try it now!",
+    "image": "https://imagedownloader.org/og/how-to-download-website-logo-favicon-and-social-image.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Download Website Logo, Favicon, and Social Image",
+  "description": "Learn how to download website logo favicon and social image files—SVGs, ICOs, manifests, and OG cards—via DevTools, CLI, or imagedownloader.org. Try it now!",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Scan the Page with an Asset Extractor or Browser Extension",
+      "text": "Open imagedownloader.org or run the browser extension on the target site to collect rendered logo images, inline SVGs, and head metadata icons in one grid."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Extract Inline SVG Header Logos and Resolve Sprites",
+      "text": "Inspect the header logo in DevTools Elements, resolve any SVG use symbol references, replace currentColor with computed styles, and serialize the node to an .svg file."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Inspect Head Link Tags and Web Manifest for High-Res Favicons",
+      "text": "Locate icon, apple-touch-icon, and manifest link tags in the document head, then fetch the linked site.webmanifest JSON to download 192x192, 512x512, or SVG icons."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Extract og:image and twitter:image Social Card URLs",
+      "text": "Read meta property=\"og:image\" and meta name=\"twitter:image\" from the head element, resolve relative paths against the origin, and download the 1200x630 preview card."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Automate Brand Asset Collection via CLI or Node Script",
+      "text": "Use cURL or a Node script to fetch the HTML head, parse link and meta tags, and archive logos, favicons, and social images cleanly."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the easiest way to download a website logo, favicon, and social image together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Paste the URL into imagedownloader.org or run our Chrome or Firefox extension to scan img tags, inline SVGs, icon links, and Open Graph tags in one pass. For automated workflows, a short Node script can parse the document head and manifest JSON."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can I not right-click and save a website logo in the header?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Modern sites render header logos as inline SVG elements, SVG symbol sprites, CSS background-image rules, or mask-image layers inside anchor tags. Because those nodes are not HTML img elements, browsers do not offer Save Image As."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I download the highest resolution favicon instead of a blurry 16x16 ICO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look past /favicon.ico in the HTML head. Check for link rel=\"icon\" type=\"image/svg+xml\" for scalable vectors, link rel=\"apple-touch-icon\" for 180x180 PNGs, and the JSON file under link rel=\"manifest\" for 192x192 and 512x512 app icons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my downloaded inline SVG logo completely black or invisible?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inline header SVGs often inherit color from CSS via fill=\"currentColor\" or utility classes. Outside the page stylesheet, currentColor falls back to black—replace it with the computed RGB value before exporting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is a website social preview image stored and why do image scrapers miss it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Social cards live in non-visual head tags such as meta property=\"og:image\" and meta name=\"twitter:image\". Basic DOM scrapers read only body elements, so you need a metadata-aware extractor or DevTools head query."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it legal to download a company logo, favicon, or Open Graph image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloading publicly served brand assets for press coverage, integration directories, bookmarking, or authorized migrations is standard practice, provided you follow brand trademark guidelines and do not imply endorsement."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Brand &amp; Design Assets &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Download Website Logo, Favicon, and Social Image: Complete Technical Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: How to Download Website Logo, Favicon, and Social Image</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      Learning <strong>how to download website logo favicon and social image</strong> files reliably means checking three browser layers. Use <a href="/" style="color: #38bdf8;">imagedownloader.org</a> or our browser extension to capture rendered logos and metadata icons in one pass, serialize inline header <code>&lt;svg&gt;</code> nodes via DevTools, check <code>&lt;link rel="manifest"&gt;</code> for 512&times;512 PNGs, and extract <code>og:image</code> / <code>twitter:image</code> tags from <code>&lt;head&gt;</code>.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#brand-asset-anatomy" style="color: #06b6d4; text-decoration: none;">1. Where Websites Store Logos, Favicons &amp; Social Images</a></li>
+      <li><a href="#one-click-extraction" style="color: #06b6d4; text-decoration: none;">2. How to Download Website Logo, Favicon &amp; Social Image with Extensions</a></li>
+      <li><a href="#extracting-svg-logos" style="color: #06b6d4; text-decoration: none;">3. Extracting Inline SVG Logos, Sprites &amp; CSS Masks</a></li>
+      <li><a href="#downloading-favicons" style="color: #06b6d4; text-decoration: none;">4. Finding High-Resolution Favicons, Touch Icons &amp; Web Manifests</a></li>
+      <li><a href="#downloading-social-images" style="color: #06b6d4; text-decoration: none;">5. Capturing Open Graph (og:image) &amp; Twitter Card Images</a></li>
+      <li><a href="#cli-and-automation" style="color: #06b6d4; text-decoration: none;">6. Automated CLI Workflows, Comparison Matrix &amp; Edge Cases</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="brand-asset-anatomy" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Where Websites Store Logos, Favicons &amp; Social Images</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Whether you are building an integration directory, assembling a press kit, or migrating a client site, mastering <strong>how to download website logo favicon and social image</strong> files saves you from blurry screenshots. Unlike standard photos in <code>&lt;img&gt;</code> tags, brand identity assets are distributed across three distinct layers:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Header &amp; Footer Logos:</strong> Rendered as inline <code>&lt;svg&gt;</code> markup, external <code>.svg</code> or <code>.webp</code> images, SVG <code>&lt;use&gt;</code> sprites, or CSS <code>mask-image</code> rules that adapt to light and dark themes.</li>
+      <li><strong>Favicons &amp; App Icons:</strong> Declared via <code>&lt;link rel="icon"&gt;</code>, <code>apple-touch-icon</code>, Safari <code>mask-icon</code>, a fallback <code>/favicon.ico</code>, and a <code>site.webmanifest</code> file holding 192&times;192 and 512&times;512 PNG icons.</li>
+      <li><strong>Social Preview Cards:</strong> Defined inside non-visual <code>&lt;head&gt;</code> tags—primarily <code>&lt;meta property="og:image"&gt;</code> and <code>&lt;meta name="twitter:image"&gt;</code>—targeting 1200&times;630 landscape cards.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Because browsers never render <code>og:image</code> or <code>site.webmanifest</code> icons inside the visible page body, right-clicking misses them. Checking all three layers guarantees crisp vector logos and full-size social cards.
+    </p>
+  </section>
+
+  <section id="one-click-extraction" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Download Website Logo, Favicon &amp; Social Image with Extensions</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For rapid extraction without manually inspecting source code, pair an online page parser with an in-browser DOM scanner.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Fast Public Extraction with the Online Web Tool</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For public landing pages, paste the URL into the <a href="/" style="color: #38bdf8;">imagedownloader.org free extractor</a>. It parses <code>&lt;img&gt;</code> tags, CSS backgrounds, linked SVG logos, and head metadata icons into one filterable grid for fast export.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Live DOM Capture via Browser Extensions</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      React, Next.js, and authenticated SaaS apps often inject logos at runtime or swap themes dynamically. Our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> and <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a> inspect the live hydrated tab directly:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Select the Theme &amp; Scroll:</strong> Switch light or dark mode to expose the matching logo variant, then scroll down so lazy-loaded footer wordmarks render.</li>
+      <li><strong>Run the Extension Grid:</strong> Open the extension to list rendered images, serialized inline SVGs, and icon resources.</li>
+      <li><strong>Filter Noise Early:</strong> Narrow results to <code>SVG</code>, <code>PNG</code>, or <code>ICO</code>—see our guide on <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">filtering icons and tracking pixels</a> to exclude tiny UI chevrons.</li>
+      <li><strong>Export Clean Files:</strong> Download individual brand assets or a ZIP bundle. Teams auditing multiple domains can review batch tools in our <a href="/image-downloader" style="color: #38bdf8;">Image Downloader overview</a> and <a href="/pricing" style="color: #38bdf8;">Pro pricing</a>.</li>
+    </ol>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Capture Both Monogram and Wordmark</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Sticky headers often display a compact icon mark while footers hold the full horizontal wordmark. Always inspect both regions before exporting.</span>
+    </div>
+  </section>
+
+  <section id="extracting-svg-logos" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Extracting Inline SVG Logos, Sprites &amp; CSS Masks</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When right-clicking a logo does nothing, the site is usually rendering an inline <code>&lt;svg&gt;</code>, an SVG <code>&lt;use&gt;</code> sprite, or a CSS mask. Vector logos scale cleanly to any resolution—explore advanced vector exports in our guide on <a href="/blog/how-to-download-svg-images" style="color: #38bdf8;">how to download SVG images</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Fixing Inline &lt;svg&gt; Exports in DevTools</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Right-click the header logo, choose <strong>Inspect</strong>, and select the parent <code>&lt;svg&gt;</code> node (stored by DevTools as <code>$0</code>). Avoid copying raw <code>outerHTML</code> directly if paths use <code>fill="currentColor"</code> or external CSS classes—without the site stylesheet, <code>currentColor</code> defaults to solid black when opened in Figma or Illustrator.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: Console Script for Sprites &amp; currentColor</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      With the logo <code>&lt;svg&gt;</code> selected in Elements (<code>$0</code>), run this Console script to inline local <code>&lt;use&gt;</code> symbols, bake computed colors into <code>currentColor</code>, add the XML namespace, and download a standalone <code>.svg</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const svg = $0?.closest('svg');
+  if (!svg) return console.error('Select an &lt;svg&gt; element first.');
+  const clone = svg.cloneNode(true);
+  const color = getComputedStyle(svg).color;
+  clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+
+  clone.querySelectorAll('use').forEach((useEl) =&gt; {
+    const id = useEl.getAttribute('href') || useEl.getAttribute('xlink:href');
+    const sym = id?.startsWith('#') ? document.querySelector(id) : null;
+    if (!sym) return;
+    if (!clone.getAttribute('viewBox') &amp;&amp; sym.getAttribute('viewBox')) {
+      clone.setAttribute('viewBox', sym.getAttribute('viewBox'));
+    }
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.innerHTML = sym.innerHTML;
+    useEl.replaceWith(g);
+  });
+
+  const xml = new XMLSerializer().serializeToString(clone).replace(/currentColor/gi, color);
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([xml], { type: 'image/svg+xml;charset=utf-8' }));
+  a.download = location.hostname + '-logo.svg';
+  a.click();
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method C: CSS Background, Mask-Image &amp; Dark-Mode Picture Logos</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Empty <code>&lt;a&gt;</code> or <code>&lt;span&gt;</code> logo containers often load artwork via CSS <code>background-image</code> or <code>mask-image</code>. Inspect the element in DevTools <strong>Styles</strong> or run <code>getComputedStyle($0).backgroundImage</code> in the Console to reveal the direct image URL. Similarly, if a header wraps the logo in a <code>&lt;picture&gt;</code> element with <code>&lt;source media="(prefers-color-scheme: dark)"&gt;</code>, expand that <code>&lt;picture&gt;</code> node in Elements to grab both the dark-background and light-background SVG or PNG variants instead of only saving the active theme.
+    </p>
+  </section>
+
+  <section id="downloading-favicons" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Finding High-Resolution Favicons, Touch Icons &amp; Web Manifests</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Fetching <code>/favicon.ico</code> directly often returns a legacy 16&times;16 or 32&times;32 bitmap, even when the site hosts crisp 512&times;512 PNGs and vector SVGs in modern <code>&lt;link&gt;</code> tags.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Favicon Resolution Priority</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>SVG Tab Icon (<code>rel="icon" type="image/svg+xml"</code>):</strong> Lossless vector icon; many embed <code>@media (prefers-color-scheme: dark)</code> CSS rules inside the SVG.</li>
+      <li><strong>Web App Manifest (<code>rel="manifest"</code>):</strong> Points to <code>site.webmanifest</code> or <code>manifest.json</code> containing <code>192x192</code>, <code>512x512</code>, and <code>maskable</code> PNG icons.</li>
+      <li><strong>Apple Touch Icon (<code>rel="apple-touch-icon"</code>):</strong> High-DPI 180&times;180 PNG icon designed for iOS home screens.</li>
+      <li><strong>Multi-Frame <code>/favicon.ico</code>:</strong> ICO containers bundle multiple resolutions (16&times;16 through 256&times;256). Once downloaded, inspect or extract individual frames using ImageMagick (<code>magick identify favicon.ico</code> and <code>magick favicon.ico frame-%d.png</code>). Compare raster and container trade-offs in our <a href="/blog/image-file-formats-explained" style="color: #38bdf8;">image file formats guide</a>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Console Script to Enumerate Icons &amp; Web Manifest Entries</h3>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(async () =&gt; {
+  const icons = [...document.querySelectorAll(
+    'link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="mask-icon"]'
+  )].map((el) =&gt; ({
+    source: el.rel,
+    sizes: el.getAttribute('sizes') || 'any',
+    url: new URL(el.getAttribute('href'), location.href).href,
+  }));
+
+  const mLink = document.querySelector('link[rel="manifest"]');
+  if (mLink) {
+    const mUrl = new URL(mLink.getAttribute('href'), location.href).href;
+    const manifest = await (await fetch(mUrl)).json().catch(() =&gt; ({}));
+    (manifest.icons || []).forEach((i) =&gt; icons.push({
+      source: 'webmanifest',
+      sizes: i.sizes || 'unknown',
+      url: new URL(i.src, mUrl).href,
+    }));
+  }
+  console.table(icons);
+})();</code></pre>
+  </section>
+
+  <section id="downloading-social-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Capturing Open Graph (og:image) &amp; Twitter Card Images</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Social preview banners for Slack, Discord, LinkedIn, and X live in non-visual <code>&lt;head&gt;</code> tags: <code>og:image</code> (typically 1200&times;630) and <code>twitter:image</code>. Run this Console snippet to resolve and display every social card URL:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>console.table(
+  [...document.querySelectorAll('meta[property^="og:image"], meta[name^="twitter:image"]')]
+    .map((m) =&gt; ({
+      tag: m.getAttribute('property') || m.getAttribute('name'),
+      url: new URL(m.content, location.href).href,
+    }))
+);</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Keep two social-card edge cases in mind:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Extensionless Dynamic OG Routes:</strong> Endpoints like <code>/api/og?title=Guide</code> (used by <code>@vercel/og</code>) omit <code>.png</code> from the path. Save via <code>curl -L -O -J</code> or inspect the <code>Content-Type</code> header to add the right extension.</li>
+      <li><strong>Escaped Query Strings:</strong> Copying URLs from <em>View Page Source</em> can leave HTML-encoded <code>&amp;amp;</code> separators inside signed CDN links, triggering <code>403</code> errors. Querying <code>meta.content</code> in the DOM returns the clean unescaped URL.</li>
+      <li><strong>Bot-Filtered Social Endpoints:</strong> Some CDNs serve fallback placeholders unless the request uses a social crawler or browser header—pass <code>-A "Twitterbot/1.0"</code> or a standard desktop <code>User-Agent</code> when testing with <code>curl</code>.</li>
+    </ul>
+  </section>
+
+  <section id="cli-and-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Automated CLI Workflows, Comparison Matrix &amp; Edge Cases</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For bookmark managers or SaaS directories, you can script favicon and Open Graph downloads from Node.js without a headless browser. For full-page asset pipelines covering fonts and video, check our <a href="/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">complete website asset download guide</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Node.js Script for Favicons &amp; Social Cards</h3>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+
+const target = 'https://example.com';
+fs.mkdirSync('./brand-assets', { recursive: true });
+const html = await (await fetch(target, { headers: { 'User-Agent': 'Mozilla/5.0' } })).text();
+
+const pick = (re) =&gt; [...html.matchAll(re)].map((m) =&gt; m[1]);
+const og = pick(/&lt;meta[^&gt;]+(?:property|name)=["'](?:og:image|twitter:image)["'][^&gt;]+content=["']([^"']+)["']/gi);
+const icons = pick(/&lt;link[^&gt;]+rel=["'][^"']*(?:icon|apple-touch-icon)[^"']*["'][^&gt;]+href=["']([^"']+)["']/gi);
+
+for (const u of [...new Set([...og, ...icons, '/favicon.ico'])].map((x) =&gt; new URL(x, target).href)) {
+  const res = await fetch(u);
+  if (!res.ok) continue;
+  const ext = res.headers.get('content-type')?.includes('svg') ? '.svg' : '';
+  const name = path.basename(new URL(u).pathname) || ('asset-' + Date.now() + ext);
+  fs.writeFileSync(path.join('./brand-assets', name), Buffer.from(await res.arrayBuffer()));
+}</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If a domain blocks automated HTML fetches, fallback icon proxies like <code>https://www.google.com/s2/favicons?domain=example.com&amp;sz=256</code> serve cached PNGs up to 256px, though direct manifest parsing yields fresher originals.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Brand Asset Extraction Comparison Matrix</h3>
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Asset Type</th>
+            <th style="padding: 14px 16px;">Location</th>
+            <th style="padding: 14px 16px;">Ideal Format</th>
+            <th style="padding: 14px 16px;">Best Method</th>
+            <th style="padding: 14px 16px;">Common Pitfall</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Header / Footer Logo</td>
+            <td style="padding: 12px 16px;">Inline <code>&lt;svg&gt;</code>, <code>&lt;img&gt;</code>, CSS mask</td>
+            <td style="padding: 12px 16px;">Vector SVG / PNG</td>
+            <td style="padding: 12px 16px;">Extension or DevTools Serializer</td>
+            <td style="padding: 12px 16px;">Unresolved <code>currentColor</code> or <code>&lt;use&gt;</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">SVG / Touch Favicon</td>
+            <td style="padding: 12px 16px;"><code>&lt;head&gt;</code> <code>&lt;link rel="icon"&gt;</code></td>
+            <td style="padding: 12px 16px;">SVG or 180&times;180 PNG</td>
+            <td style="padding: 12px 16px;">Head parser / Console</td>
+            <td style="padding: 12px 16px;">Settling for 16&times;16 <code>/favicon.ico</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Web Manifest Icon</td>
+            <td style="padding: 12px 16px;"><code>site.webmanifest</code> JSON</td>
+            <td style="padding: 12px 16px;">192&times;192 &amp; 512&times;512 PNG</td>
+            <td style="padding: 12px 16px;">Fetch manifest &amp; resolve <code>src</code></td>
+            <td style="padding: 12px 16px;">Broken relative <code>src</code> paths</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">Social Card (OG / X)</td>
+            <td style="padding: 12px 16px;"><code>&lt;meta property="og:image"&gt;</code></td>
+            <td style="padding: 12px 16px;">1200&times;630 PNG / WebP</td>
+            <td style="padding: 12px 16px;"><a href="/" style="color: #38bdf8;">imagedownloader.org</a> / script</td>
+            <td style="padding: 12px 16px;">Extensionless dynamic URLs or <code>&amp;amp;</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Trademark &amp; Brand Usage Guidelines</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Downloading logos, favicons, or social cards for press references, partner integrations, bookmarking, or authorized migrations is standard practice. Always respect trademark rules—never distort brand marks, imply endorsement, or redistribute proprietary artwork without permission.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>What is the easiest way to download a website logo, favicon, and social image together?</summary>
+        <p>Paste the URL into imagedownloader.org or run our Chrome or Firefox extension to scan img tags, inline SVGs, icon links, and Open Graph tags in one pass. For automated workflows, a short Node script can parse the document head and manifest JSON.</p>
+      </details>
+      <details>
+        <summary>Why can I not right-click and save a website logo in the header?</summary>
+        <p>Modern sites render header logos as inline SVG elements, SVG symbol sprites, CSS background-image rules, or mask-image layers inside anchor tags. Because those nodes are not HTML img elements, browsers do not offer Save Image As.</p>
+      </details>
+      <details>
+        <summary>How do I download the highest resolution favicon instead of a blurry 16x16 ICO?</summary>
+        <p>Look past /favicon.ico in the HTML head. Check for link rel="icon" type="image/svg+xml" for scalable vectors, link rel="apple-touch-icon" for 180x180 PNGs, and the JSON file under link rel="manifest" for 192x192 and 512x512 app icons.</p>
+      </details>
+      <details>
+        <summary>Why is my downloaded inline SVG logo completely black or invisible?</summary>
+        <p>Inline header SVGs often inherit color from CSS via fill="currentColor" or utility classes. Outside the page stylesheet, currentColor falls back to black—replace it with the computed RGB value before exporting.</p>
+      </details>
+      <details>
+        <summary>Where is a website social preview image stored and why do image scrapers miss it?</summary>
+        <p>Social cards live in non-visual head tags such as meta property="og:image" and meta name="twitter:image". Basic DOM scrapers read only body elements, so you need a metadata-aware extractor or DevTools head query.</p>
+      </details>
+      <details>
+        <summary>Is it legal to download a company logo, favicon, or Open Graph image?</summary>
+        <p>Downloading publicly served brand assets for press coverage, integration directories, bookmarking, or authorized migrations is standard practice, provided you follow brand trademark guidelines and do not imply endorsement.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

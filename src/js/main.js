@@ -87,6 +87,21 @@ function setupMobileMenu() {
       });
     }
   }
+
+  // Click/tap toggle for language switcher dropdown
+  document.querySelectorAll('.lang-switcher').forEach((switcher) => {
+    const btn = switcher.querySelector('.lang-switcher-btn');
+    if (!btn) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      switcher.classList.toggle('open');
+    });
+    document.addEventListener('click', (e) => {
+      if (!switcher.contains(e.target)) {
+        switcher.classList.remove('open');
+      }
+    });
+  });
 }
 
 // Handle Form Submission / Extract Request
@@ -576,7 +591,7 @@ function showPostExtractPromo(layoutType) {
   let browserName = '';
 
   if (browser === 'firefox') {
-    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/';
+    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/';
     browserName = 'Firefox';
   } else if (browser === 'edge') {
     storeUrl = 'https://microsoftedge.microsoft.com/addons/detail/bulk-image-downloader-and/klankjlbkmmhpnldkckiaifbmnpafpfg';
@@ -745,7 +760,7 @@ function showExtractionError(message, is403OrBlocked = true) {
   let storeUrl = '';
   let browserName = '';
   if (browser === 'firefox') {
-    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/';
+    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/';
     browserName = 'Firefox';
   } else if (browser === 'edge') {
     storeUrl = 'https://microsoftedge.microsoft.com/addons/detail/bulk-image-downloader-and/klankjlbkmmhpnldkckiaifbmnpafpfg';
@@ -826,7 +841,7 @@ function initSmartExtensionBanner() {
   let browserIcon = '';
 
   if (browser === 'firefox') {
-    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/';
+    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/';
     browserName = 'Firefox';
     browserIcon = '🦊';
   } else if (browser === 'edge') {
@@ -885,7 +900,7 @@ function personalizeHomepageCTA() {
   // Let's create browser-specific primary badges/buttons
   let primaryHTML = '';
   let secondaryHTML = '';
-  const proHTML = `<a href="/pricing" class="btn btn-glow">Get Pro Lifetime ($5.99)</a>`;
+  const proHTML = `<a href="/pricing" class="btn btn-glow">Get Pro Lifetime ($9.99)</a>`;
 
   if (browser === 'firefox') {
     primaryHTML = `<a href="/firefox-extension" class="btn btn-primary" style="background: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-cyan) 100%); line-height: 1.5; padding: 12px 24px; border-radius: var(--radius-sm); font-weight: 600;">Get Firefox Addon</a>`;
@@ -923,7 +938,7 @@ function initFloatingAddonPromo() {
   let storeUrl = '';
   let browserName = '';
   if (browser === 'firefox') {
-    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/bulk-image-download/';
+    storeUrl = 'https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/';
     browserName = 'Firefox';
   } else if (browser === 'edge') {
     storeUrl = 'https://microsoftedge.microsoft.com/addons/detail/bulk-image-downloader-and/klankjlbkmmhpnldkckiaifbmnpafpfg';

@@ -1,0 +1,139 @@
+name: Automated Incremental Translation & Deploy
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (shortly after Cloudflare Workers AI 00:00 UTC Neuron reset)
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      language:
+        description: 'Optional target language code (leave blank for all enabled languages)'
+        required: false
+        default: ''
+      auto_enable_next:
+        description: 'Automatically enable the next language once current enabled languages finish'
+        type: boolean
+        required: false
+        default: false
+      deploy_after:
+        description: 'Deploy to Cloudflare Workers after passing validation and build'
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-translate-deploy
+  cancel-in-progress: false
+
+jobs:
+  translate-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check provider credentials
+        id: creds
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          MYMEMORY_CONTACT_EMAIL: ${{ secrets.MYMEMORY_CONTACT_EMAIL }}
+          LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
+        run: |
+          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ] && [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "provider=cloudflare" >> "$GITHUB_OUTPUT"
+          elif [ -n "$LIBRETRANSLATE_URL" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "provider=libretranslate" >> "$GITHUB_OUTPUT"
+          elif [ -n "$MYMEMORY_CONTACT_EMAIL" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "provider=mymemory" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "No provider credentials configured in GitHub Secrets. See SETUP_CHECKLIST.md." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Run incremental translation batch
+        if: steps.creds.outputs.ready == 'true'
+        env:
+          TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER || 'auto' }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '260000' }}
+          MYMEMORY_CONTACT_EMAIL: ${{ secrets.MYMEMORY_CONTACT_EMAIL }}
+          LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
+          AUTO_ENABLE_NEXT_LANGUAGE: ${{ inputs.auto_enable_next || vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
+        run: |
+          LANG_ARG=""
+          if [ -n "${{ inputs.language }}" ]; then
+            LANG_ARG="--lang=${{ inputs.language }}"
+          fi
+          npm run translate:auto -- $LANG_ARG --concurrency=1
+
+      - name: Run translation test suite
+        run: npm run test:translation
+
+      - name: Validate all published translations
+        run: npm run translate:validate
+
+      - name: Build production site and multilingual sitemap
+        run: |
+          npm run build
+          npm run translate:sitemap
+
+      - name: Commit updated translations and localized HTML
+        id: commit_changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No translation changes to commit."
+          else
+            git commit -m "chore(i18n): automated incremental translation update [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Deploy to Cloudflare Workers
+        if: |
+          (github.event_name == 'schedule' || inputs.deploy_after == true) &&
+          steps.commit_changes.outputs.changed == 'true' &&
+          (secrets.CLOUDFLARE_DEPLOY_TOKEN != '' || secrets.CLOUDFLARE_API_TOKEN != '') &&
+          secrets.CLOUDFLARE_ACCOUNT_ID != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_DEPLOY_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy
+
+      - name: Submit updated sitemap to Google Search Console (optional)
+        if: |
+          steps.commit_changes.outputs.changed == 'true' &&
+          secrets.GSC_OAUTH_CREDENTIALS != '' &&
+          secrets.GSC_TOKEN != ''
+        env:
+          GSC_OAUTH_CREDENTIALS: ${{ secrets.GSC_OAUTH_CREDENTIALS }}
+          GSC_TOKEN: ${{ secrets.GSC_TOKEN }}
+        run: |
+          printf '%s' "$GSC_OAUTH_CREDENTIALS" > oauth-credentials.json
+          printf '%s' "$GSC_TOKEN" > token.json
+          node scripts/submit-sitemap.js
+          rm -f oauth-credentials.json token.json

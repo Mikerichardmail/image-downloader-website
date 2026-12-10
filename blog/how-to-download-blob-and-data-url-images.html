@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Download Blob and Data URL Images (DevTools, JS & Extension Guide) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool." />
+  <meta name="keywords" content="how to download blob and data url images, download blob image, save data url image, extract base64 image, blob url image downloader, canvas blob extraction" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)" />
+  <meta property="og:description" content="Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)" />
+  <meta name="twitter:description" content="Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Download Blob and Data URL Images",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)",
+    "description": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Download Blob and Data URL Images",
+  "description": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Inspect the Image Source Scheme",
+      "text": "Open Browser DevTools and check whether the target image src or CSS background uses an in-memory blob: pointer or an inline data:image/* payload."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Capture Upstream Payloads in the Network Tab",
+      "text": "Enable Preserve log in the DevTools Network tab, reload the page, and inspect Img or Fetch/XHR responses to locate the source bytes before Blob creation."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Run an In-Page Extraction Script or Extension",
+      "text": "Fetch active blob: URLs or decode data: strings inside the same origin context using the DevTools Console or the imagedownloader.org browser extension."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Hook createObjectURL for Revoked Blobs",
+      "text": "If the site revokes blob URLs immediately after rendering, wrap URL.createObjectURL before loading the gallery so the underlying Blob remains accessible."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Save Decoded Assets with Proper MIME Extensions",
+      "text": "Map each Blob MIME type to its matching extension (.png, .jpg, .webp, .svg, .avif) and download individually or package as a single ZIP file."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why can I not download a blob: image URL using curl or a new browser tab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A blob: URL is an origin-scoped pointer created by URL.createObjectURL() that references binary data in the active tab’s memory. Outside that exact browser session and origin, the pointer resolves to nothing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a blob: URL and a data: URL image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A data: URL embeds the image payload directly inside HTML or CSS (typically Base64 or UTF-8 SVG text). A blob: URL is a short pointer referencing an in-memory Blob or File object owned by the current document."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I fix net::ERR_FILE_NOT_FOUND when fetching a blob: URL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That error means the page called URL.revokeObjectURL() after rendering. Capture the original response in the DevTools Network tab, or hook URL.createObjectURL before triggering the image load."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can browser extensions download blob and data URL images in bulk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Content scripts run inside the active tab’s origin, letting extensions read data: URIs, fetch active blob: URLs into buffers, and package extracted files into a ZIP archive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does canvas.toBlob() throw a SecurityError on some websites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drawing a cross-origin image without CORS headers taints the HTML5 canvas. Same-origin policy blocks toBlob() and toDataURL() pixel reads, so extract the original asset from the Network tab instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are Base64 data URL images lossless compared to standard image files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Base64 is a binary-to-text encoding scheme, not lossy compression. Decoding a Base64 data:image/png or data:image/webp string restores the exact original bytes."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Technical Extraction &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Download Blob and Data URL Images: Complete Technical Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: How to Download Blob and Data URL Images</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To solve <strong>how to download blob and data URL images</strong>, extract them inside the active tab’s origin instead of passing the URL to an external fetcher. Open DevTools (<code>F12</code>) to inspect <code>data:</code> payloads in Elements or upstream bytes in Network, run <code>fetch(blobUrl)</code> in Console, or use the <a href="/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org Chrome extension</a> to decode Base64 and capture live <code>blob:</code> assets in bulk.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. Why Blob and Data URL Images Break Standard Downloaders</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. Method 1: Extracting Blob and Data URLs with Browser DevTools</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. Method 2: In-Page JavaScript Console Scripts for Bulk Extraction</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. Method 3: Automated Extraction with Browser Extensions</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. Method 4: Node.js, Python, and Playwright Automation</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. Comparison: Choosing the Right Extraction Workflow</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. Troubleshooting Revoked Blobs, Tainted Canvases, and Batch Limits</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Blob and Data URL Images Break Standard Downloaders</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Modern web apps—including AI generators, cloud photo editors, and React galleries—often render <code>src="blob:https://example.com/9f8c2a1b-..."</code> or <code>src="data:image/webp;base64,UklGR..."</code> instead of static HTTPS links. Understanding <strong>how to download blob and data URL images</strong> begins with knowing why <code>curl</code> and server-side scrapers fail on both schemes.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      A <code>blob:</code> URL (W3C File API) is not a network endpoint. After fetching encrypted bytes or exporting a <code>&lt;canvas&gt;</code>, JavaScript calls <code>URL.createObjectURL(blob)</code> to generate an origin-bound memory pointer. Closing the tab or calling <code>URL.revokeObjectURL()</code> destroys it, so external tools outside that browser session receive protocol errors.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      A <code>data:</code> URL (RFC 2397) embeds the entire payload inline via <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>. Large Base64 strings can span hundreds of kilobytes, causing naive scrapers to truncate URLs or skip UTF-8 inline SVGs. For broader anti-scraping defenses, see our guide on <a href="/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">downloading images from protected websites</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Method 1: Extracting Blob and Data URLs with Browser DevTools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you only need a few specific assets and want zero third-party tools, Chromium DevTools or Firefox Developer Tools can inspect the raw memory and network payloads directly.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Capturing the Source Payload Behind a Blob URL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Because every <code>blob:</code> image must originate from somewhere—an API response, a WebSocket frame, or client-side rendering—the DevTools Network panel usually captures the upstream binary stream before it ever becomes an object URL:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>Press <strong>F12</strong> (Windows/Linux) or <strong>Cmd + Option + I</strong> (macOS) to open DevTools, then select the <strong>Network</strong> tab.</li>
+      <li>Check <strong>Preserve log</strong> and disable cache temporarily so the browser requests fresh payloads on reload.</li>
+      <li>Reload the page or trigger the gallery action (such as zooming into a high-resolution preview).</li>
+      <li>Filter by <strong>Img</strong> first; if the site downloads encrypted or binary chunks before assembling a Blob, switch the filter to <strong>Fetch/XHR</strong> or <strong>All</strong> and sort by <strong>Size</strong>.</li>
+      <li>Click a large entry, open the <strong>Preview</strong> or <strong>Response</strong> tab to verify it is your image, then right-click the request and choose <strong>Open in new tab</strong> or <strong>Save all as HAR</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Saving Inline Data URL Images from the Elements Panel</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For <code>data:image/*</code> assets embedded in HTML tags or CSS <code>background-image</code> rules, open the <strong>Elements</strong> (or <strong>Inspector</strong>) tab and use the element picker to click the visual image. Right-click the <code>data:...</code> attribute value, select <strong>Open in new tab</strong>, and press <strong>Ctrl + S</strong> (or <strong>Cmd + S</strong>) to save the decoded file with its proper extension.
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Method 2: In-Page JavaScript Console Scripts for Bulk Extraction</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Manual saving breaks down quickly on galleries containing dozens of <code>blob:</code> thumbnails or Base64 previews. Running a short script in the DevTools <strong>Console</strong> executes inside the page’s same-origin context, giving JavaScript full permission to resolve active object URLs and decode Base64 strings into binary <code>Blob</code> downloads.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Unified Console Script for Blob, Data URL, and Canvas Images</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      The following ES6 snippet scans visible <code>&lt;img&gt;</code> elements and CSS <code>background-image</code> values for both <code>blob:</code> and <code>data:</code> schemes, maps the detected MIME type to an accurate file extension, and queues staggered downloads so the browser does not throttle simultaneous saves:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Hooking URL.createObjectURL Before Blob Revocation</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Privacy-focused viewers sometimes call <code>URL.revokeObjectURL(url)</code> immediately inside the <code>img.onload</code> handler. When that happens, running <code>fetch(blobUrl)</code> later fails with <code>ERR_FILE_NOT_FOUND</code>. You can intercept blobs at creation time by pasting this lightweight hook into the Console (or a userscript) <em>before</em> scrolling or clicking through the gallery:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Exporting Captured Blobs After Hooking</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        Because <code>window.__capturedBlobs</code> retains a direct reference to the underlying <code>Blob</code> object in memory, revoking the URL string no longer destroys the image bytes. Once you finish browsing, iterate over <code>window.__capturedBlobs</code> and pass each <code>item.blob</code> into a fresh <code>URL.createObjectURL(item.blob)</code> call to save it cleanly.
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Method 3: Automated Extraction with Browser Extensions</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Pasting scripts into DevTools triggers self-XSS warnings and slows down multi-page work. Dedicated extensions solve <strong>how to download blob and data URL images</strong> by running an isolated content script in the active tab to handle MIME mapping, dimension filters, and ZIP packaging automatically.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      With the <a href="/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org Chrome extension</a> or <a href="/firefox-extension" style="color: #38bdf8; text-decoration: underline;">Firefox add-on</a>, you can exclude 1x1 <code>data:image/gif</code> trackers and export live assets as a ZIP. For standard public URLs, try our <a href="/" style="color: #38bdf8; text-decoration: underline;">free online extractor</a> or the <a href="/image-downloader" style="color: #38bdf8; text-decoration: underline;">image downloader toolkit</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      On dynamic feeds, combine extension scans with our guide on <a href="/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">downloading images from infinite scroll galleries</a>, or view <a href="/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org Pro plans</a> for high-volume batch automation.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Method 4: Node.js, Python, and Playwright Automation</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Engineers building archival pipelines or QA visual-regression scrapers often need repeatable command-line workflows instead of manual clicks. Depending on whether the page uses inline <code>data:</code> URIs or runtime <code>blob:</code> URLs, your tooling choice matters.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Decoding Base64 and SVG Data URLs in Node.js</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If your HTML scraper already extracted raw <code>data:</code> strings, you do not need a browser at all. Parse the header to separate the MIME type and encoding flag from the payload, then decode either Base64 bytes or percent-encoded UTF-8 SVG markup:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Capturing Live Blob URLs with Playwright</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Because <code>blob:</code> URLs only exist inside a JavaScript runtime, headless tools like Playwright must evaluate a conversion function inside the browser context and serialize the resulting bytes back to Node.js (or Python):
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For broader asset harvesting workflows covering fonts, stylesheets, and media alongside images, see our technical walkthrough on <a href="/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">how to download assets from websites</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Comparison: Choosing the Right Extraction Workflow</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Different pages require different extraction layers. Use the matrix below to match your scenario to the fastest reliable method:
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Method</th>
+            <th style="padding: 14px 16px;">Handles <code>blob:</code></th>
+            <th style="padding: 14px 16px;">Handles <code>data:</code></th>
+            <th style="padding: 14px 16px;">Revoked Blob Fix</th>
+            <th style="padding: 14px 16px;">Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools Network / Elements</td>
+            <td style="padding: 12px 16px;">Via upstream response</td>
+            <td style="padding: 12px 16px;">Yes (manual)</td>
+            <td style="padding: 12px 16px;">Yes (if logged)</td>
+            <td style="padding: 12px 16px;">1–5 protected or dynamic files</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools Console JS</td>
+            <td style="padding: 12px 16px;">Yes (active URLs)</td>
+            <td style="padding: 12px 16px;">Yes (batch)</td>
+            <td style="padding: 12px 16px;">With <code>createObjectURL</code> hook</td>
+            <td style="padding: 12px 16px;">Developers needing zero installs</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Browser Extension</td>
+            <td style="padding: 12px 16px;">Yes (in-tab context)</td>
+            <td style="padding: 12px 16px;">Yes (filtered)</td>
+            <td style="padding: 12px 16px;">Partial (canvas/network)</td>
+            <td style="padding: 12px 16px;">Bulk ZIP downloads &amp; filtering</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Playwright / Puppeteer</td>
+            <td style="padding: 12px 16px;">Yes (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">Yes</td>
+            <td style="padding: 12px 16px;">Yes (<code>addInitScript</code> hook)</td>
+            <td style="padding: 12px 16px;">Automated pipelines &amp; CI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL / Plain HTTP Scraper</td>
+            <td style="padding: 12px 16px;">No</td>
+            <td style="padding: 12px 16px;">Yes (HTML parse)</td>
+            <td style="padding: 12px 16px;">No</td>
+            <td style="padding: 12px 16px;">Static HTML Base64 assets only</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. Troubleshooting Revoked Blobs, Tainted Canvases, and Batch Limits</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Here is how to resolve the four most common failure modes during blob and Base64 extraction:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> on <code>fetch(blobUrl)</code>:</strong> The site called <code>URL.revokeObjectURL()</code> after rendering. Inject the <code>createObjectURL</code> hook via DevTools or Playwright’s <code>page.addInitScript()</code> before load to retain the underlying <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> Cross-origin images without CORS headers taint <code>&lt;canvas&gt;</code> and block <code>toBlob()</code>. Pull the upstream response from the Network tab or an extension instead.</li>
+      <li><strong>Chrome blocks downloads after 10 files:</strong> Add a 250 ms delay between <code>a.click()</code> triggers or bundle blobs into a single ZIP before saving.</li>
+      <li><strong>Corrupted <code>data:image/svg+xml</code> strings:</strong> Unencoded UTF-8 SVGs with raw <code>#</code> colors fail unless decoded via <code>decodeURIComponent()</code> when <code>;base64,</code> is absent.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Responsible Extraction Note</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        Verify copyright, licensing, and site terms before redistributing extracted assets. Use these workflows for your own media, QA audits, and licensed visuals.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>Why can I not download a blob: image URL using curl or a new browser tab?</summary>
+        <p>A blob: URL is an origin-scoped pointer created by URL.createObjectURL() that references binary data in the active tab’s memory. Outside that exact browser session and origin, the pointer resolves to nothing.</p>
+      </details>
+      <details>
+        <summary>What is the difference between a blob: URL and a data: URL image?</summary>
+        <p>A data: URL embeds the image payload directly inside HTML or CSS (typically Base64 or UTF-8 SVG text). A blob: URL is a short pointer referencing an in-memory Blob or File object owned by the current document.</p>
+      </details>
+      <details>
+        <summary>How do I fix net::ERR_FILE_NOT_FOUND when fetching a blob: URL?</summary>
+        <p>That error means the page called URL.revokeObjectURL() after rendering. Capture the original response in the DevTools Network tab, or hook URL.createObjectURL before triggering the image load.</p>
+      </details>
+      <details>
+        <summary>Can browser extensions download blob and data URL images in bulk?</summary>
+        <p>Yes. Content scripts run inside the active tab’s origin, letting extensions read data: URIs, fetch active blob: URLs into buffers, and package extracted files into a ZIP archive.</p>
+      </details>
+      <details>
+        <summary>Why does canvas.toBlob() throw a SecurityError on some websites?</summary>
+        <p>Drawing a cross-origin image without CORS headers taints the HTML5 canvas. Same-origin policy blocks toBlob() and toDataURL() pixel reads, so extract the original asset from the Network tab instead.</p>
+      </details>
+      <details>
+        <summary>Are Base64 data URL images lossless compared to standard image files?</summary>
+        <p>Yes. Base64 is a binary-to-text encoding scheme, not lossy compression. Decoding a Base64 data:image/png or data:image/webp string restores the exact original bytes.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity | imagedownloader.org</title>
+  <meta name="description" content="Learn how to reuse images from old worksheets for a new quiz cleanly from PDF, Word, and web files. Extract crisp diagrams now—try our free tool!" />
+  <meta name="keywords" content="reuse images from old worksheets for a new quiz, extract worksheet diagrams, repurpose PDF worksheet images, clean scanned worksheet graphics, LMS quiz images, teacher image extraction" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/reuse-images-from-old-worksheets-for-a-new-quiz" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity" />
+  <meta property="og:description" content="Learn how to reuse images from old worksheets for a new quiz cleanly from PDF, Word, and web files. Extract crisp diagrams now—try our free tool!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/reuse-images-from-old-worksheets-for-a-new-quiz.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/reuse-images-from-old-worksheets-for-a-new-quiz" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity" />
+  <meta name="twitter:description" content="Learn how to reuse images from old worksheets for a new quiz cleanly from PDF, Word, and web files. Extract crisp diagrams now—try our free tool!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/reuse-images-from-old-worksheets-for-a-new-quiz.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Reuse Images from Old Worksheets for a New Quiz",
+        "item": "https://imagedownloader.org/blog/reuse-images-from-old-worksheets-for-a-new-quiz"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity",
+    "description": "Learn how to reuse images from old worksheets for a new quiz cleanly from PDF, Word, and web files. Extract crisp diagrams now—try our free tool!",
+    "image": "https://imagedownloader.org/og/reuse-images-from-old-worksheets-for-a-new-quiz.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity",
+    "description": "Step-by-step workflow to extract, clean, and format diagrams from old PDF, Word, and web worksheets for digital or printable quizzes.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Extract Original Embedded Images",
+        "text": "Pull raw assets directly instead of taking screenshots: run pdfimages -png on local PDFs, pdftoppm -r 300 for vector math graphs, unzip word/media/ from .docx files, or capture web worksheet previews with imagedownloader.org."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Remove Old Numbering and Scan Noise",
+        "text": "Clean gray photocopy backgrounds with an adaptive grayscale level adjustment in ImageMagick or GIMP, trim excess margins, and erase legacy question numbers or answer blanks."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Flatten onto a Solid White Canvas",
+        "text": "Composite transparent line-art PNGs onto a solid white background with uniform border padding so black labels remain legible in dark-mode quiz apps."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Separate Prompt Text and Add Neutral Alt Text",
+        "text": "Use OCR to move question text out of the image into native LMS fields, resize images to 800-1200 px wide, and write descriptive alt text that does not reveal the answer."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the cleanest way to reuse images from old worksheets for a new quiz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avoid screen captures. Extract embedded assets directly—using Poppler pdfimages for PDFs, unzipping word/media/ from Word files, or capturing web previews with imagedownloader.org—then strip old question numbers before uploading."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do diagrams from old PDF worksheets look blurry when I screenshot them?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Screenshots capture monitor display resolution (around 96 DPI) rather than the PDF native pixels. Thin line art and graph labels also suffer from subpixel font antialiasing and JPEG ringing when resampled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I remove old question numbers or answer blanks from an extracted worksheet image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the PNG in GIMP or run an ImageMagick crop and level command to isolate the diagram. For vector PDFs or Word shapes, hide old text boxes before exporting at 300 DPI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I reuse images from a scanned paper worksheet with multiple diagrams on one page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Confirm the scan is at least 300 DPI, apply an adaptive grayscale threshold to strip gray paper background noise, and crop each diagram into its own padded PNG."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What image format and dimensions work best for Google Forms, Canvas, and Kahoot quizzes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Export diagrams and charts as lossless PNGs sized 800–1200 px wide on a solid white background so dark-mode quiz themes keep black text legible. Use JPEG only for photos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it legal to reuse worksheet images in a new classroom quiz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You may reuse teacher-authored graphics, district-licensed materials, and Creative Commons OER assets (like CC BY or CC0) with attribution. For commercial worksheets, check your school license terms first."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Education &amp; Productivity &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Reuse Images from Old Worksheets for a New Quiz Without Losing Clarity</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: Reuse Images from Old Worksheets for a New Quiz</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To <strong>reuse images from old worksheets for a new quiz</strong> without blurry lines or fuzzy labels, extract the original embedded assets instead of taking screenshots. Pull PDF figures with <code>pdfimages -all</code> (or <code>pdftoppm -r 300</code> for vector graphs), unpack <code>word/media/</code> from <code>.docx</code> files, or grab web-hosted preview images via <a href="/" style="color: #38bdf8;">imagedownloader.org</a>—then clean old numbering and export on a solid white canvas.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-screenshots-fail" style="color: #06b6d4; text-decoration: none;">1. Why Screenshots Fail When You Reuse Images from Old Worksheets</a></li>
+      <li><a href="#extracting-from-pdf-worksheets" style="color: #06b6d4; text-decoration: none;">2. Extracting Diagrams from Old PDF Worksheets Losslessly</a></li>
+      <li><a href="#extracting-from-word-and-slides" style="color: #06b6d4; text-decoration: none;">3. Pulling Embedded Assets from Legacy Word (.docx, .doc) and Slides (.pptx)</a></li>
+      <li><a href="#cleaning-and-preparing-quiz-images" style="color: #06b6d4; text-decoration: none;">4. Cleaning, Thresholding, and Removing Old Labels for a New Quiz</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">5. Worksheet Image Extraction &amp; Cleanup Methods Compared</a></li>
+      <li><a href="#lms-formatting-and-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. LMS Formatting, Accessibility Alt Text &amp; Troubleshooting Edge Cases</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-screenshots-fail" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Screenshots Fail When You Reuse Images from Old Worksheets</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Educators and instructional designers often need to <strong>reuse images from old worksheets for a new quiz</strong>—migrating printable biology labs into Canvas, refreshing geometry units in Google Forms, or splitting physics handouts into Kahoot prompts. Hitting a screenshot shortcut feels quick, yet screen captures introduce four defects:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Display-DPI Downsampling:</strong> A PDF often embeds a 2400&times;1800 px diagram scaled to 3 inches wide. Snipping at 100% zoom captures only ~288&times;216 px, discarding 98% of the pixel data.</li>
+      <li><strong>Subpixel Antialiasing Halos:</strong> Operating systems smooth fonts with RGB subpixels tuned for your monitor, leaving red/blue fringes when printed or viewed on student tablets.</li>
+      <li><strong>JPEG Ringing on Line Art:</strong> Saving captures as JPEG adds mosquito noise around thin axis ticks, exponents, and circuit symbols.</li>
+      <li><strong>Baked-In Worksheet Clutter:</strong> Old question numbers (<code>4.</code>), blank answer lines (<code>______</code>), and photocopy shadows remain trapped inside the crop.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Knowing whether a graphic is a raw embedded bitmap or a resolution-independent vector object determines your export path. Compare both models in our guide on <a href="/blog/pdf-embedded-images-vs-rendered-pages" style="color: #38bdf8;">PDF embedded images vs rendered pages</a>.
+    </p>
+  </section>
+
+  <section id="extracting-from-pdf-worksheets" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Extracting Diagrams from Old PDF Worksheets Losslessly</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Most archived handouts live as PDFs. Whether the worksheet is hosted on a curriculum site or saved locally, extract assets without resampling:
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Web-Hosted Worksheets, LMS Previews &amp; Browser Extensions</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Many OER libraries and teacher portals render worksheet pages as HTML5 previews or web images before gating the PDF. When figures appear as DOM <code>&lt;img&gt;</code> or SVG nodes, paste the URL into <a href="/" style="color: #38bdf8;">imagedownloader.org</a> (see <a href="/image-downloader" style="color: #38bdf8;">Image Downloader features</a>) to filter out tiny UI icons and download clean ZIP archives.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      For authenticated portals, install our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a>. Note that built-in browser PDF viewers isolate streams from DOM extensions—save the <code>.pdf</code> via the toolbar or DevTools Network panel (filter <code>application/pdf</code>), then extract locally.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: Local PDFs with Poppler (Embedded Streams vs Vector Graphs)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Use <code>pdfimages</code> for embedded raster scans and <code>pdftoppm</code> at 300 DPI when math plots or geometry shapes are PDF vectors:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Audit embedded raster objects (page, width, height, encoding)
+pdfimages -list biology-worksheet-2023.pdf
+
+# Extract embedded raster figures losslessly as PNGs
+mkdir -p raw_figures
+pdfimages -png biology-worksheet-2023.pdf raw_figures/fig
+
+# Render vector geometry pages 2-3 at 300 DPI for crisp cropping
+pdftoppm -png -r 300 -f 2 -l 3 geometry-worksheet.pdf raw_figures/page</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For locked PDFs, CMYK inversion fixes, or Python deduplication, read our full guide on <a href="/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">how to extract images from PDF</a> files.
+    </p>
+  </section>
+
+  <section id="extracting-from-word-and-slides" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Pulling Embedded Assets from Legacy Word (.docx, .doc) and Slides (.pptx)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you <strong>reuse images from old worksheets for a new quiz</strong> built in Microsoft Word or PowerPoint, never copy-paste out of the document window—Office often sends a compressed clipboard preview instead of the master asset.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Every <code>.docx</code> and <code>.pptx</code> file is a ZIP archive storing untouched media inside <code>word/media/</code> or <code>ppt/media/</code>. Convert legacy binary <code>.doc</code> files to <code>.docx</code> via LibreOffice headless first:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Convert legacy .doc worksheets into .docx in bulk
+soffice --headless --convert-to docx ./legacy_docs/*.doc --outdir ./converted_docx
+
+# PowerShell: unpack embedded media from a .docx worksheet
+Expand-Archive -Path ".\converted_docx\cell_lab.docx" -DestinationPath ".\unpacked_lab" -Force
+Get-ChildItem ".\unpacked_lab\word\media"
+
+# macOS / Linux: extract only the media folder
+unzip -j cell_lab.docx "word/media/*" -d ./quiz_media</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Watch for <code>.emf</code> or <code>.wmf</code> equation metafiles inside <code>word/media/</code> and convert them with Inkscape (<code>inkscape image1.emf --export-type=png --export-dpi=300</code>). If the worksheet overlays floating Word arrows or callouts on a diagram, export to PDF at 300 DPI so annotations stay attached—see <a href="/blog/how-to-extract-images-from-word" style="color: #38bdf8;">how to extract images from Word</a>.
+    </p>
+  </section>
+
+  <section id="cleaning-and-preparing-quiz-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Cleaning, Thresholding, and Removing Old Labels for a New Quiz</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Raw extracted worksheet figures rarely drop straight into a quiz without light prep. Old question numbers, smudged photocopy backgrounds, and answer-revealing labels must be removed cleanly so students focus solely on the prompt.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">A. Removing Photocopy Gray Noise &amp; Old Numbering with ImageMagick</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Scanned handouts often carry gray paper cast or bleed-through. Use ImageMagick&rsquo;s <code>-level</code> cleanup to snap backgrounds to pure <code>#FFFFFF</code> while keeping graph strokes crisp, then pad edges uniformly:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Clean gray scan background to white and add 24px padding
+magick scanned_circuit.png -colorspace Gray -level 18%,82% -strip   -trim +repage -bordercolor white -border 24x24 -resize "1000x1000&gt;" quiz_circuit.png
+
+# Flatten transparent PNGs onto white for dark-mode LMS compatibility
+mogrify -path ./lms_ready -background white -alpha remove -alpha off -format png ./raw_figures/*.png</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Paint out leftover question numbers or answer blanks with pure <code>#FFFFFF</code>, or replace old text with crisp <code>A</code>/<code>B</code>/<code>C</code> callouts for matching questions.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">B. Separating Text Prompts &amp; Re-Typesetting Diagram Labels</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Never leave whole word problems baked inside an image—screen readers cannot parse them and mobile students must pinch-zoom. Crop strictly to the diagram and run OCR to move prompt text into native quiz fields; see <a href="/blog/how-to-extract-text-from-an-image" style="color: #38bdf8;">how to extract text from an image</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">C. Automated Python Batch Prep for LMS Upload</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      If you are migrating 30 to 100 worksheet diagrams at once, automate white-canvas flattening, bounding-box trimming, width capping at 1200 px, and semantic filename generation with Python and Pillow:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, ImageChops, ImageOps
+
+def prep_quiz_image(src: Path, dest_dir: Path, max_width: int = 1200) -&gt; Path:
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    with Image.open(src) as im:
+        # Composite alpha onto solid white so dark-mode quizzes remain legible
+        if im.mode in ("RGBA", "LA") or ("transparency" in im.info):
+            rgba = im.convert("RGBA")
+            canvas = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
+            canvas.alpha_composite(rgba)
+            im = canvas.convert("RGB")
+        else:
+            im = im.convert("RGB")
+
+        # Trim outer white margins automatically and add clean 20px breathing room
+        bg = Image.new("RGB", im.size, (255, 255, 255))
+        diff = ImageChops.difference(im, bg)
+        bbox = diff.getbbox()
+        if bbox:
+            im = im.crop(bbox)
+        im = ImageOps.expand(im, border=20, fill=(255, 255, 255))
+
+        if im.width &gt; max_width:
+            new_h = round(im.height * (max_width / im.width))
+            im = im.resize((max_width, new_h), Image.Resampling.LANCZOS)
+
+        out_path = dest_dir / f"{src.stem}_quiz.png"
+        im.save(out_path, format="PNG", optimize=True)
+        return out_path</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Each output lands in <code>lms_ready/</code> with consistent padding, zero transparency traps, and crisp Lanczos resampling ready for drag-and-drop upload.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Worksheet Image Extraction &amp; Cleanup Methods Compared</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Pick the right workflow to <strong>reuse images from old worksheets for a new quiz</strong> based on where your original handouts live:
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Workflow / Tool</th>
+            <th style="padding: 14px 16px;">Best Source Format</th>
+            <th style="padding: 14px 16px;">Vector &amp; Math Support</th>
+            <th style="padding: 14px 16px;">Output Clarity</th>
+            <th style="padding: 14px 16px;">Best Quiz Use Case</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org / Extension</td>
+            <td style="padding: 12px 16px;">Web worksheets, LMS previews</td>
+            <td style="padding: 12px 16px;">Captures inline SVGs &amp; imgs</td>
+            <td style="padding: 12px 16px;">Native hosted asset</td>
+            <td style="padding: 12px 16px;">Pulling 10&ndash;200 figures from online OER portals</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Poppler <code>pdfimages -png</code></td>
+            <td style="padding: 12px 16px;">Local PDF worksheets</td>
+            <td style="padding: 12px 16px;">Raster XObjects only</td>
+            <td style="padding: 12px 16px;">Bit-exact native DPI</td>
+            <td style="padding: 12px 16px;">Photos, microscope slides, lab scans</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Poppler <code>pdftoppm -r 300</code></td>
+            <td style="padding: 12px 16px;">Vector PDF worksheets</td>
+            <td style="padding: 12px 16px;">Full vector &amp; math glyphs</td>
+            <td style="padding: 12px 16px;">Crisp 300 DPI print/web</td>
+            <td style="padding: 12px 16px;">Coordinate grids, circuits, geometry proofs</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Unzip <code>.docx</code> / <code>.pptx</code></td>
+            <td style="padding: 12px 16px;">Word &amp; PowerPoint files</td>
+            <td style="padding: 12px 16px;">Extracts <code>.emf</code>/<code>.wmf</code> too</td>
+            <td style="padding: 12px 16px;">Untouched original upload</td>
+            <td style="padding: 12px 16px;">Teacher-made unit packets &amp; slide decks</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ImageMagick + Pillow Batch</td>
+            <td style="padding: 12px 16px;">Extracted or scanned PNGs</td>
+            <td style="padding: 12px 16px;">Raster cleanup &amp; crop</td>
+            <td style="padding: 12px 16px;">Normalized LMS-ready PNG</td>
+            <td style="padding: 12px 16px;">Stripping gray noise &amp; fixing dark mode</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="lms-formatting-and-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. LMS Formatting, Accessibility Alt Text &amp; Troubleshooting Edge Cases</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Even after clean extraction, quiz platforms introduce layout quirks on exam day:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Black Diagrams in Dark Mode:</strong> Transparent line art vanishes in dark-mode quiz apps. Always composite line graphics onto solid <code>#FFFFFF</code> with 16&ndash;24 px padding.</li>
+      <li><strong>Multi-Diagram Scanned Pages:</strong> When one scan holds six separate triangles, render at 300 DPI once and crop each figure into concept-named files (<code>q04_triangle.png</code>).</li>
+      <li><strong>LMS Aspect Ratios &amp; File Sizes:</strong> Google Forms and Canvas display 800&ndash;1200 px PNGs under 500 KB cleanly; Kahoot crops wide margins, so keep assets near <code>16:9</code> or <code>4:3</code>.</li>
+      <li><strong>Non-Spoiler Alt Text:</strong> Screen-reader students need descriptive <code>alt</code> text that avoids giving away the answer—write <em>&ldquo;Plant cell diagram with four labeled organelles A&ndash;D&rdquo;</em> instead of naming the target organelle.</li>
+      <li><strong>Licensing Checks:</strong> Confirm you hold rights via self-authored files, district curriculum licenses, or Creative Commons OER sources before republishing.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Build a Reusable Department Asset Bank</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Store cleaned, unlabeled base diagrams in a shared folder alongside a simple CSV mapping filename, unit standard, and neutral alt text. Curriculum teams pulling hundreds of web or LMS figures per term can review batch automation options on our <a href="/pricing" style="color: #38bdf8;">Pro pricing page</a>.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>What is the cleanest way to reuse images from old worksheets for a new quiz?</summary>
+        <p>Avoid screen captures. Extract embedded assets directly—using Poppler pdfimages for PDFs, unzipping word/media/ from Word files, or capturing web previews with imagedownloader.org—then strip old question numbers before uploading.</p>
+      </details>
+      
+      <details>
+        <summary>Why do diagrams from old PDF worksheets look blurry when I screenshot them?</summary>
+        <p>Screenshots capture monitor display resolution (around 96 DPI) rather than the PDF native pixels. Thin line art and graph labels also suffer from subpixel font antialiasing and JPEG ringing when resampled.</p>
+      </details>
+      
+      <details>
+        <summary>How do I remove old question numbers or answer blanks from an extracted worksheet image?</summary>
+        <p>Open the PNG in GIMP or run an ImageMagick crop and level command to isolate the diagram. For vector PDFs or Word shapes, hide old text boxes before exporting at 300 DPI.</p>
+      </details>
+      
+      <details>
+        <summary>Can I reuse images from a scanned paper worksheet with multiple diagrams on one page?</summary>
+        <p>Yes. Confirm the scan is at least 300 DPI, apply an adaptive grayscale threshold to strip gray paper background noise, and crop each diagram into its own padded PNG.</p>
+      </details>
+      
+      <details>
+        <summary>What image format and dimensions work best for Google Forms, Canvas, and Kahoot quizzes?</summary>
+        <p>Export diagrams and charts as lossless PNGs sized 800–1200 px wide on a solid white background so dark-mode quiz themes keep black text legible. Use JPEG only for photos.</p>
+      </details>
+      
+      <details>
+        <summary>Is it legal to reuse worksheet images in a new classroom quiz?</summary>
+        <p>You may reuse teacher-authored graphics, district-licensed materials, and Creative Commons OER assets (like CC BY or CC0) with attribution. For commercial worksheets, check your school license terms first.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

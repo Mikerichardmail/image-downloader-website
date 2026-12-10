@@ -16,3 +16,11 @@ dist/
 # Local deployment guide (not for GitHub)
 cloudflare-deployment-guide.md
 
+# Google OAuth credentials & tokens (never commit)
+oauth-credentials.json
+token.json
+*credentials*.json
+*.pem
+*.key
+
+

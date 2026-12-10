@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Extract Original Images from PowerPoint Without Quality Loss | imagedownloader.org</title>
+  <meta name="description" content="Learn how to extract original images from PowerPoint PPTX files via ZIP unpacking, Python, and browser tools. Download full-resolution photos today!" />
+  <meta name="keywords" content="how to extract original images from powerpoint, extract images from pptx, ppt media folder zip, save high resolution pictures from powerpoint, python-pptx extract images, powerpoint image extraction" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Extract Original Images from PowerPoint Without Quality Loss" />
+  <meta property="og:description" content="Learn how to extract original images from PowerPoint PPTX files via ZIP unpacking, Python, and browser tools. Download full-resolution photos today!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Extract Original Images from PowerPoint Without Quality Loss" />
+  <meta name="twitter:description" content="Learn how to extract original images from PowerPoint PPTX files via ZIP unpacking, Python, and browser tools. Download full-resolution photos today!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Extract Original Images from PowerPoint",
+        "item": "https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Extract Original Images from PowerPoint Without Quality Loss",
+    "description": "Learn how to extract original images from PowerPoint PPTX files via ZIP unpacking, Python, and browser tools. Download full-resolution photos today!",
+    "image": "https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Extract Original Images from PowerPoint Without Quality Loss",
+  "description": "Step-by-step guide to extracting full-resolution embedded images from PowerPoint PPTX decks via ZIP unpacking, CLI tools, Python, and browser workflows.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Duplicate the Source Presentation",
+      "text": "Make a backup copy of your .pptx deck so renaming or extracting never alters your working presentation."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Unpack the PPTX Archive",
+      "text": "Rename the copied .pptx file to .zip (or run unzip, tar, or 7z directly on the .pptx) and extract its contents."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Collect Raw Assets from ppt/media/",
+      "text": "Open the extracted ppt/media/ directory to copy every embedded JPEG, PNG, SVG, EMF, or TIFF file at native resolution."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Map Images by Slide with Python",
+      "text": "Run a python-pptx script over prs.slides to skip slide master logos, deduplicate by SHA-256 hash, and label files by slide number."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Extract Web-Hosted Slides via Browser Tools",
+      "text": "For view-only online slide viewers without a .pptx download, use imagedownloader.org or the browser extension with width filtering."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best way to extract original images from PowerPoint without losing quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unpack the .pptx file as a ZIP archive and copy the files from ppt/media/. Because .pptx follows the Open XML package spec, ppt/media/ stores embedded JPEG, PNG, SVG, and TIFF files untouched by slide scaling or right-click re-encoding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is \"Save as Picture\" in PowerPoint lower quality than the ZIP method?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Right-clicking a slide photo and choosing Save as Picture often exports a rendered copy after applying crops, compression presets, or screen-DPI scaling. Unpacking ppt/media/ bypasses rendering and recovers the raw bitmap stored inside the deck."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I extract images from a legacy .ppt file that will not unzip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Older binary .ppt decks (PowerPoint 97-2003) use the OLE2 Compound File format rather than ZIP. Open the deck in PowerPoint or LibreOffice Impress and save as .pptx (or run soffice --headless --convert-to pptx deck.ppt), then unzip the new .pptx."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does extracting ppt/media/ recover cropped parts of a PowerPoint image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, usually. PowerPoint crops non-destructively using XML srcRect attributes while keeping the uncropped image in ppt/media/. Outer pixels are only discarded if Compress Pictures was run with Delete cropped areas enabled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I extract only images from specific slides and skip master slide logos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use python-pptx to iterate over prs.slides, walk grouped shapes, and read shape.image.blob per slide number. This skips repeated footer logos in slideLayouts and slideMasters while preserving slide context."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I extract images from a PowerPoint presentation viewed online in Chrome or Edge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In PowerPoint Online or SharePoint, download a .pptx copy and unzip ppt/media/. For view-only web slide decks rendered in the DOM, use imagedownloader.org or the Chrome and Firefox extensions with a width filter to save full-size images as a ZIP."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Document Extraction &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Extract Original Images from PowerPoint Without Quality Loss</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: How to Extract Original Images from PowerPoint</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      The cleanest method for <strong>how to extract original images from PowerPoint</strong> without compression is unpacking the deck as a ZIP archive. Copy your <code>.pptx</code>, rename it to <code>.zip</code> (or run <code>unzip -j deck.pptx "ppt/media/*"</code>), and open <code>ppt/media/</code> to grab every embedded asset at native resolution. Use <code>python-pptx</code> for slide-numbered exports, or <a href="/" style="color: #38bdf8;">imagedownloader.org</a> for web-hosted slide decks.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#pptx-architecture" style="color: #06b6d4; text-decoration: none;">1. How PowerPoint Stores Original Images Inside PPTX Files</a></li>
+      <li><a href="#zip-extraction-method" style="color: #06b6d4; text-decoration: none;">2. How to Extract Original Images from PowerPoint via ZIP Unpacking</a></li>
+      <li><a href="#python-pptx-automation" style="color: #06b6d4; text-decoration: none;">3. Slide-Mapped &amp; Batch Extraction with Python (python-pptx)</a></li>
+      <li><a href="#web-and-cloud-decks" style="color: #06b6d4; text-decoration: none;">4. Extracting Images from PowerPoint Online, Google Slides &amp; Web Viewers</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">5. PowerPoint Image Extraction Methods Compared</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting Cropped Photos, Vectors, Compression &amp; Legacy .PPT</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="pptx-architecture" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. How PowerPoint Stores Original Images Inside PPTX Files</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Right-clicking a slide photo and picking <strong>Save as Picture</strong> often produces a cropped, soft, or downscaled file. Understanding <strong>how to extract original images from PowerPoint</strong> requires looking at the ECMA-376 Office Open XML (OOXML) container used by every modern <code>.pptx</code>, <code>.ppsx</code>, and <code>.potx</code> file.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      A <code>.pptx</code> file is a standard ZIP archive following Open Packaging Conventions (OPC) that separates slide XML from embedded media:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>ppt/media/</code>:</strong> Stores raw image binaries (<code>image1.jpeg</code>, <code>image2.png</code>, <code>image3.svg</code>, <code>.tiff</code>, or <code>.emf</code> metafiles) exactly as embedded.</li>
+      <li><strong><code>ppt/slides/slide1.xml</code>:</strong> Records slide coordinates, effects, and non-destructive crop bounds (<code>&lt;a:srcRect&gt;</code>) without modifying the underlying raster file.</li>
+      <li><strong><code>ppt/slides/_rels/slide1.xml.rels</code>:</strong> Maps each slide relationship ID (<code>rId2</code>) to its asset inside <code>../media/</code>.</li>
+      <li><strong><code>ppt/slideMasters/</code> &amp; <code>ppt/slideLayouts/</code>:</strong> Reference shared template backgrounds and corner logos stored in the same <code>ppt/media/</code> directory.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      This structure mirrors Word&rsquo;s <code>word/media/</code> folder covered in <a href="/blog/how-to-extract-images-from-word" style="color: #38bdf8;">how to extract images from Word</a>. When someone shrinks a 4000&times;2667 photograph onto a 1920&times;1080 widescreen slide, PowerPoint keeps the full 4000&times;2667 file inside <code>ppt/media/</code> unless compression was explicitly applied. Every image relationship in <code>_rels/*.xml.rels</code> points back to a single deduplicated media part, so placing the same banner on ten slides stores only one binary file. By contrast, taking screenshots or exporting slides as PNG rasterizes at monitor DPI, causing the exact degradation detailed in <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">why downloaded images look blurry</a>.
+    </p>
+  </section>
+
+  <section id="zip-extraction-method" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Extract Original Images from PowerPoint via ZIP Unpacking</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Unpacking the OOXML container copies raw image bytes straight to disk with zero recompression.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Rename to .ZIP in Windows Explorer or macOS Finder</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Duplicate the Deck:</strong> Copy <code>deck.pptx</code> to <code>deck-copy.pptx</code> so your working file stays safe.</li>
+      <li><strong>Show File Extensions:</strong> In Windows Explorer, enable <strong>View &gt; Show &gt; File name extensions</strong>. On macOS Finder, enable <strong>Settings &gt; Advanced &gt; Show all filename extensions</strong>.</li>
+      <li><strong>Rename to <code>.zip</code>:</strong> Change <code>deck-copy.pptx</code> to <code>deck-copy.zip</code> and confirm the warning prompt.</li>
+      <li><strong>Extract the Archive:</strong> Right-click &gt; <strong>Extract All</strong> on Windows, or double-click with Archive Utility on macOS.</li>
+      <li><strong>Open <code>ppt/media/</code>:</strong> Copy every original JPEG, PNG, SVG, and TIFF asset inside <code>ppt/media/</code>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: One-Line CLI Extraction (macOS, Linux, PowerShell &amp; 7-Zip)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      CLI archivers pull <code>ppt/media/</code> directly from a <code>.pptx</code> file without renaming extensions:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># macOS / Linux (Info-ZIP): flatten ppt/media/ into ./pptx_images
+mkdir -p pptx_images
+unzip -j deck.pptx "ppt/media/*" -d ./pptx_images
+
+# Windows 10/11 built-in tar (extracts .pptx without renaming)
+mkdir pptx_images
+tar -xf deck.pptx -C ./pptx_images ppt/media
+
+# PowerShell native fallback
+Copy-Item deck.pptx deck.zip
+Expand-Archive deck.zip -DestinationPath ./deck_unpacked -Force
+Copy-Item ./deck_unpacked/ppt/media/* ./pptx_images/
+
+# 7-Zip: extract only media files flat
+7z e deck.pptx -o./pptx_images "ppt/media/*" -y</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Note that PowerPoint names files sequentially (<code>image1.png</code>, <code>image2.jpeg</code>) by insertion order rather than slide order. See Section 6 if you encounter <code>.wdp</code> or <code>.emf</code> files.
+    </p>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Disable Default 220 PPI Compression in New Decks</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Desktop PowerPoint defaults to <strong>220 ppi</strong> compression on save. To preserve 100% camera originals in future decks, open <strong>File &gt; Options &gt; Advanced &gt; Image Size and Quality</strong>, check <strong>Do not compress images in file</strong>, and pick <strong>High fidelity</strong>.</span>
+    </div>
+  </section>
+
+  <section id="python-pptx-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Slide-Mapped &amp; Batch Extraction with Python (python-pptx)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Extracting <code>ppt/media/</code> mixes slide photos with repeated template logos from <code>slideMasters</code> and strips slide numbers. Installing <strong><code>python-pptx</code></strong> (<code>pip install python-pptx pillow</code>) lets you map assets cleanly by slide number, walk grouped shapes recursively, filter icons below 150 pixels, and deduplicate by SHA-256 hash:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import hashlib
+import io
+from pathlib import Path
+from PIL import Image
+from pptx import Presentation
+from pptx.enum.shapes import MSO_SHAPE_TYPE
+
+def walk_shapes(shapes):
+    for shape in shapes:
+        if shape.shape_type == MSO_SHAPE_TYPE.GROUP:
+            yield from walk_shapes(shape.shapes)
+        else:
+            yield shape
+
+def extract_slide_images(pptx_path: str, out_dir: str, min_px: int = 150) -&gt; int:
+    output = Path(out_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    prs = Presentation(pptx_path)
+
+    seen_hashes = set()
+    saved = 0
+
+    for slide_idx, slide in enumerate(prs.slides, start=1):
+        img_idx = 0
+        for shape in walk_shapes(slide.shapes):
+            if not hasattr(shape, "image"):
+                continue
+
+            img = shape.image
+            blob = img.blob
+            digest = hashlib.sha256(blob).hexdigest()
+            if digest in seen_hashes:
+                continue
+
+            ext = img.ext.lower()
+            w, h = 0, 0
+            if ext not in {"svg", "emf", "wmf"}:
+                try:
+                    with Image.open(io.BytesIO(blob)) as pil_img:
+                        w, h = pil_img.size
+                    if w &lt; min_px or h &lt; min_px:
+                        continue
+                except Exception:
+                    pass
+
+            seen_hashes.add(digest)
+            img_idx += 1
+            saved += 1
+            dim_tag = f"_{w}x{h}" if w and h else ""
+            out_file = output / f"slide_{slide_idx:03d}_img_{img_idx:02d}{dim_tag}.{ext}"
+            out_file.write_bytes(blob)
+
+    return saved
+
+if __name__ == "__main__":
+    count = extract_slide_images("quarterly-deck.pptx", "./slide_assets", min_px=150)
+    print(f"Extracted {count} unique slide images.")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Checking <code>hasattr(shape, "image")</code> captures both standalone pictures and picture placeholders, while <code>shape.image.blob</code> returns the exact package stream without JPEG re-encoding. Because the loop iterates exclusively over <code>prs.slides</code> rather than <code>prs.slide_masters</code> or <code>prs.slide_layouts</code>, background themes and corporate corner logos never clutter your output folder. If you also need images embedded inside slide tables, extend <code>walk_shapes</code> to inspect <code>shape.table</code> cells or pair this script with Python&rsquo;s standard <code>zipfile</code> module for raw XML auditing.
+    </p>
+  </section>
+
+  <section id="web-and-cloud-decks" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Extracting Images from PowerPoint Online, Google Slides &amp; Web Viewers</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When decks live in PowerPoint for the Web, SharePoint, Google Slides, or HTML slide portals instead of a local folder, choose the path that matches your access level:
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Cloud Deck Downloads &amp; Document Conversions</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>PowerPoint Online / SharePoint:</strong> Use <strong>File &gt; Create a Copy &gt; Download a Copy</strong> to grab the <code>.pptx</code>, then unpack <code>ppt/media/</code> locally.</li>
+      <li><strong>Google Slides Decks:</strong> Choose <strong>File &gt; Download &gt; Microsoft PowerPoint (.pptx)</strong>, or follow our dedicated workflow for <a href="/blog/how-to-extract-images-from-google-docs" style="color: #38bdf8;">how to extract images from Google Docs</a> and Workspace files.</li>
+      <li><strong>PDF Slide Handouts:</strong> If a deck is shared solely as a PDF, extract embedded XObjects directly with Poppler or PyMuPDF using our guide on <a href="/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">how to extract images from PDF</a>.</li>
+      <li><strong>View-Only HTML Slide Portals:</strong> Extract loaded DOM and background images directly from the page using <a href="/" style="color: #38bdf8;">imagedownloader.org</a> or explore our <a href="/image-downloader" style="color: #38bdf8;">Image Downloader feature overview</a>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Browser Extension Workflow for Web-Hosted Slides</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For authenticated portals or Reveal.js decks, install our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a>. Step through the slides so lazy-loaded frames render, filter out small icons by setting a minimum width (<code>600px+</code>), and download full-resolution assets as a clean ZIP archive. Teams running large multi-URL extractions can view batch plans on our <a href="/pricing" style="color: #38bdf8;">Pro pricing page</a>.
+    </p>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. PowerPoint Image Extraction Methods Compared</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Compare each method for <strong>how to extract original images from PowerPoint</strong> by quality retention, slide mapping, and speed:
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Extraction Method</th>
+            <th style="padding: 14px 16px;">Original Quality</th>
+            <th style="padding: 14px 16px;">Slide Mapping</th>
+            <th style="padding: 14px 16px;">Bulk Speed</th>
+            <th style="padding: 14px 16px;">Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Rename <code>.pptx</code> to <code>.zip</code></td>
+            <td style="padding: 12px 16px;">100% Lossless bit-exact</td>
+            <td style="padding: 12px 16px;">No (insertion order)</td>
+            <td style="padding: 12px 16px;">Fast (single deck)</td>
+            <td style="padding: 12px 16px;">Quick UI extraction with zero tools</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">CLI (<code>unzip</code> / <code>tar</code> / <code>7z</code>)</td>
+            <td style="padding: 12px 16px;">100% Lossless bit-exact</td>
+            <td style="padding: 12px 16px;">No (<code>ppt/media/</code> dump)</td>
+            <td style="padding: 12px 16px;">Instant (scriptable)</td>
+            <td style="padding: 12px 16px;">Developers &amp; batch shell scripts</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Python (<code>python-pptx</code>)</td>
+            <td style="padding: 12px 16px;">100% Lossless (<code>img.blob</code>)</td>
+            <td style="padding: 12px 16px;">Yes (slide &amp; dimensions)</td>
+            <td style="padding: 12px 16px;">Automated pipelines</td>
+            <td style="padding: 12px 16px;">Skipping master logos &amp; duplicates</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Right-Click &ldquo;Save as Picture&rdquo;</td>
+            <td style="padding: 12px 16px;">Often cropped/re-encoded</td>
+            <td style="padding: 12px 16px;">Manual per image</td>
+            <td style="padding: 12px 16px;">Slow (1 at a time)</td>
+            <td style="padding: 12px 16px;">Saving a single composite graphic</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org / Extension</td>
+            <td style="padding: 12px 16px;">Matches hosted web asset</td>
+            <td style="padding: 12px 16px;">Visible DOM slide order</td>
+            <td style="padding: 12px 16px;">One-click ZIP download</td>
+            <td style="padding: 12px 16px;">Web slide decks &amp; view-only portals</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting Cropped Photos, Vectors, Compression &amp; Legacy .PPT</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Watch for five common quirks when inspecting files pulled from <code>ppt/media/</code>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Uncropped Margins Reappear:</strong> PowerPoint stores crops via XML <code>srcRect</code> tags, so <code>ppt/media/</code> returns the full uncropped photo unless <strong>Compress Pictures &gt; Delete cropped areas</strong> was run.</li>
+      <li><strong>Legacy <code>.ppt</code> (1997&ndash;2003) Binary Decks:</strong> Legacy <code>.ppt</code> files use OLE2 binary storage and will not unzip. Convert via <strong>File &gt; Save As &gt; .pptx</strong> or run <code>soffice --headless --convert-to pptx legacy.ppt</code> first.</li>
+      <li><strong>SVG + PNG Pairs &amp; EMF Metafiles:</strong> Microsoft 365 saves vector icons as both <code>.svg</code> and fallback <code>.png</code>; pasted Excel charts appear as <code>.emf</code>/<code>.wmf</code>, which Inkscape or LibreOffice Draw convert cleanly to SVG.</li>
+      <li><strong><code>.wdp</code> / HD Photo Files:</strong> Office occasionally stores color-adjusted images as <code>.wdp</code>. Convert them to PNG without generation loss via ImageMagick: <code>magick image1.wdp image1.png</code>.</li>
+      <li><strong>SmartArt &amp; Native Shapes:</strong> Diagrams built from PowerPoint shapes live in slide XML rather than <code>ppt/media/</code>. Select the group on the slide, right-click &gt; <strong>Save as Picture</strong>, and choose <strong>SVG</strong>.</li>
+    </ul>
+
+    <div style="background: rgba(16, 185, 129, 0.08); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #10b981; display: block; margin-bottom: 6px;">Check If Destructive Compression Already Ran</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">If a photo in <code>ppt/media/</code> still measures 1280&times;720 or smaller, the sender saved the deck with <strong>Compress Pictures</strong> set to <strong>Web (150 ppi)</strong> or <strong>E-mail (96 ppi)</strong>, or exported from a cloud optimizer. Once PowerPoint commits destructive downsampling on save, discarded pixels cannot be recovered from the <code>.pptx</code> container and must be requested directly from the original author.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>What is the best way to extract original images from PowerPoint without losing quality?</summary>
+        <p>Unpack the .pptx file as a ZIP archive and copy the files from ppt/media/. Because .pptx follows the Open XML package spec, ppt/media/ stores embedded JPEG, PNG, SVG, and TIFF files untouched by slide scaling or right-click re-encoding.</p>
+      </details>
+      <details>
+        <summary>Why is "Save as Picture" in PowerPoint lower quality than the ZIP method?</summary>
+        <p>Right-clicking a slide photo and choosing Save as Picture often exports a rendered copy after applying crops, compression presets, or screen-DPI scaling. Unpacking ppt/media/ bypasses rendering and recovers the raw bitmap stored inside the deck.</p>
+      </details>
+      <details>
+        <summary>How do I extract images from a legacy .ppt file that will not unzip?</summary>
+        <p>Older binary .ppt decks (PowerPoint 97-2003) use the OLE2 Compound File format rather than ZIP. Open the deck in PowerPoint or LibreOffice Impress and save as .pptx (or run soffice --headless --convert-to pptx deck.ppt), then unzip the new .pptx.</p>
+      </details>
+      <details>
+        <summary>Does extracting ppt/media/ recover cropped parts of a PowerPoint image?</summary>
+        <p>Yes, usually. PowerPoint crops non-destructively using XML srcRect attributes while keeping the uncropped image in ppt/media/. Outer pixels are only discarded if Compress Pictures was run with Delete cropped areas enabled.</p>
+      </details>
+      <details>
+        <summary>How can I extract only images from specific slides and skip master slide logos?</summary>
+        <p>Use python-pptx to iterate over prs.slides, walk grouped shapes, and read shape.image.blob per slide number. This skips repeated footer logos in slideLayouts and slideMasters while preserving slide context.</p>
+      </details>
+      <details>
+        <summary>How do I extract images from a PowerPoint presentation viewed online in Chrome or Edge?</summary>
+        <p>In PowerPoint Online or SharePoint, download a .pptx copy and unzip ppt/media/. For view-only web slide decks rendered in the DOM, use imagedownloader.org or the Chrome and Firefox extensions with a width filter to save full-size images as a ZIP.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

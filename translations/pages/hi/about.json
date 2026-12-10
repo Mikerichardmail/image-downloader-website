@@ -1,0 +1,762 @@
+{
+  "routePath": "/about",
+  "sourceFile": "about.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "0444fd2587545ba22d5fe9e193d017014cdb99bdfce363e3df2d35322bae7517",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-07",
+  "createdAt": "2026-12-03T06:17:09.141Z",
+  "updatedAt": "2026-12-07T03:54:05.845Z",
+  "segments": {
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "About imagedownloader.org — Free Bulk Image Downloader Tool",
+      "translatedText": "imagedownloader.org के बारे में — मुफ़्त बल्क इमेज डाउनलोडर टूल",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "imagedownloader.org is a free bulk image downloading tool and browser extension built for designers, developers, researchers, and content creators.",
+      "translatedText": "imagedownloader.org एक मुफ़्त बल्क इमेज डाउनलोडिंग टूल और ब्राउज़र एक्सटेंशन है, जिसे डिज़ाइनरों, डेवलपर्स, शोधकर्ताओं और कॉन्टेंट क्रिएटर्स के लिए बनाया गया है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "About Us | imagedownloader.org",
+      "translatedText": "हमारे बारे में | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn about imagedownloader.org — a free bulk image downloading web tool and browser extension.",
+      "translatedText": "imagedownloader.org के बारे में जानें — यह एक मुफ़्त बल्क इमेज डाउनलोडिंग वेब टूल और ब्राउज़र एक्सटेंशन है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "About Us — imagedownloader.org",
+      "translatedText": "हमारे बारे में — imagedownloader.org",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Free bulk image downloading web tool and browser extension.",
+      "translatedText": "बल्क इमेज डाउनलोड करने का मुफ़्त वेब टूल और ब्राउज़र एक्सटेंशन।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Free bulk image downloader tool and browser extension for Chrome and Firefox.",
+      "translatedText": "Chrome और Firefox के लिए मुफ़्त बल्क इमेज डाउनलोडर टूल और ब्राउज़र एक्सटेंशन।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org का लोगो",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "मुख पृष्ठ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "इमेज डाउनलोडर",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "एक्सटेंशन ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "Chrome एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "Firefox एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "Edge एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "Brave एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "Opera एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "मोबाइल ऐप",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "परिचय",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "Pro लें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Published: May 2026",
+      "translatedText": "प्रकाशन की तारीख: मई 2026",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Our Mission & Core Purpose",
+      "translatedText": "हमारा मिशन और मुख्य उद्देश्य",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": ", our mission is to build the fastest, most reliable, and privacy-focused asset collection tools for digital creators. Whether you are a web developer looking for layout references, a designer building mood boards, or a researcher compiling dataset visual matches, our suite of tools is designed to simplify your workflow.",
+      "translatedText": ", हमारा मिशन डिजिटल क्रिएटर्स के लिए सबसे तेज़, सबसे विश्वसनीय और प्राइवेसी पर केंद्रित एसेट कलेक्शन टूल तैयार करना है। चाहे आप लेआउट के संदर्भों की तलाश कर रहे वेब डेवलपर हों, मूड बोर्ड तैयार करने वाले डिज़ाइनर हों या फिर डेटासेट के विज़ुअल मैचों को कंपाइल करने वाले रिसर्चर हों, हमारे टूल के सूट को आपके वर्कफ़्लो को आसान बनाने के लिए डिज़ाइन किया गया है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Web browser standards have evolved, making it increasingly tedious to inspect elements, copy background images, or download multiple items from galleries. We want to remove this friction by building tools that inspect page source contexts automatically and package them for download in one click. We believe that tools should empower creators rather than lock them down behind paywalls, sign-ups, or invasive tracking scripts.",
+      "translatedText": "वेब ब्राउज़र के मानक विकसित हुए हैं, जिससे एलिमेंट्स का निरीक्षण करना, बैकग्राउंड इमेज कॉपी करना या गैलरी से कई आइटम डाउनलोड करना अब पहले से कहीं ज़्यादा कठिन हो गया है। हम ऐसे टूल बनाकर इस परेशानी को दूर करना चाहते हैं, जो पेज के सोर्स कॉन्टेक्स्ट का अपने-आप निरीक्षण करें और उन्हें एक क्लिक में डाउनलोड करने के लिए पैकेज में बाँध दें। हमारा मानना है कि टूल्स को क्रिएटर्स को सशक्त बनाना चाहिए, न कि उन्हें पेवॉल, साइन-अप या दखल देने वाली ट्रैकिंग स्क्रिप्ट के पीछे कैद करना चाहिए।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Our Story: From Side Project to Global Utility",
+      "translatedText": "हमारी कहानी: एक साइड प्रोजेक्ट से लेकर वैश्विक उपयोगिता तक",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "The journey of imagedownloader.org started back in late 2024. Our founder, an independent software developer, frequently needed to scrape reference layouts and product images for web design mockups. Finding the existing solutions bloated with intrusive pop-up ads and malicious redirect scripts, they decided to write a simple, clean, client-side bookmarklet to download images in a batch. That bookmarklet laid the foundation for what would eventually become imagedownloader.org.",
+      "translatedText": "imagedownloader.org का सफ़र साल 2024 के आखिर में शुरू हुआ था। हमारे संस्थापक, जो एक स्वतंत्र सॉफ़्टवेयर डेवलपर हैं, को वेब डिज़ाइन मॉकअप के लिए अक्सर रेफ़रेंस लेआउट और प्रोडक्ट की इमेज को स्क्रैप करने की ज़रूरत पड़ती थी। मौजूदा समाधानों में दखल देने वाले पॉप-अप विज्ञापनों और दुर्भावनापूर्ण रीडायरेक्ट स्क्रिप्ट की भरमार देखकर, उन्होंने बैच में इमेज डाउनलोड करने के लिए एक सरल, स्वच्छ, क्लाइंट-साइड बुकमार्कलेट लिखने का फ़ैसला किया। उस बुकमार्कलेट ने उस चीज़ की नींव रखी, जो बाद में imagedownloader.org बन गई।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "ConverterWordToPDF Labs",
+      "translatedText": "ConverterWordToPDF Labs",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "JSZip",
+      "translatedText": "JSZip",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Contact Us",
+      "translatedText": "हमसे संपर्क करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org का लोगो",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "डिज़ाइनर्स, डेवलपर्स और शोधकर्ताओं के लिए इमेज को बल्क में डाउनलोड करने का मुफ़्त वेब टूल और ब्राउज़र एक्सटेंशन। ConverterWordToPDF Labs द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "Google Play पर इमेज डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "Google Play से इसे इंस्टॉल करें.",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.98
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "Chrome एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "Firefox ऐडऑन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "Edge एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "Brave एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "Opera एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनियता नीति",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "सहायता",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "सपोर्ट टीम से संपर्क करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो प्राइसिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "एक्सटेंशन इंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. सभी अधिकार सुरक्षित।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "प्राइवेसी को ध्यान में रखकर बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "At ",
+      "translatedText": "यहाँ पर ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "By early 2025, the utility was moved to a public web domain, and traffic grew organically. Designers and developers from all over the world began using the homepage tool to scrape assets daily. However, as browser security models became stricter and sites began loading images dynamically via lazy-loading and shadow DOM elements, a simple web scraper could no longer fetch everything. This challenge prompted our transition into browser extension development, culminating in the launch of the ImageMaster Pro extension suite. Today, our tools help over 150,000 active monthly users download assets securely and efficiently.",
+      "translatedText": "साल 2025 की शुरुआत तक, इस यूटिलिटी को एक सार्वजनिक वेब डोमेन पर ले जाया गया और ट्रैफ़िक में स्वाभाविक रूप से वृद्धि हुई। दुनिया भर के डिज़ाइनर्स और डेवलपर्स ने हर रोज़ एसेट्स को स्क्रैप करने के लिए होमपेज टूल का इस्तेमाल करना शुरू कर दिया। हालाँकि, जैसे-जैसे ब्राउज़र के सुरक्षा मॉडल ज़्यादा सख्त होते गए और साइटें लेज़ी-लोडिंग और शैडो DOM एलिमेंट्स के ज़रिए इमेज को डायनामिक रूप से लोड करने लगीं, तो एक साधारण वेब स्क्रैपर अब सबकुछ फ़ेच नहीं कर पा रहा था। इस चुनौती ने हमें ब्राउज़र एक्सटेंशन के डेवलपमेंट की ओर बढ़ने के लिए प्रेरित किया, जिसका नतीजा ImageMaster Pro एक्सटेंशन सूट के लॉन्च के रूप में सामने आया। आज, हमारे टूल हर महीने 1,50,000 से भी ज़्यादा सक्रिय यूज़र को एसेट्स सुरक्षित और कुशलता से डाउनलोड करने में मदद करते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "Who Built This?",
+      "translatedText": "इसे किसने बनाया?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "imagedownloader.org and the ImageMaster browser extensions are developed and maintained by ",
+      "translatedText": "imagedownloader.org और ImageMaster ब्राउज़र एक्सटेंशन को किसके द्वारा विकसित और बनाए रखा जाता है? ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": ". We are a small team of independent developers dedicated to building lightweight, functional utilities that make daily browsing tasks simple and safe. Rather than relying on venture capital or heavy monetization, our projects are entirely funded by our generous Pro users. This independence guarantees that we always prioritize user experience and privacy over advertisements and data collection schemes.",
+      "translatedText": ". हम स्वतंत्र डेवलपर्स की एक छोटी टीम हैं, जो ऐसे हल्के-फुल्के, काम के टूल बनाने के लिए समर्पित हैं, जो रोज़मर्रा के ब्राउज़िंग के कामों को आसान और सुरक्षित बनाते हैं। वेंचर कैपिटल या बड़े पैमाने पर मुद्रीकरण पर निर्भर रहने के बजाय, हमारे प्रोजेक्ट्स पूरी तरह से हमारे उदार Pro यूज़र द्वारा फ़ंड किए जाते हैं। यह स्वतंत्रता गारंटी देती है कि हम हमेशा विज्ञापनों और डेटा संग्रह योजनाओं की तुलना में यूज़र के अनुभव और निजता को प्राथमिकता देते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Our Core Development Values",
+      "translatedText": "हमारे विकास से जुड़े मुख्य मूल्य",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Privacy First:",
+      "translatedText": "निजता सर्वोपरि:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": " We do not track what websites you scrape or what images you download. The tool runs locally in your web browser. Any serverless backend APIs we deploy only act as direct pass-through proxies and do not store logs of requests.",
+      "translatedText": " हम यह ट्रैक नहीं करते कि आप किन वेबसाइटों से स्क्रैप करते हैं या कौन-सी इमेज डाउनलोड करते हैं। यह टूल आपके वेब ब्राउज़र में लोकल रूप से चलता है। हम जिन भी सर्वरलेस बैकएंड API को डिप्लॉय करते हैं, वे सिर्फ़ डायरेक्ट पास-थ्रू प्रॉक्सी के रूप में काम करते हैं और अनुरोधों के लॉग स्टोर नहीं करते।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "User-Centric Design:",
+      "translatedText": "यूज़र-केंद्रित डिज़ाइन:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": " We believe utility interfaces should be clean, functional, and devoid of bloated ad banners or forced signup screens.",
+      "translatedText": " हमारा मानना है कि यूटिलिटी इंटरफ़ेस साफ़-सुथरे, काम करने वाले और विज्ञापन बैनर से भरे-पूरे या फ़ोर्स किए गए साइन अप स्क्रीन से मुक्त होने चाहिए।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "Support for Open Web Standards:",
+      "translatedText": "ओपन वेब स्टैंडर्ड्स के लिए सपोर्ट:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " We build tools that run natively across all modern web browsers including Google Chrome, Mozilla Firefox, Microsoft Edge, Brave, and Opera.",
+      "translatedText": " हम ऐसे टूल बनाते हैं, जो Google Chrome, Mozilla Firefox, Microsoft Edge, Brave और Opera सहित सभी आधुनिक वेब ब्राउज़रों पर मूल रूप से काम करते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Performance Optimization:",
+      "translatedText": "परफ़ॉर्मेंस का ऑप्टिमाइज़ेशन:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " Our code is structured to minimize CPU cycles and memory usage, ensuring that even large pages with hundreds of images can be parsed without freezing your browser tab.",
+      "translatedText": " हमारा कोड CPU साइकल और मेमोरी के इस्तेमाल को कम करने के लिए तैयार किया गया है, जिससे यह पक्का किया जा सके कि सैकड़ों इमेज वाले बड़े-बड़े पेज भी आपके ब्राउज़र टैब को हैंग किए बिना पार्स किए जा सकें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Our Technology Stack",
+      "translatedText": "हमारा टेक्नोलॉजी स्टैक",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "We pride ourselves on using lightweight, clean, modern web technologies. Our online tool is built using semantic HTML5, pure CSS3 (utilizing custom properties for dynamic theme transitions), and modern ES6+ Javascript. To handle package downloads, we integrate the high-performance ",
+      "translatedText": "हमें हल्के, साफ़-सुथरे, आधुनिक वेब टेक्नॉलजी का इस्तेमाल करने पर गर्व है। हमारा ऑनलाइन टूल सिमेंटिक HTML5, प्योर CSS3 (डायनामिक थीम ट्रांज़िशंस के लिए कस्टम प्रॉपर्टीज़ का इस्तेमाल करते हुए) और आधुनिक ES6+ जावास्क्रिप्ट का इस्तेमाल करके बनाया गया है। पैकेज डाउनलोड को हैंडल करने के लिए, हम हाई-परफ़ॉर्मेंस ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " library client-side, compiling thousands of bytes of image data directly inside your browser memory before triggering a download stream. Our production builds are compiled using Vite and hosted on Cloudflare's global edge network, assuring sub-millisecond latency and high security regardless of your geographic location.",
+      "translatedText": " लाइब्रेरी क्लाइंट-साइड, डाउनलोड स्ट्रीम को ट्रिगर करने से पहले सीधे आपके ब्राउज़र की मेमोरी के अंदर इमेज डेटा के हज़ारों बाइट्स को कंपाइल करती है। हमारे प्रोडक्शन बिल्ड को Vite का इस्तेमाल करके कंपाइल किया जाता है और उन्हें Cloudflare के ग्लोबल एज नेटवर्क पर होस्ट किया जाता है, जिससे आपकी भौगोलिक लोकेशन चाहे जो भी हो, सब-मिलीसेकंड की लेटेंसी और उच्च सुरक्षा सुनिश्चित होती है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Roadmap: What's Next?",
+      "translatedText": "रोडमैप: आगे क्या है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "We are continuously working to improve our scraping engines and expand our capabilities. Here is a look at what we are working on for our upcoming releases:",
+      "translatedText": "हम अपने स्क्रैपिंग इंजनों को बेहतर बनाने और अपनी क्षमताओं का विस्तार करने के लिए लगातार काम कर रहे हैं। आइए एक नज़र डालते हैं कि हम अपनी आगामी रिलीज़ के लिए किन चीज़ों पर काम कर रहे हैं:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "AI-Powered Image Upscaling:",
+      "translatedText": "AI की मदद से इमेज की अपस्केलिंग:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " Integrating lightweight, client-side WebAssembly models to allow users to upscale downloaded images by 2x or 4x without losing quality.",
+      "translatedText": " लाइटवेट, क्लाइंट-साइड WebAssembly मॉडल को इंटीग्रेट करना, ताकि यूज़र डाउनलोड की गई इमेज को क्वालिटी में कोई कमी लाए बिना 2x या 4x तक अपस्केल कर सकें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Regex-Based Filtering:",
+      "translatedText": "रेगेक्स-आधारित फ़िल्टरिंग:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Allowing advanced users to write custom Regular Expressions to filter images based on folder paths or naming conventions.",
+      "translatedText": " एडवांस यूज़र्स को फ़ोल्डर पाथ या नामकरण सम्मेलनों के आधार पर इमेज फ़िल्टर करने के लिए कस्टम रेगुलर एक्सप्रेशन लिखने की अनुमति देना।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Cloud Drive Integrations:",
+      "translatedText": "क्लाउड ड्राइव इंटीग्रेशन:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " One-click export options to save extracted images directly to Google Drive, Dropbox, or Microsoft OneDrive.",
+      "translatedText": " एक्सट्रैक्ट की गई इमेज को सीधे Google ड्राइव, Dropbox या Microsoft OneDrive पर सेव करने के लिए वन-क्लिक एक्सपोर्ट विकल्प।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "By focusing on user-suggested features, we ensure that our development cycle remains aligned with the actual needs of the professional creative community. We regularly review ideas submitted through our feedback channels to shape our quarterly milestones.",
+      "translatedText": "यूज़र द्वारा सुझाई गई सुविधाओं पर ध्यान केंद्रित करके, हम यह सुनिश्चित करते हैं कि हमारा डेवलपमेंट साइकल पेशेवर क्रिएटिव समुदाय की वास्तविक ज़रूरतों के अनुरूप बना रहे। हम अपने त्रैमासिक माइलस्टोन को आकार देने के लिए अपने फ़ीडबैक चैनलों के ज़रिए सबमिट किए गए आइडिया की नियमित रूप से समीक्षा करते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "Have questions, feature requests, or business inquiries? You can reach us directly via email at ",
+      "translatedText": "क्या आपके कोई सवाल हैं, कोई सुविधा चाहिए या व्यावसायिक पूछताछ करनी है? आप हमसे सीधे ईमेल के ज़रिए इस पते पर संपर्क कर सकते हैं ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " or visit our dedicated ",
+      "translatedText": " या हमारे खास ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Contact Page",
+      "translatedText": "संपर्क पेज",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": ". We read every email and aim to respond to support inquiries within 24-48 hours.",
+      "translatedText": ". हम हर ईमेल पढ़ते हैं और 24-48 घंटों के अंदर सहायता से जुड़े सवालों के जवाब देने की कोशिश करते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    }
+  }
+}

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>Website Migration Image QA Checklist: Pre & Post-Launch Audit | imagedownloader.org</title>
+  <meta name="description" content="Use this website migration image QA checklist to catch broken URLs, redirect loops, srcset gaps, and ALT drops. Try our free tool to verify assets." />
+  <meta name="keywords" content="website migration image qa checklist, image migration audit, post migration image check, broken image check migration, image redirect mapping, imagedownloader.org" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/website-migration-image-qa-checklist" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Website Migration Image QA Checklist: Pre & Post-Launch Audit" />
+  <meta property="og:description" content="Use this website migration image QA checklist to catch broken URLs, redirect loops, srcset gaps, and ALT drops. Try our free tool to verify assets." />
+  <meta property="og:image" content="https://imagedownloader.org/og/website-migration-image-qa-checklist.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/website-migration-image-qa-checklist" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Website Migration Image QA Checklist: Pre & Post-Launch Audit" />
+  <meta name="twitter:description" content="Use this website migration image QA checklist to catch broken URLs, redirect loops, srcset gaps, and ALT drops. Try our free tool to verify assets." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/website-migration-image-qa-checklist.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Website Migration Image QA Checklist",
+        "item": "https://imagedownloader.org/blog/website-migration-image-qa-checklist"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Website Migration Image QA Checklist: Pre & Post-Launch Audit",
+    "description": "Use this website migration image QA checklist to catch broken URLs, redirect loops, srcset gaps, and ALT drops. Try our free tool to verify assets.",
+    "image": "https://imagedownloader.org/og/website-migration-image-qa-checklist.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Website Migration Image QA Checklist: Pre & Post-Launch Audit",
+  "description": "Use this website migration image QA checklist to catch broken URLs, redirect loops, srcset gaps, and ALT drops. Try our free tool to verify assets.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Capture Pre-Migration Image Inventory and Master Backups",
+      "text": "Crawl your existing production site to export all image URLs, intrinsic dimensions, byte sizes, and ALT attributes, and archive full-resolution master files before decommissioning legacy storage."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Audit Staging URLs, MIME Headers, and 301 Redirects",
+      "text": "Verify every staging image returns HTTP 200 with an image/* Content-Type, eliminate hardcoded legacy domains or mixed content, and validate single-hop 301 redirects for changed paths."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Validate Responsive Markup, ALT Text, and Core Web Vitals",
+      "text": "Test srcset and picture candidates across mobile and desktop viewports, confirm width/height attributes prevent CLS, protect hero LCP loading priority, and verify Open Graph and JSON-LD image URLs."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Monitor Live Production Logs After DNS Cutover",
+      "text": "Re-crawl live production after DNS cutover, confirm zero staging URLs remain, verify Googlebot-Image crawl status, and check CDN cache and hotlink rules for 403 or 404 spikes."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should a website migration image QA checklist verify before DNS cutover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before switching DNS, verify a complete pre-migration URL inventory against staging: confirm HTTP 200 responses, valid image/* MIME types, zero hardcoded production or localhost URLs, intact srcset descriptors, preserved width/height attributes, matching ALT text, and updated Open Graph and JSON-LD image references."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check for broken images across an entire staging site quickly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crawl staging with Screaming Frog, Sitebulb, or a headless Playwright script, or inspect rendered pages with the imagedownloader.org Chrome Extension and bulk downloader. On the command line, pipe extracted asset URLs through curl -sI to flag any non-200 status codes or text/html soft-404 responses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should image URLs be 301-redirected if their folder path changes during migration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Update internal HTML, CSS, XML sitemap, and structured data references to point directly to the new canonical image URLs, and configure 301 redirects from every legacy image path to preserve Google Image Search equity and external backlinks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do images load fine on desktop but break or blur after migrating to a new CMS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Responsive templates use srcset and picture source tags rather than a single img src. If the migration script rewrites src while leaving srcset pointing to legacy paths, or drops high-width descriptors like 1600w and 2400w, browsers either fail to load candidates or fall back to blurry thumbnails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does image migration affect Core Web Vitals like LCP and CLS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripping explicit width and height attributes increases Cumulative Layout Shift (CLS), while dropping fetchpriority=\"high\", removing preload tags, or serving uncompressed masters instead of WebP/AVIF degrades Largest Contentful Paint (LCP). Always benchmark Lighthouse before and after cutover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I back up all original website images before shutting down the old server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Export full-resolution assets from your origin CMS or S3 bucket, or extract live rendered media in batches using imagedownloader.org and our browser extensions. Verify original dimensions before decommissioning old hosting so resized thumbnails do not accidentally replace master files."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Site Audits &amp; QA &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">Website Migration Image QA Checklist: Pre &amp; Post-Launch Audit</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: Website Migration Image QA Checklist</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      A reliable <strong>website migration image qa checklist</strong> covers four stages: (1) export a baseline inventory of URLs, byte sizes, and ALT attributes before changes; (2) audit staging for HTTP 200 status codes, valid <code>image/*</code> MIME headers, and 301 redirect rules; (3) validate <code>srcset</code>, CSS backgrounds, LCP/CLS metrics, and JSON-LD metadata; and (4) verify live production caches immediately after DNS cutover using <a href="/" style="color: #38bdf8;">imagedownloader.org</a> and automated crawlers.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-image-qa-breaks" style="color: #06b6d4; text-decoration: none;">1. Why Image Assets Silently Break During Migrations</a></li>
+      <li><a href="#pre-migration-baseline" style="color: #06b6d4; text-decoration: none;">2. Pre-Migration Baseline: Capturing Your Asset Inventory</a></li>
+      <li><a href="#staging-redirect-verification" style="color: #06b6d4; text-decoration: none;">3. Staging Checks in the Website Migration Image QA Checklist</a></li>
+      <li><a href="#responsive-markup-cwv" style="color: #06b6d4; text-decoration: none;">4. Responsive Markup, Format Parity, and Core Web Vitals</a></li>
+      <li><a href="#seo-accessibility-structured-data" style="color: #06b6d4; text-decoration: none;">5. SEO, Accessibility, and Structured Data Checks</a></li>
+      <li><a href="#post-cutover-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. Post-Cutover Rollout and Edge-Case Troubleshooting</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-image-qa-breaks" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Image Assets Silently Break During Migrations</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Most site launches fail not on body copy or routing, but on media pipelines. Without a structured <strong>website migration image qa checklist</strong>, domain swaps, CMS re-platforms, and CDN changes create broken thumbnails, missing ALT text, and sudden traffic drops in Google Image Search.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Visual spot checks rarely catch migration defects because browsers hide partial failures. Common silent failure modes include:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Stale production references:</strong> Staging renders cleanly only because image URLs still point to the old live domain, which returns 404 once legacy hosting shuts down.</li>
+      <li><strong>Partial attribute rewrites:</strong> Database search-and-replace updates <code>img[src]</code> while leaving <code>srcset</code>, <code>data-src</code>, inline CSS <code>url(...)</code>, and JSON blocks on old paths.</li>
+      <li><strong>Thumbnail-only transfers:</strong> Import scripts fetch downscaled derivatives instead of master uploads, permanently softening product zooms and hero banners.</li>
+      <li><strong>Soft-404 edge responses:</strong> Missing assets redirect to an HTML error template with HTTP 200 instead of 404, fooling naive link checkers.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Before modifying a single template, start by building a complete <a href="/blog/website-image-inventory" style="color: #38bdf8;">website image inventory</a> so every asset has a verified baseline.
+    </p>
+  </section>
+
+  <section id="pre-migration-baseline" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Pre-Migration Baseline: Capturing Your Asset Inventory</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      You cannot verify that every image survived a migration unless you record what existed before the move. Capture both URL metadata and original binary backups before touching DNS or server storage.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Exporting URLs, Dimensions, Checksums, and ALT Text</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Run a full crawl of your production domain and export every image asset referenced in HTML, CSS, XML image sitemaps, and structured data. Record five fields per asset: source page URL, canonical image URL, intrinsic pixel dimensions, HTTP <code>Content-Length</code>, and current <code>alt</code> attribute.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      For interactive JavaScript views or authenticated catalogs, run a quick read-only DevTools Console audit to collect rendered image properties directly from the live DOM:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>const audit = [...document.querySelectorAll('img')].map(img =&gt; ({
+  src: img.currentSrc || img.getAttribute('src'),
+  srcsetCount: (img.getAttribute('srcset') || '').split(',').filter(Boolean).length,
+  naturalW: img.naturalWidth,
+  naturalH: img.naturalHeight,
+  hasDimensions: img.hasAttribute('width') &amp;&amp; img.hasAttribute('height'),
+  altLength: (img.getAttribute('alt') || '').trim().length
+}));
+console.table(audit);</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Archiving Original Masters Before Old Hosting Expires</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Never rely solely on CMS export XML files, which often reference resized crops or strip metadata when import timeouts occur. When migrating storefronts, follow our guide to <a href="/blog/migrate-product-images-without-quality-loss" style="color: #38bdf8;">migrate product images without quality loss</a>, and if you are leaving WordPress, strip <code>-scaled</code> or dimension suffixes to <a href="/blog/recover-original-wordpress-images" style="color: #38bdf8;">recover original WordPress images</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      To pull clean ZIP backups of key landing pages or collection feeds before decommissioning old servers, paste target URLs into our <a href="/image-downloader" style="color: #38bdf8;">online image downloader</a> or batch-extract rendered assets with the <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Addon</a>. Teams handling large enterprise catalogs can also unlock expanded batch limits on <a href="/pricing" style="color: #38bdf8;">Pro pricing</a>.
+    </p>
+  </section>
+
+  <section id="staging-redirect-verification" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Staging Checks in the Website Migration Image QA Checklist</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Once content is imported into staging, verify URL resolution at the network layer rather than trusting visual page previews alone.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Catching Hardcoded Production Domains and Mixed Content</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Inspect rendered HTML, bundled CSS files, and inline JSON payloads on staging for leftover references to <code>http://</code> (mixed content), <code>localhost</code>, old CDN hostnames, or the live production domain. If staging pages load images from production over the network, those assets have not actually been tested on your new media storage.
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li>Search templates and database dumps for legacy paths such as <code>/wp-content/uploads/</code> or <code>cdn.oldsite.com</code>.</li>
+      <li>Verify that relative image paths resolve properly on nested routes like <code>/blog/category/post</code>, not just the homepage.</li>
+      <li>Confirm SVG icons and CSS <code>background-image</code> assets copied over with matching filenames and case sensitivity on Linux origins.</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Validating 301 Redirect Rules and Edge Headers</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      When image paths change (for example, moving from <code>/uploads/2025/hero.jpg</code> to <code>/media/hero.webp</code>), update internal references to the new canonical URLs and implement single-hop <code>301</code> redirects for every legacy asset URL. Run a batched HTTP header check across your pre-migration URL list to flag <code>404</code>, <code>403</code>, redirect chains, and soft-404 HTML responses:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>while IFS= read -r url; do
+  curl -sIL -o /dev/null -w "%{http_code} | %{content_type} | %{size_download} | %{url_effective}\n" "$url"
+done &lt; legacy-image-urls.txt | grep -v "^200 | image/"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Any line printed by that filter represents a non-200 status, a broken redirect loop, or an HTML error page pretending to be an image. Also confirm <code>Cache-Control</code> headers include immutable or long <code>max-age</code> directives on versioned media filenames.
+    </p>
+  </section>
+
+  <section id="responsive-markup-cwv" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Responsive Markup, Format Parity, and Core Web Vitals</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Even when every URL returns HTTP 200, template regressions during a platform switch frequently degrade visual sharpness and Lighthouse scores.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Auditing srcset, &lt;picture&gt;, and CSS Background Paths</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Test staging viewports at mobile (390px), tablet (768px), and desktop Retina (1440px at 2x DPR). Every candidate URL inside <code>srcset</code> and <code>&lt;picture&gt;&lt;source&gt;</code> must return a valid image, and the highest width descriptor should match or exceed the largest rendered container width multiplied by 2.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Check lazy-loading behavior too: if a new theme switches from native <code>loading="lazy"</code> to a JavaScript intersection observer using <code>data-src</code>, confirm crawler bots and headless browsers still trigger image hydration cleanly.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Protecting LCP, CLS, and Compression Quality</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>Zero layout shift (CLS):</strong> Ensure every above-the-fold and content <code>&lt;img&gt;</code> preserves explicit <code>width</code> and <code>height</code> attributes (or CSS <code>aspect-ratio</code>) matching the image's true aspect ratio.</li>
+      <li><strong>Fast hero rendering (LCP):</strong> Never put <code>loading="lazy"</code> on the primary hero or product featured image. Apply <code>fetchpriority="high"</code> and preload critical hero candidates when templates allow.</li>
+      <li><strong>Modern format negotiation:</strong> Compare byte weights against your baseline. If your old CDN auto-served AVIF or WebP and the new origin serves raw 3MB PNGs, enable edge image optimization before launch.</li>
+      <li><strong>Upscale detection:</strong> Flag any image where <code>clientWidth &gt; naturalWidth * 1.25</code>, which exposes accidental thumbnail substitution.</li>
+    </ul>
+  </section>
+
+  <section id="seo-accessibility-structured-data" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. SEO, Accessibility, and Structured Data Checks</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Media SEO equity and WCAG compliance depend on metadata attached around the file, not just the pixels inside it. Losing descriptive attributes during an import hurts both organic rankings and screen-reader usability.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Preserving ALT Attributes, Filenames, and Image Sitemaps</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Diff your pre-migration and staging exports to verify that descriptive <code>alt</code> attributes, captions, and human-readable filenames migrated intact. If your team needs a repeatable workflow to audit descriptive attributes across hundreds of URLs, see our guide on how to <a href="/blog/export-image-urls-and-alt-text-for-accessibility" style="color: #38bdf8;">export image URLs and ALT text for accessibility</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Also verify that your generated XML sitemap (or dedicated <code>image:image</code> entries) lists the new canonical image URLs, excludes staging hostnames, and matches the domain allowed in <code>robots.txt</code>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Verifying Open Graph, Twitter Cards, and JSON-LD URLs</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      Social crawlers and rich-result validators rely on absolute URLs inside <code>&lt;head&gt;</code>. Verify that <code>og:image</code>, <code>twitter:image</code>, and Schema.org <code>Article</code>, <code>Product</code>, or <code>Organization</code> <code>image</code> fields return HTTP 200 without authentication gates, exceed 1200px width for rich snippets where required, and use your new production domain.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">QA Phase</th>
+            <th style="padding: 13px 16px;">Primary Tooling</th>
+            <th style="padding: 13px 16px;">Core Checks</th>
+            <th style="padding: 13px 16px;">Blocker Signal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">1. Pre-Migration Baseline</td>
+            <td style="padding: 12px 16px;">Crawler + imagedownloader.org</td>
+            <td style="padding: 12px 16px;">Full URL list, dimensions, ALT text, master ZIP backup</td>
+            <td style="padding: 12px 16px;">Missing originals or unmapped legacy paths</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">2. Staging Network Crawl</td>
+            <td style="padding: 12px 16px;">cURL / Screaming Frog / Node</td>
+            <td style="padding: 12px 16px;">HTTP 200, <code>image/*</code> MIME, 301 map, zero old hosts</td>
+            <td style="padding: 12px 16px;">404s, 403s, redirect chains, or HTML soft-404s</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">3. Rendered DOM &amp; CWV</td>
+            <td style="padding: 12px 16px;">DevTools / Playwright / Lighthouse</td>
+            <td style="padding: 12px 16px;"><code>srcset</code>, <code>naturalWidth</code>, LCP/CLS, WebP/AVIF delivery</td>
+            <td style="padding: 12px 16px;">Blurry upscaled thumbs or CLS &gt; 0.1</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">4. Live Cutover Monitor</td>
+            <td style="padding: 12px 16px;">Server logs + Search Console</td>
+            <td style="padding: 12px 16px;">CDN cache hit ratio, Googlebot-Image 200 rate</td>
+            <td style="padding: 12px 16px;">404 spikes on legacy paths or CDN hotlink blocks</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="post-cutover-troubleshooting" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Post-Cutover Rollout and Edge-Case Troubleshooting</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Switching DNS flips your staging environment into production traffic, exposing caching, firewall, and bot-access behaviors that never appeared behind a staging password. Keep a 72-hour monitoring window open after launch.
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Pro Tip: Googlebot-Image Recrawls Slowly</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        Image indexes refresh more slowly than web page indexes. Keep legacy image 301 redirects active for at least 12 months—ideally permanently—and monitor CDN access logs specifically for <code>Googlebot-Image</code> 403 or 404 responses during the first two weeks.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>WAF or Hotlink Rules Blocking Crawlers:</strong> New Cloudflare or CloudFront hotlink protection can block social preview scrapers and search bots that omit a <code>Referer</code> header. Whitelist empty referers and verified bot user agents.</li>
+      <li><strong>Signed CDN URLs Expiring in Cache:</strong> If pages cache HTML longer than a pre-signed S3 or Imgix token's TTL, visitors receive <code>HTTP 403</code> after the signature expires. Serve public assets via unsigned CDN paths or align HTML cache TTLs.</li>
+      <li><strong>SVG MIME Type Mismatches:</strong> Object storage buckets sometimes serve uploaded <code>.svg</code> files as <code>text/plain</code> or <code>application/octet-stream</code>, causing browsers to ignore them in <code>&lt;img&gt;</code> tags. Enforce <code>image/svg+xml</code> on upload.</li>
+      <li><strong>Leftover Staging Hostnames:</strong> Re-run your crawler on live production immediately after cutover and verify zero <code>staging.</code> subdomains remain in <code>og:image</code>, CSS stylesheets, or image sitemaps.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>What should a website migration image QA checklist verify before DNS cutover?</summary>
+        <p>Before switching DNS, verify a complete pre-migration URL inventory against staging: confirm HTTP 200 responses, valid image/* MIME types, zero hardcoded production or localhost URLs, intact srcset descriptors, preserved width/height attributes, matching ALT text, and updated Open Graph and JSON-LD image references.</p>
+      </details>
+      <details>
+        <summary>How do I check for broken images across an entire staging site quickly?</summary>
+        <p>Crawl staging with Screaming Frog, Sitebulb, or a headless Playwright script, or inspect rendered pages with the imagedownloader.org Chrome Extension and bulk downloader. On the command line, pipe extracted asset URLs through curl -sI to flag any non-200 status codes or text/html soft-404 responses.</p>
+      </details>
+      <details>
+        <summary>Should image URLs be 301-redirected if their folder path changes during migration?</summary>
+        <p>Yes. Update internal HTML, CSS, XML sitemap, and structured data references to point directly to the new canonical image URLs, and configure 301 redirects from every legacy image path to preserve Google Image Search equity and external backlinks.</p>
+      </details>
+      <details>
+        <summary>Why do images load fine on desktop but break or blur after migrating to a new CMS?</summary>
+        <p>Responsive templates use srcset and picture source tags rather than a single img src. If the migration script rewrites src while leaving srcset pointing to legacy paths, or drops high-width descriptors like 1600w and 2400w, browsers either fail to load candidates or fall back to blurry thumbnails.</p>
+      </details>
+      <details>
+        <summary>How does image migration affect Core Web Vitals like LCP and CLS?</summary>
+        <p>Stripping explicit width and height attributes increases Cumulative Layout Shift (CLS), while dropping fetchpriority="high", removing preload tags, or serving uncompressed masters instead of WebP/AVIF degrades Largest Contentful Paint (LCP). Always benchmark Lighthouse before and after cutover.</p>
+      </details>
+      <details>
+        <summary>How can I back up all original website images before shutting down the old server?</summary>
+        <p>Export full-resolution assets from your origin CMS or S3 bucket, or extract live rendered media in batches using imagedownloader.org and our browser extensions. Verify original dimensions before decommissioning old hosting so resized thumbnails do not accidentally replace master files.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

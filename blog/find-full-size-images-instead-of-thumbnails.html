@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Find Full Size Images Instead of Thumbnails (Complete Guide) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to find full size images instead of thumbnails using srcset, CDN URL rewrites, DevTools, and bulk extractors. Try our free tool to grab originals." />
+  <meta name="keywords" content="find full size images instead of thumbnails, download full resolution images, bypass image thumbnails, srcset highest resolution, cdn url image size parameters, extract original images" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Find Full Size Images Instead of Thumbnails (Complete Guide)" />
+  <meta property="og:description" content="Learn how to find full size images instead of thumbnails using srcset, CDN URL rewrites, DevTools, and bulk extractors. Try our free tool to grab originals." />
+  <meta property="og:image" content="https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Find Full Size Images Instead of Thumbnails (Complete Guide)" />
+  <meta name="twitter:description" content="Learn how to find full size images instead of thumbnails using srcset, CDN URL rewrites, DevTools, and bulk extractors. Try our free tool to grab originals." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Find Full Size Images Instead of Thumbnails",
+        "item": "https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Find Full Size Images Instead of Thumbnails (Complete Guide)",
+    "description": "Learn how to find full size images instead of thumbnails using srcset, CDN URL rewrites, DevTools, and bulk extractors. Try our free tool to grab originals.",
+    "image": "https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Find Full Size Images Instead of Thumbnails",
+  "description": "Learn how to find full size images instead of thumbnails using srcset, CDN URL rewrites, DevTools, and bulk extractors. Try our free tool to grab originals.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Inspect DOM Attributes and srcset",
+      "text": "Open browser DevTools, inspect the target image, and check srcset, picture source tags, anchor href links, and data-* attributes such as data-original or data-zoom-image for higher-resolution candidates."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Decode CDN Query Parameters and Filename Suffixes",
+      "text": "Identify resizing tokens in the image URL, such as ?w=400, Cloudinary transformation segments, WordPress -WxH suffixes, or platform size flags like =s0 and ?name=orig, then rewrite or strip them safely."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Inspect Network Payloads and JSON State",
+      "text": "Monitor the Network tab filtered by Img or Fetch/XHR when opening a lightbox or gallery, or search embedded page JSON such as __NEXT_DATA__ and application/ld+json for master media URLs."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Verify Dimensions and Bulk Export",
+      "text": "Validate the candidate URL via HTTP HEAD Content-Length or naturalWidth, then download individual files or batch-export entire galleries as a ZIP archive using imagedownloader.org."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find full size images instead of thumbnails on any website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inspect the image in browser DevTools to check srcset, parent picture source tags, or lazy-load attributes like data-src and data-zoom-image. If the URL uses CDN flags like ?w=400 or WordPress suffixes like -300x200, rewrite them or use imagedownloader.org to resolve the master asset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does right-clicking Save Image As often download a blurry thumbnail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Browsers save the active resource selected for your current container width and device pixel ratio, which is often a downscaled derivative or placeholder. The original file typically sits in a larger srcset entry, a lightbox anchor href, or an uncropped CDN path."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does removing WordPress dimension suffixes like -1024x683 always return the original image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually yes, because WordPress keeps the original upload alongside resized copies in /wp-content/uploads/. However, images larger than 2560px get a -scaled suffix since WordPress 5.3, and some hosts purge originals or serve files through external CDNs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I get a 403 Forbidden error when I change width parameters in a CDN URL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CDNs like Imgix, Cloudinary, Akamai, and AWS CloudFront often attach cryptographic signatures (?s=, ?sig=, or ?Policy=) bound to the exact query string. Editing ?w= or ?width= breaks the hash, so the edge server returns HTTP 403."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can browser extensions find full size images instead of thumbnails automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Modern extractors parse DOM nodes, srcset descriptors, CSS background images, and CDN rewrite patterns to resolve master files before downloading. The Chrome Extension and Firefox Addon from imagedownloader.org also filter out small icons by minimum pixel dimensions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to check if a rewritten image URL is actually larger?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send an HTTP HEAD request with cURL or inspect Response Headers in the DevTools Network tab. Verify an HTTP 200 status, an image/* Content-Type, and a larger Content-Length byte count before downloading."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Resolution &amp; Quality &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Find Full Size Images Instead of Thumbnails</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: Find Full Size Images Instead of Thumbnails</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To <strong>find full size images instead of thumbnails</strong>, inspect the element in DevTools and check: (1) the largest descriptor in <code>srcset</code> or <code>&lt;picture&gt;</code>, (2) lazy-load or zoom attributes like <code>data-src</code>, <code>data-zoom-image</code>, or a wrapping <code>&lt;a href&gt;</code>, and (3) CDN resize parameters or WordPress <code>-300x200</code> suffixes that can be stripped. For multi-image galleries, use <a href="/" style="color: #38bdf8;">imagedownloader.org</a> to resolve and batch-download originals.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-thumbnails-replace-originals" style="color: #06b6d4; text-decoration: none;">1. Why Websites Serve Thumbnails Instead of Originals</a></li>
+      <li><a href="#inspect-html-srcset-data-attributes" style="color: #06b6d4; text-decoration: none;">2. Inspect srcset, &lt;picture&gt;, and Lazy-Load Attributes</a></li>
+      <li><a href="#decode-cdn-url-parameters" style="color: #06b6d4; text-decoration: none;">3. Rewrite CDN Parameters and Platform Suffixes</a></li>
+      <li><a href="#devtools-network-and-json-state" style="color: #06b6d4; text-decoration: none;">4. Extract Originals from Network Waterfalls and JSON</a></li>
+      <li><a href="#automate-with-cli-and-extensions" style="color: #06b6d4; text-decoration: none;">5. Automate Extraction with CLI Checks and Bulk Tools</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting 403 Signatures and Hotlink Blocks</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-thumbnails-replace-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Websites Serve Thumbnails Instead of Originals</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Saving a product photo or portfolio shot only to find a 320&times;240 preview is a direct result of modern performance optimization. When you need to <strong>find full size images instead of thumbnails</strong>, right-clicking "Save Image As" grabs whichever downscaled derivative the browser chose for that layout slot instead of the master asset on the origin server.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Four layers commonly obscure full-resolution originals:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Responsive <code>srcset</code> selection:</strong> Browsers match <code>sizes</code> and device pixel ratio (DPR) against candidate widths, picking a 400w file for a narrow grid card even when a 2400w URL sits beside it.</li>
+      <li><strong>Edge CDN resizing:</strong> Services like Cloudflare Images, Cloudinary, Imgix, and Fastly IO resize, strip EXIF data, and transcode masters to WebP or AVIF via URL parameters.</li>
+      <li><strong>CMS derivative crops:</strong> WordPress, Shopify, and Magento pre-generate fixed thumbnail crops at upload time so category grids load quickly.</li>
+      <li><strong>Lazy-load placeholders:</strong> Frameworks place tiny LQIP previews in <code>src</code> and defer full files until hover zoom or lightbox click.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Pinpointing which layer downscaled the asset is the fastest path to crisp files, as explained in <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">why downloaded images look blurry</a>.
+    </p>
+  </section>
+
+  <section id="inspect-html-srcset-data-attributes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Inspect srcset, &lt;picture&gt;, and Lazy-Load Attributes</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Before rewriting URLs, verify whether the full-size image is already in the DOM. Most responsive templates expose larger variants directly inside image markup.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Parsing srcset Descriptors and &lt;picture&gt; Sources</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Right-click the preview, select <strong>Inspect</strong>, and inspect the <code>&lt;img&gt;</code> and any wrapping <code>&lt;picture&gt;</code> tag. Inside <code>srcset</code>, URLs carry width descriptors (<code>1600w</code>) or density descriptors (<code>2x</code>, <code>3x</code>). Copying the highest descriptor in the list often upgrades a 400px thumbnail to 2000px+. See our <a href="/blog/responsive-images-srcset-picture" style="color: #38bdf8;">responsive images srcset and picture guide</a> for descriptor rules.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Checking data-* Attributes, Zoom Links, and &lt;noscript&gt;</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Galleries frequently keep thumbnails in <code>img[src]</code> while storing master URLs in custom attributes or parent links:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><code>data-src</code>, <code>data-original</code>, <code>data-full-url</code>, and <code>data-srcset</code> for lazy-loading scripts.</li>
+      <li><code>data-zoom-image</code>, <code>data-large_image</code>, and <code>data-highres</code> in storefront zoom viewers.</li>
+      <li>Wrapping <code>&lt;a href="..."&gt;</code> tags linking straight to full <code>.jpg</code>, <code>.png</code>, or <code>.webp</code> assets.</li>
+      <li>Fallback <code>&lt;noscript&gt;</code> blocks containing unscripted <code>&lt;img&gt;</code> elements.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Also check CSS rules in the <strong>Styles</strong> pane when an image is rendered as a <code>div</code> with <code>background-image: url(...)</code> instead of an <code>&lt;img&gt;</code> element, since right-click menus do not offer "Save Image As" on CSS backgrounds. To quickly verify whether a rendered element is actually a small thumbnail upscaled or cropped by layout CSS, compare <code>el.naturalWidth</code> against <code>el.clientWidth</code> in DevTools before spending time hunting for a larger variant. Run this read-only snippet in the DevTools Console to list the largest DOM image candidates on the current page:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>const urls = new Set();
+document.querySelectorAll('img, picture source').forEach(el =&gt; {
+  const ss = el.getAttribute('srcset') || el.getAttribute('data-srcset');
+  if (ss) {
+    const top = ss.split(',').map(s =&gt; {
+      const [u, d = '0w'] = s.trim().split(/s+/);
+      return { u, n: parseFloat(d) || 0 };
+    }).sort((a, b) =&gt; b.n - a.n)[0];
+    if (top?.u) urls.add(top.u);
+  }
+  ['data-zoom-image', 'data-large_image', 'data-original', 'data-src'].forEach(a =&gt; {
+    const v = el.getAttribute(a);
+    if (v) urls.add(v);
+  });
+  const link = el.closest('a[href]');
+  if (link &amp;&amp; /.(jpe?g|png|webp|avif)(?|$)/i.test(link.href)) urls.add(link.href);
+});
+console.table([...urls]);</code></pre>
+  </section>
+
+  <section id="decode-cdn-url-parameters" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Rewrite CDN Parameters and Platform Suffixes</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When only one thumbnail URL exists in HTML, the URL syntax itself usually reveals how the image was resized. Reversing those tokens lets you <strong>find full size images instead of thumbnails</strong> across major CDNs and CMS platforms. For an exhaustive parameter breakdown, read our <a href="/blog/image-cdn-url-parameters" style="color: #38bdf8;">image CDN URL parameters reference</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Query-String and Path-Based CDNs</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Dynamic media pipelines append resizing directives either as query strings or as slash-delimited path tokens. Removing width, height, and crop parameters—or replacing them with an explicit original flag—often yields the master upload:
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>Shopify CDN:</strong> Strip <code>_small</code>, <code>_medium</code>, <code>_large</code>, or <code>_600x600</code> before the file extension (turning <code>shoe_600x600.jpg</code> into <code>shoe.jpg</code>), or delete <code>?width=480&amp;height=480</code>.</li>
+        <li><strong>Imgix / Contentful / Sanity / Fastly:</strong> Remove <code>w=</code>, <code>h=</code>, <code>fit=</code>, <code>dpr=</code>, and <code>q=</code> query parameters when URLs are unsigned.</li>
+        <li><strong>Cloudinary:</strong> Delete transformation segments after <code>/image/upload/</code> (such as <code>/w_400,h_300,c_fill,q_auto/</code>) so the path points directly to <code>/v1700000000/photo.jpg</code>.</li>
+        <li><strong>Cloudflare Image Resizing:</strong> Extract the origin URL immediately following <code>/cdn-cgi/image/width=400,quality=75/</code>.</li>
+      </ul>
+    </div>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">WordPress, Social Media, and E-Commerce Conventions</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>WordPress:</strong> Remove trailing dimensions like <code>-300x200</code> or <code>-1024x683</code> before the extension. For images capped at 2560px, test removing <code>-scaled</code> as detailed in <a href="/blog/recover-original-wordpress-images" style="color: #38bdf8;">recover original WordPress images</a>.</li>
+      <li><strong>X (Twitter) <code>pbs.twimg.com</code>:</strong> Replace <code>name=small</code> or <code>name=medium</code> with <code>name=orig</code>.</li>
+      <li><strong>Google Photos / Blogger (<code>googleusercontent.com</code>):</strong> Swap <code>=w400-h300-no</code> or <code>/s400/</code> for <code>=s0</code> or <code>/s0/</code>.</li>
+      <li><strong>Amazon Media:</strong> Remove the dot-delimited modifier block (e.g., turn <code>71abcXYZ._AC_SX425_.jpg</code> into <code>71abcXYZ.jpg</code>).</li>
+      <li><strong>Wikimedia Commons:</strong> Remove <code>/thumb/</code> and the trailing <code>/440px-Filename.jpg</code> segment to load the source upload.</li>
+    </ul>
+  </section>
+
+  <section id="devtools-network-and-json-state" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Extract Originals from Network Waterfalls and JSON</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Modern React, Next.js, and Vue apps often omit full-resolution URLs from initial grid DOM nodes and load them dynamically from APIs or hydrated state.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Inspecting Network Transfers, Metadata Tags, and Hydration State</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Open DevTools (<code>F12</code>), select the <strong>Network</strong> tab, check <strong>Disable cache</strong>, and filter by <strong>Img</strong>. Click a thumbnail to open its lightbox; newly fetched master files appear at the bottom with much larger byte sizes. If no new image request fires, filter by <strong>Fetch/XHR</strong> and search responses for keys like <code>originalUrl</code>, <code>fullSize</code>, or <code>highRes</code>, or inspect inline <code>&lt;script id="__NEXT_DATA__"&gt;</code> and <code>application/ld+json</code> tags. For hero images on news or blog pages, also inspect <code>&lt;meta property="og:image"&gt;</code> and <code>twitter:image</code> in <code>&lt;head&gt;</code>, which frequently expose an uncropped 1200px+ social card asset.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">IIIF / Deep Zoom Tiles and Reverse Image Search</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Museum and archive viewers that render tiles inside a <code>&lt;canvas&gt;</code> often fetch an IIIF <code>info.json</code> manifest. Changing the IIIF tile path to <code>/full/max/0/default.jpg</code> frequently returns the complete uncropped image. When a site genuinely never hosts an uncropped file, running reverse image search on the thumbnail can locate the original press release or photographer portfolio.
+    </p>
+  </section>
+
+  <section id="automate-with-cli-and-extensions" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Automate Extraction with CLI Checks and Bulk Tools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Manual URL edits work for individual assets, whereas catalogs and research archives require automated validation and bulk downloading.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Probing Rewritten URLs via HTTP HEAD</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Before batch-downloading modified URLs, run an HTTP <code>HEAD</code> request to verify <code>HTTP 200</code>, an <code>image/*</code> MIME type, and a larger <code>Content-Length</code> than the thumbnail:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/05/shot-300x200.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/05/shot.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Bulk Extraction with imagedownloader.org</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      To extract media without custom scripts, paste any public URL into the <a href="/image-downloader" style="color: #38bdf8;">image downloader tool</a> on <a href="/" style="color: #38bdf8;">imagedownloader.org</a> and filter results by pixel dimensions. For logged-in portals or infinite-scroll galleries, use our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Addon</a>. Both parse live DOM nodes, <code>srcset</code> lists, CSS backgrounds, and CDN URL rules, then package filtered full-size images into a ZIP file—with higher batch limits on <a href="/pricing" style="color: #38bdf8;">Pro pricing</a>.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">Method</th>
+            <th style="padding: 13px 16px;">Success Rate</th>
+            <th style="padding: 13px 16px;">Bulk Speed</th>
+            <th style="padding: 13px 16px;">Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DOM &amp; <code>srcset</code> Inspection</td>
+            <td style="padding: 12px 16px;">High on responsive sites</td>
+            <td style="padding: 12px 16px;">Manual (1&ndash;5 files)</td>
+            <td style="padding: 12px 16px;">Single hero or article photos</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">CDN URL Rewriting</td>
+            <td style="padding: 12px 16px;">Very high (unsigned CDNs)</td>
+            <td style="padding: 12px 16px;">Fast via console/CLI</td>
+            <td style="padding: 12px 16px;">WordPress, Shopify, X, Wikimedia</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Network &amp; JSON Sniffing</td>
+            <td style="padding: 12px 16px;">High on SPAs</td>
+            <td style="padding: 12px 16px;">Moderate</td>
+            <td style="padding: 12px 16px;">React/Next.js galleries &amp; IIIF</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL / Node Scripts</td>
+            <td style="padding: 12px 16px;">Depends on auth headers</td>
+            <td style="padding: 12px 16px;">Very fast (1,000+ URLs)</td>
+            <td style="padding: 12px 16px;">Automated dataset pipelines</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org Extension</td>
+            <td style="padding: 12px 16px;">Highest on rendered DOM</td>
+            <td style="padding: 12px 16px;">Instant batch ZIP</td>
+            <td style="padding: 12px 16px;">Authenticated pages &amp; size filters</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting 403 Signatures and Hotlink Blocks</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Even with the right URL rules to <strong>find full size images instead of thumbnails</strong>, edge caches can block modified requests. Here is how to resolve the three most common failures:
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Pro Tip: Signed URLs Reject Parameter Edits</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        URLs containing <code>?s=</code> (Imgix), <code>?Signature=</code> (CloudFront), or <code>?token=</code> validate exact dimensions via an HMAC hash. Changing <code>w=400</code> to <code>w=2000</code> triggers <code>HTTP 403</code>, so locate an already-signed full URL inside <code>srcset</code> or JSON API responses instead.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>HTTP 403 from Hotlink Protection:</strong> The origin validates the <code>Referer</code> header or session cookies. Pass <code>-e "https://target-site.com/"</code> in cURL or download inside your active browser session with an extension.</li>
+      <li><strong>WebP Delivered for a .jpg URL:</strong> CDNs negotiate formats from the browser's <code>Accept: image/avif,image/webp,*/*</code> header. Send <code>-H "Accept: image/jpeg,image/png,*/*"</code> in cURL or convert client-side on export.</li>
+      <li><strong>HTTP 404 or Soft-404 HTML Redirects:</strong> Some CMS pipelines purge original uploads or rename them to <code>-scaled</code>, while misconfigured servers return an HTML error page with status 200. Check lightbox <code>&lt;a href&gt;</code> links, JSON payloads, and the response <code>Content-Type</code> header before saving files.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>How do I find full size images instead of thumbnails on any website?</summary>
+        <p>Inspect the image in browser DevTools to check srcset, parent picture source tags, or lazy-load attributes like data-src and data-zoom-image. If the URL uses CDN flags like ?w=400 or WordPress suffixes like -300x200, rewrite them or use imagedownloader.org to resolve the master asset.</p>
+      </details>
+
+      <details>
+        <summary>Why does right-clicking Save Image As often download a blurry thumbnail?</summary>
+        <p>Browsers save the active resource selected for your current container width and device pixel ratio, which is often a downscaled derivative or placeholder. The original file typically sits in a larger srcset entry, a lightbox anchor href, or an uncropped CDN path.</p>
+      </details>
+
+      <details>
+        <summary>Does removing WordPress dimension suffixes like -1024x683 always return the original image?</summary>
+        <p>Usually yes, because WordPress keeps the original upload alongside resized copies in /wp-content/uploads/. However, images larger than 2560px get a -scaled suffix since WordPress 5.3, and some hosts purge originals or serve files through external CDNs.</p>
+      </details>
+
+      <details>
+        <summary>Why do I get a 403 Forbidden error when I change width parameters in a CDN URL?</summary>
+        <p>CDNs like Imgix, Cloudinary, Akamai, and AWS CloudFront often attach cryptographic signatures (?s=, ?sig=, or ?Policy=) bound to the exact query string. Editing ?w= or ?width= breaks the hash, so the edge server returns HTTP 403.</p>
+      </details>
+
+      <details>
+        <summary>Can browser extensions find full size images instead of thumbnails automatically?</summary>
+        <p>Yes. Modern extractors parse DOM nodes, srcset descriptors, CSS background images, and CDN rewrite patterns to resolve master files before downloading. The Chrome Extension and Firefox Addon from imagedownloader.org also filter out small icons by minimum pixel dimensions.</p>
+      </details>
+
+      <details>
+        <summary>What is the fastest way to check if a rewritten image URL is actually larger?</summary>
+        <p>Send an HTTP HEAD request with cURL or inspect Response Headers in the DevTools Network tab. Verify an HTTP 200 status, an image/* Content-Type, and a larger Content-Length byte count before downloading.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

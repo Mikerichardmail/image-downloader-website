@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Extract Images from Word Documents at Full Resolution | imagedownloader.org</title>
+  <meta name="description" content="Learn how to extract images from Word (.docx & .doc) at full original quality using ZIP unzip, Python scripts, or browser tools. Download clean assets today." />
+  <meta name="keywords" content="how to extract images from word, extract images from docx, save all images from word document, word media folder zip, extract pictures from doc file" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-extract-images-from-word" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Extract Images from Word Documents at Full Resolution" />
+  <meta property="og:description" content="Learn how to extract images from Word (.docx & .doc) at full original quality using ZIP unzip, Python scripts, or browser tools. Download clean assets today." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-images-from-word.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-extract-images-from-word" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Extract Images from Word Documents at Full Resolution" />
+  <meta name="twitter:description" content="Learn how to extract images from Word (.docx & .doc) at full original quality using ZIP unzip, Python scripts, or browser tools. Download clean assets today." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-images-from-word.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Extract Images from Word",
+        "item": "https://imagedownloader.org/blog/how-to-extract-images-from-word"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Extract Images from Word Documents at Full Resolution",
+    "description": "Learn how to extract images from Word (.docx & .doc) at full original quality using ZIP unzip, Python scripts, or browser tools. Download clean assets today.",
+    "image": "https://imagedownloader.org/og/how-to-extract-images-from-word.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Extract Images from Word Documents at Full Resolution",
+  "description": "Learn how to extract images from Word (.docx & .doc) at full original quality using ZIP unzip, Python scripts, or browser tools. Download clean assets today.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Work on a Copy of the Word Document",
+      "text": "Duplicate your .docx, .docm, or .dotx file before inspecting its container. If you have a legacy binary .doc file, convert it to .docx first in Word or with LibreOffice headless."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Unpack the OOXML Container to Access word/media/",
+      "text": "Rename the copied .docx extension to .zip (or run unzip on macOS/Linux or Expand-Archive in PowerShell) and open the internal word/media/ directory to access all embedded PNG, JPEG, SVG, and EMF files."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Order and Deduplicate Assets in Batch Workflows",
+      "text": "For multi-document pipelines, run a Python script that parses word/_rels/document.xml.rels and word/document.xml so extracted files keep document order and repeated header logos are deduplicated by SHA-256 hash."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Convert Vector EMF/WMF Graphics and Web Previews",
+      "text": "Convert extracted .emf or .wmf chart files to SVG or 300-DPI PNG using Inkscape CLI, or use the imagedownloader.org browser extension when extracting from view-only Word Online or SharePoint pages."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I extract all images from a Word document at once without losing quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Copy your .docx file, rename the extension from .docx to .zip (or run unzip), and extract the word/media/ directory. Every embedded PNG, JPEG, SVG, and EMF file is stored inside at the exact resolution Word saved it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Save as Picture in Word produce lower quality than the ZIP method?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Right-clicking an image and choosing Save as Picture often exports a cropped or display-scaled copy one file at a time. Extracting word/media/ from the .docx archive retrieves all original uncropped raster streams in bulk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I extract images from an older .doc file using the ZIP rename trick?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Legacy .doc files use a binary OLE2 format instead of an OpenXML ZIP container. Convert .doc to .docx in Word or via LibreOffice (soffice --headless --convert-to docx file.doc) first, then extract word/media/."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are some extracted Word images saved as .emf or .wmf files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Word stores pasted Excel charts, SmartArt, Equation graphics, and older vector clip art as Windows Metafiles (.emf or .wmf). Convert them cleanly to SVG or 300-DPI PNG using Inkscape CLI or LibreOffice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I extract images from a view-only Word document in Word Online or SharePoint?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When local download is disabled in Word Online or SharePoint, open the document in your browser and use the imagedownloader.org Chrome or Firefox extension to scan rendered images, filter UI icons, and download a ZIP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the word/media folder missing or empty inside my .docx file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Either the document contains only native Word vector shapes and text boxes, or images are externally linked rather than embedded. Search word/_rels/document.xml.rels for TargetMode=\"External\" to find the remote image URLs."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Document Extraction &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Extract Images from Word Documents Without Losing Quality</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: How to Extract Images from Word</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      The fastest, highest-quality way for <strong>how to extract images from Word</strong> (<code>.docx</code>) is unpacking the document as a ZIP archive rather than right-clicking individual pictures. Duplicate the file, change <code>.docx</code> to <code>.zip</code> (or run <code>unzip doc.docx "word/media/*"</code>), and copy the <code>word/media/</code> folder. For legacy <code>.doc</code> files, convert to <code>.docx</code> first; for view-only Word Online or SharePoint pages, use <a href="/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-word-stores-images" style="color: #06b6d4; text-decoration: none;">1. How Microsoft Word Stores Images (.docx vs .doc &amp; Compression)</a></li>
+      <li><a href="#zip-extraction-workflow" style="color: #06b6d4; text-decoration: none;">2. How to Extract Images from Word via the ZIP Method (Windows, Mac &amp; Linux)</a></li>
+      <li><a href="#browser-and-htm-workflows" style="color: #06b6d4; text-decoration: none;">3. Word Online, SharePoint &amp; "Save as Web Page" Workflows</a></li>
+      <li><a href="#cli-and-python-automation" style="color: #06b6d4; text-decoration: none;">4. Batch Extraction &amp; Document-Order Naming with CLI and Python</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">5. Word Image Extraction Methods Compared</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting EMF Vectors, Cropped Photos, Legacy .doc &amp; Linked Media</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="how-word-stores-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. How Microsoft Word Stores Images (.docx vs .doc &amp; Compression)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Most people looking up <strong>how to extract images from Word</strong> start by right-clicking a photo and picking <em>Save as Picture</em>, or taking a screenshot. Both shortcuts degrade resolution or stall completely on multi-chapter reports and technical manuals. Knowing how Word packages assets explains why direct container extraction wins.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Since Office 2007, modern Word files (<code>.docx</code>, <code>.docm</code>, <code>.dotx</code>) follow the <strong>ECMA-376 OpenXML</strong> standard—each file is a PKZIP archive containing XML layout trees and a binary media directory:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>word/media/</code>:</strong> Stores embedded photos, icons, SVGs, and vector metafiles (<code>.emf</code> / <code>.wmf</code>) as standalone files.</li>
+      <li><strong><code>word/_rels/document.xml.rels</code>:</strong> Maps relationship IDs (such as <code>rId7</code>) to files in <code>media/</code> or external URLs. Headers and footers use parallel <code>header1.xml.rels</code> files.</li>
+      <li><strong><code>word/document.xml</code>:</strong> Places images via <code>&lt;a:blip r:embed="rId7"/&gt;</code> nodes, display sizes in EMUs (914,400 per inch), and non-destructive crop offsets (<code>&lt;a:srcRect/&gt;</code>).</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Two Word rules control the resolution inside <code>word/media/</code>. First, under <em>File &rarr; Options &rarr; Advanced &rarr; Image Size and Quality</em>, Word defaults to 220 ppi compression on save unless <em>Do not compress images in file</em> is checked. Second, Word keeps crops non-destructive unless cropped areas are deleted: a 4000&times;3000 photo cropped in layout still sits uncropped in <code>word/media/</code>, much like the packaging behavior in <a href="/blog/how-to-extract-original-images-from-powerpoint" style="color: #38bdf8;">how to extract original images from PowerPoint</a>. By contrast, legacy Word 97–2003 <code>.doc</code> files use binary OLE2 storage and must be converted to <code>.docx</code> before unzipping.
+    </p>
+  </section>
+
+  <section id="zip-extraction-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Extract Images from Word via the ZIP Method (Windows, Mac &amp; Linux)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      You do not need Microsoft Word installed to extract <code>word/media/</code>. Any OS with standard ZIP tools unpacks every embedded asset in seconds.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Windows File Explorer &amp; PowerShell</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Work on a copy so your source document stays intact. Enable <em>File name extensions</em> in Explorer, rename <code>report-copy.docx</code> to <code>report-copy.zip</code>, open <code>word\media</code>, and copy all files out—or run this PowerShell snippet without manual renaming:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>Copy-Item ".\annual-report.docx" ".\temp-doc.zip"
+Expand-Archive ".\temp-doc.zip" -DestinationPath ".\temp-unpacked" -Force
+New-Item -ItemType Directory -Path ".\extracted-images" -Force | Out-Null
+Copy-Item ".\temp-unpacked\word\media\*" ".\extracted-images\"
+Remove-Item ".\temp-doc.zip", ".\temp-unpacked" -Recurse -Force</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: macOS &amp; Linux Terminal (Zero Renaming Needed)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      On macOS and Linux, <code>unzip</code> reads ZIP headers regardless of extension, pulling <code>word/media/*</code> straight from the original <code>.docx</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>unzip -l proposal.docx "word/media/*"
+mkdir -p ./word_assets
+unzip -j -o proposal.docx "word/media/*" -d ./word_assets</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Passing <code>-j</code> flattens the folder into <code>./word_assets</code> while copying JPEGs, PNGs, SVGs, and EMFs bit-for-bit, keeping EXIF metadata, ICC color profiles, and alpha transparency intact.
+    </p>
+  </section>
+
+  <section id="browser-and-htm-workflows" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Word Online, SharePoint &amp; "Save as Web Page" Workflows</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Sometimes you only have browser access—such as view-only SharePoint links or Word Online previews where file downloads are blocked.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Extracting from Word Online, SharePoint &amp; Web Document Viewers</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Browser-based document viewers render pages as DOM <code>&lt;img&gt;</code> tags, background sprites, or fetched image streams. Use the <a href="/" style="color: #38bdf8;">imagedownloader.org free online tool</a> (or explore our <a href="/image-downloader" style="color: #38bdf8;">Image Downloader overview</a>) for public HTML documents. For authenticated Microsoft 365 or SharePoint tabs, install the <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a>:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Scroll Every Page First:</strong> Word Online lazy-loads pages as you scroll, so walk through the document once to mount all figures.</li>
+      <li><strong>Filter UI Icons Out:</strong> Set a minimum width/height (such as <code>150px</code>) to skip ribbon icons and toolbar graphics.</li>
+      <li><strong>Download One Clean ZIP:</strong> Export selected figures together. High-volume teams can review batch limits on our <a href="/pricing" style="color: #38bdf8;">Pro pricing page</a>.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Working across Google Workspace too? Read our guide on <a href="/blog/how-to-extract-images-from-google-docs" style="color: #38bdf8;">how to extract images from Google Docs</a>, or learn how teachers <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">reuse images from old worksheets for a new quiz</a> cleanly.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">The Built-in "Save as Web Page (.htm)" Option (And Its Catch)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      In desktop Word, <em>File &rarr; Save As &rarr; Web Page (*.htm; *.html)</em> creates a <code>&lt;docname&gt;_files/</code> folder containing every graphic. Note the catch: Word's HTML exporter routinely writes <em>duplicate pairs</em> per figure (an original PNG plus a downscaled JPEG preview) and rasterizes SmartArt. Prefer the <code>word/media/</code> ZIP method whenever you have the <code>.docx</code> file.
+    </p>
+  </section>
+
+  <section id="cli-and-python-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Batch Extraction &amp; Document-Order Naming with CLI and Python</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Unzipping <code>word/media/</code> works wonderfully for a single document, but two problems appear at scale: Word names assets sequentially by insertion history (<code>image14.png</code> might appear on page 2 while <code>image3.png</code> was moved to page 18), and corporate templates repeat the same header logo across dozens of files.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      The Python script below uses only the standard library (no third-party packages required) to walk <code>word/document.xml</code> in true reading order, resolve relationship targets from <code>word/_rels/document.xml.rels</code>, deduplicate identical binaries via SHA-256, and save neatly numbered files:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import hashlib
+import zipfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+NS = {
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+}
+
+def extract_docx_images_ordered(docx_path: str, out_dir: str, min_bytes: int = 2048) -&gt; int:
+    output = Path(out_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    seen_hashes = set()
+    saved = 0
+
+    with zipfile.ZipFile(docx_path, "r") as zf:
+        names = set(zf.namelist())
+        if "word/_rels/document.xml.rels" not in names or "word/document.xml" not in names:
+            return 0
+
+        rels_root = ET.fromstring(zf.read("word/_rels/document.xml.rels"))
+        rel_map = {}
+        for rel in rels_root:
+            if rel.attrib.get("TargetMode") == "External":
+                continue
+            target = rel.attrib.get("Target", "").lstrip("/")
+            if not target.startswith("word/"):
+                target = f"word/{target}"
+            rel_map[rel.attrib["Id"]] = target
+
+        doc_root = ET.fromstring(zf.read("word/document.xml"))
+        ordered_targets = []
+        for blip in doc_root.findall(".//a:blip", NS):
+            rid = blip.attrib.get(f"{{{NS['r']}}}embed")
+            if rid and rid in rel_map:
+                ordered_targets.append(rel_map[rid])
+
+        # Append any remaining header/footer/footnote media not in document.xml
+        for entry in sorted(names):
+            if entry.startswith("word/media/") and entry not in ordered_targets:
+                ordered_targets.append(entry)
+
+        for target in ordered_targets:
+            if target not in names:
+                continue
+            data = zf.read(target)
+            if len(data) &lt; min_bytes:
+                continue
+
+            digest = hashlib.sha256(data).hexdigest()
+            if digest in seen_hashes:
+                continue
+            seen_hashes.add(digest)
+
+            saved += 1
+            orig_name = Path(target).name
+            (output / f"{saved:03d}_{orig_name}").write_bytes(data)
+
+    return saved
+
+if __name__ == "__main__":
+    count = extract_docx_images_ordered("technical-manual.docx", "./ordered_media")
+    print(f"Extracted {count} unique images in document order.")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Notice two subtle safeguards in that script. First, checking <code>TargetMode == "External"</code> prevents crashes when a document links to remote web images instead of embedding them. Second, sweeping remaining <code>word/media/</code> entries after walking <code>document.xml</code> ensures you never miss diagrams placed inside legacy VML <code>&lt;v:imagedata/&gt;</code> tags, footnotes, or document headers.
+    </p>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Word Image Extraction Methods Compared</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Choose the right technique for <strong>how to extract images from Word</strong> based on file format, access permissions, and batch volume:
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Method / Tool</th>
+            <th style="padding: 14px 16px;">Original Quality</th>
+            <th style="padding: 14px 16px;">Bulk Speed</th>
+            <th style="padding: 14px 16px;">Uncropped Originals</th>
+            <th style="padding: 14px 16px;">Best Use Case</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;"><code>.docx</code> &rarr; <code>.zip</code> (<code>word/media/</code>)</td>
+            <td style="padding: 12px 16px;">100% lossless stream</td>
+            <td style="padding: 12px 16px;">Instant (all assets)</td>
+            <td style="padding: 12px 16px;">Yes (unless purged)</td>
+            <td style="padding: 12px 16px;">Any local <code>.docx</code>, <code>.docm</code>, or <code>.dotx</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Python XML + <code>zipfile</code> Script</td>
+            <td style="padding: 12px 16px;">100% lossless stream</td>
+            <td style="padding: 12px 16px;">Batch-ready (100+ docs)</td>
+            <td style="padding: 12px 16px;">Yes + deduplicated</td>
+            <td style="padding: 12px 16px;">Document-order naming &amp; pipelines</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Save as Web Page (<code>.htm</code>)</td>
+            <td style="padding: 12px 16px;">Mixed (adds web thumbs)</td>
+            <td style="padding: 12px 16px;">Fast (one doc)</td>
+            <td style="padding: 12px 16px;">Exports cropped + full</td>
+            <td style="padding: 12px 16px;">Quick desktop export including SmartArt</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Word Online + Browser Extension</td>
+            <td style="padding: 12px 16px;">Matches served web asset</td>
+            <td style="padding: 12px 16px;">Fast ZIP download</td>
+            <td style="padding: 12px 16px;">Rendered crop view</td>
+            <td style="padding: 12px 16px;">View-only SharePoint &amp; web docs</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Right-Click "Save as Picture"</td>
+            <td style="padding: 12px 16px;">Often downscaled</td>
+            <td style="padding: 12px 16px;">Slow (1 by 1)</td>
+            <td style="padding: 12px 16px;">No (applies crop/effects)</td>
+            <td style="padding: 12px 16px;">Grabbing one already-styled graphic</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting EMF Vectors, Cropped Photos, Legacy .doc &amp; Linked Media</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Real-world corporate documents rarely contain only clean JPEGs. Watch for these four edge cases when extracting assets from complex Word files:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Legacy Binary <code>.doc</code> Files:</strong> Because Word 97–2003 <code>.doc</code> files lack a ZIP directory, batch-convert them cleanly first with LibreOffice headless before running <code>unzip</code> or Python: <code>soffice --headless --convert-to docx *.doc</code>.</li>
+      <li><strong><code>.emf</code> and <code>.wmf</code> Vector Metafiles:</strong> Pasted Excel charts, mathematical equations, and older vector diagrams unpack as <code>image1.emf</code> or <code>image2.wmf</code>, which macOS Preview and web browsers cannot display natively. Convert them cleanly without pixelation using Inkscape: <code>inkscape chart.emf --export-type=svg --export-filename=chart.svg</code> (or <code>--export-type=png --export-dpi=300</code>).</li>
+      <li><strong>Dual SVG + PNG Fallback Pairs:</strong> Modern Word embeds an <code>.svg</code> alongside an auto-generated <code>.png</code> fallback inside <code>word/media/</code> so older Office versions can render it. If you see identical graphics in both formats, keep the <code>.svg</code> for infinite vector scaling and discard the redundant PNG.</li>
+      <li><strong>Annotated Diagrams &amp; Word Callouts:</strong> Arrows, text labels, and callout boxes drawn <em>on top</em> of a photo inside Word live as DrawingML XML shapes in <code>document.xml</code>, not inside <code>word/media/</code>. To capture the photo with its callouts flattened together, export the document to PDF and follow our guide on <a href="/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">how to extract images from PDF</a> using high-DPI page rendering.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Check for External Linked Images When word/media/ Is Missing</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">If a <code>.docx</code> shows pictures on screen but has no <code>word/media/</code> folder, search <code>word/_rels/document.xml.rels</code> for <code>TargetMode="External"</code>. The author inserted remote links rather than embedded binaries—copy those URLs into <a href="/" style="color: #38bdf8;">imagedownloader.org</a> to fetch them in bulk.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>How do I extract all images from a Word document at once without losing quality?</summary>
+        <p>Copy your .docx file, rename the extension from .docx to .zip (or run unzip), and extract the word/media/ directory. Every embedded PNG, JPEG, SVG, and EMF file is stored inside at the exact resolution Word saved it.</p>
+      </details>
+
+      <details>
+        <summary>Why does Save as Picture in Word produce lower quality than the ZIP method?</summary>
+        <p>Right-clicking an image and choosing Save as Picture often exports a cropped or display-scaled copy one file at a time. Extracting word/media/ from the .docx archive retrieves all original uncropped raster streams in bulk.</p>
+      </details>
+
+      <details>
+        <summary>Can I extract images from an older .doc file using the ZIP rename trick?</summary>
+        <p>No. Legacy .doc files use a binary OLE2 format instead of an OpenXML ZIP container. Convert .doc to .docx in Word or via LibreOffice (soffice --headless --convert-to docx file.doc) first, then extract word/media/.</p>
+      </details>
+
+      <details>
+        <summary>Why are some extracted Word images saved as .emf or .wmf files?</summary>
+        <p>Word stores pasted Excel charts, SmartArt, Equation graphics, and older vector clip art as Windows Metafiles (.emf or .wmf). Convert them cleanly to SVG or 300-DPI PNG using Inkscape CLI or LibreOffice.</p>
+      </details>
+
+      <details>
+        <summary>How do I extract images from a view-only Word document in Word Online or SharePoint?</summary>
+        <p>When local download is disabled in Word Online or SharePoint, open the document in your browser and use the imagedownloader.org Chrome or Firefox extension to scan rendered images, filter UI icons, and download a ZIP.</p>
+      </details>
+
+      <details>
+        <summary>Why is the word/media folder missing or empty inside my .docx file?</summary>
+        <p>Either the document contains only native Word vector shapes and text boxes, or images are externally linked rather than embedded. Search word/_rels/document.xml.rels for TargetMode="External" to find the remote image URLs.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

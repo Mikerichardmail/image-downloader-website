@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to View EXIF Data on Any Device (Windows, Mac, Mobile & CLI) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to view EXIF data on Windows, Mac, iPhone, Android, and ExifTool CLI. Inspect camera settings, GPS tags, and hidden metadata safely today." />
+  <meta name="keywords" content="how to view exif data, view exif metadata, check image metadata, exiftool commands, inspect photo gps data, read jpeg exif" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-view-exif-data" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to View EXIF Data on Any Device (Windows, Mac, Mobile & CLI)" />
+  <meta property="og:description" content="Learn how to view EXIF data on Windows, Mac, iPhone, Android, and ExifTool CLI. Inspect camera settings, GPS tags, and hidden metadata safely today." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-view-exif-data" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to View EXIF Data on Any Device (Windows, Mac, Mobile & CLI)" />
+  <meta name="twitter:description" content="Learn how to view EXIF data on Windows, Mac, iPhone, Android, and ExifTool CLI. Inspect camera settings, GPS tags, and hidden metadata safely today." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to View EXIF Data",
+        "item": "https://imagedownloader.org/blog/how-to-view-exif-data"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to View EXIF Data on Any Device (Windows, Mac, Mobile & CLI)",
+    "description": "Learn how to view EXIF data on Windows, Mac, iPhone, Android, and ExifTool CLI. Inspect camera settings, GPS tags, and hidden metadata safely today.",
+    "image": "https://imagedownloader.org/og/how-to-view-exif-data.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to View EXIF Data on Desktop, Mobile, and Command Line",
+  "description": "Step-by-step instructions to inspect camera, lens, orientation, and GPS metadata inside JPEG, PNG, WebP, HEIC, and RAW image files.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Inspect Built-in OS Metadata on Desktop",
+      "text": "On Windows 11, open File Properties and switch to the Details tab. On macOS, open the image in Preview, press Command + I, and select the Exif and GPS tabs."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Check Photo Info on iPhone or Android",
+      "text": "Open the image in Apple Photos or Google Photos and swipe up or tap the (i) info button to view camera model, shutter speed, ISO, resolution, and GPS location."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Run ExifTool for Full IFD and MakerNote Inspection",
+      "text": "Execute exiftool -a -u -g1 photo.jpg in your terminal to read every standard EXIF, XMP, IPTC, ICC profile, and proprietary MakerNote tag."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Audit Downloaded Web Assets for Stripped Headers",
+      "text": "Extract full-resolution origin files via imagedownloader.org or browser extensions, then verify whether CDN transforms stripped EXIF headers or preserved original metadata."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to view EXIF data without installing software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Windows, right-click the file, open Properties, and check the Details tab. On macOS, open the image in Preview and press Command + I for the Exif and GPS tabs. On iPhone or Android, open the photo in Photos and swipe up or tap the info icon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a downloaded image from a website have no EXIF data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most CDNs, social networks, and messaging apps strip EXIF APP1 segments during upload or delivery to shrink payloads and protect privacy. Camera metadata only survives when you download an unstripped master file directly from the origin server."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can PNG, WebP, and HEIC files store EXIF metadata?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. HEIC stores EXIF inside an ISO Base Media Exif box, WebP uses a RIFF EXIF chunk, and PNG supports the standardized eXIf chunk added in 2017 alongside legacy tEXt and XMP packets—though screenshots and web exports usually omit camera tags."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I view hidden MakerNotes, lens serial numbers, and shutter count?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Built-in OS viewers hide proprietary MakerNotes. Run exiftool -a -u -g1 image.jpg in a terminal to display all grouped tags, including lens IDs, shutter counts, and embedded thumbnails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does viewing EXIF data modify the image file or quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Reading EXIF is a read-only operation on file headers and IFD directories. The compressed pixel payload is never decoded or re-encoded unless you explicitly re-save the image."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check if a photo still contains GPS coordinates before sharing it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the GPS tab in macOS Preview, swipe up in Apple or Google Photos for a map pin, or run exiftool -GPS:all image.jpg. If coordinates appear, strip them before publishing."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Privacy &amp; Metadata &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to View EXIF Data on Any Device (Windows, Mac, Mobile &amp; CLI)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: How to View EXIF Data</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      To learn <strong>how to view EXIF data</strong> in seconds without extra software: on <strong>Windows</strong>, right-click the file &rarr; <em>Properties</em> &rarr; <em>Details</em>; on <strong>macOS</strong>, open it in Preview and press <code>Cmd + I</code>; on <strong>iPhone or Android</strong>, swipe up in Photos. For full camera tags, GPS coordinates, and MakerNotes, run <code>exiftool -a -u -g1 photo.jpg</code> in a terminal.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-is-exif-data" style="color: #06b6d4; text-decoration: none;">1. What Is EXIF Data &amp; Where Does It Live Inside Image Containers?</a></li>
+      <li><a href="#how-to-view-exif-data-desktop" style="color: #06b6d4; text-decoration: none;">2. How to View EXIF Data on Windows 11 and macOS</a></li>
+      <li><a href="#how-to-view-exif-data-mobile" style="color: #06b6d4; text-decoration: none;">3. How to View EXIF Data on iPhone (iOS) and Android</a></li>
+      <li><a href="#command-line-exif-tools" style="color: #06b6d4; text-decoration: none;">4. Developer Workflows: ExifTool, ImageMagick &amp; JavaScript Binary Parsing</a></li>
+      <li><a href="#view-exif-data-online-images" style="color: #06b6d4; text-decoration: none;">5. Checking EXIF Data on Downloaded Web Images</a></li>
+      <li><a href="#exif-troubleshooting-and-privacy" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting Missing Tags, Rotation Bugs &amp; Privacy Risks</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">7. EXIF Viewer Comparison Table</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="what-is-exif-data" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. What Is EXIF Data &amp; Where Does It Live Inside Image Containers?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Knowing <strong>how to view EXIF data</strong> starts with understanding what cameras write into a file alongside pixels. <strong>EXIF</strong> (Exchangeable Image File Format) is a JEITA metadata standard that embeds camera telemetry, timestamps, and optional GPS coordinates directly in the header.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Because EXIF resides in structured header chunks rather than the compressed pixel bitstream, reading it is lossless. Depending on the format detailed in our <a href="/blog/image-file-formats-explained" style="color: #06b6d4; text-decoration: underline;">image file formats guide</a>, metadata lives in a specific binary envelope:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>JPEG / JFIF:</strong> Stored in the <code>APP1</code> marker (<code>0xFFE1</code>) after Start of Image (<code>0xFFD8</code>), starting with <code>Exif\0\0</code> and a TIFF Image File Directory (IFD).</li>
+      <li><strong>HEIC / HEIF &amp; AVIF:</strong> Encapsulated in an ISO Base Media <code>Exif</code> item box inside the <code>meta</code> container.</li>
+      <li><strong>WebP:</strong> Stored inside a RIFF <code>EXIF</code> chunk alongside optional <code>ICCP</code> and <code>XMP</code> chunks.</li>
+      <li><strong>PNG:</strong> Stored in the standardized <code>eXIf</code> chunk (added in 2017) or legacy <code>tEXt</code>/<code>iTXt</code> XMP packets.</li>
+      <li><strong>RAW (CR3, NEF, ARW, DNG):</strong> Embedded natively in TIFF-derived IFDs with large vendor MakerNote blocks.</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Standard EXIF, GPS, IPTC, and XMP Blocks</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      Four distinct metadata layers often coexist in one photo. Standard <strong>EXIF IFD</strong> tags record exposure (<code>ExposureTime</code>, <code>FNumber</code>, <code>ISOSpeedRatings</code>, <code>FocalLength</code>), capture time (<code>DateTimeOriginal</code>), and <code>Orientation</code> flags (<code>1</code>–<code>8</code>). The <strong>GPS IFD</strong> holds latitude, longitude, and altitude; <strong>IPTC / XMP</strong> packets carry copyrights and Lightroom edit history; and <strong>MakerNotes</strong> store proprietary vendor fields like shutter count and lens serial numbers.
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-desktop" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to View EXIF Data on Windows 11 and macOS</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For everyday checks—confirming camera settings, capture dates, or embedded GPS coordinates—your desktop OS already includes capable built-in inspectors.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Windows 11: File Explorer Details &amp; Photos App</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>Right-click the image in File Explorer and click <strong>Properties</strong> (or press <code>Alt + Enter</code>).</li>
+      <li>Open the <strong>Details</strong> tab to inspect <strong>Origin</strong> (Date taken), <strong>Image</strong> (Dimensions, Bit depth), <strong>Camera</strong> (Model, F-stop, Exposure, ISO, Focal length), and <strong>GPS</strong> coordinates.</li>
+      <li>In the <strong>Windows Photos</strong> app, press <code>Alt + Enter</code> or click the <strong>(i)</strong> icon to view a sidebar with capture time, camera profile, and map pin.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>Limitation:</strong> Windows Explorer omits proprietary MakerNotes, detailed ICC profiles, and XMP edit logs, and often hides EXIF inside WebP or AVIF containers. For scripting on Windows without external binaries, PowerShell can also read basic property items through <code>System.Drawing.Image</code> or Windows Image Acquisition (WIA) COM objects, though ExifTool remains far more complete.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">macOS: Preview Inspector &amp; Finder Get Info</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>Open the image in <strong>Preview</strong> (or press <code>Cmd + I</code> in Finder for basic <em>More Info</em> tags).</li>
+      <li>Press <code>Cmd + I</code> inside Preview (<strong>Tools &rarr; Show Inspector</strong>).</li>
+      <li>Select the <strong>(i) More Info</strong> tab to browse separate <strong>General</strong>, <strong>Exif</strong>, <strong>GPS</strong> (with an interactive map), <strong>TIFF</strong>, and <strong>IPTC</strong> sub-tabs.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      If Preview shows no Exif or GPS sub-tabs at all, the file contains zero embedded EXIF blocks—confirming the metadata was already stripped upstream or never written by a camera sensor.
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-mobile" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. How to View EXIF Data on iPhone (iOS) and Android</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Smartphone cameras embed rich EXIF data, including computational lens IDs, equivalent focal lengths, and meter-accurate GPS coordinates.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">iPhone and iPad (Apple Photos &amp; Files)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Open any photo in <strong>Apple Photos</strong> and swipe up or tap the <strong>(i)</strong> icon. iOS shows capture time, device model, lens (e.g., <em>Main Camera &mdash; 24 mm f/1.78</em>), ISO, shutter speed, format (<code>HEIF</code>, <code>JPEG</code>, or <code>DNG</code>), and a map pin. In the <strong>Files</strong> app, long-press the file &rarr; <strong>Get Info</strong> &rarr; <strong>Show More</strong>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Android (Google Photos &amp; Samsung Gallery)</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      In <strong>Google Photos</strong>, swipe up (or tap the three-dot menu) to view aperture, exposure, focal length, ISO, resolution, and GPS map. In <strong>Samsung Gallery</strong>, swipe up and tap <strong>Details</strong>, where you can also strip location data directly. Photos saved from WhatsApp or Instagram show only dimensions and download date because messaging apps strip camera headers.
+    </p>
+  </section>
+
+  <section id="command-line-exif-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Developer Workflows: ExifTool, ImageMagick &amp; JavaScript Binary Parsing</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When OS viewers hide vendor tags or you need to audit folders programmatically, command-line tools and binary scripts expose every byte.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Inspecting Every Tag with ExifTool</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      <strong>ExifTool</strong> is the standard for photography forensics and DAM pipelines, decoding MakerNotes, duplicate tags, ICC profiles, and embedded preview thumbnails:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># 1. Show ALL tags including duplicates (-a), unknown (-u), grouped by IFD (-g1)
+exiftool -a -u -g1 IMG_4821.HEIC
+
+# 2. Print decimal GPS coordinates and orientation flag (-n)
+exiftool -n -GPSLatitude -GPSLongitude -Orientation photo.jpg
+
+# 3. Export a folder audit to CSV
+exiftool -csv -r -FileName -MIMEType -ImageSize -Make -Model -GPSPosition ./downloads &gt; audit.csv
+
+# 4. Extract embedded EXIF thumbnail (check if uncropped!)
+exiftool -b -ThumbnailImage photo.jpg &gt; embedded-thumb.jpg</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Watch out for command #4: some editors leave an uncropped <code>160&times;120</code> preview inside the EXIF block even after you crop the main image.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ImageMagick &amp; Browser JavaScript Checks</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Use ImageMagick for quick shell filtering, or a zero-dependency <code>DataView</code> parser in Node.js or Browser DevTools to detect JPEG <code>APP1</code> Exif headers locally:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># ImageMagick: print EXIF tags cleanly
+magick identify -format "%[EXIF:*]" photo.jpg
+
+# JS DataView: detect JPEG APP1 (0xFFE1) "Exif" marker without uploads
+async function hasJpegExifHeader(fileOrBlob) {
+  const buf = await fileOrBlob.slice(0, 65536).arrayBuffer();
+  const view = new DataView(buf);
+  if (view.getUint16(0) !== 0xffd8) return { isJpeg: false, hasExif: false };
+  let offset = 2;
+  while (offset + 4 &lt;= view.byteLength) {
+    const marker = view.getUint16(offset);
+    if (marker === 0xffe1 &amp;&amp; view.getUint32(offset + 4) === 0x45786966) {
+      return { isJpeg: true, hasExif: true, app1Offset: offset };
+    }
+    if ((marker &amp; 0xff00) !== 0xff00 || marker === 0xffda) break;
+    offset += 2 + view.getUint16(offset + 2);
+  }
+  return { isJpeg: true, hasExif: false };
+}</code></pre>
+    </div>
+  </section>
+
+  <section id="view-exif-data-online-images" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Checking EXIF Data on Downloaded Web Images</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If a downloaded web image shows blank camera fields, the server stripped metadata before delivery:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Image CDNs:</strong> Cloudflare, Imgix, Cloudinary, and Shopify drop EXIF chunks automatically when applying resize parameters like <code>?w=800</code>.</li>
+      <li><strong>Social Platforms:</strong> Instagram, X, Facebook, and Reddit re-encode uploads and wipe camera and GPS tags by default.</li>
+      <li><strong>Canvas Exports:</strong> Any browser <code>canvas.toBlob()</code> call discards non-pixel chunks.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      Full EXIF and IPTC tags still survive on direct origin files—uncropped WordPress uploads, press kits, and raw <code>srcset</code> masters. Saving a resized CDN thumbnail leaves you with both missing metadata and low resolution (see <a href="/blog/why-downloaded-images-look-blurry" style="color: #06b6d4; text-decoration: underline;">why downloaded images look blurry</a>). Scan URLs with our <a href="/image-downloader" style="color: #06b6d4; text-decoration: underline;">online image downloader</a>, or extract full-size assets using the <a href="/chrome-extension" style="color: #06b6d4; text-decoration: underline;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #06b6d4; text-decoration: underline;">Firefox Add-on</a> (with bulk HD matching on our <a href="/pricing" style="color: #06b6d4; text-decoration: underline;">Pro plan</a>). If you resize assets afterward, review <a href="/blog/how-to-resize-an-image" style="color: #06b6d4; text-decoration: underline;">how to resize an image</a> to preserve quality.
+    </p>
+  </section>
+
+  <section id="exif-troubleshooting-and-privacy" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting Missing Tags, Rotation Bugs &amp; Privacy Risks</h2>
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Fixing Sideways Photos via the Orientation Tag</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Phones write sensor pixels horizontally and store an EXIF <code>Orientation</code> flag (<code>1</code> = normal, <code>3</code> = rotated 180&deg;, <code>6</code> = rotated 90&deg; CW, <code>8</code> = rotated 90&deg; CCW). Stripping EXIF before applying that rotation to the pixel matrix causes sideways uploads in legacy viewers—always inspect <code>exiftool -Orientation</code> first, or auto-orient pixels with <code>magick mogrify -auto-orient photo.jpg</code> before stripping headers.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Auditing Privacy Leaks Before Publishing</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 20px;">
+      Original camera files can leak home GPS coordinates, timestamps, and serial numbers. If your check reveals sensitive tags, follow our guide on <a href="/blog/how-to-remove-metadata-from-photos" style="color: #06b6d4; text-decoration: underline;">how to remove metadata from photos</a> safely.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 16px;">
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 1: Keep ICC Profiles</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">Run <code>exiftool -all= --icc_profile:all</code> when cleaning photos so Display P3 colors do not shift.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 2: Inspect Offline</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">Never upload private documents to random online EXIF tools—OS viewers and ExifTool run 100% locally.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 3: Check Origin URLs</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">Strip CDN query params or grab the uncropped master via <a href="/" style="color: #06b6d4; text-decoration: underline;">imagedownloader.org</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. EXIF Viewer Comparison Table</h2>
+    <div style="overflow-x: auto; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Method / Tool</th>
+            <th style="padding: 14px 16px;">Platform</th>
+            <th style="padding: 14px 16px;">Metadata Depth</th>
+            <th style="padding: 14px 16px;">Batch &amp; CLI</th>
+            <th style="padding: 14px 16px;">Best Use Case</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">File Explorer Properties</td>
+            <td style="padding: 12px 16px;">Windows 10 / 11</td>
+            <td style="padding: 12px 16px;">Basic EXIF &amp; GPS</td>
+            <td style="padding: 12px 16px;">Single / GUI</td>
+            <td style="padding: 12px 16px;">Quick exposure or GPS check on JPEG</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Preview Inspector (<code>Cmd + I</code>)</td>
+            <td style="padding: 12px 16px;">macOS</td>
+            <td style="padding: 12px 16px;">EXIF, GPS Map, TIFF, IPTC</td>
+            <td style="padding: 12px 16px;">Single / GUI</td>
+            <td style="padding: 12px 16px;">Desktop audit across JPEG, PNG, HEIC, RAW</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Apple / Google Photos</td>
+            <td style="padding: 12px 16px;">iOS &amp; Android</td>
+            <td style="padding: 12px 16px;">Camera, Lens, Format, Map</td>
+            <td style="padding: 12px 16px;">Single / Mobile</td>
+            <td style="padding: 12px 16px;">On-device checks before sharing</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ImageMagick <code>identify</code></td>
+            <td style="padding: 12px 16px;">Win / Mac / Linux</td>
+            <td style="padding: 12px 16px;">Standard EXIF &amp; ICC</td>
+            <td style="padding: 12px 16px;">Yes (CLI)</td>
+            <td style="padding: 12px 16px;">Build scripts checking dimensions + EXIF</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">JavaScript <code>DataView</code></td>
+            <td style="padding: 12px 16px;">Browser / Node.js</td>
+            <td style="padding: 12px 16px;">Custom APP1 / IFD parsing</td>
+            <td style="padding: 12px 16px;">Yes (Code)</td>
+            <td style="padding: 12px 16px;">Zero-upload browser header checks</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ExifTool (<code>exiftool</code>)</td>
+            <td style="padding: 12px 16px;">Win / Mac / Linux</td>
+            <td style="padding: 12px 16px;">Full EXIF, XMP, IPTC, MakerNotes</td>
+            <td style="padding: 12px 16px;">Yes (CSV / JSON)</td>
+            <td style="padding: 12px 16px;">Forensics, batch audits, selective stripping</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>What is the fastest way to view EXIF data without installing software?</summary>
+        <p>On Windows, right-click the file, open Properties, and check the Details tab. On macOS, open the image in Preview and press Command + I for the Exif and GPS tabs. On iPhone or Android, open the photo in Photos and swipe up or tap the info icon.</p>
+      </details>
+      <details>
+        <summary>Why does a downloaded image from a website have no EXIF data?</summary>
+        <p>Most CDNs, social networks, and messaging apps strip EXIF APP1 segments during upload or delivery to shrink payloads and protect privacy. Camera metadata only survives when you download an unstripped master file directly from the origin server.</p>
+      </details>
+      <details>
+        <summary>Can PNG, WebP, and HEIC files store EXIF metadata?</summary>
+        <p>Yes. HEIC stores EXIF inside an ISO Base Media Exif box, WebP uses a RIFF EXIF chunk, and PNG supports the standardized eXIf chunk added in 2017 alongside legacy tEXt and XMP packets—though screenshots and web exports usually omit camera tags.</p>
+      </details>
+      <details>
+        <summary>How do I view hidden MakerNotes, lens serial numbers, and shutter count?</summary>
+        <p>Built-in OS viewers hide proprietary MakerNotes. Run exiftool -a -u -g1 image.jpg in a terminal to display all grouped tags, including lens IDs, shutter counts, and embedded thumbnails.</p>
+      </details>
+      <details>
+        <summary>Does viewing EXIF data modify the image file or quality?</summary>
+        <p>No. Reading EXIF is a read-only operation on file headers and IFD directories. The compressed pixel payload is never decoded or re-encoded unless you explicitly re-save the image.</p>
+      </details>
+      <details>
+        <summary>How can I check if a photo still contains GPS coordinates before sharing it?</summary>
+        <p>Check the GPS tab in macOS Preview, swipe up in Apple or Google Photos for a map pin, or run exiftool -GPS:all image.jpg. If coordinates appear, strip them before publishing.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

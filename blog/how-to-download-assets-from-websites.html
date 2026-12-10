@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Download Assets from Websites: DevTools, Extensions & CLI | imagedownloader.org</title>
+  <meta name="description" content="Learn how to download assets from websites—images, SVGs, fonts, and media—using DevTools, extensions, and CLI tools. Extract clean assets fast with our guide!" />
+  <meta name="keywords" content="how to download assets from websites, download website assets, extract web assets, download images svg fonts from website, website asset downloader" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Download Assets from Websites: DevTools, Extensions & CLI" />
+  <meta property="og:description" content="Learn how to download assets from websites—images, SVGs, fonts, and media—using DevTools, extensions, and CLI tools. Extract clean assets fast with our guide!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Download Assets from Websites: DevTools, Extensions & CLI" />
+  <meta name="twitter:description" content="Learn how to download assets from websites—images, SVGs, fonts, and media—using DevTools, extensions, and CLI tools. Extract clean assets fast with our guide!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Download Assets from Websites",
+        "item": "https://imagedownloader.org/blog/how-to-download-assets-from-websites"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Download Assets from Websites: DevTools, Extensions & CLI",
+    "description": "Learn how to download assets from websites—images, SVGs, fonts, and media—using DevTools, extensions, and CLI tools. Extract clean assets fast with our guide!",
+    "image": "https://imagedownloader.org/og/how-to-download-assets-from-websites.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Download Assets from Websites",
+  "description": "Learn how to download assets from websites—images, SVGs, fonts, and media—using DevTools, extensions, and CLI tools. Extract clean assets fast with our guide!",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Audit the Asset Types on the Target Page",
+      "text": "Identify whether the files you need are standard img tags, CSS backgrounds, inline SVGs, WOFF2 web fonts, or dynamically loaded media streams."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Run a Bulk Extractor or Browser Extension",
+      "text": "Open the page and scan the rendered DOM with an online tool or browser extension to detect images, background layers, and embedded vectors automatically."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Filter Out Icons, Sprites, and Tracking Pixels",
+      "text": "Apply minimum dimension, file format, or URL pattern filters so 1x1 analytics beacons and UI icons do not clutter your export."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Inspect DevTools Network for Fonts, Media, and Master URLs",
+      "text": "Use the Chrome or Firefox DevTools Network panel filtered by Font, Img, or Media to capture non-image assets and strip CDN resize query parameters."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Automate Multi-Page Captures with CLI or Playwright",
+      "text": "For repeatable workflows across dozens of URLs, use curl, wget for static sites, or a headless Playwright response listener for JavaScript-rendered apps."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to download all images and assets from a website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For images, SVGs, and page media, a browser extension like imagedownloader.org scans the live DOM, resolves lazy-loaded URLs, filters tracking pixels, and exports a ZIP file in seconds. For fonts, CSS, or video streams, combine it with Chrome DevTools Network filtering or Playwright."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does right-click \"Save Image As\" miss assets on modern websites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Modern sites render visuals via CSS background-image rules, inline SVGs, canvas buffers, blob URLs, or transparent overlay divs. Right-click menus only expose direct img tags, whereas DevTools, Console scripts, and extensions inspect the underlying media sources directly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I download full-resolution originals instead of compressed CDN thumbnails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CDNs often append resize parameters like ?w=400 or proxy paths like /_next/image?url=... and /cdn-cgi/image/. Inspect the asset URL in DevTools Network, decode any nested url= query parameter, or strip width and quality parameters to fetch the master file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can wget or curl download assets from React, Next.js, or Vue websites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plain wget and curl read only the initial HTML response, missing assets injected by client-side JavaScript or lazy-loading observers. To capture hydrated SPA assets, use an in-browser extension or headless Playwright to record rendered network responses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I extract inline SVGs and WOFF2 web fonts from a webpage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For web fonts, open DevTools Network, filter by Font, reload, and save the .woff2 files. For inline SVGs, serialize the SVG DOM node with XMLSerializer in the Console or use an extractor extension that converts inline vectors into downloadable .svg files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it legal to download assets from a website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloading assets from sites you own, authorized client migrations, open-source or Creative Commons libraries, and private UI audits is standard practice. Commercial redistribution of copyrighted photography, brand illustrations, or licensed fonts still requires permission from the rights holder."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Web Extraction Guide &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Download Assets from Websites: Complete Technical Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: How to Download Assets from Websites</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      Knowing <strong>how to download assets from websites</strong> depends on matching the right tool to each asset layer. For images, logos, and SVGs, run <a href="/" style="color: #38bdf8;">imagedownloader.org</a> or its browser extension to scan the live DOM, filter noise, and export a ZIP archive. For <code>.woff2</code> fonts, stylesheets, and video streams, filter the DevTools Network panel by resource type or intercept responses via Playwright.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-are-website-assets" style="color: #06b6d4; text-decoration: none;">1. Website Asset Types &amp; Why Right-Click Fails</a></li>
+      <li><a href="#browser-extensions-online-tools" style="color: #06b6d4; text-decoration: none;">2. How to Download Assets from Websites with Online Tools &amp; Extensions</a></li>
+      <li><a href="#devtools-extraction-workflow" style="color: #06b6d4; text-decoration: none;">3. Extracting Assets via Chrome &amp; Firefox DevTools</a></li>
+      <li><a href="#cli-headless-workflows" style="color: #06b6d4; text-decoration: none;">4. CLI Workflows: Wget, cURL, and Headless Playwright</a></li>
+      <li><a href="#method-comparison" style="color: #06b6d4; text-decoration: none;">5. Method Comparison Matrix</a></li>
+      <li><a href="#troubleshooting-best-practices" style="color: #06b6d4; text-decoration: none;">6. Edge Cases, CDN Cleanup &amp; Legal Best Practices</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="what-are-website-assets" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Website Asset Types &amp; Why Right-Click Fails</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Whether you are archiving a legacy site before migration or auditing a design system, learning <strong>how to download assets from websites</strong> begins with understanding how browsers assemble modern pages. A live webpage is a runtime graph of CDN-hosted images, font binaries, stylesheets, scripts, and memory buffers rather than one static file.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Front-end assets typically fall into six categories:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Raster &amp; Responsive Images:</strong> <code>&lt;img&gt;</code> tags, <code>srcset</code> density candidates, <code>&lt;picture&gt;</code> sources serving AVIF or WebP, and CSS <code>background-image</code> layers.</li>
+      <li><strong>Vectors &amp; Brand Marks:</strong> External <code>.svg</code> files, inline <code>&lt;svg&gt;</code> nodes, symbol sprites, favicons, and Open Graph cards—covered in our guide on <a href="/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">downloading website logos, favicons, and social images</a>.</li>
+      <li><strong>Web Fonts:</strong> Compressed <code>.woff2</code>, <code>.woff</code>, and <code>.ttf</code> files loaded via <code>@font-face</code> rules, often split by Unicode range.</li>
+      <li><strong>Stylesheets &amp; Bundles:</strong> Minified CSS, ES module chunks, JSON localization files, and exposed source maps.</li>
+      <li><strong>Media &amp; Motion:</strong> Embedded <code>.mp4</code>/<code>.webm</code> loops, HLS (<code>.m3u8</code>) segments, audio files, and Lottie JSON animations.</li>
+      <li><strong>Ephemeral Buffers:</strong> Runtime <code>blob:</code> URLs, Base64 <code>data:</code> URIs, and <code>&lt;canvas&gt;</code> outputs—detailed in our walkthrough on <a href="/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">downloading blob and data URL images</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Shortcuts like <em>Save Page As</em> or right-clicking miss most of these resources because transparent overlays block context menus, <code>IntersectionObserver</code> defers off-screen media, Shadow DOM encapsulates markup, and CSS pseudo-elements (<code>::before</code>/<code>::after</code>) render graphics without HTML image tags.
+    </p>
+  </section>
+
+  <section id="browser-extensions-online-tools" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Download Assets from Websites with Online Tools &amp; Extensions</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For photos, icons, product shots, and SVGs, automated DOM scanners save hours over manual saving. Pick an online extractor for public URLs or a browser extension for authenticated or dynamic pages.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Option A: Zero-Install Online Page Extraction</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For public landing pages or portfolios, paste the page link into our <a href="/image-downloader-online" style="color: #38bdf8;">online image downloader</a> or the <a href="/" style="color: #38bdf8;">imagedownloader.org web extractor</a>. It parses <code>&lt;img&gt;</code> tags, <code>srcset</code> attributes, metadata icons, and CSS backgrounds into a filterable grid for one-click ZIP export.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Option B: Browser Extensions for Authenticated &amp; JS-Heavy Apps</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Remote parsers cannot see behind logins or client-rendered SPAs. Using our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a> runs extraction inside your active tab with full session cookies and hydrated DOM access:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Trigger Lazy Loading:</strong> Scroll the page so virtualized grids and <code>loading="lazy"</code> placeholders resolve real URLs.</li>
+      <li><strong>Scan Every Visual Layer:</strong> Launch the extension to collect <code>&lt;img&gt;</code> tags, highest-width <code>srcset</code> candidates, CSS backgrounds, and inline SVGs.</li>
+      <li><strong>Filter Noise Early:</strong> Exclude 16&times;16 UI chevrons and 1&times;1 beacons using minimum dimension and MIME rules—see our guide on <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">filtering icons and tracking pixels</a>.</li>
+      <li><strong>Export Clean ZIPs:</strong> Package selected assets or convert WebP to PNG/JPG. High-volume teams can review batch scraping limits on our <a href="/pricing" style="color: #38bdf8;">Pro pricing page</a>.</li>
+    </ol>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Workflow Tip: Eliminate Duplicate Thumbnails</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Review the <a href="/image-downloader" style="color: #38bdf8;">Image Downloader feature overview</a> to use resolution sorting and format filters so responsive thumbnail variants do not clutter your archive.</span>
+    </div>
+  </section>
+
+  <section id="devtools-extraction-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Extracting Assets via Chrome &amp; Firefox DevTools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you need non-image assets—<code>.woff2</code> web fonts, compiled CSS, JSON payloads, or video streams—browser Developer Tools provide lossless access to every network response.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Network Panel Resource Filtering</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 18px; padding-left: 24px;">
+      <li>Press <code>F12</code> (<code>Cmd+Option+I</code> on macOS) and open the <strong>Network</strong> tab.</li>
+      <li>Check <strong>Disable cache</strong>, then reload (<code>Ctrl+R</code>) and interact with carousels or players to trigger deferred requests.</li>
+      <li>Filter by <strong>Img</strong>, <strong>Font</strong>, <strong>CSS</strong>, <strong>Media</strong>, or <strong>Fetch/XHR</strong>, and sort by <strong>Size</strong> to surface full-resolution masters and primary font weights.</li>
+      <li>Right-click any row and pick <strong>Open in new tab</strong> to save it, or <strong>Copy &rarr; Copy as cURL</strong> to replay the authenticated request in your terminal.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: Application &rarr; Frames Tree &amp; Font Subset Inspection</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      In Chrome DevTools, open <strong>Application &rarr; Frames &rarr; top</strong> to browse loaded <strong>Images</strong>, <strong>Fonts</strong>, and <strong>Scripts</strong> in a tidy folder tree without hunting through minified markup. When extracting typography, note that Google Fonts and modern CDNs split font families into multiple <code>.woff2</code> subsets by character range (such as <code>latin</code>, <code>latin-ext</code>, and <code>cyrillic</code>); verify the <code>unicode-range</code> descriptor in the matching stylesheet or sort the Network <strong>Font</strong> filter by size to download the exact glyph subset your project needs. You can also select any responsive <code>&lt;picture&gt;</code> element in the Elements panel and run <code>$0.currentSrc</code> in the Console to print the exact high-DPI URL the browser chose.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method C: Console Script for Resource URLs &amp; Inline SVGs</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Run this snippet in the DevTools <strong>Console</strong> to list loaded media/font URLs, CSS backgrounds, and serialized inline <code>&lt;svg&gt;</code> files:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const urls = new Set();
+
+  performance.getEntriesByType('resource').forEach((entry) =&gt; {
+    if (['img', 'css', 'link', 'video', 'audio'].includes(entry.initiatorType) ||
+        /.(png|jpe?g|webp|avif|svg|woff2?|ttf|mp4|webm)(?|$)/i.test(entry.name)) {
+      urls.add(entry.name);
+    }
+  });
+
+  document.querySelectorAll('*').forEach((el) =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    for (const m of bg.matchAll(/url(["']?(.*?)["']?)/g)) {
+      if (m[1] &amp;&amp; !m[1].startsWith('data:')) urls.add(m[1]);
+    }
+  });
+
+  const inlineSvgs = [...document.querySelectorAll('svg')].map((svg, idx) =&gt; {
+    const xml = new XMLSerializer().serializeToString(svg);
+    const blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+    return { index: idx, blobUrl: URL.createObjectURL(blob) };
+  });
+
+  console.table([...urls].map((assetUrl) =&gt; ({ assetUrl })));
+  console.log('Serialized inline SVGs:', inlineSvgs);
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <code>performance.getEntriesByType('resource')</code> catches dynamically fetched media, while <code>XMLSerializer</code> preserves SVG namespaces so exports open cleanly in design tools.
+    </p>
+  </section>
+
+  <section id="cli-headless-workflows" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. CLI Workflows: Wget, cURL, and Headless Playwright</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For reproducible backups or multi-page pipelines, match the CLI tool to how the site renders HTML.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Mirroring Static Sites with Wget</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      On server-rendered sites where URLs exist in static HTML/CSS, <code>wget</code> pulls page requisites while honoring cross-domain CDNs via <code>--span-hosts</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>wget --page-requisites --span-hosts --convert-links --adjust-extension   --no-parent --wait=1 --random-wait   --accept=jpg,jpeg,png,webp,avif,svg,woff2,css   -P ./site-assets https://example.com/target-page</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Here, <code>--page-requisites</code> pulls every stylesheet, font, and image needed to render the page offline, <code>--adjust-extension</code> appends proper <code>.html</code> or <code>.css</code> extensions, and <code>--wait=1 --random-wait</code> prevents triggering rate limiters. For password-protected staging servers, export your session cookies to a Netscape <code>cookies.txt</code> file and pass <code>--load-cookies cookies.txt</code> (or <code>-b cookies.txt</code> in <code>curl</code>).
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Bypassing Hotlink Checks with cURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      When a CDN returns <code>403 Forbidden</code>, supply the expected <code>Referer</code> and <code>User-Agent</code> headers:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>curl -L -f -J -O   -H "Referer: https://example.com/"   -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"   "https://cdn.example.com/media/hero-banner.webp"</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Intercepting Dynamic SPA Assets with Playwright</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      For React, Next.js, or Vue apps, run headless Playwright to scroll the page and save matching network responses directly to disk:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const outDir = './downloaded-assets';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+page.on('response', async (res) =&gt; {
+  const type = res.request().resourceType();
+  if (!['image', 'font', 'media'].includes(type) || res.status() !== 200) return;
+  const pathname = new URL(res.url()).pathname;
+  const filename = path.basename(pathname) || ('asset-' + Date.now());
+  fs.writeFileSync(path.join(outDir, filename), await res.body());
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+  </section>
+
+  <section id="method-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Method Comparison Matrix</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Match your workflow to your target stack and asset scope:
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Method</th>
+            <th style="padding: 14px 16px;">Best Asset Types</th>
+            <th style="padding: 14px 16px;">JS &amp; Lazy Load</th>
+            <th style="padding: 14px 16px;">Auth &amp; Hotlinks</th>
+            <th style="padding: 14px 16px;">Skill Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Online Tool (<a href="/" style="color: #38bdf8;">imagedownloader.org</a>)</td>
+            <td style="padding: 12px 16px;">Images, SVGs, favicons, OG tags</td>
+            <td style="padding: 12px 16px;">Partial (public)</td>
+            <td style="padding: 12px 16px;">Public URLs only</td>
+            <td style="padding: 12px 16px;">None</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Extension (<a href="/chrome-extension" style="color: #38bdf8;">Chrome</a> / <a href="/firefox-extension" style="color: #38bdf8;">Firefox</a>)</td>
+            <td style="padding: 12px 16px;">Bulk images, CSS backgrounds, SVGs</td>
+            <td style="padding: 12px 16px;">Full (live DOM)</td>
+            <td style="padding: 12px 16px;">Full (session)</td>
+            <td style="padding: 12px 16px;">Low</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools Network &amp; Console</td>
+            <td style="padding: 12px 16px;">Fonts, CSS, JSON, video, images</td>
+            <td style="padding: 12px 16px;">Full</td>
+            <td style="padding: 12px 16px;">Full</td>
+            <td style="padding: 12px 16px;">Intermediate</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Wget / cURL CLI</td>
+            <td style="padding: 12px 16px;">Static files, CDN assets, CSS</td>
+            <td style="padding: 12px 16px;">No</td>
+            <td style="padding: 12px 16px;">Manual headers</td>
+            <td style="padding: 12px 16px;">Intermediate</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">Headless Playwright</td>
+            <td style="padding: 12px 16px;">All rendered network resources</td>
+            <td style="padding: 12px 16px;">Full (scripted)</td>
+            <td style="padding: 12px 16px;">Scripted cookies</td>
+            <td style="padding: 12px 16px;">Developer</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      In real-world migrations, combining two approaches works best: run a browser extension to bulk-export filtered images and SVGs from the live DOM, then spend thirty seconds in DevTools Network (<strong>Font</strong> and <strong>Media</strong> tabs) to grab custom <code>.woff2</code> typography and background videos. Reserve Playwright scripts for recurring multi-URL pipelines.
+    </p>
+  </section>
+
+  <section id="troubleshooting-best-practices" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Edge Cases, CDN Cleanup &amp; Legal Best Practices</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Watch for these three production pitfalls when downloading assets:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>CDN Proxy &amp; Resize Parameters:</strong> Next.js (<code>/_next/image?url=...&amp;w=640</code>), Cloudflare (<code>/cdn-cgi/image/...</code>), and Imgix serve downscaled variants by default. Decode the nested <code>url=</code> parameter or strip <code>w</code>, <code>width</code>, and <code>q</code> parameters to download the uncompressed origin file.</li>
+      <li><strong>CORS Blocks in Console Scripts:</strong> Running <code>fetch(url)</code> in the DevTools Console hits CORS restrictions on third-party CDNs. Browser extensions bypass page-level CORS via host permissions, and <code>curl</code> ignores CORS entirely.</li>
+      <li><strong>Revoked Blob URLs &amp; Canvas Buffers:</strong> Interactive viewers often draw frames to <code>&lt;canvas&gt;</code> or revoke <code>blob:</code> URLs immediately. Intercept the raw network payload or export canvas pixels using our <a href="/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">blob and data URL image guide</a>.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Copyright &amp; Responsible Extraction</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Technical extraction capability does not grant commercial redistribution rights. Limit bulk downloads to your own properties, authorized client migrations, Creative Commons or public-domain resources, and performance audits—while respecting server rate limits.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>What is the fastest way to download all images and assets from a website?</summary>
+        <p>For images, SVGs, and page media, a browser extension like imagedownloader.org scans the live DOM, resolves lazy-loaded URLs, filters tracking pixels, and exports a ZIP file in seconds. For fonts, CSS, or video streams, combine it with Chrome DevTools Network filtering or Playwright.</p>
+      </details>
+      <details>
+        <summary>Why does right-click "Save Image As" miss assets on modern websites?</summary>
+        <p>Modern sites render visuals via CSS background-image rules, inline SVGs, canvas buffers, blob URLs, or transparent overlay divs. Right-click menus only expose direct img tags, whereas DevTools, Console scripts, and extensions inspect the underlying media sources directly.</p>
+      </details>
+      <details>
+        <summary>How do I download full-resolution originals instead of compressed CDN thumbnails?</summary>
+        <p>CDNs often append resize parameters like ?w=400 or proxy paths like /_next/image?url=... and /cdn-cgi/image/. Inspect the asset URL in DevTools Network, decode any nested url= query parameter, or strip width and quality parameters to fetch the master file.</p>
+      </details>
+      <details>
+        <summary>Can wget or curl download assets from React, Next.js, or Vue websites?</summary>
+        <p>Plain wget and curl read only the initial HTML response, missing assets injected by client-side JavaScript or lazy-loading observers. To capture hydrated SPA assets, use an in-browser extension or headless Playwright to record rendered network responses.</p>
+      </details>
+      <details>
+        <summary>How can I extract inline SVGs and WOFF2 web fonts from a webpage?</summary>
+        <p>For web fonts, open DevTools Network, filter by Font, reload, and save the .woff2 files. For inline SVGs, serialize the SVG DOM node with XMLSerializer in the Console or use an extractor extension that converts inline vectors into downloadable .svg files.</p>
+      </details>
+      <details>
+        <summary>Is it legal to download assets from a website?</summary>
+        <p>Downloading assets from sites you own, authorized client migrations, open-source or Creative Commons libraries, and private UI audits is standard practice. Commercial redistribution of copyrighted photography, brand illustrations, or licensed fonts still requires permission from the rights holder.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

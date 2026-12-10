@@ -1,0 +1,481 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
+
+import {
+  MYMEMORY_HARD_MAX_BYTES,
+  splitTextIntoUtf8Segments,
+  utf8ByteLength
+} from '../lib/translation/segmenter.js';
+import { getConfiguredContactEmail, getTranslationEnvConfig } from '../lib/translation/env.js';
+import { MyMemoryTranslator, QuotaExhaustedError } from '../lib/translation/mymemory-client.js';
+import {
+  CLOUDFLARE_HARD_MAX_BYTES,
+  CloudflareWorkersAiTranslator
+} from '../lib/translation/cloudflare-client.js';
+import { LibreTranslateTranslator } from '../lib/translation/libretranslate-client.js';
+import { QuotaTracker, TranslationCache, makeCacheKey } from '../lib/translation/cache.js';
+import { protectTokens, restoreTokens } from '../lib/translation/glossary.js';
+import { LanguageRegistry } from '../lib/translation/language-registry.js';
+import {
+  extractTranslatableSegments,
+  injectNavigationAndAlternates,
+  renderLocalizedHtml
+} from '../lib/translation/html-processor.js';
+import {
+  generateMultilingualSitemap,
+  validateSitemapXml,
+  validateSourceCanonicals
+} from '../lib/translation/sitemap.js';
+import { translateLanguageBatch } from '../lib/translation/translator-service.js';
+
+test('UTF-8 segmenter enforces byte cap on multibyte Hindi and emoji text', () => {
+  // Hindi Devanagari characters are 3 bytes each in UTF-8
+  const hindiSentence = 'हमारी वेबसाइट से सभी छवियों को एक साथ डाउनलोड करने के लिए कृपया यूआरएल पेस्ट करें। ';
+  const longHindi = hindiSentence.repeat(12);
+  assert.ok(utf8ByteLength(longHindi) > 1000);
+
+  const segments = splitTextIntoUtf8Segments(longHindi, 450);
+  assert.ok(segments.length >= 3);
+  for (const seg of segments) {
+    assert.ok(utf8ByteLength(seg) <= 450, `Segment exceeded 450 bytes: ${utf8ByteLength(seg)}`);
+    assert.ok(utf8ByteLength(seg) <= MYMEMORY_HARD_MAX_BYTES);
+  }
+  assert.equal(segments.join(''), longHindi);
+
+  // 4-byte emojis without spaces must split cleanly on codepoint boundaries
+  const emojis = '🚀'.repeat(200); // 800 UTF-8 bytes
+  const emojiSegs = splitTextIntoUtf8Segments(emojis, 400);
+  assert.ok(emojiSegs.length >= 2);
+  for (const seg of emojiSegs) {
+    assert.ok(utf8ByteLength(seg) <= 400);
+    assert.ok(!seg.includes('\uFFFD'));
+  }
+  assert.equal(emojiSegs.join(''), emojis);
+});
+
+test('Environment config never exposes placeholder email and omits de when unset', () => {
+  assert.equal(getConfiguredContactEmail({}), null);
+  assert.equal(getConfiguredContactEmail({ MYMEMORY_CONTACT_EMAIL: 'your-valid-contact@example.com' }), null);
+  assert.equal(getConfiguredContactEmail({ MYMEMORY_CONTACT_EMAIL: 'seo@imagedownloader.org' }), 'seo@imagedownloader.org');
+
+  const anonClient = new MyMemoryTranslator({ contactEmail: null });
+  const anonUrl = anonClient.buildRequestUrl('Hello world', 'en', 'hi');
+  assert.ok(!anonUrl.includes('&de='), 'de param must be omitted when unconfigured');
+
+  const emailClient = new MyMemoryTranslator({ contactEmail: 'seo@imagedownloader.org' });
+  const emailUrl = emailClient.buildRequestUrl('Hello world', 'en', 'hi');
+  assert.ok(emailUrl.includes('de=seo%40imagedownloader.org'));
+});
+
+test('MyMemoryTranslator handles transient retries, quota exhaustion, and preserves source on failure', async () => {
+  // 1. Bounded retry on transient 503 -> success
+  let calls = 0;
+  const retryClient = new MyMemoryTranslator({
+    retryBaseDelayMs: 5,
+    maxRetries: 2,
+    fetchImpl: async () => {
+      calls++;
+      if (calls === 1) return new Response('Server Error', { status: 503 });
+      return new Response(
+        JSON.stringify({
+          responseStatus: 200,
+          quotaFinished: false,
+          responseData: { translatedText: 'नमस्ते', match: 0.9 }
+        }),
+        { status: 200 }
+      );
+    }
+  });
+  const okRes = await retryClient.translateSegment('Hello', 'en', 'hi');
+  assert.equal(okRes.ok, true);
+  assert.equal(okRes.translatedText, 'नमस्ते');
+  assert.equal(calls, 2);
+
+  // 2. Quota exhausted must stop immediately with NO retry
+  let quotaCalls = 0;
+  const quotaClient = new MyMemoryTranslator({
+    retryBaseDelayMs: 5,
+    maxRetries: 2,
+    fetchImpl: async () => {
+      quotaCalls++;
+      return new Response(
+        JSON.stringify({
+          responseStatus: 429,
+          quotaFinished: true,
+          responseDetails: 'MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS'
+        }),
+        { status: 200 }
+      );
+    }
+  });
+  await assert.rejects(() => quotaClient.translateSegment('Hello', 'en', 'hi'), QuotaExhaustedError);
+  assert.equal(quotaCalls, 1, 'Quota exhaustion must not be retried');
+
+  // 3. Hard 400 failure preserves original text instead of blank string
+  const failClient = new MyMemoryTranslator({
+    maxRetries: 0,
+    fetchImpl: async () => new Response('Bad Request', { status: 400 })
+  });
+  const failRes = await failClient.translateSegment('Keep me intact', 'en', 'hi');
+  assert.equal(failRes.ok, false);
+  assert.equal(failRes.failed, true);
+  assert.equal(failRes.translatedText, 'Keep me intact');
+});
+
+test('Glossary & placeholders survive protection and restoration', () => {
+  const glossary = {
+    doNotTranslate: ['imagedownloader.org', 'ZIP', 'Chrome'],
+    approvedTerms: { hi: { 'Chrome Extension': 'Chrome एक्सटेंशन' } }
+  };
+  const input = 'Download {count} {{format}} files (%s) with imagedownloader.org Chrome Extension as ZIP.';
+  const { maskedText, tokens } = protectTokens(input, glossary, 'hi');
+
+  assert.ok(!maskedText.includes('{count}'));
+  assert.ok(tokens.includes('{count}'));
+  assert.ok(tokens.includes('{{format}}'));
+  assert.ok(tokens.includes('%s'));
+  assert.ok(tokens.includes('Chrome एक्सटेंशन'));
+
+  // Simulate translated sentence keeping [[0]], [[1]], etc. and brand names intact
+  const simulatedMt = maskedText.replace('Download', 'डाउनलोड करें').replace('files', 'फ़ाइलें');
+  const restored = restoreTokens(simulatedMt, tokens);
+  assert.equal(restored.missingTokens.length, 0);
+  assert.ok(restored.text.includes('{count}'));
+  assert.ok(restored.text.includes('{{format}}'));
+  assert.ok(restored.text.includes('%s'));
+  assert.ok(restored.text.includes('imagedownloader.org'));
+  assert.ok(restored.text.includes('Chrome एक्सटेंशन'));
+  assert.ok(restored.text.includes('ZIP'));
+});
+
+test('HTML processor sets lang, dir=rtl, self-canonical, hreflang, and avoids broken switcher links', () => {
+  const registry = LanguageRegistry.load(process.cwd());
+  const sampleHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact Us | imagedownloader.org</title>
+  <meta name="description" content="Get in touch with us." />
+  <link rel="canonical" href="https://imagedownloader.org/contact" />
+  <meta property="og:url" content="https://imagedownloader.org/contact" />
+</head>
+<body>
+  <header>
+    <div class="header-actions">
+      <a href="/pricing">Get Pro</a>
+    </div>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <p>Visit <a href="/about">About</a> or <a href="/pricing">Pricing</a>.</p>
+  </main>
+</body>
+</html>`;
+
+  const extracted = extractTranslatableSegments(sampleHtml);
+  assert.ok(extracted.segments.some((s) => s.id === 'head:title'));
+  assert.ok(extracted.segments.some((s) => s.id === 'meta:description'));
+
+  const segmentsObj = {};
+  for (const s of extracted.segments) {
+    segmentsObj[s.id] = { ...s, translatedText: `[AR] ${s.text}`, status: 'needs_review' };
+  }
+
+  const arLang = registry.get('ar');
+  const alternates = [
+    { lang: 'en', code: 'en', routePath: '/contact', url: 'https://imagedownloader.org/contact' },
+    { lang: 'ar', code: 'ar', routePath: '/ar/contact', url: 'https://imagedownloader.org/ar/contact' }
+  ];
+
+  // Only /contact is published in Arabic, NOT /about or /pricing
+  const publishedSet = new Set(['/contact']);
+  const renderedAr = renderLocalizedHtml({
+    sourceHtml: sampleHtml,
+    record: { status: 'needs_review', humanReviewed: false, segments: segmentsObj },
+    lang: arLang,
+    routePath: '/contact',
+    publishedLocalizedRoutesSet: publishedSet,
+    alternates,
+    sourceDefaultUrl: 'https://imagedownloader.org/contact',
+    registry
+  });
+
+  assert.ok(renderedAr.includes('<html lang="ar" dir="rtl">'));
+  assert.ok(renderedAr.includes('<link rel="canonical" href="https://imagedownloader.org/ar/contact" />'));
+  assert.ok(renderedAr.includes('hreflang="en" href="https://imagedownloader.org/contact"'));
+  assert.ok(renderedAr.includes('hreflang="ar" href="https://imagedownloader.org/ar/contact"'));
+  assert.ok(renderedAr.includes('hreflang="x-default" href="https://imagedownloader.org/contact"'));
+  assert.ok(renderedAr.includes('href="/about"'), 'Unpublished target page links must stay on English URL');
+  assert.ok(!renderedAr.includes('href="/ar/about"'), 'Must never emit broken link to unpublished localized page');
+  assert.ok(renderedAr.includes('humanReviewed: false'));
+
+  // Reciprocal check on English page
+  const renderedEn = injectNavigationAndAlternates(sampleHtml, {
+    currentCode: 'en',
+    alternates,
+    sourceDefaultUrl: 'https://imagedownloader.org/contact',
+    registry
+  });
+  assert.ok(renderedEn.includes('hreflang="ar" href="https://imagedownloader.org/ar/contact"'));
+  assert.ok(renderedEn.includes('href="/ar/contact"'));
+});
+
+test('Cache deduplication, resumable quota pause, and multilingual sitemap generation', async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-test-'));
+  try {
+    // Set up minimal mirror workspace
+    fs.mkdirSync(path.join(tmpDir, 'translations'), { recursive: true });
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'languages.json'), path.join(tmpDir, 'translations', 'languages.json'));
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'glossary.json'), path.join(tmpDir, 'translations', 'glossary.json'));
+
+    fs.writeFileSync(
+      path.join(tmpDir, 'about.html'),
+      `<!DOCTYPE html><html lang="en"><head><title>About</title><meta name="description" content="About page" /><link rel="canonical" href="https://imagedownloader.org/about" /></head><body><h1>About Us</h1><p>Hello world</p></body></html>`
+    );
+    fs.writeFileSync(
+      path.join(tmpDir, 'contact.html'),
+      `<!DOCTYPE html><html lang="en"><head><title>Contact</title><meta name="description" content="Contact page" /><link rel="canonical" href="https://imagedownloader.org/contact" /></head><body><h1>Contact Us</h1><p>Hello world</p></body></html>`
+    );
+    fs.writeFileSync(
+      path.join(tmpDir, 'install.html'),
+      `<!DOCTYPE html><html lang="en"><head><title>Install</title><meta name="robots" content="noindex, nofollow" /></head><body><h1>Installed</h1></body></html>`
+    );
+
+    let apiCalls = 0;
+    const mockProvider = {
+      name: 'mock',
+      version: 'mock-v1',
+      dailyCharLimit: 5000,
+      async translateSegment(text) {
+        apiCalls++;
+        return { ok: true, translatedText: `HI:${text}`, match: 1, charsUsed: text.length };
+      }
+    };
+
+    const run1 = await translateLanguageBatch(tmpDir, {
+      targetLangCode: 'hi',
+      publish: true,
+      providerOverride: mockProvider
+    });
+
+    assert.equal(run1.publishSummary.publishedResults.length, 2);
+    const firstRunCalls = apiCalls;
+    assert.ok(firstRunCalls > 0);
+
+    // Second run with unchanged content must make ZERO API calls (100% cache hit)
+    const run2 = await translateLanguageBatch(tmpDir, {
+      targetLangCode: 'hi',
+      publish: true,
+      providerOverride: mockProvider
+    });
+    assert.equal(apiCalls, firstRunCalls, 'Cache must prevent duplicate API requests');
+
+    // Validate generated sitemap excludes /install and includes reciprocal en <-> hi alternates
+    const sitemapPath = path.join(tmpDir, 'dist', 'sitemap.xml');
+    const xml = fs.readFileSync(sitemapPath, 'utf8');
+    const validation = validateSitemapXml(xml);
+    assert.equal(validation.valid, true, validation.errors.join('; '));
+    assert.equal(validation.urlCount, 4); // /about, /hi/about, /contact, /hi/contact
+    assert.ok(!xml.includes('/install'));
+
+    // Rebuilding sitemap without file changes preserves exact lastmod
+    const res2 = generateMultilingualSitemap({ rootDir: tmpDir, outputDir: path.join(tmpDir, 'dist') });
+    assert.equal(res2.xml, xml);
+
+    // Splitting into sitemap index when maxUrlsPerSitemap is small
+    const splitRes = generateMultilingualSitemap({
+      rootDir: tmpDir,
+      outputDir: path.join(tmpDir, 'dist-split'),
+      maxUrlsPerSitemap: 2
+    });
+    assert.ok(splitRes.indexXml !== null);
+    assert.ok(splitRes.indexXml.includes('<sitemapindex'));
+    assert.ok(fs.existsSync(path.join(tmpDir, 'dist-split', 'sitemap-1.xml')));
+    assert.ok(fs.existsSync(path.join(tmpDir, 'dist-split', 'sitemap-2.xml')));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('CloudflareWorkersAiTranslator routes Indic vs M2M models, handles quota, and isolates provider quota state', async () => {
+  const registry = LanguageRegistry.load(process.cwd());
+  const requests = [];
+
+  const cfClient = new CloudflareWorkersAiTranslator({
+    accountId: 'acc_test_123',
+    apiToken: 'tok_test_456',
+    retryBaseDelayMs: 5,
+    fetchImpl: async (url, init) => {
+      const body = JSON.parse(init.body);
+      requests.push({ url, body });
+      if (url.includes('indictrans2-en-indic-1B')) {
+        return new Response(
+          JSON.stringify({ success: true, result: { translations: ['नमस्ते दुनिया'] } }),
+          { status: 200 }
+        );
+      }
+      return new Response(
+        JSON.stringify({ success: true, result: { translated_text: 'Bonjour le monde' } }),
+        { status: 200 }
+      );
+    }
+  });
+
+  // Indic language (Hindi) -> indictrans2 with hin_Deva
+  const hiTarget = cfClient.getTargetArg(registry.get('hi'));
+  const hiRes = await cfClient.translateSegment('Hello world', cfClient.getSourceArg(registry.getSource()), hiTarget);
+  assert.equal(hiRes.ok, true);
+  assert.equal(hiRes.translatedText, 'नमस्ते दुनिया');
+  assert.ok(requests[0].url.includes('@cf/ai4bharat/indictrans2-en-indic-1B'));
+  assert.equal(requests[0].body.target_language, 'hin_Deva');
+
+  // Non-Indic language (French) -> m2m100 with source_lang/target_lang
+  const frTarget = cfClient.getTargetArg(registry.get('fr'));
+  const frRes = await cfClient.translateSegment('Hello world', cfClient.getSourceArg(registry.getSource()), frTarget);
+  assert.equal(frRes.ok, true);
+  assert.equal(frRes.translatedText, 'Bonjour le monde');
+  assert.ok(requests[1].url.includes('@cf/meta/m2m100-1.2b'));
+  assert.equal(requests[1].body.target_lang, 'fr');
+
+  // HTTP 429 quota exhaustion throws QuotaExhaustedError without retrying
+  let quotaCalls = 0;
+  const cfQuotaClient = new CloudflareWorkersAiTranslator({
+    accountId: 'acc_test_123',
+    apiToken: 'tok_test_456',
+    retryBaseDelayMs: 5,
+    fetchImpl: async () => {
+      quotaCalls++;
+      return new Response(
+        JSON.stringify({ success: false, errors: [{ code: 4000, message: 'Daily Neuron limit exceeded' }] }),
+        { status: 429 }
+      );
+    }
+  });
+  await assert.rejects(() => cfQuotaClient.translateSegment('Test', 'en', hiTarget), QuotaExhaustedError);
+  assert.equal(quotaCalls, 1);
+
+  // Transient "Capacity temporarily exceeded, please try again" retries instead of tripping QuotaExhaustedError
+  let capCalls = 0;
+  const cfCapClient = new CloudflareWorkersAiTranslator({
+    accountId: 'acc_test_123',
+    apiToken: 'tok_test_456',
+    retryBaseDelayMs: 5,
+    maxRetries: 2,
+    fetchImpl: async () => {
+      capCalls++;
+      if (capCalls === 1) {
+        return new Response(
+          JSON.stringify({ success: false, errors: [{ code: 3040, message: 'AiError: Capacity temporarily exceeded, please try again.' }] }),
+          { status: 429 }
+        );
+      }
+      return new Response(JSON.stringify({ success: true, result: { translations: ['पुनः प्रयास सफल'] } }), { status: 200 });
+    }
+  });
+  const capRes = await cfCapClient.translateSegment('Retry worked', 'en', hiTarget);
+  assert.equal(capRes.ok, true);
+  assert.equal(capRes.translatedText, 'पुनः प्रयास सफल');
+  assert.equal(capCalls, 2);
+
+  // Segmenter supports Cloudflare's larger chunk ceiling while MyMemory keeps 500-byte limit
+  const longText = 'Image downloader extracts all images quickly. '.repeat(60);
+  const cfChunks = splitTextIntoUtf8Segments(longText, 1800, CLOUDFLARE_HARD_MAX_BYTES);
+  assert.ok(cfChunks.every((c) => utf8ByteLength(c) <= 1800));
+  assert.equal(cfChunks.join(''), longText);
+
+  // Env auto-selection ignores placeholder secrets and picks cloudflare when real creds exist
+  const noCredsEnv = getTranslationEnvConfig(process.cwd(), {
+    CLOUDFLARE_ACCOUNT_ID: 'your-cloudflare-account-id',
+    CLOUDFLARE_API_TOKEN: 'your-cloudflare-workers-ai-api-token'
+  });
+  assert.equal(noCredsEnv.activeProvider, 'mymemory');
+
+  const cfEnv = getTranslationEnvConfig(process.cwd(), {
+    CLOUDFLARE_ACCOUNT_ID: 'real-account-id',
+    CLOUDFLARE_API_TOKEN: 'real-token'
+  });
+  assert.equal(cfEnv.activeProvider, 'cloudflare');
+
+  // Per-provider QuotaTracker isolates MyMemory exhaustion from Cloudflare quota
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-quota-'));
+  try {
+    const mmQuota = QuotaTracker.load(tmpDir, { provider: 'mymemory', dailyLimit: 5000, safetyReserve: 250 });
+    mmQuota.markExhausted('MyMemory exhausted');
+    mmQuota.save();
+
+    const cfQuota = QuotaTracker.load(tmpDir, { provider: 'cloudflare', dailyLimit: 260000, safetyReserve: 5000 });
+    assert.equal(cfQuota.canSpend(10000), true);
+    cfQuota.recordUsage(1000);
+    cfQuota.save();
+
+    const reloadedMm = QuotaTracker.load(tmpDir, { provider: 'mymemory', dailyLimit: 5000, safetyReserve: 250 });
+    assert.equal(reloadedMm.state.quotaExhausted, true);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('LibreTranslateTranslator calls local /translate endpoint and preserves text on error', async () => {
+  const registry = LanguageRegistry.load(process.cwd());
+  const libre = new LibreTranslateTranslator({
+    baseUrl: 'http://127.0.0.1:5000',
+    retryBaseDelayMs: 5,
+    fetchImpl: async (url, init) => {
+      assert.equal(url, 'http://127.0.0.1:5000/translate');
+      const body = JSON.parse(init.body);
+      assert.equal(body.source, 'en');
+      assert.equal(body.target, 'hi');
+      return new Response(JSON.stringify({ translatedText: 'नमस्ते' }), { status: 200 });
+    }
+  });
+  const res = await libre.translateSegment('Hello', libre.getSourceArg(registry.getSource()), libre.getTargetArg(registry.get('hi')));
+  assert.equal(res.ok, true);
+  assert.equal(res.translatedText, 'नमस्ते');
+
+  const failingLibre = new LibreTranslateTranslator({
+    maxRetries: 0,
+    fetchImpl: async () => new Response('Bad Request', { status: 400 })
+  });
+  const failRes = await failingLibre.translateSegment('Fallback intact', 'en', 'hi');
+  assert.equal(failRes.ok, false);
+  assert.equal(failRes.translatedText, 'Fallback intact');
+});
+
+test('Sitemap omits ignored priority/changefreq, omits single-lang xhtml:link, and validates canonicals', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sitemap-rules-test-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'translations'), { recursive: true });
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'languages.json'), path.join(tmpDir, 'translations', 'languages.json'));
+
+    fs.writeFileSync(
+      path.join(tmpDir, 'about.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>About</title><link rel="canonical" href="https://imagedownloader.org/about" /></head><body><h1>About</h1></body></html>'
+    );
+    fs.writeFileSync(
+      path.join(tmpDir, 'pricing.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Pricing</title><link rel="canonical" href="https://imagedownloader.org/pricing/" /></head><body><h1>Pricing</h1></body></html>'
+    );
+
+    const badCanon = validateSourceCanonicals(tmpDir);
+    assert.equal(badCanon.valid, false);
+    assert.ok(badCanon.errors.some((e) => e.includes('pricing.html')));
+
+    fs.writeFileSync(
+      path.join(tmpDir, 'pricing.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Pricing</title><link rel="canonical" href="https://imagedownloader.org/pricing" /></head><body><h1>Pricing</h1></body></html>'
+    );
+    const goodCanon = validateSourceCanonicals(tmpDir);
+    assert.equal(goodCanon.valid, true, goodCanon.errors.join('; '));
+
+    const res = generateMultilingualSitemap({ rootDir: tmpDir, outputDir: path.join(tmpDir, 'dist') });
+    assert.ok(!res.xml.includes('<priority>'));
+    assert.ok(!res.xml.includes('<changefreq>'));
+    assert.ok(!res.xml.includes('<xhtml:link'));
+    const check = validateSitemapXml(res.xml);
+    assert.equal(check.valid, true, check.errors.join('; '));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});

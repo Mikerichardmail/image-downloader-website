@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Export Image URLs and Alt Text for Accessibility Audits | imagedownloader.org</title>
+  <meta name="description" content="Learn how to export image URLs and alt text for accessibility audits using DevTools, Playwright, and imagedownloader.org. Start your WCAG check today." />
+  <meta name="keywords" content="export image urls and alt text for accessibility, alt text audit csv, wcag image audit, extract image alt text, accessibility image inventory, bulk check alt attributes" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Export Image URLs and Alt Text for Accessibility Audits" />
+  <meta property="og:description" content="Learn how to export image URLs and alt text for accessibility audits using DevTools, Playwright, and imagedownloader.org. Start your WCAG check today." />
+  <meta property="og:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Export Image URLs and Alt Text for Accessibility Audits" />
+  <meta name="twitter:description" content="Learn how to export image URLs and alt text for accessibility audits using DevTools, Playwright, and imagedownloader.org. Start your WCAG check today." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Export Image URLs & Alt Text for Accessibility",
+        "item": "https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Export Image URLs and Alt Text for Accessibility Audits",
+    "description": "Learn how to export image URLs and alt text for accessibility audits using DevTools, Playwright, and imagedownloader.org. Start your WCAG check today.",
+    "image": "https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Export Image URLs and Alt Text for Accessibility Audits",
+  "description": "Learn how to export image URLs and alt text for accessibility audits using DevTools, Playwright, and imagedownloader.org. Start your WCAG check today.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Define WCAG Audit CSV Columns",
+      "text": "Include page_url, currentSrc image_url, alt_state (MISSING_ALT, EMPTY_DECORATIVE, POPULATED), alt_text, parent interactive link/button context, aria-label, figcaption, and pixel dimensions."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Extract Live DOM Attributes via DevTools or Playwright",
+      "text": "Scroll to hydrate lazy-loaded slots, then run a DevTools Console CSV exporter on single pages or a headless Playwright Node script across sitemap URLs to capture client-rendered DOM state."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Visually Review Flagged Assets with imagedownloader.org",
+      "text": "Inspect missing-alt and suspicious empty-alt assets in imagedownloader.org or its browser extensions, filtering out tiny UI icons and tracking pixels."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Triage and Remediate WCAG Defects",
+      "text": "Fix unlabelled image links first, replace camera filenames and text-in-image gaps, verify decorative alt=\"\" accuracy, and add CI checks to block future regressions."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a missing alt attribute and alt=\"\"?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A missing alt attribute violates WCAG 1.1.1 and causes screen readers to read the raw image filename or CDN URL aloud. An explicitly empty alt=\"\" tells assistive technology the image is decorative so it is skipped—which is valid only when the graphic adds no unique information and is not the sole content of a link or button."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I export all image URLs and alt text from a page to Excel or CSV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Chrome or Firefox DevTools Console, scroll to hydrate lazy-loaded images, and run a JavaScript snippet that reads img.currentSrc, alt attribute state, parent link context, and dimensions into a UTF-8 BOM CSV Blob download. For multi-page sites, run a headless Playwright script across your sitemap URLs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do automated alt text checkers miss images on React or Next.js sites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basic HTTP HTML scrapers inspect initial server markup before client-side hydration, lazy-loading IntersectionObservers, or dynamic carousel components execute. Running extraction inside a real browser via DevTools, Playwright, or the imagedownloader.org Chrome and Firefox extensions captures the final rendered DOM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should image alt text be for accessibility and SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aim for concise, descriptive alt text under 125 characters whenever possible so screen reader users hear the essential visual meaning quickly without verbose filler. Avoid starting with \"image of\" or \"picture of,\" and use a nearby caption or long description if a complex chart requires deeper explanation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should CSS background images have alt text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CSS background-image elements have no native alt attribute. Purely decorative backgrounds need no alternative text, whereas informative CSS background graphics should either be replaced with semantic HTML image (img) elements or given role=\"img\" and a descriptive aria-label."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does imagedownloader.org help with accessibility alt text audits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "While CSV exports list raw URLs and alt strings, writers still need to view the actual graphics to write accurate descriptions. imagedownloader.org lets you preview every rendered image on a page, filter out tiny UI icons, and export clean ZIP batches for visual QA, OCR text extraction, and copywriting review."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Accessibility &amp; SEO &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Export Image URLs and Alt Text for Accessibility Audits</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: How to Export Image URLs and Alt Text</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To <strong>export image URLs and alt text for accessibility</strong> audits, query every rendered <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, and <code>role="img"</code> node via a DevTools Console script or headless Playwright crawler, exporting <code>currentSrc</code>, <code>alt</code> state (missing vs. <code>alt=""</code>), parent links, and dimensions to CSV. Pair that sheet with <a href="/" style="color: #38bdf8;">imagedownloader.org</a> to inspect thumbnails visually.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-alt-text-audits-require-url-context" style="color: #06b6d4; text-decoration: none;">1. Why Accessibility Audits Require Image URLs Paired with Alt Text</a></li>
+      <li><a href="#accessibility-audit-csv-schema" style="color: #06b6d4; text-decoration: none;">2. Designing an Accessibility Audit Export Schema</a></li>
+      <li><a href="#devtools-console-export" style="color: #06b6d4; text-decoration: none;">3. Method 1: Export Image URLs and Alt Text via Browser DevTools</a></li>
+      <li><a href="#site-wide-playwright-cli" style="color: #06b6d4; text-decoration: none;">4. Method 2: Site-Wide Automated Exports with Playwright and Node.js</a></li>
+      <li><a href="#visual-qa-imagedownloader" style="color: #06b6d4; text-decoration: none;">5. Method 3: Visual QA and Bulk Asset Review with imagedownloader.org</a></li>
+      <li><a href="#remediation-edge-cases" style="color: #06b6d4; text-decoration: none;">6. WCAG Remediation Rules and Common Alt-Text Edge Cases</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-alt-text-audits-require-url-context" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Accessibility Audits Require Image URLs Paired with Alt Text</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Automated linters report missing <code>alt</code> counts, yet raw counters cannot tell writers what an undocumented photo shows. When you <strong>export image URLs and alt text for accessibility</strong> audits, you tie each HTML attribute directly to its resolved image URL, parent link context, and canonical page route.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Under WCAG 2.2 Criterion 1.1.1, ADA rules, and the European Accessibility Act, audits must separate three distinct DOM states:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Missing <code>alt</code> (<code>!el.hasAttribute('alt')</code>):</strong> A WCAG failure where NVDA, JAWS, and VoiceOver read the raw filename or CDN query string aloud.</li>
+      <li><strong>Explicitly empty <code>alt=""</code>:</strong> Valid only for decorative graphics. Placed on an informative chart or unlabelled link, it hides essential context from assistive tech.</li>
+      <li><strong>Defective populated <code>alt</code>:</strong> Passes basic validators while failing users—such as camera filenames (<code>DSC_4821.jpg</code>), <code>"image"</code> placeholders, or keyword spam.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      If you also track media weight and responsive sources, start from our <a href="/blog/website-image-inventory" style="color: #38bdf8;">website image inventory guide</a> to combine performance and WCAG metadata in one manifest.
+    </p>
+  </section>
+
+  <section id="accessibility-audit-csv-schema" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Designing an Accessibility Audit Export Schema</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Define your CSV columns before crawling so developers and editors receive full context without manual screenshots:
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Essential Columns for a WCAG Image Audit CSV</h3>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><code>page_url</code> &amp; <code>image_url</code>: Canonical route paired with the browser&rsquo;s resolved <code>currentSrc</code> (or <code>data-src</code>).</li>
+        <li><code>alt_state</code> &amp; <code>alt_text</code>: Enumerates <code>MISSING_ALT</code>, <code>EMPTY_DECORATIVE</code>, or <code>POPULATED</code> alongside the raw string and character length.</li>
+        <li><code>interactive_context</code>: Flags images inside <code>&lt;a&gt;</code> or <code>&lt;button&gt;</code> elements and captures parent text or <code>aria-label</code>.</li>
+        <li><code>figcaption</code> &amp; <code>aria_hidden</code>: Records adjacent caption text and containers hidden via <code>aria-hidden="true"</code>.</li>
+        <li><code>natural_px</code> &amp; <code>rendered_px</code>: Separates primary photos from UI icons and 1&times;1 beacons.</li>
+      </ul>
+    </div>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Critical WCAG Trap: Empty alt="" Inside Links and Buttons</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        If <code>&lt;img alt=""&gt;</code> is the sole child of an <code>&lt;a&gt;</code> or <code>&lt;button&gt;</code> without visible text or an <code>aria-label</code>, screen readers announce an unlabelled control (failing WCAG 2.4.4 and 4.1.2). Always export parent interactive context alongside <code>alt</code>.
+      </p>
+    </div>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Filtering Out Decorative Noise Before Export</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Pages embed 1&times;1 analytics pixels and tiny UI icons that clutter spreadsheets. Use pixel thresholds from our guide on <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">how to filter icons and tracking pixels</a> to isolate real content assets.
+    </p>
+  </section>
+
+  <section id="devtools-console-export" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Method 1: Export Image URLs and Alt Text via Browser DevTools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When auditing a single landing page, checkout flow, or password-protected dashboard, the browser&rsquo;s live DOM is the ground truth. Static curl scrapes miss React/Vue hydration, dynamic CMS blocks, and responsive <code>currentSrc</code> resolution.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">One-Click DevTools Console CSV Exporter</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Scroll down the target page first so lazy-loaded components render. Then press <code>F12</code> (or <code>Cmd+Option+I</code> on macOS), open the <strong>Console</strong> tab, and run this read-only script to inspect all <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, and <code>[role="img"]</code> nodes and download an Excel-ready UTF-8 CSV file automatically:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>(() =&gt; {
+  const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [];
+
+  document.querySelectorAll('img, input[type="image"], [role="img"]').forEach(el =&gt; {
+    const tag = el.tagName.toLowerCase();
+    const r = el.getBoundingClientRect();
+    if (tag === 'img' &amp;&amp; el.naturalWidth &lt;= 2 &amp;&amp; el.naturalHeight &lt;= 2) return;
+
+    const url = tag === 'img'
+      ? (el.currentSrc || el.getAttribute('src') || el.getAttribute('data-src') || '')
+      : (el.getAttribute('src') || getComputedStyle(el).backgroundImage.replace(/^url\(["']?|["']?\)$/g, '') || '[role-img]');
+
+    const hasAlt = el.hasAttribute('alt');
+    const altVal = hasAlt ? el.getAttribute('alt') : '';
+    const altState = tag === 'img' || tag === 'input'
+      ? (!hasAlt ? 'MISSING_ALT' : (altVal.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'))
+      : (el.getAttribute('aria-label') ? 'ARIA_LABELLED' : 'CHECK_ROLE_IMG');
+
+    const ctrl = el.closest('a, button');
+    const ctrlText = ctrl ? (ctrl.innerText || ctrl.getAttribute('aria-label') || '').trim() : '';
+    const linkRisk = ctrl &amp;&amp; (altState === 'MISSING_ALT' || altState === 'EMPTY_DECORATIVE') &amp;&amp; !ctrlText;
+    const badName = /\.(jpe?g|png|webp|gif|svg|avif)$/i.test(altVal.trim()) || /^(img|dsc)[-_]?\d+/i.test(altVal.trim());
+
+    rows.push({
+      page_url: location.href,
+      image_url: url,
+      alt_state: altState,
+      alt_text: altVal,
+      alt_len: altVal.length,
+      link_risk: linkRisk ? 'FAIL_UNLABELLED' : 'OK',
+      bad_filename: badName ? 'YES' : 'NO',
+      figcaption: el.closest('figure')?.querySelector('figcaption')?.innerText?.trim() || '',
+      aria_hidden: el.closest('[aria-hidden="true"]') ? 'YES' : 'NO',
+      size_px: tag === 'img' ? el.naturalWidth + 'x' + el.naturalHeight : Math.round(r.width) + 'x' + Math.round(r.height)
+    });
+  });
+
+  const headers = Object.keys(rows[0] || {});
+  const csv = [headers.join(','), ...rows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' }));
+  a.download = 'alt-audit-' + location.hostname + '.csv';
+  a.click();
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Notice the <code>\uFEFF</code> UTF-8 Byte Order Mark prepended to the CSV Blob. Including that BOM guarantees Microsoft Excel opens accented characters, em-dashes, and non-Latin alt descriptions cleanly without mojibake corruption.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Inspecting Lazy Slots, &lt;picture&gt; Elements, and Shadow DOM</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Inside a <code>&lt;picture&gt;</code> block, <code>&lt;source&gt;</code> tags supply responsive formats while the inner <code>&lt;img&gt;</code> owns the <code>alt</code> attribute—so verify <code>currentSrc</code> on the <code>&lt;img&gt;</code> itself rather than duplicating rows for every <code>&lt;source&gt;</code>. If your storefront uses Web Components with open Shadow DOM, extend the script with a recursive <code>el.shadowRoot</code> traversal so encapsulated hero cards are never skipped.
+    </p>
+  </section>
+
+  <section id="site-wide-playwright-cli" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Method 2: Site-Wide Automated Exports with Playwright and Node.js</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Auditing hundreds of product pages, documentation routes, or staging templates requires an automated browser pipeline. A headless Playwright script executes client-side JavaScript, triggers scroll-based lazy loading, and merges every route&rsquo;s image URLs and alt attributes into one normalized CSV dataset.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Node.js Playwright Batch Accessibility Exporter</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Save your target routes in <code>urls.txt</code> (extracted from <code>sitemap.xml</code>) and run this Node script to audit every page consistently:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>import fs from 'fs';
+import { chromium } from 'playwright';
+
+const urls = fs.readFileSync('urls.txt', 'utf8').split(/\r?\n/).filter(Boolean);
+const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+const allRows = [];
+
+for (const url of urls) {
+  await page.goto(url, { waitUntil: 'networkidle' });
+  await page.evaluate(async () =&gt; {
+    for (let y = 0; y &lt; document.body.scrollHeight; y += 700) {
+      window.scrollTo(0, y);
+      await new Promise(r =&gt; setTimeout(r, 100));
+    }
+  });
+
+  const rows = await page.evaluate(() =&gt; [...document.querySelectorAll('img')].map(img =&gt; {
+    const hasAlt = img.hasAttribute('alt');
+    const alt = hasAlt ? img.getAttribute('alt') : '';
+    const link = img.closest('a, button');
+    const txt = link ? (link.innerText || link.getAttribute('aria-label') || '').trim() : '';
+    return {
+      page_url: location.href,
+      image_url: img.currentSrc || img.getAttribute('src') || '',
+      alt_state: !hasAlt ? 'MISSING_ALT' : (alt.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'),
+      alt_text: alt,
+      unlabelled_control: Boolean(link &amp;&amp; (!hasAlt || !alt.trim()) &amp;&amp; !txt),
+      natural_px: img.naturalWidth + 'x' + img.naturalHeight
+    };
+  }));
+  allRows.push(...rows);
+}
+
+await browser.close();
+const headers = ['page_url', 'image_url', 'alt_state', 'alt_text', 'unlabelled_control', 'natural_px'];
+const csv = [headers.join(','), ...allRows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+fs.writeFileSync('wcag-image-audit.csv', '\uFEFF' + csv, 'utf8');</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Preserving Alt Attributes Across CMS and Site Migrations</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Accessibility regressions frequently occur during headless CMS replatforming when media pipelines migrate image binaries without copying the <code>alt_text</code> database column. Always snapshot your pre-launch spreadsheet and compare it against staging using our <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">website migration image QA checklist</a> before flipping DNS.
+    </p>
+  </section>
+
+  <section id="visual-qa-imagedownloader" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Method 3: Visual QA and Bulk Asset Review with imagedownloader.org</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      A CSV spreadsheet flags <em>where</em> alt text is missing, but writers and accessibility specialists cannot author accurate descriptions from a raw CDN hash like <code>/cdn-cgi/image/w=800/a93f1b.webp</code>. You need fast visual confirmation alongside clean asset exports.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      Load any public page into <a href="/" style="color: #38bdf8;">imagedownloader.org</a> or the <a href="/image-downloader" style="color: #38bdf8;">online image downloader</a> to render every discovered <code>&lt;img&gt;</code>, <code>srcset</code> variant, and CSS background in a clean visual gallery with pixel dimensions and format filters. For authenticated portals, staging environments behind VPNs, or infinite-scroll catalogs, use our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Addon</a> to strip out tiny UI icons and download full-resolution assets as a ZIP for editorial alt-text authoring—with multi-URL batch exports available under <a href="/pricing" style="color: #38bdf8;">Pro pricing</a>.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">Export Method</th>
+            <th style="padding: 13px 16px;">JS &amp; Lazy Hydration</th>
+            <th style="padding: 13px 16px;">Alt &amp; ARIA Context</th>
+            <th style="padding: 13px 16px;">Visual Inspection</th>
+            <th style="padding: 13px 16px;">Ideal Workflow</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools Console CSV</td>
+            <td style="padding: 12px 16px;">Full live DOM</td>
+            <td style="padding: 12px 16px;"><code>alt</code>, <code>aria-label</code>, parent link check</td>
+            <td style="padding: 12px 16px;">Manual tab switching</td>
+            <td style="padding: 12px 16px;">Single-page QA &amp; authenticated portals</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Static HTML Crawler</td>
+            <td style="padding: 12px 16px;">Initial HTML only</td>
+            <td style="padding: 12px 16px;">Raw <code>alt</code> attribute only</td>
+            <td style="padding: 12px 16px;">None (URLs only)</td>
+            <td style="padding: 12px 16px;">Fast SSR missing-alt sweeps</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Playwright CLI Pipeline</td>
+            <td style="padding: 12px 16px;">Full SPA + scroll hydration</td>
+            <td style="padding: 12px 16px;">Complete DOM, ARIA &amp; WCAG rules</td>
+            <td style="padding: 12px 16px;">Optional screenshot hooks</td>
+            <td style="padding: 12px 16px;">Domain-wide audits &amp; CI gates</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org Suite</td>
+            <td style="padding: 12px 16px;">Full DOM, <code>srcset</code> &amp; CSS</td>
+            <td style="padding: 12px 16px;">Pairs with CSV URLs for review</td>
+            <td style="padding: 12px 16px;">Instant filtered thumbnail grid</td>
+            <td style="padding: 12px 16px;">Copywriting, OCR &amp; visual triage</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="remediation-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. WCAG Remediation Rules and Common Alt-Text Edge Cases</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      After exporting your spreadsheet, sort rows by defect severity so developers fix broken component templates while writers repair informative graphics.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Five High-Priority Triage Rules</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Repair <code>FAIL_UNLABELLED</code> links first:</strong> Images inside <code>&lt;a&gt;</code> or <code>&lt;button&gt;</code> tags without text or <code>aria-label</code> block screen reader navigation. Describe the destination (e.g., <code>"imagedownloader.org home"</code>).</li>
+      <li><strong>Verify large <code>EMPTY_DECORATIVE</code> assets:</strong> Sort <code>alt=""</code> rows over 200&times;200 pixels. Hero banners and product photos marked <code>alt=""</code> are usually template bugs.</li>
+      <li><strong>Strip filenames and filler openers:</strong> Remove extensions (<code>.jpg</code>, <code>.webp</code>), camera codes (<code>IMG_</code>, <code>DSC</code>), and phrases like <code>"image of"</code>.</li>
+      <li><strong>Extract baked-in text from diagrams:</strong> Banners and charts often trap copy inside pixels. Follow our guide on <a href="/blog/how-to-extract-text-from-an-image" style="color: #38bdf8;">how to extract text from an image</a> to write concise <code>alt</code> summaries.</li>
+      <li><strong>Deduplicate <code>alt</code> and <code>figcaption</code> pairs:</strong> Avoid repeating the exact caption verbatim inside <code>alt</code>; describe the visual subject concisely instead.</li>
+    </ul>
+
+    <div style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 18px 20px; border-radius: 8px; margin-bottom: 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Pro Tip: Add an Automated CI Accessibility Gate</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        Run your Playwright exporter in CI to fail pull requests whenever <code>alt_state === 'MISSING_ALT'</code>, <code>unlabelled_control === true</code>, or <code>alt_text</code> matches a file extension regex.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>What is the difference between a missing alt attribute and alt=""?</summary>
+        <p>A missing alt attribute violates WCAG 1.1.1 and causes screen readers to read the raw image filename or CDN URL aloud. An explicitly empty alt="" tells assistive technology the image is decorative so it is skipped—which is valid only when the graphic adds no unique information and is not the sole content of a link or button.</p>
+      </details>
+
+      <details>
+        <summary>How do I export all image URLs and alt text from a page to Excel or CSV?</summary>
+        <p>Open Chrome or Firefox DevTools Console, scroll to hydrate lazy-loaded images, and run a JavaScript snippet that reads img.currentSrc, alt attribute state, parent link context, and dimensions into a UTF-8 BOM CSV Blob download. For multi-page sites, run a headless Playwright script across your sitemap URLs.</p>
+      </details>
+
+      <details>
+        <summary>Why do automated alt text checkers miss images on React or Next.js sites?</summary>
+        <p>Basic HTTP HTML scrapers inspect initial server markup before client-side hydration, lazy-loading IntersectionObservers, or dynamic carousel components execute. Running extraction inside a real browser via DevTools, Playwright, or the imagedownloader.org Chrome and Firefox extensions captures the final rendered DOM.</p>
+      </details>
+
+      <details>
+        <summary>How long should image alt text be for accessibility and SEO?</summary>
+        <p>Aim for concise, descriptive alt text under 125 characters whenever possible so screen reader users hear the essential visual meaning quickly without verbose filler. Avoid starting with "image of" or "picture of," and use a nearby caption or long description if a complex chart requires deeper explanation.</p>
+      </details>
+
+      <details>
+        <summary>Should CSS background images have alt text?</summary>
+        <p>CSS background-image elements have no native alt attribute. Purely decorative backgrounds need no alternative text, whereas informative CSS background graphics should either be replaced with semantic HTML &lt;img&gt; elements or given role="img" and a descriptive aria-label.</p>
+      </details>
+
+      <details>
+        <summary>How does imagedownloader.org help with accessibility alt text audits?</summary>
+        <p>While CSV exports list raw URLs and alt strings, writers still need to view the actual graphics to write accurate descriptions. imagedownloader.org lets you preview every rendered image on a page, filter out tiny UI icons, and export clean ZIP batches for visual QA, OCR text extraction, and copywriting review.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

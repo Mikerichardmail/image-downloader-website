@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Filter Icons and Tracking Pixels During Bulk Extraction | imagedownloader.org</title>
+  <meta name="description" content="Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!" />
+  <meta name="keywords" content="how to filter icons and tracking pixels, filter tracking pixels bulk download, exclude website icons image downloader, remove 1x1 tracking pixels, clean image extraction" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Filter Icons and Tracking Pixels During Bulk Extraction" />
+  <meta property="og:description" content="Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Filter Icons and Tracking Pixels During Bulk Extraction" />
+  <meta name="twitter:description" content="Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Filter Icons and Tracking Pixels",
+        "item": "https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Filter Icons and Tracking Pixels During Bulk Extraction",
+    "description": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!",
+    "image": "https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Filter Icons and Tracking Pixels During Bulk Image Extraction",
+    "description": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Scroll to Resolve Lazy-Loaded Image Placeholders",
+        "text": "Scroll the page so 1x1 Base64 lazy-load stubs swap into full-resolution URLs before any size filter runs."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Apply Minimum Intrinsic Width and Height Rules",
+        "text": "Set naturalWidth and naturalHeight minimums to at least 150px to 200px to strip 1x1 beacons and 16px-64px navigation icons."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Enforce a File-Size Floor and Aspect-Ratio Cap",
+        "text": "Require at least 10 KB per image and reject extreme aspect ratios above 8:1 to drop Retina UI badges and 1px divider strips."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Filter by MIME Type, File Extension, and Tracker Blocklist",
+        "text": "Exclude .ico files, 1x1 GIFs, small inline SVGs, and analytics hostnames such as google-analytics.com, doubleclick.net, and facebook.com/tr."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "Automate Cleanup in DevTools, Playwright, or Python",
+        "text": "Use Chrome DevTools larger-than:10k filters, Playwright request interception, or a Pillow post-processing script to export a clean image archive."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What minimum image dimensions best filter out website icons and tracking pixels?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Setting both minimum natural width and minimum natural height to 150px–200px removes all 1x1 tracking pixels, 16px–48px navigation icons, and small rating badges while keeping editorial thumbnails and product photography intact."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I identify a 1x1 tracking pixel before downloading images?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check the image's naturalWidth and naturalHeight in the DOM (both equal 1 or 0), inspect the response size in DevTools Network (typically under 1 KB), and watch for analytics endpoints such as /tr, /collect, doubleclick.net, or google-analytics.com."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do lazy-loaded websites look like they only have 1x1 placeholder GIFs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many sites place a 1x1 Base64 GIF stub in the src attribute and defer the real high-resolution URL inside data-src or IntersectionObserver callbacks. Always scroll through the page or hydrate lazy attributes before running your dimension filter."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I filter out icons while keeping large SVG illustrations or logos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Measure inline and external SVGs by rendered bounding-box dimensions (for example, keeping SVGs >= 200px wide) and exclude vectors located inside button, nav, or aria-hidden UI containers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I exclude tracking pixels in Chrome DevTools Network without an extension?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open the Network panel, click the Img filter, and type larger-than:10k along with negative domain filters such as -domain:*.google-analytics.com -domain:www.facebook.com to hide small beacons and telemetry requests."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does filtering by file size alone remove all UI icons?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually, yes for small 1 KB–4 KB icons, but high-resolution PNG sprite sheets or uncompressed 3x Retina badges can exceed 15 KB. Combining a 10 KB file-size floor with a 200x200px dimension threshold and URL path exclusions provides much cleaner results."
+        }
+      }
+    ]
+  }
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Workflow Optimization &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Filter Icons and Tracking Pixels: Clean Bulk Image Extraction Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">Quick Answer: How to Filter Icons and Tracking Pixels</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      Learning <strong>how to filter icons and tracking pixels</strong> comes down to three layered rules: enforce minimum natural dimensions (<code>&gt;= 150&times;150px</code> or <code>200&times;200px</code>), set a file-size floor (<code>&gt;= 10 KB</code>), and block <code>.ico</code> files, <code>1&times;1</code> Base64 GIFs, and analytics domains. Automate these filters in <a href="/" style="color: #38bdf8;">imagedownloader.org</a>, our <a href="/image-downloader" style="color: #38bdf8;">image downloader workspace</a>, DevTools, or Playwright.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-noise-pollutes-exports" style="color: #06b6d4; text-decoration: none;">1. Why UI Icons and Tracking Pixels Pollute Bulk Downloads</a></li>
+      <li><a href="#extension-and-online-filtering" style="color: #06b6d4; text-decoration: none;">2. How to Filter Icons and Tracking Pixels with Extensions &amp; Online Tools</a></li>
+      <li><a href="#devtools-console-filter-script" style="color: #06b6d4; text-decoration: none;">3. Filtering the Live DOM &amp; Network Layer via Chrome DevTools</a></li>
+      <li><a href="#cli-and-playwright-filtering" style="color: #06b6d4; text-decoration: none;">4. Automated Filtering in CLI Pipelines: Playwright &amp; Python</a></li>
+      <li><a href="#filtering-rules-comparison" style="color: #06b6d4; text-decoration: none;">5. Filtering Rules &amp; Method Comparison Matrix</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. Edge Cases &amp; Troubleshooting False Positives</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-noise-pollutes-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why UI Icons and Tracking Pixels Pollute Bulk Downloads</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      On e-commerce catalogs, SaaS landing pages, and news sites, real content photography often makes up under 25% of loaded image requests. Without pre-export rules, a bulk ZIP archive fills up with beacons, navigation chrome, and placeholder stubs.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Four categories of visual noise cause almost all extraction clutter:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>1&times;1 Tracking Pixels &amp; Beacons:</strong> Meta Pixel, Google Analytics, LinkedIn Insight Tag, and ad networks fire invisible <code>1&times;1</code> GIF or PNG requests (e.g., <code>/tr?id=...</code> or <code>/collect</code>) to log impressions.</li>
+      <li><strong>UI Micro-Icons &amp; Chrome:</strong> Chevrons, star ratings, social share buttons, and payment badges typically span <code>12&times;12px</code> to <code>48&times;48px</code>, or up to <code>128&times;128px</code> for Retina variants.</li>
+      <li><strong>Lazy-Load Shimmers &amp; Spacers:</strong> Frameworks often place a 1&times;1 Base64 GIF (<code>R0lGODlhAQABAIAAAAAAAP...</code>) or tiny blurred SVG inside <code>src</code> before scrolling swaps in the real URL.</li>
+      <li><strong>Favicons &amp; Sprites:</strong> Browser <code>.ico</code> files, Apple touch icons, and CSS sprite sheets sit in metadata and stylesheets. If you intentionally want brand icons instead, read our guide on <a href="/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">downloading website logos, favicons, and social images</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Because browsers fetch a <code>1&times;1</code> beacon and a <code>4000&times;3000</code> hero photo through the same image pipeline, knowing <strong>how to filter icons and tracking pixels</strong> upfront prevents messy exports.
+    </p>
+  </section>
+
+  <section id="extension-and-online-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Filter Icons and Tracking Pixels with Extensions &amp; Online Tools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Sorting hundreds of downloaded thumbnails manually wastes time. Using a smart extractor lets you reject UI chrome and beacons in memory before building your ZIP.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Step 1: Enforce Natural Dimension &amp; File-Size Thresholds</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Open the target page with our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Extension</a>, or paste a public URL into <a href="/" style="color: #38bdf8;">imagedownloader.org</a>. Apply three filters:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Minimum Width &amp; Height (150px–200px):</strong> Filter by intrinsic <code>naturalWidth</code> and <code>naturalHeight</code>, not CSS size. A <code>200&times;200px</code> floor eliminates 1&times;1 pixels, 16&times;16 glyphs, and small avatars.</li>
+      <li><strong>10 KB File-Size Minimum:</strong> Retina <code>2x</code> icons often ship at <code>128&times;128px</code> or <code>192&times;192px</code>, bypassing low pixel cutoffs. Because flat UI icons compress tightly, a <code>10 KB</code> byte minimum strips them without touching photos.</li>
+      <li><strong>Aspect-Ratio Cap:</strong> Rejecting ratios above <code>8:1</code> drops 1px horizontal dividers and thin gradient bars.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Step 2: Filter by MIME Type, Format &amp; URL Path</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Next, refine format toggles inside the <a href="/image-downloader" style="color: #38bdf8;">Image Downloader workspace</a>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Disable ICO &amp; Tiny GIFs:</strong> Exclude <code>.ico</code> favicons unconditionally and uncheck <code>.gif</code> unless capturing animations, as legacy trackers still serve 1&times;1 GIFs.</li>
+      <li><strong>Control SVG Extraction:</strong> Toggle off <code>SVG</code> for photo-only exports, or filter SVGs by bounding box to keep large diagrams while dropping small button icons.</li>
+      <li><strong>Block UI Path Keywords:</strong> Exclude URLs containing <code>/icons/</code>, <code>/favicon</code>, <code>/sprites/</code>, <code>/pixel</code>, or <code>/analytics</code>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">Batch Tip: Preserving Clean Filters Across Multi-URL Jobs</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Teams extracting large catalogs can review our <a href="/pricing" style="color: #38bdf8;">Pro pricing plans</a> for saved filter presets across batch URLs—or read our broader guide on <a href="/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">how to download assets from websites</a>.</span>
+    </div>
+  </section>
+
+  <section id="devtools-console-filter-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Filtering the Live DOM &amp; Network Layer via Chrome DevTools</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When debugging stubborn single-page applications or auditing third-party trackers manually, browser Developer Tools let you inspect and filter image payloads right at the network and DOM boundaries.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method A: Negative Domain &amp; Size Operators in the Network Panel</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Press <code>F12</code> (<code>Cmd+Option+I</code> on macOS), open the <strong>Network</strong> tab, enable <strong>Disable cache</strong>, select the <strong>Img</strong> filter pill, and reload the page. Paste the following filter expression directly into the Network search bar:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>larger-than:10k -domain:*.google-analytics.com -domain:*.doubleclick.net -domain:www.facebook.com -domain:px.ads.linkedin.com -.ico -.svg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Chrome DevTools natively evaluates <code>larger-than:10k</code> against the transferred response bytes, instantly hiding 43-byte tracking GIFs, 1&times;1 PNG pixels, and tiny UI sprites. Adding <code>-domain:</code> exclusions keeps ad-network beacons out of view even if they return bloated tracking payloads.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Method B: DevTools Console Script for Clean Image Discovery</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      To extract a clean, deduplicated list of content images from the rendered DOM while stripping icons, inline Base64 spacers, and tracker endpoints, run this snippet in the <strong>Console</strong>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const MIN_WIDTH = 180;
+  const MIN_HEIGHT = 180;
+  const MIN_BYTES = 8192; // 8 KB when Timing-Allow-Origin exposes size
+  const TRACKER_RE = /(google-analytics|doubleclick|facebook.com/tr|linkedin.com/px|bat.bing|analytics|beacon|pixel|1x1)/i;
+  const ICON_PATH_RE = /(/icons?/|/sprites?/|favicon|apple-touch-icon|.ico($|?))/i;
+
+  const sizeMap = new Map(
+    performance.getEntriesByType('resource').map((r) =&gt; [r.name, r.decodedBodySize || r.encodedBodySize || 0])
+  );
+
+  const clean = new Map();
+
+  for (const img of document.querySelectorAll('img')) {
+    const src = img.currentSrc || img.src;
+    if (!src || src.startsWith('data:')) continue;
+    if (TRACKER_RE.test(src) || ICON_PATH_RE.test(src)) continue;
+
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    if (w &lt; MIN_WIDTH || h &lt; MIN_HEIGHT) continue;
+
+    const ratio = w / h;
+    if (ratio &gt; 8 || ratio &lt; 0.125) continue;
+
+    const bytes = sizeMap.get(src) || 0;
+    if (bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES) continue;
+
+    clean.set(src, { width: w, height: h, kb: bytes ? (bytes / 1024).toFixed(1) : 'CORS-hidden' });
+  }
+
+  console.table([...clean.entries()].map(([url, meta]) =&gt; ({ url, ...meta })));
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Checking <code>bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES</code> is critical: cross-origin CDNs without a <code>Timing-Allow-Origin</code> header return <code>0</code> for <code>decodedBodySize</code>, so skipping zero values protects valid third-party photos.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Automated Filtering in CLI Pipelines: Playwright &amp; Python</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      For engineering teams running scheduled asset backups or building clean visual datasets, filtering at the HTTP response and binary-header layers guarantees zero UI clutter reaches disk.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Aborting Trackers &amp; Filtering Responses in Playwright</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      In headless Playwright, intercept outgoing requests with <code>page.route()</code> to abort known telemetry domains before they consume bandwidth, then validate image MIME types and payload byte length inside the <code>response</code> listener:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const BLOCKED_HOSTS = ['google-analytics.com', 'doubleclick.net', 'facebook.com', 'ads.linkedin.com', 'clarity.ms'];
+const MIN_BYTES = 10240; // 10 KB minimum
+const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+
+const outDir = './clean-images';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+await page.route('**/*', (route) =&gt; {
+  const url = route.request().url();
+  if (BLOCKED_HOSTS.some((host) =&gt; url.includes(host))) {
+    return route.abort();
+  }
+  return route.continue();
+});
+
+page.on('response', async (res) =&gt; {
+  if (res.status() !== 200 || res.request().resourceType() !== 'image') return;
+  const mime = (res.headers()['content-type'] || '').split(';')[0].trim().toLowerCase();
+  if (!ALLOWED_MIME.has(mime)) return;
+
+  const body = await res.body();
+  if (body.length &lt; MIN_BYTES) return; // Drops 1x1 pixels and tiny UI icons
+
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  const base = path.basename(new URL(res.url()).pathname).replace(/[^a-zA-Z0-9._-]/g, '_') || 'image';
+  const filename = base.endsWith('.' + ext) ? base : `${base}.${ext}`;
+  fs.writeFileSync(path.join(outDir, filename), body);
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Post-Download Cleanup with Python &amp; Pillow</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      If you already mirrored a directory with <code>wget</code> or inherited an unfiltered scrape, run a short Python script using <code>Pillow</code> to quarantine any downloaded file smaller than <code>200&times;200px</code> or <code>10 KB</code>—and check our guide on creating a <a href="/blog/website-image-inventory" style="color: #38bdf8;">website image inventory</a> to audit what remains:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, UnidentifiedImageError
+
+src_dir = Path('./raw-images')
+junk_dir = Path('./filtered-junk')
+junk_dir.mkdir(exist_ok=True)
+
+for file in src_dir.iterdir():
+    if not file.is_file():
+        continue
+    if file.suffix.lower() in {'.ico', '.cur'} or file.stat().st_size &lt; 10240:
+        file.rename(junk_dir / file.name)
+        continue
+    try:
+        with Image.open(file) as img:
+            w, h = img.size
+            if w &lt; 200 or h &lt; 200 or max(w / h, h / w) &gt; 8:
+                file.rename(junk_dir / file.name)
+    except UnidentifiedImageError:
+        file.rename(junk_dir / file.name)</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Quarantining junk into <code>./filtered-junk</code> instead of deleting immediately lets you recover any small legitimate badge if needed.
+    </p>
+  </section>
+
+  <section id="filtering-rules-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Filtering Rules &amp; Method Comparison Matrix</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      No single heuristic catches every icon, sprite, and tracking beacon cleanly. Compare how each filtering layer behaves so you can combine the right rules for your stack:
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Filtering Rule</th>
+            <th style="padding: 14px 16px;">Noise Eliminated</th>
+            <th style="padding: 14px 16px;">False Positive Risk</th>
+            <th style="padding: 14px 16px;">Catches Inline SVGs?</th>
+            <th style="padding: 14px 16px;">Best Layer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Intrinsic Dimensions (<code>&gt;= 200px</code>)</td>
+            <td style="padding: 12px 16px;">1&times;1 pixels, 16–64px UI icons, favicons</td>
+            <td style="padding: 12px 16px;">Low (may skip small avatars)</td>
+            <td style="padding: 12px 16px;">Via <code>getBoundingClientRect()</code></td>
+            <td style="padding: 12px 16px;">Extension / DOM</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">File-Size Floor (<code>&gt;= 10 KB</code>)</td>
+            <td style="padding: 12px 16px;">Retina 2x icons, 43-byte GIF beacons</td>
+            <td style="padding: 12px 16px;">Low-Medium (tiny WebP logos)</td>
+            <td style="padding: 12px 16px;">No (use serialized length)</td>
+            <td style="padding: 12px 16px;">Network / CLI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Domain &amp; Path Blocklist</td>
+            <td style="padding: 12px 16px;">Ad pixels, <code>/icons/</code>, <code>/sprites/</code></td>
+            <td style="padding: 12px 16px;">Very Low</td>
+            <td style="padding: 12px 16px;">No</td>
+            <td style="padding: 12px 16px;">Playwright / Network</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">MIME &amp; Format Allowlist</td>
+            <td style="padding: 12px 16px;"><code>.ico</code>, <code>.cur</code>, tracking GIFs, SVGs</td>
+            <td style="padding: 12px 16px;">Low (drops vector art if excluded)</td>
+            <td style="padding: 12px 16px;">Yes (blocks <code>svg+xml</code>)</td>
+            <td style="padding: 12px 16px;">Extension / CLI</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">Aspect Ratio &amp; DOM Context</td>
+            <td style="padding: 12px 16px;">1px dividers, <code>&lt;button&gt;</code> &amp; <code>&lt;nav&gt;</code> icons</td>
+            <td style="padding: 12px 16px;">Low (adjust for panoramas)</td>
+            <td style="padding: 12px 16px;">Yes</td>
+            <td style="padding: 12px 16px;">DOM / Console</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Edge Cases &amp; Troubleshooting False Positives</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Watch for these four production pitfalls when tuning icon and pixel filters:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>Lazy-Loaded <code>1&times;1</code> Stubs:</strong> If an image puts a Base64 GIF in <code>src</code> and defers the real URL in <code>data-src</code>, filtering before scrolling drops real photos. Scroll first or use <a href="/chrome-extension" style="color: #38bdf8;">our browser extension</a> to resolve deferred URLs.</li>
+      <li><strong>Large CSS Sprite Sheets:</strong> Multi-icon sprite PNGs can measure <code>480&times;240px</code> and weigh <code>35 KB</code>. Add filename exclusions for <code>sprite</code> and <code>icon-set</code>.</li>
+      <li><strong>Inline SVGs Without Intrinsic Size:</strong> Measure inline <code>&lt;svg&gt;</code> elements with <code>getBoundingClientRect()</code> and skip vectors inside <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code>, or <code>aria-hidden="true"</code>.</li>
+      <li><strong>Ultra-Wide Hero Banners:</strong> Panoramic headers can exceed a <code>6:1</code> ratio; raise your aspect-ratio cap to <code>8:1</code> or <code>10:1</code> when archiving full-bleed banners.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Recommended Default Preset</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">Combine <code>minWidth &gt;= 200px</code>, <code>minHeight &gt;= 200px</code>, and <code>minFileSize &gt;= 10 KB</code>, while blocking <code>.ico</code>, <code>data:</code> URIs, and analytics hosts. This removes 98%+ of UI chrome and tracking pixels cleanly.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>What minimum image dimensions best filter out website icons and tracking pixels?</summary>
+        <p>Setting both minimum natural width and minimum natural height to 150px–200px removes all 1x1 tracking pixels, 16px–48px navigation icons, and small rating badges while keeping editorial thumbnails and product photography intact.</p>
+      </details>
+      <details>
+        <summary>How do I identify a 1x1 tracking pixel before downloading images?</summary>
+        <p>Check the image's naturalWidth and naturalHeight in the DOM (both equal 1 or 0), inspect the response size in DevTools Network (typically under 1 KB), and watch for analytics endpoints such as /tr, /collect, doubleclick.net, or google-analytics.com.</p>
+      </details>
+      <details>
+        <summary>Why do lazy-loaded websites look like they only have 1x1 placeholder GIFs?</summary>
+        <p>Many sites place a 1x1 Base64 GIF stub in the src attribute and defer the real high-resolution URL inside data-src or IntersectionObserver callbacks. Always scroll through the page or hydrate lazy attributes before running your dimension filter.</p>
+      </details>
+      <details>
+        <summary>Can I filter out icons while keeping large SVG illustrations or logos?</summary>
+        <p>Yes. Measure inline and external SVGs by rendered bounding-box dimensions (for example, keeping SVGs >= 200px wide) and exclude vectors located inside button, nav, or aria-hidden UI containers.</p>
+      </details>
+      <details>
+        <summary>How do I exclude tracking pixels in Chrome DevTools Network without an extension?</summary>
+        <p>Open the Network panel, click the Img filter, and type larger-than:10k along with negative domain filters such as -domain:*.google-analytics.com -domain:www.facebook.com to hide small beacons and telemetry requests.</p>
+      </details>
+      <details>
+        <summary>Does filtering by file size alone remove all UI icons?</summary>
+        <p>Usually, yes for small 1 KB–4 KB icons, but high-resolution PNG sprite sheets or uncompressed 3x Retina badges can exceed 15 KB. Combining a 10 KB file-size floor with a 200x200px dimension threshold and URL path exclusions provides much cleaner results.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

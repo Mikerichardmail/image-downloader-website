@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes | imagedownloader.org</title>
+  <meta name="description" content="Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today." />
+  <meta name="keywords" content="why downloaded images look blurry, blurry downloaded images fix, downloaded picture low resolution, extract full resolution images, cdn thumbnail blurry, srcset blurry image" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/why-downloaded-images-look-blurry" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes" />
+  <meta property="og:description" content="Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today." />
+  <meta property="og:image" content="https://imagedownloader.org/og/why-downloaded-images-look-blurry.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/why-downloaded-images-look-blurry" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes" />
+  <meta name="twitter:description" content="Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/why-downloaded-images-look-blurry.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Why Downloaded Images Look Blurry",
+        "item": "https://imagedownloader.org/blog/why-downloaded-images-look-blurry"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes",
+    "description": "Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today.",
+    "image": "https://imagedownloader.org/og/why-downloaded-images-look-blurry.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Fix Blurry Downloaded Images and Extract Full-Resolution Originals",
+  "description": "Step-by-step diagnostic and extraction workflow to bypass thumbnails, CDN resize parameters, lazy placeholders, and srcset traps.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Audit Intrinsic Resolution in DevTools",
+      "text": "Open Browser DevTools, inspect the image element, and check naturalWidth against rendered CSS size and srcset attributes."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Trigger Lazy-Loaded Full Assets",
+      "text": "Maximize your browser window and scroll slowly (or run ImageMaster Auto-Scroll) so LQIP placeholders swap to real URLs."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Strip CDN Resize and Quality Parameters",
+      "text": "Remove query strings such as ?w=400 or path segments like /cdn-cgi/image/ and -300x200 filename suffixes."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Extract and Filter High-Resolution Files",
+      "text": "Use imagedownloader.org or the browser extension with a minimum width filter (800px+) to save original files in a clean ZIP archive."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why do downloaded images look blurry even when they looked sharp on the website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Websites often render a small thumbnail inside a constrained CSS card where pixel density hides low resolution. Opening that saved file at full screen forces your viewer to upscale a small naturalWidth and naturalHeight grid, exposing softness and compression blocks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check if a downloaded image is a thumbnail or the full-resolution original?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check file properties in Explorer, Finder, or ImageMagick identify for true pixel dimensions and byte size. In your browser, open DevTools (F12) and compare img.naturalWidth against the URL resize parameters or srcset width descriptors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does right-clicking \"Save image as\" save a blurry WebP or low-res JPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Right-click saving downloads img.currentSrc—the candidate chosen for your current viewport width and device pixel ratio—or a compressed CDN resize URL. If a transparent overlay or lazy placeholder covers the image, you may save the wrong layer entirely."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I fix a blurry downloaded image after saving it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Once detail is discarded by downscaling or lossy compression, standard resampling cannot restore lost pixels. The reliable fix is re-extracting the full-resolution master from the srcset list, data-src attribute, or unparameterized CDN endpoint."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do CDN URL parameters make downloaded images look blurry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Image CDNs such as Imgix, Cloudinary, Shopify, and Cloudflare append sizing and quality tokens like ?width=400&quality=60 or /cdn-cgi/image/w=320/ to the URL. Saving that URL downloads the downscaled derivative instead of the uncompressed master file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to avoid blurry thumbnails when downloading multiple images?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use imagedownloader.org or the ImageMaster extension with minimum width filtering (800px+), auto-scroll enabled for lazy-loaded galleries, and srcset resolution matching so only full-size originals enter your ZIP archive."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Troubleshooting &amp; Quality &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">Why Downloaded Images Look Blurry (7 Technical Causes &amp; How to Fix Them)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: Why Downloaded Images Look Blurry</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      The main reason <strong>why downloaded images look blurry</strong> is that websites serve compressed delivery derivatives instead of raw master files. Manual saving often grabs a CDN-resized thumbnail (<code>?w=400</code>), a small <code>srcset</code> candidate, a lazy-loading blur placeholder, or a re-encoded social proxy. Check <code>naturalWidth</code> in DevTools, strip CDN parameters, or extract the largest source via <a href="/" style="color: #06b6d4; text-decoration: underline;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-downloaded-images-look-blurry" style="color: #06b6d4; text-decoration: none;">1. Why Downloaded Images Look Blurry: The 7 Root Causes</a></li>
+      <li><a href="#browser-vs-file-resolution" style="color: #06b6d4; text-decoration: none;">2. Sharp on Screen, Blurry on Disk: CSS Scaling &amp; DPR Illusions</a></li>
+      <li><a href="#cdn-thumbnails-and-srcset" style="color: #06b6d4; text-decoration: none;">3. CDN URL Parameters, Responsive <code>srcset</code>, and Thumbnail Traps</a></li>
+      <li><a href="#lazy-loading-and-compression" style="color: #06b6d4; text-decoration: none;">4. Lazy-Loading Placeholders, Lossy Re-encoding, and Overlays</a></li>
+      <li><a href="#diagnostic-checklist" style="color: #06b6d4; text-decoration: none;">5. Diagnose Any Blurry Download in 30 Seconds (DevTools &amp; CLI)</a></li>
+      <li><a href="#how-to-fix-blurry-downloads" style="color: #06b6d4; text-decoration: none;">6. Step-by-Step: How to Download Sharp Originals Instead of Blurry Copies</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">7. Blurry Image Symptoms vs. Root Causes &amp; Exact Fixes</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-downloaded-images-look-blurry" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Downloaded Images Look Blurry: The 7 Root Causes</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      A product photo or design reference can look razor-sharp inside your browser tab, yet turn soft or pixelated the moment you open the saved file on disk. Understanding <strong>why downloaded images look blurry</strong> starts with one rule of web performance engineering: websites deliver aggressively optimized derivatives, not raw studio uploads.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      To protect Core Web Vitals and cut bandwidth costs, seven technical mechanisms account for nearly every blurry download:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>CDN resize query and path transforms:</strong> Parameters like <code>?w=360&amp;q=65</code> or <code>/cdn-cgi/image/width=400/</code> shrink assets on the fly.</li>
+      <li><strong>Responsive <code>srcset</code> selection:</strong> Your browser downloads a candidate sized for a narrow card or 1x screen, skipping the <code>2400w</code> file.</li>
+      <li><strong>LQIP blur-up placeholders:</strong> Lazy loaders render a 20px–60px blurred preview before scroll hydration completes.</li>
+      <li><strong>CSS container masking &amp; HiDPI mismatch:</strong> A 350px thumbnail looks crisp in a 220px card, then turns muddy full-screen.</li>
+      <li><strong>Social &amp; messaging re-compression:</strong> Platforms strip metadata, apply <code>4:2:0</code> chroma subsampling, and cap long edges.</li>
+      <li><strong>Overlay &amp; canvas traps:</strong> Right-clicking hits a transparent 1&times;1 GIF or low-res decoy positioned over a deep-zoom viewer.</li>
+      <li><strong>Post-download upscaling:</strong> Stretching a small saved thumbnail inside a slide deck or editor without resampling headroom.</li>
+    </ol>
+  </section>
+
+  <section id="browser-vs-file-resolution" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Sharp on Screen, Blurry on Disk: CSS Scaling &amp; DPR Illusions</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Why does the exact same file look clean on a webpage and terrible in macOS Preview or Windows Photos? The mismatch comes from <strong>CSS rendered dimensions</strong> versus <strong>intrinsic pixel dimensions</strong>, multiplied by your display's Device Pixel Ratio (DPR).
+    </p>
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Intrinsic Resolution vs. Layout Box</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When a storefront renders a <code>300px &times; 300px</code> JPEG inside a <code>240px &times; 240px</code> card, every CSS pixel maps cleanly to source pixels, hiding compression noise. Open that same <code>300 &times; 300</code> file across half of a 1440p desktop monitor, and your viewer invents roughly 10 pixels for every real pixel via bilinear interpolation—producing immediate blur.
+    </p>
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Device Pixel Ratio (DPR) &amp; Retina Discrepancies</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      HiDPI screens run at <code>devicePixelRatio = 2</code> or <code>3</code>, meaning a <code>500px</code> CSS slot spans <code>1000</code> physical pixels. Browsing on a 1x monitor fetches the 1x asset, which immediately looks soft when opened on a Retina laptop or zoomed into a presentation.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      Enlarging a small file afterward only smears pixels further—so review <a href="/blog/how-to-resize-an-image" style="color: #06b6d4; text-decoration: underline;">how to resize an image properly</a> and always start from the largest source available.
+    </p>
+  </section>
+
+  <section id="cdn-thumbnails-and-srcset" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. CDN URL Parameters, Responsive <code>srcset</code>, and Thumbnail Traps</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Over 80% of blurry website downloads trace back to two front-end delivery systems: dynamic image CDNs and HTML responsive image attributes. Both are designed to minimize bytes over the wire, and both quietly hand you small derivatives unless you bypass them.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">CDN Query Strings and Path Directives</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Platforms like Shopify, WordPress, Imgix, Cloudinary, and Cloudflare Images generate thumbnails dynamically from a single master upload by reading instructions inside the URL itself. Notice how different each resize pattern looks:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># Imgix / Next.js / Generic CDN query params
+Blurry URL:   https://cdn.example.com/photo.jpg?w=384&amp;q=60&amp;auto=format
+Original URL: https://cdn.example.com/photo.jpg
+
+# Cloudflare Image Resizing path segment
+Blurry URL:   https://example.com/cdn-cgi/image/width=400,quality=70/assets/hero.jpg
+Original URL: https://example.com/assets/hero.jpg
+
+# Cloudinary transformation chain
+Blurry URL:   https://res.cloudinary.com/demo/image/upload/c_limit,w_480,q_auto:low/sample.jpg
+Original URL: https://res.cloudinary.com/demo/image/upload/sample.jpg
+
+# WordPress / WooCommerce cropped suffix
+Blurry URL:   https://site.com/wp-content/uploads/2026/05/jacket-300x300.jpg
+Original URL: https://site.com/wp-content/uploads/2026/05/jacket.jpg</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you right-click an image and choose <strong>Save image as</strong>, your browser saves the exact transformed URL shown in the DOM. Learning to spot and strip these sizing tokens—covered in detail in our <a href="/blog/image-cdn-url-parameters" style="color: #06b6d4; text-decoration: underline;">image CDN URL parameters guide</a> and our walkthrough on <a href="/blog/find-full-size-images-instead-of-thumbnails" style="color: #06b6d4; text-decoration: underline;">finding full-size images instead of thumbnails</a>—frequently recovers a 4&times; to 10&times; larger original file from the exact same server.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Responsive <code>srcset</code> &amp; <code>&lt;picture&gt;</code> Mismatches</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      Even when no query string appears obvious, modern HTML uses <code>srcset</code> and <code>&lt;picture&gt;</code> elements to list half a dozen resolutions inside one tag (for instance, <code>320w, 640w, 1024w, 2048w</code>). If your browser window is half-screen, zoomed out, or inside a narrow 2-column grid, the browser picks the <code>640w</code> file and ignores the <code>2048w</code> master. Worse, some legacy scrapers only read the fallback <code>src</code> attribute, which developers intentionally set to the smallest mobile image. See our complete breakdown of <a href="/blog/responsive-images-srcset-picture" style="color: #06b6d4; text-decoration: underline;">responsive images, <code>srcset</code>, and <code>&lt;picture&gt;</code> extraction</a> to always grab the widest candidate.
+    </p>
+  </section>
+
+  <section id="lazy-loading-and-compression" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Lazy-Loading Placeholders, Lossy Re-encoding, and Overlays</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Not every blurry image is simply small in pixel count. Sometimes a file has respectable dimensions—like <code>1200 &times; 800</code>—yet still looks smeared, blocky, or out of focus. That points to three distinct mechanisms:
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">LQIP Blur-Up Placeholders</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Frameworks such as Next.js (<code>placeholder="blur"</code>), Gatsby, and Shopify themes inline a tiny <code>20px</code>–<code>40px</code> base64 preview or micro-thumbnail in <code>src</code> while JavaScript waits for scroll intersection to swap in the sharp URL from <code>data-src</code>. If an automated downloader reads the DOM before you scroll—or if your connection stalls mid-swap—you save the literal blur-up preview.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Aggressive Lossy Compression &amp; <code>4:2:0</code> Chroma Subsampling</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Social networks, marketplaces, and messaging apps routinely re-encode user uploads at JPEG quality <code>55</code>–<code>70</code> or lossy WebP with <code>4:2:0</code> chroma subsampling. Chroma subsampling discards 75% of color resolution compared to luminance. On portraits, the blur hides subtly, but on screenshots, UI mockups, red typography, or product labels, edges break into fuzzy color halos and 8&times;8 DCT compression blocks.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Overlay Shields &amp; Tiled Viewers</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      Stock agencies, art portfolios, and museum archives sometimes layer a transparent <code>1&times;1</code> PNG or a heavily watermarked low-res preview directly over a deep-zoom viewer or <code>&lt;canvas&gt;</code> element. Right-clicking saves the decoy layer rather than the rendered tiles underneath.
+    </p>
+  </section>
+
+  <section id="diagnostic-checklist" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Diagnose Any Blurry Download in 30 Seconds (DevTools &amp; CLI)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Before hunting blindly for a better copy, run a quick diagnostic check to see whether the issue is pixel dimensions, <code>srcset</code> selection, or CDN compression.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">Browser DevTools Console Audit</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Open DevTools with <code>F12</code> (or <code>Cmd + Option + I</code> on Mac), switch to the <strong>Console</strong> tab, and run this read-only audit to compare every image's CSS display size against its true <code>naturalWidth</code> and hidden <code>srcset</code> / <code>data-src</code> candidates:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 24px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code>console.table(
+  [...document.querySelectorAll('img')].map((img) => ({
+    rendered: `${img.clientWidth}x${img.clientHeight}`,
+    intrinsic: `${img.naturalWidth}x${img.naturalHeight}`,
+    hasSrcset: Boolean(img.srcset),
+    lazyAttr: img.getAttribute('data-src') || img.getAttribute('data-original') || '-',
+    currentSrc: img.currentSrc.slice(0, 90)
+  }))
+);</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If <code>intrinsic</code> is smaller than <code>rendered * window.devicePixelRatio</code>, or if <code>currentSrc</code> contains width parameters while <code>hasSrcset</code> is <code>true</code>, you just confirmed why your saved copy looked soft.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">CLI Verification with <code>curl</code> and ImageMagick</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      On the command line, you can inspect a downloaded file's exact dimensions, quality estimate, and subsampling—or verify whether removing a CDN query string yields a larger byte payload:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 16px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># Check real dimensions, format, and JPEG quality / chroma subsampling
+magick identify -format "%f | %wx%h | %m | Quality:%Q | %[jpeg:sampling-factor]\n" downloaded.jpg
+
+# Compare server Content-Length with and without CDN resize params
+curl -sI "https://cdn.example.com/photo.jpg?w=400&amp;q=60" | grep -i content-length
+curl -sI "https://cdn.example.com/photo.jpg" | grep -i content-length</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      A jump from <code>38,400</code> bytes to <code>1,450,000</code> bytes proves the master asset is sitting uncropped on the exact same CDN origin.
+    </p>
+  </section>
+
+  <section id="how-to-fix-blurry-downloads" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Step-by-Step: How to Download Sharp Originals Instead of Blurry Copies</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Follow this four-step workflow to capture crisp, full-resolution assets consistently:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 24px; padding-left: 24px;">
+      <li><strong>Run a Multi-Attribute Scan:</strong> Paste any public URL into our <a href="/image-downloader" style="color: #06b6d4; text-decoration: underline;">online image downloader</a>. It parses <code>src</code>, <code>srcset</code>, <code>&lt;picture&gt;</code> sources, <code>data-src</code> lazy attributes, and Open Graph tags together so larger candidates surface immediately.</li>
+      <li><strong>Use an Extension for Lazy &amp; Authenticated Feeds:</strong> For infinite-scroll catalogs or logged-in dashboards, install our <a href="/chrome-extension" style="color: #06b6d4; text-decoration: underline;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #06b6d4; text-decoration: underline;">Firefox Add-on</a>. Maximize your window, enable <strong>Auto-Scroll</strong>, and set a minimum width filter of <code>800px</code>+ before ZIP export (batch HD matching is included on our <a href="/pricing" style="color: #06b6d4; text-decoration: underline;">Pro plan</a>).</li>
+      <li><strong>Strip CDN &amp; Thumbnail Modifiers:</strong> Remove query parameters (<code>?w=</code>, <code>?width=</code>, <code>?resize=</code>), delete WordPress suffixes (<code>-300x200</code>), or swap <code>_medium</code> for <code>_orig</code>.</li>
+      <li><strong>Preserve Original Encoding:</strong> Avoid chat-app round-trips or screenshot crops that re-encode files at low JPEG quality.</li>
+    </ol>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 16px;">
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 1: Maximize Viewport Width</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">Responsive pages choose <code>srcset</code> sizes based on viewport width. Maximizing your window forces the browser to request larger candidates automatically.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 2: Filter Under 15 KB</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">Tiny base64 blur placeholders, UI icons, and tracking pixels almost always weigh under 15 KB. Exclude small files and narrow dimensions during bulk extraction.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Tip 3: Check <code>og:image</code> Tags</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">News articles and blogs often embed a clean <code>1200&times;630</code>+ <code>og:image</code> inside <code>&lt;head&gt;</code> even when the article body serves cropped WebP thumbnails.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. Blurry Image Symptoms vs. Root Causes &amp; Exact Fixes</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 20px;">
+      Use this diagnostic matrix to match what your downloaded file looks like to the technical cause and fastest fix:
+    </p>
+    <div style="overflow-x: auto; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">Symptom on Disk</th>
+            <th style="padding: 14px 16px;">Root Technical Cause</th>
+            <th style="padding: 14px 16px;">How to Verify</th>
+            <th style="padding: 14px 16px;">Exact Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Small dimensions (e.g., 320&times;240px)</td>
+            <td style="padding: 12px 16px;">CDN resize query or <code>srcset</code> mobile candidate</td>
+            <td style="padding: 12px 16px;">URL ends in <code>?w=320</code> or <code>-300x200.jpg</code></td>
+            <td style="padding: 12px 16px;">Strip query/suffix or pick max <code>srcset</code> width</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Uniform Gaussian blur (&lt;50px wide)</td>
+            <td style="padding: 12px 16px;">LQIP lazy-loading blur-up placeholder</td>
+            <td style="padding: 12px 16px;"><code>src</code> is base64 or tiny preview; <code>data-src</code> holds full URL</td>
+            <td style="padding: 12px 16px;">Scroll slowly with Auto-Scroll before extracting</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Large dimensions, blocky text/halos</td>
+            <td style="padding: 12px 16px;">Low JPEG/WebP quality &amp; <code>4:2:0</code> subsampling</td>
+            <td style="padding: 12px 16px;">URL has <code>q=50</code> or social proxy host</td>
+            <td style="padding: 12px 16px;">Set <code>q=100</code> or download original non-proxied file</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Sharp on mobile, soft on desktop</td>
+            <td style="padding: 12px 16px;">1x vs. 2x/3x Retina DPR mismatch</td>
+            <td style="padding: 12px 16px;"><code>naturalWidth</code> equals 1x CSS width</td>
+            <td style="padding: 12px 16px;">Request <code>@2x</code>/<code>@3x</code> or highest <code>w</code> descriptor</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Saved file is 1&times;1 GIF or wrong preview</td>
+            <td style="padding: 12px 16px;">Transparent overlay shield above viewer</td>
+            <td style="padding: 12px 16px;">DevTools Inspect hits empty <code>&lt;div&gt;</code> or spacer</td>
+            <td style="padding: 12px 16px;">Use DevTools Network <strong>Img</strong> tab or ImageMaster</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>Why do downloaded images look blurry even when they looked sharp on the website?</summary>
+        <p>Websites often render a small thumbnail inside a constrained CSS card where pixel density hides low resolution. Opening that saved file at full screen forces your viewer to upscale a small naturalWidth and naturalHeight grid, exposing softness and compression blocks.</p>
+      </details>
+      <details>
+        <summary>How can I check if a downloaded image is a thumbnail or the full-resolution original?</summary>
+        <p>Check file properties in Explorer, Finder, or ImageMagick identify for true pixel dimensions and byte size. In your browser, open DevTools (F12) and compare img.naturalWidth against the URL resize parameters or srcset width descriptors.</p>
+      </details>
+      <details>
+        <summary>Why does right-clicking "Save image as" save a blurry WebP or low-res JPG?</summary>
+        <p>Right-click saving downloads img.currentSrc—the candidate chosen for your current viewport width and device pixel ratio—or a compressed CDN resize URL. If a transparent overlay or lazy placeholder covers the image, you may save the wrong layer entirely.</p>
+      </details>
+      <details>
+        <summary>Can I fix a blurry downloaded image after saving it?</summary>
+        <p>Once detail is discarded by downscaling or lossy compression, standard resampling cannot restore lost pixels. The reliable fix is re-extracting the full-resolution master from the srcset list, data-src attribute, or unparameterized CDN endpoint.</p>
+      </details>
+      <details>
+        <summary>How do CDN URL parameters make downloaded images look blurry?</summary>
+        <p>Image CDNs such as Imgix, Cloudinary, Shopify, and Cloudflare append sizing and quality tokens like ?width=400&quality=60 or /cdn-cgi/image/w=320/ to the URL. Saving that URL downloads the downscaled derivative instead of the uncompressed master file.</p>
+      </details>
+      <details>
+        <summary>What is the fastest way to avoid blurry thumbnails when downloading multiple images?</summary>
+        <p>Use imagedownloader.org or the ImageMaster extension with minimum width filtering (800px+), auto-scroll enabled for lazy-loaded galleries, and srcset resolution matching so only full-size originals enter your ZIP archive.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

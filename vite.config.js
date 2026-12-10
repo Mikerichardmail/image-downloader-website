@@ -2,6 +2,8 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 import fs from 'fs';
 import { cloudflare } from "@cloudflare/vite-plugin";
+import { LanguageRegistry } from './lib/translation/language-registry.js';
+import { generateMultilingualSitemap } from './lib/translation/sitemap.js';
 
 function getHtmlInputs() {
   const inputs = {
@@ -36,7 +38,45 @@ function getHtmlInputs() {
     });
   }
 
+  // Discover published localized HTML inputs for enabled target languages
+  try {
+    const registry = LanguageRegistry.load(__dirname);
+    for (const lang of registry.getEnabledTargets()) {
+      const langDir = resolve(__dirname, lang.code);
+      if (!fs.existsSync(langDir)) continue;
+
+      const walkLang = (dir, prefix) => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = resolve(dir, entry.name);
+          if (entry.isDirectory()) {
+            walkLang(full, `${prefix}/${entry.name}`);
+          } else if (entry.isFile() && entry.name.endsWith('.html')) {
+            const inputKey = `${prefix}/${entry.name.replace('.html', '')}`;
+            inputs[inputKey] = full;
+          }
+        }
+      };
+
+      walkLang(langDir, lang.code);
+    }
+  } catch (err) {
+    console.warn('Skipping localized HTML discovery:', err.message);
+  }
+
   return inputs;
+}
+
+function generateSitemapPlugin() {
+  return {
+    name: 'generate-sitemap-plugin',
+    closeBundle() {
+      const result = generateMultilingualSitemap({
+        rootDir: __dirname,
+        outputDir: resolve(__dirname, 'dist')
+      });
+      console.log(`Multilingual sitemap generated at dist/sitemap.xml (${result.entries.length} URLs)`);
+    }
+  };
 }
 
 export default defineConfig({
@@ -85,7 +125,8 @@ export default defineConfig({
         
         return newHtml;
       }
-    }
+    },
+    generateSitemapPlugin()
   ].filter(Boolean),
   build: {
     rollupOptions: {

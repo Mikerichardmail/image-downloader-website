@@ -17,6 +17,27 @@ export default {
       response = await submitFormRequest({ request, env, params: {}, next: () => {} });
     } else if (env.ASSETS) {
       response = await env.ASSETS.fetch(request);
+      
+      // Clean URL handling for English and localized routes (/contact, /hi/, /hi/contact, /blog)
+      if (response.status === 404) {
+        const candidates = [];
+
+        if (url.pathname.endsWith('/')) {
+          candidates.push(new URL(url.pathname + 'index.html', request.url));
+        } else if (!url.pathname.split('/').pop().includes('.')) {
+          candidates.push(new URL(url.pathname + '.html', request.url));
+          candidates.push(new URL(url.pathname + '/index.html', request.url));
+        }
+
+        for (const candidateUrl of candidates) {
+          const fallbackRequest = new Request(candidateUrl, request);
+          const fallbackResponse = await env.ASSETS.fetch(fallbackRequest);
+          if (fallbackResponse.status === 200) {
+            response = fallbackResponse;
+            break;
+          }
+        }
+      }
     } else {
       response = new Response('Not Found', { status: 404 });
     }

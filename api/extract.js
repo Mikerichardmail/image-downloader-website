@@ -10,19 +10,12 @@ export async function onRequest(context) {
     'Access-Control-Allow-Headers': 'Content-Type'
   };
 
-  // Handle CORS Preflight request
   if (request.method === 'OPTIONS') {
-    return new Response(null, {
-      status: 204,
-      headers
-    });
+    return new Response(null, { status: 204, headers });
   }
 
   if (!targetUrlStr) {
-    return new Response(JSON.stringify({ error: 'URL parameter is required.' }), {
-      status: 400,
-      headers
-    });
+    return new Response(JSON.stringify({ error: 'URL parameter is required.' }), { status: 400, headers });
   }
 
   try {
@@ -30,9 +23,8 @@ export async function onRequest(context) {
     if (!/^https?:\/\//i.test(cleanUrlStr)) {
       cleanUrlStr = 'http://' + cleanUrlStr;
     }
-    
     const targetUrl = new URL(cleanUrlStr);
-    
+
     const response = await fetch(targetUrl.href, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -48,13 +40,9 @@ export async function onRequest(context) {
       });
     }
 
-    const html = await response.text();
     const images = [];
     const seenUrls = new Set();
-
-    // Extract page title for UI contexts
-    const titleMatch = html.match(/<title[^>]*>([^<]+)<\/title>/i);
-    const title = titleMatch ? titleMatch[1].trim() : targetUrl.hostname;
+    let title = targetUrl.hostname;
 
     const addImage = (src, alt = '', type = 'inline') => {
       if (!src) return;
@@ -63,12 +51,11 @@ export async function onRequest(context) {
         if (!seenUrls.has(absoluteUrl) && !absoluteUrl.startsWith('data:image/')) {
           seenUrls.add(absoluteUrl);
           
-          // Try to guess file extension or use general category
           let fileExtension = 'jpg';
           try {
             const pathOnly = absoluteUrl.split('?')[0].split('#')[0];
             const ext = pathOnly.split('.').pop().toLowerCase();
-            if (['jpg', 'jpeg', 'png', 'webp', 'gif', 'svg', 'bmp', 'ico'].includes(ext)) {
+            if (['jpg', 'jpeg', 'png', 'webp', 'gif', 'svg', 'bmp', 'ico', 'avif'].includes(ext)) {
               fileExtension = ext === 'jpeg' ? 'jpg' : ext;
             }
           } catch(e) {}
@@ -85,43 +72,88 @@ export async function onRequest(context) {
       }
     };
 
-    // 1. Extract standard <img src="..."> tags
-    const imgTagRegex = /<img[^>]+src=["']([^"']+)["'][^>]*>/gi;
-    let match;
-    while ((match = imgTagRegex.exec(html)) !== null) {
-      const tagContent = match[0];
-      const src = match[1];
-      const altMatch = tagContent.match(/alt=["']([^"']*)["']/i);
-      const alt = altMatch ? altMatch[1] : '';
-      addImage(src, alt, 'standard-img');
-    }
+    const extractBestSrcset = (srcsetString) => {
+      if (!srcsetString) return null;
+      const parts = srcsetString.split(',').map(s => s.trim()).filter(Boolean);
+      let bestUrl = null;
+      let maxWidth = -1;
+      for (const part of parts) {
+        const [url, size] = part.split(/\s+/);
+        if (size && size.endsWith('w')) {
+          const w = parseInt(size, 10);
+          if (w > maxWidth) {
+            maxWidth = w;
+            bestUrl = url;
+          }
+        } else if (!bestUrl) {
+          bestUrl = url; // fallback to first
+        }
+      }
+      return bestUrl;
+    };
 
-    // 2. Extract lazy-loaded images (common src attributes like data-src, data-original, etc.)
-    const lazySrcAttributes = ['data-src', 'data-original', 'data-lazy', 'data-lazy-src', 'zoom-src'];
-    for (const attr of lazySrcAttributes) {
-      const lazyRegex = new RegExp(`<img[^>]+${attr}=["']([^"']+)["'][^>]*>`, 'gi');
-      while ((match = lazyRegex.exec(html)) !== null) {
-        const tagContent = match[0];
-        const src = match[1];
-        const altMatch = tagContent.match(/alt=["']([^"']*)["']/i);
-        const alt = altMatch ? altMatch[1] : '';
-        addImage(src, alt, 'lazy-img');
+    class TitleHandler {
+      text(text) {
+        if (text.text.trim()) title = text.text.trim();
       }
     }
 
-    // 3. Extract Open Graph image (og:image)
-    const ogImageRegex = /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/gi;
-    while ((match = ogImageRegex.exec(html)) !== null) {
-      addImage(match[1], 'Social Preview Image', 'og-meta');
-    }
-    const ogImageRegexAlt = /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/gi;
-    while ((match = ogImageRegexAlt.exec(html)) !== null) {
-      addImage(match[1], 'Social Preview Image', 'og-meta');
+    class ImgHandler {
+      element(el) {
+        const alt = el.getAttribute('alt') || '';
+        const srcset = el.getAttribute('srcset') || el.getAttribute('data-srcset');
+        let src = el.getAttribute('src') || el.getAttribute('data-src') || el.getAttribute('data-original');
+        
+        if (srcset) {
+          const bestSrc = extractBestSrcset(srcset);
+          if (bestSrc) src = bestSrc;
+        }
+        
+        if (src) addImage(src, alt, 'standard-img');
+      }
     }
 
-    // 4. Extract CSS background images (inline styles or general background: url() matches)
+    class SourceHandler {
+      element(el) {
+        const srcset = el.getAttribute('srcset');
+        if (srcset) {
+          const bestSrc = extractBestSrcset(srcset);
+          if (bestSrc) addImage(bestSrc, '', 'picture-source');
+        }
+      }
+    }
+
+    class MetaHandler {
+      element(el) {
+        const prop = el.getAttribute('property') || el.getAttribute('name');
+        if (prop === 'og:image' || prop === 'twitter:image') {
+          const content = el.getAttribute('content');
+          if (content) addImage(content, 'Social Preview Image', 'meta-tag');
+        }
+      }
+    }
+
+    class IconHandler {
+      element(el) {
+        const href = el.getAttribute('href');
+        if (href) addImage(href, 'Site Icon/Favicon', 'favicon');
+      }
+    }
+
+    // Use HTMLRewriter to robustly parse the document
+    const rewriter = new HTMLRewriter()
+      .on('title', new TitleHandler())
+      .on('img', new ImgHandler())
+      .on('picture > source', new SourceHandler())
+      .on('meta', new MetaHandler())
+      .on('link[rel="icon"], link[rel="shortcut icon"], link[rel="apple-touch-icon"]', new IconHandler());
+
+    const htmlText = await rewriter.transform(response).text();
+
+    // We still use regex for background images since HTMLRewriter does not parse CSS text natively
     const bgUrlRegex = /url\(["']?([^'")\s]+)["']?\)/gi;
-    while ((match = bgUrlRegex.exec(html)) !== null) {
+    let match;
+    while ((match = bgUrlRegex.exec(htmlText)) !== null) {
       addImage(match[1], 'CSS Background Image', 'css-bg');
     }
 
@@ -131,7 +163,7 @@ export async function onRequest(context) {
     });
 
   } catch (error) {
-    return new Response(JSON.stringify({ error: `Invalid URL format or DNS error: ${error.message}` }), {
+    return new Response(JSON.stringify({ error: `Extraction error: ${error.message}` }), {
       status: 400,
       headers
     });

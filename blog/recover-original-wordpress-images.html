@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Recover Original WordPress Images (Full-Resolution Guide) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today." />
+  <meta name="keywords" content="recover original wordpress images, wordpress full size image url, remove scaled suffix wordpress, wp-content uploads original image, wordpress rest api media" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Recover Original WordPress Images (Full-Resolution Guide)" />
+  <meta property="og:description" content="Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today." />
+  <meta property="og:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Recover Original WordPress Images (Full-Resolution Guide)" />
+  <meta name="twitter:description" content="Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Recover Original WordPress Images",
+        "item": "https://imagedownloader.org/blog/recover-original-wordpress-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Recover Original WordPress Images (Full-Resolution Guide)",
+    "description": "Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today.",
+    "image": "https://imagedownloader.org/og/recover-original-wordpress-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Recover Original WordPress Images",
+    "description": "Step-by-step technical guide to recover original WordPress images by stripping -WxH and -scaled suffixes, unwrapping CDNs, querying the WP REST API, and exporting via WP-CLI.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Unwrap Edge CDN and Optimizer URLs",
+        "text": "Remove Jetpack Photon prefixes (i0.wp.com), Cloudflare /cdn-cgi/image/ segments, ShortPixel /spai/ paths, and trailing .webp extensions to expose the underlying /wp-content/uploads/ path."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Strip WordPress Dimension and -scaled Suffixes",
+        "text": "Delete trailing -WxH dimensions, -scaled, -rotated, or -e epoch editor tags before the file extension while preserving collision counters like -1."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Query the WordPress REST API or Server Postmeta",
+        "text": "Inspect /wp-json/wp/v2/media for media_details.original_image on public sites, or run wp_get_original_image_path() via WP-CLI when you have server access."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Verify HTTP Headers and Bulk Export",
+        "text": "Run HTTP HEAD checks to confirm HTTP 200, image/* Content-Type, and larger byte size, or use imagedownloader.org extensions to filter and download full-resolution galleries as a ZIP."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I recover original WordPress images from a thumbnail URL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Remove the trailing dimension suffix such as -300x200 or -1024x683 immediately before the file extension inside /wp-content/uploads/. If the resulting filename still ends in -scaled, remove -scaled as well to request the full uncropped upload from the origin server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does removing -scaled sometimes return a 404 Not Found error?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "While WordPress 5.3+ keeps the unscaled master alongside the -scaled derivative by default, disk-saving plugins like Imsanity or host cleanup scripts often delete the original upload. In that case, the -scaled 2560px file is the highest resolution still hosted unless an optimizer backup exists on the server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I find original WordPress images when Jetpack or Cloudflare modifies the URL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Strip proxy prefixes such as https://i0.wp.com/ and query parameters like ?resize= or ?fit= for Jetpack, or remove /cdn-cgi/image/.../ segments for Cloudflare Image Resizing. Once you have the clean /wp-content/uploads/ URL, remove any -WxH or -scaled suffixes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the WordPress REST API reveal the unscaled original filename?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Querying /wp-json/wp/v2/media returns source_url and media_details for public attachments. When WordPress generated a -scaled copy, the media_details.original_image field stores the exact filename of the unscaled master inside the same upload directory."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I avoid downloading thumbnail crops during a WordPress server backup or migration?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use WP-CLI with wp_get_original_image_path() to export only registered original files tracked in _wp_attachment_metadata, or filter a static backup with find to exclude filenames matching -WxH, -scaled, and -rotated before running wp media regenerate on the new host."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does a WordPress .jpg URL save as a WebP file in my browser?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Optimization plugins configure Nginx or Cloudflare to inspect the Accept request header and serve WebP bytes under the original .jpg URL. You can retrieve the true JPEG binary by sending Accept: image/jpeg,image/png,*/* in cURL or converting on export with imagedownloader.org."
+        }
+      }
+    ]
+  }
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">CMS &amp; Recovery &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Recover Original WordPress Images (Full-Resolution Guide)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: Recover Original WordPress Images</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      To <strong>recover original WordPress images</strong>, strip generated size suffixes such as <code>-300x200</code>, <code>-1024x683</code>, or <code>-scaled</code> before the file extension in <code>/wp-content/uploads/</code>, unwrap CDN proxies like <code>i0.wp.com</code>, or query <code>/wp-json/wp/v2/media</code> for <code>original_image</code> metadata. For entire galleries or migrations, scan and export full-size assets with <a href="/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-wordpress-stores-image-variants" style="color: #06b6d4; text-decoration: none;">1. How WordPress Generates and Stores Image Derivatives</a></li>
+      <li><a href="#strip-wordpress-filename-suffixes" style="color: #06b6d4; text-decoration: none;">2. Strip Dimension, -scaled, and CDN Suffixes Safely</a></li>
+      <li><a href="#query-wp-rest-api-and-sitemaps" style="color: #06b6d4; text-decoration: none;">3. Extract Master URLs via the WordPress REST API and Sitemaps</a></li>
+      <li><a href="#recover-wordpress-images-server-side" style="color: #06b6d4; text-decoration: none;">4. Recover Original WordPress Images from Backups, WP-CLI, and Postmeta</a></li>
+      <li><a href="#bulk-recovery-and-verification-workflow" style="color: #06b6d4; text-decoration: none;">5. Bulk Verification, Tooling, and Method Comparison</a></li>
+      <li><a href="#troubleshooting-missing-originals" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting Missing Originals, 404s, and WebP Rewrites</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="how-wordpress-stores-image-variants" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. How WordPress Generates and Stores Image Derivatives</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you upload a high-resolution photo into the WordPress Media Library, the CMS rarely serves that exact binary inside post content. Instead, it writes multiple resized derivatives into <code>/wp-content/uploads/YYYY/MM/</code> and inserts responsive <code>srcset</code> markup pointing to smaller crops. Learning how to <strong>recover original WordPress images</strong> starts with understanding every filename convention WordPress creates during ingestion and editing.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      On a standard installation, a single upload named <code>product-shot.jpg</code> (for example, 4000&times;3000 pixels) produces several distinct files on disk:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Core intermediate sizes:</strong> WordPress generates <code>thumbnail</code> (<code>-150x150</code>), <code>medium</code> (<code>-300x225</code>), <code>medium_large</code> (<code>-768x576</code>), and <code>large</code> (<code>-1024x768</code>), plus <code>1536x1536</code> and <code>2048x2048</code> responsive sizes.</li>
+      <li><strong>Theme and WooCommerce crops:</strong> Themes register custom sizes via <code>add_image_size()</code>, adding suffixes like <code>-600x600</code> or <code>-1200x630</code>.</li>
+      <li><strong>WordPress 5.3+ <code>-scaled</code> threshold:</strong> Images exceeding 2560px are downsized to <code>product-shot-scaled.jpg</code> as the public "full" URL, while <code>product-shot.jpg</code> remains unlinked on disk.</li>
+      <li><strong>Editor and rotation tokens:</strong> Media Library edits append an epoch tag like <code>-e1733619204112</code>; EXIF orientation fixes create a <code>-rotated</code> file.</li>
+      <li><strong>Collision counters:</strong> Duplicate filenames append <code>-1</code> before dimension suffixes (<code>product-shot-1-300x225.jpg</code>), making <code>product-shot-1.jpg</code> the base file.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      If right-clicking a blog photo saved a soft 768px file, review <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">why downloaded images look blurry</a> and our broader guide to <a href="/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">find full size images instead of thumbnails</a> before diving into WordPress-specific extraction below.
+    </p>
+  </section>
+
+  <section id="strip-wordpress-filename-suffixes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Strip Dimension, -scaled, and CDN Suffixes Safely</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      On roughly 80% of public WordPress sites, the uncropped master sits in the exact same directory as the rendered thumbnail. Reversing the URL transform lets you recover original WordPress images directly in your browser or terminal without admin access.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Rewriting -WxH, -scaled, and -rotated Filenames</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Inspect the URL in DevTools: turning <code>studio-desk-1024x683.jpg</code> into <code>studio-desk.jpg</code> or removing <code>-scaled</code> from <code>studio-desk-scaled.jpg</code> often jumps from a 2560px cap back to the raw 5000px+ upload with intact EXIF data.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Watch two edge cases: never strip collision counters like <code>-1</code>, and note that removing only <code>-768x512</code> from <code>photo-e1733619204112-768x512.jpg</code> yields the edited master, whereas stripping <code>-e1733619204112-768x512</code> targets the pre-edit upload.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Unwrapping Jetpack Photon, Cloudflare, and Optimizer CDNs</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Performance plugins wrap WordPress upload paths inside edge proxy URLs. Unwrap these layers before stripping dimension suffixes:
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>Jetpack Site Accelerator (<code>i0.wp.com</code> &ndash; <code>i3.wp.com</code>):</strong> Remove the <code>https://i0.wp.com/</code> prefix and strip query parameters like <code>?fit=1200%2C800&amp;ssl=1</code> or <code>?resize=600%2C400</code> to reconstruct the origin HTTPS URL.</li>
+        <li><strong>Cloudflare Image Resizing:</strong> Delete the <code>/cdn-cgi/image/width=800,format=auto,quality=80/</code> path segment immediately preceding <code>wp-content/uploads/...</code>.</li>
+        <li><strong>ShortPixel Adaptive Images (<code>cdn.shortpixel.ai</code>):</strong> Extract the origin URL following the parameter block (for example, after <code>/spai/w_800+q_glossy+ret_img+to_webp/</code>).</li>
+        <li><strong>EWWW / WebP Express dual extensions:</strong> If a URL ends in <code>photo-768x512.jpg.webp</code> or <code>photo-768x512.png.webp</code>, drop both the trailing <code>.webp</code> and the <code>-768x512</code> suffix to test <code>photo.jpg</code>.</li>
+      </ul>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Run this read-only snippet in the Chrome or Firefox DevTools Console to extract all WordPress upload URLs on the active page and generate clean candidate original URLs automatically:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>const candidates = new Set();
+const normalizeWpUrl = (raw) =&gt; {
+  try {
+    let clean = raw.replace(/^https?://i[0-3].wp.com//i, 'https://');
+    clean = clean.replace(//cdn-cgi/image/[^/]+//i, '/');
+    clean = clean.replace(/^https?://cdn.shortpixel.ai/spai/[^/]+//i, '');
+    const u = new URL(clean, location.href);
+    u.search = '';
+    u.pathname = u.pathname
+      .replace(/(.(?:jpe?g|png|gif)).webp$/i, '$1')
+      .replace(/(?:-d+xd+|-scaled|-rotated|-ed{10,14})+(?=.[a-z0-9]+$)/gi, '');
+    return u.href;
+  } catch { return null; }
+};
+document.querySelectorAll('img, source, a[href*="/wp-content/uploads/"]').forEach(el =&gt; {
+  const vals = [el.src, el.href, el.dataset?.src, el.dataset?.large_image, el.srcset];
+  vals.filter(Boolean).flatMap(v =&gt; v.split(',').map(s =&gt; s.trim().split(/s+/)[0])).forEach(url =&gt; {
+    if (url.includes('/wp-content/uploads/')) {
+      const orig = normalizeWpUrl(url);
+      if (orig) candidates.add(orig);
+    }
+  });
+});
+console.table([...candidates]);</code></pre>
+  </section>
+
+  <section id="query-wp-rest-api-and-sitemaps" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Extract Master URLs via the WordPress REST API and Sitemaps</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Front-end templates often hide uncropped filenames or load images via lazy sliders. Rather than scraping HTML post by post, query WordPress's built-in JSON endpoints and XML sitemaps to enumerate full-resolution media directly from the CMS catalog.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Querying /wp-json/wp/v2/media for source_url and original_image</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Most public WordPress installations expose the REST API at <code>/wp-json/wp/v2/media</code>. Each item in the JSON array contains <code>source_url</code> (usually the full or <code>-scaled</code> URL) plus a <code>media_details</code> object. When WordPress 5.3+ created a <code>-scaled</code> version, <code>media_details.original_image</code> records the exact unscaled filename inside the same upload folder.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -s "https://example.com/wp-json/wp/v2/media?per_page=100&amp;page=1"   | jq -r '.[] | .source_url as $src | if .media_details.original_image then ($src | sub("[^/]+$"; .media_details.original_image)) else $src end'</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Check the <code>X-WP-TotalPages</code> header to paginate large libraries, or filter with <code>?parent=POST_ID</code> for one article's media. If REST access returns HTTP 401 or 403, use XML endpoints instead.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Checking XML Sitemaps, Attachment Pages, and RSS Feeds</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>WordPress core and SEO sitemaps:</strong> Inspect <code>/wp-sitemap.xml</code> or <code>/sitemap_index.xml</code> (Yoast SEO and Rank Math). Post sitemaps frequently include <code>&lt;image:loc&gt;</code> tags pointing to uncropped featured images, while <code>attachment-sitemap.xml</code> lists standalone media pages.</li>
+      <li><strong>Attachment permalinks:</strong> Visiting <code>https://example.com/?attachment_id=1234</code> often renders an uncropped <code>&lt;a href&gt;</code> link or <code>og:image</code> meta tag pointing directly to the master file.</li>
+      <li><strong>RSS and Atom feeds:</strong> Append <code>/feed/</code> to any post or category URL; syndication feeds often embed full-size files in <code>&lt;media:content&gt;</code> or <code>&lt;enclosure&gt;</code> tags even when the web theme crops them aggressively.</li>
+    </ul>
+  </section>
+
+  <section id="recover-wordpress-images-server-side" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Recover Original WordPress Images from Backups, WP-CLI, and Postmeta</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When you control the server during a rescue or migration, extract masters server-side instead of guessing URLs. See our <a href="/blog/website-image-inventory" style="color: #38bdf8;">website image inventory guide</a> and <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">website migration image QA checklist</a> before launch.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Querying _wp_attachment_metadata and Exporting Originals via WP-CLI</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      WordPress tracks every upload inside <code>wp_postmeta</code> using two keys: <code>_wp_attached_file</code> (the relative path to the primary or <code>-scaled</code> file) and <code>_wp_attachment_metadata</code> (a serialized PHP array containing <code>file</code>, <code>original_image</code>, and all registered <code>sizes</code>). With SSH and WP-CLI access, you can list true original paths cleanly instead of copying intermediate crops:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Print true original file path for every image attachment via WP-CLI
+wp eval '
+$ids = get_posts(["post_type" =&gt; "attachment", "post_mime_type" =&gt; "image", "posts_per_page" =&gt; -1, "fields" =&gt; "ids"]);
+foreach ($ids as $id) {
+  $meta = wp_get_attachment_metadata($id);
+  $orig = function_exists("wp_get_original_image_path") ? wp_get_original_image_path($id) : get_attached_file($id);
+  if ($orig &amp;&amp; file_exists($orig)) echo $orig . PHP_EOL;
+}
+' &gt; original-images.txt</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If you only have raw shell access to a static backup of <code>wp-content/uploads/</code> without PHP or MySQL, you can still exclude generated thumbnails and scaled duplicates before archiving with <code>find</code> and <code>rsync</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>find wp-content/uploads -type f -regextype posix-extended   -iregex '.*.(jpe?g|png|gif|webp|avif)$'   ! -iregex '.*-([0-9]+x[0-9]+|scaled|rotated|e[0-9]{10,14}).(jpe?g|png|gif|webp|avif)$'   &gt; filtered-originals.txt</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Checking Optimizer Backup Directories and Web Archives</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      Lossy optimizers often stash pre-compressed files inside <code>ShortpixelBackups/</code>, <code>ew-backup/</code>, <code>backup-originals/</code>, or UpdraftPlus <code>uploads.zip</code> archives. If originals were purged years ago, query the Wayback Machine CDX API (<code>web.archive.org/cdx/search/cdx?url=example.com/wp-content/uploads/*&amp;output=json</code>) for archived uncropped copies.
+    </p>
+  </section>
+
+  <section id="bulk-recovery-and-verification-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Bulk Verification, Tooling, and Method Comparison</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      After collecting candidate URLs, verify every file before overwriting local folders or importing into a new CMS. Send HTTP <code>HEAD</code> requests to confirm an <code>HTTP 200</code> status, an <code>image/*</code> <code>Content-Type</code>, and a strictly larger <code>Content-Length</code> than the thumbnail:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk-scaled.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      To recover original WordPress images across multiple pages without scripts, paste any public URL into the <a href="/image-downloader" style="color: #38bdf8;">image downloader tool</a> on <a href="/" style="color: #38bdf8;">imagedownloader.org</a> and filter by minimum pixel width. For authenticated sites or WooCommerce catalogs, use our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Addon</a> to resolve DOM/<code>srcset</code> URLs and export a ZIP (higher batch limits on <a href="/pricing" style="color: #38bdf8;">Pro pricing</a>).
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">Recovery Method</th>
+            <th style="padding: 13px 16px;">Access Required</th>
+            <th style="padding: 13px 16px;">Bypasses <code>-scaled</code></th>
+            <th style="padding: 13px 16px;">Best Use Case</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Suffix &amp; CDN Stripping</td>
+            <td style="padding: 12px 16px;">Public URL only</td>
+            <td style="padding: 12px 16px;">Yes (if origin intact)</td>
+            <td style="padding: 12px 16px;">Individual blog posts and Jetpack sites</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">WP REST API (<code>/wp/v2/media</code>)</td>
+            <td style="padding: 12px 16px;">Public JSON endpoint</td>
+            <td style="padding: 12px 16px;">Yes (<code>original_image</code>)</td>
+            <td style="padding: 12px 16px;">Site-wide media audits &amp; scripts</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">WP-CLI &amp; Postmeta</td>
+            <td style="padding: 12px 16px;">SSH / DB admin</td>
+            <td style="padding: 12px 16px;">100% authoritative</td>
+            <td style="padding: 12px 16px;">Migrations, cleanups, &amp; full backups</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Optimizer Backup Folders</td>
+            <td style="padding: 12px 16px;">SFTP / Server disk</td>
+            <td style="padding: 12px 16px;">Restores pre-lossy master</td>
+            <td style="padding: 12px 16px;">Over-compressed ShortPixel/Imagify sites</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org Extension</td>
+            <td style="padding: 12px 16px;">Browser session</td>
+            <td style="padding: 12px 16px;">Resolves largest DOM/URL</td>
+            <td style="padding: 12px 16px;">Authenticated galleries &amp; bulk ZIPs</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-missing-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting Missing Originals, 404s, and WebP Rewrites</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Even with exact regex rules, server configurations and cleanup plugins can interfere with recovery. Watch for these four failure modes:
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">Pro Tip: When <code>-scaled</code> Is the Only Surviving File</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        Plugins such as Imsanity, ShortPixel, or custom <code>big_image_size_threshold</code> filters can overwrite or purge the unscaled master to save disk space. If stripping <code>-scaled</code> returns <code>HTTP 404</code>, fall back to the <code>-scaled</code> (2560px) or <code>-2048x...</code> variant rather than discarding the asset, and verify it is not a Soft-404 HTML redirect returning status <code>200</code>.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong><code>.jpg</code> URL downloads WebP bytes:</strong> Nginx or Apache rewrite rules inspect the browser's <code>Accept: image/avif,image/webp,*/*</code> header and silently substitute a WebP payload. Force the origin JPEG or PNG in cURL with <code>-H "Accept: image/jpeg,image/png,*/*"</code>.</li>
+      <li><strong>HTTP 403 Hotlink Protection:</strong> Managed WordPress hosts block direct requests lacking a matching <code>Referer</code> header. Pass <code>-e "https://target-site.com/"</code> in cURL or download inside your active browser session.</li>
+      <li><strong>Offloaded S3 or R2 Media Buckets:</strong> Plugins like WP Offload Media move files from <code>/wp-content/uploads/</code> to CloudFront, Amazon S3, or Cloudflare R2. Apply the same <code>-WxH</code> and <code>-scaled</code> stripping rules to the bucket path, unless signed CloudFront query strings (<code>?Signature=</code>) block edits.</li>
+      <li><strong>Custom Upload Paths:</strong> Security-hardened WordPress sites rename <code>wp-content/uploads</code> to <code>/media/</code> or <code>/assets/</code> via <code>UPLOADS</code> constants; inspect the relative <code>YYYY/MM/filename</code> pattern rather than relying strictly on the folder name.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>How do I recover original WordPress images from a thumbnail URL?</summary>
+        <p>Remove the trailing dimension suffix such as -300x200 or -1024x683 immediately before the file extension inside /wp-content/uploads/. If the resulting filename still ends in -scaled, remove -scaled as well to request the full uncropped upload from the origin server.</p>
+      </details>
+
+      <details>
+        <summary>Why does removing -scaled sometimes return a 404 Not Found error?</summary>
+        <p>While WordPress 5.3+ keeps the unscaled master alongside the -scaled derivative by default, disk-saving plugins like Imsanity or host cleanup scripts often delete the original upload. In that case, the -scaled 2560px file is the highest resolution still hosted unless an optimizer backup exists on the server.</p>
+      </details>
+
+      <details>
+        <summary>How can I find original WordPress images when Jetpack or Cloudflare modifies the URL?</summary>
+        <p>Strip proxy prefixes such as https://i0.wp.com/ and query parameters like ?resize= or ?fit= for Jetpack, or remove /cdn-cgi/image/.../ segments for Cloudflare Image Resizing. Once you have the clean /wp-content/uploads/ URL, remove any -WxH or -scaled suffixes.</p>
+      </details>
+
+      <details>
+        <summary>Can the WordPress REST API reveal the unscaled original filename?</summary>
+        <p>Yes. Querying /wp-json/wp/v2/media returns source_url and media_details for public attachments. When WordPress generated a -scaled copy, the media_details.original_image field stores the exact filename of the unscaled master inside the same upload directory.</p>
+      </details>
+
+      <details>
+        <summary>How do I avoid downloading thumbnail crops during a WordPress server backup or migration?</summary>
+        <p>Use WP-CLI with wp_get_original_image_path() to export only registered original files tracked in _wp_attachment_metadata, or filter a static backup with find to exclude filenames matching -WxH, -scaled, and -rotated before running wp media regenerate on the new host.</p>
+      </details>
+
+      <details>
+        <summary>Why does a WordPress .jpg URL save as a WebP file in my browser?</summary>
+        <p>Optimization plugins configure Nginx or Cloudflare to inspect the Accept request header and serve WebP bytes under the original .jpg URL. You can retrieve the true JPEG binary by sending Accept: image/jpeg,image/png,*/* in cURL or converting on export with imagedownloader.org.</p>
+      </details>
+
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Download Images from Infinite Scroll Galleries (Full Guide) | imagedownloader.org</title>
+  <meta name="description" content="Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo." />
+  <meta name="keywords" content="download images from infinite scroll galleries, infinite scroll image downloader, extract lazy loaded images, virtualized gallery scraper, bulk download infinite scroll images" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Download Images from Infinite Scroll Galleries (Full Guide)" />
+  <meta property="og:description" content="Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo." />
+  <meta property="og:image" content="https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Download Images from Infinite Scroll Galleries (Full Guide)" />
+  <meta name="twitter:description" content="Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Download Images from Infinite Scroll Galleries",
+        "item": "https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+    "description": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+    "image": "https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Download Images from Infinite Scroll Galleries",
+  "description": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+  "totalTime": "PT8M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Identify the gallery loading pattern",
+      "text": "Check in Browser DevTools whether the infinite scroll gallery appends nodes permanently or uses DOM virtualization to unmount off-screen items."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Capture assets incrementally during scroll",
+      "text": "Use an auto-scrolling browser extension or a MutationObserver console script that records src, largest srcset, and background-image URLs into a deduplicated Set."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Resolve full-resolution URLs and filter noise",
+      "text": "Skip low-quality image placeholders, tracking pixels, and UI icons by checking naturalWidth and selecting the highest-width srcset or raw CDN URL."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Export via extension ZIP or batch CLI downloader",
+      "text": "Package the collected URLs into a ZIP archive with the extension or pipe the exported URL list into aria2c with rate-limiting enabled."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I download images from a virtualized gallery that removes off-screen elements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a web-based image downloader or a browser extension better for infinite scroll pages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if an auto-scroll script stops loading new images before the gallery ends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Web Extraction Guide &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Download Images from Infinite Scroll Galleries (Complete Guide)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: How to Download Images from Infinite Scroll Galleries</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.6;">
+      To reliably <strong>download images from infinite scroll galleries</strong>, you cannot rely on a static page fetch—you must capture assets <em>while</em> the feed paginates. Open the gallery in a desktop browser, run an incremental <a href="/chrome-extension" style="color: #38bdf8; text-decoration: underline;">browser extension</a> or a DevTools <code>MutationObserver</code> scroll script that records every decoded <code>srcset</code> URL into a deduplicated list, filter out small icons and blurry placeholders, and export the full-resolution batch as a ZIP or URL manifest.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-infinite-scroll-breaks-downloaders" style="color: #06b6d4; text-decoration: none;">1. Why Infinite Scroll Galleries Break Standard Downloaders</a></li>
+      <li><a href="#extension-workflow" style="color: #06b6d4; text-decoration: none;">2. Method 1: Automated Scroll-and-Capture via Browser Extension</a></li>
+      <li><a href="#devtools-console-script" style="color: #06b6d4; text-decoration: none;">3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script</a></li>
+      <li><a href="#network-har-api-extraction" style="color: #06b6d4; text-decoration: none;">4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">5. Comparing Infinite Scroll Extraction Workflows</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="why-infinite-scroll-breaks-downloaders" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. Why Infinite Scroll Galleries Break Standard Downloaders</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Trying to <strong>download images from infinite scroll galleries</strong> with a standard save-page command or static scraper rarely works: a 1,200-image moodboard often yields only 24 thumbnails. Modern portfolios and lookbooks do not ship their catalog in a single HTML response; instead, three front-end patterns block naive extraction:
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">Cursor-Based API Pagination and IntersectionObserver</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Infinite feeds place an invisible sentinel near the bottom of the viewport. When an <code>IntersectionObserver</code> detects it, the app fires a background <code>fetch()</code> or GraphQL request with a cursor token (e.g., <code>after=cursor_abc123</code>). A server-side URL tool like our <a href="/image-downloader" style="color: #38bdf8; text-decoration: underline;">online image downloader</a> inspects the initial HTML immediately, but cannot trigger scroll events inside a logged-in session.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">Lazy-Loaded Placeholders and Responsive Srcset Switching</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Off-screen cards often start with <code>loading="lazy"</code>, a <code>data-src</code> attribute, or a 20px base64 blur-up preview. Responsive grids also assign a cropped thumbnail to <code>src</code> while hiding full masters inside <code>srcset</code>. Learn how to resolve originals in our guide on how to <a href="/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8; text-decoration: underline;">find full-size images instead of thumbnails</a>.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">DOM Virtualization (Windowing) Unmounts Earlier Images</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Libraries like React Virtualized and TanStack Virtual keep only 30–60 visible cards in the DOM. Once you scroll to item #400, items #1–#340 are unmounted and replaced with spacer divs, so a single scan at the bottom captures only the final viewport.
+    </p>
+  </section>
+
+  <section id="extension-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. Method 1: Automated Scroll-and-Capture via Browser Extension</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Running an extension inside your live browser tab is the quickest no-code way to download images from infinite scroll galleries. It inherits your login cookies, ignores right-click blockers, and indexes assets continuously as the feed expands:
+    </p>
+
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li style="margin-bottom: 10px;"><strong>Open the Gallery Tab:</strong> Install our <a href="/chrome-extension" style="color: #38bdf8; text-decoration: underline;">Chrome Extension</a> (works on Edge and Brave) or <a href="/firefox-extension" style="color: #38bdf8; text-decoration: underline;">Firefox Addon</a>, then load and log into the gallery.</li>
+      <li style="margin-bottom: 10px;"><strong>Enable Deep Scan:</strong> Open the extension before scrolling and toggle dynamic scanning so CSS <code>background-image</code> tiles, <code>&lt;picture&gt;</code> sources, and newly mounted nodes are captured.</li>
+      <li style="margin-bottom: 10px;"><strong>Pace Your Scroll:</strong> Scroll smoothly, pausing briefly per screen so lazy-loaded cards swap placeholder <code>data:</code> URIs for full CDN URLs before virtualization recycles them.</li>
+      <li style="margin-bottom: 10px;"><strong>Filter Noise:</strong> Set a minimum width (<code>400px</code>–<code>800px</code>) to drop avatars and badges. See our guide on <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8; text-decoration: underline;">filtering icons and tracking pixels</a> for exact rules.</li>
+      <li style="margin-bottom: 10px;"><strong>Export as ZIP:</strong> Select the verified assets and click Download All. For multi-thousand-image ZIP exports, compare batch limits on our <a href="/pricing" style="color: #38bdf8; text-decoration: underline;">Pro pricing page</a>.</li>
+    </ol>
+
+    <div style="background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 10px; padding: 20px; margin-bottom: 20px;">
+      <strong style="color: #a5b4fc; display: block; margin-bottom: 6px;">Pro Tip: Watch Your Scroll Speed</strong>
+      <p style="color: #d1d5db; font-size: 14.5px; line-height: 1.65; margin: 0;">
+        Jumping straight to <code>document.body.scrollHeight</code> often skips observer thresholds. Scrolling in 70% viewport steps gives every lazy-loader time to decode.
+      </p>
+    </div>
+  </section>
+
+  <section id="devtools-console-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      When a site uses aggressive DOM virtualization—deleting nodes from the top of the page as new ones load at the bottom—even a post-scroll DOM scan misses 80% of the gallery. The clean technical solution is to attach a <code>MutationObserver</code> combined with a periodic sweep inside Chrome or Firefox DevTools Console <em>before</em> auto-scrolling, storing every discovered full-resolution URL in a JavaScript <code>Map</code> keyed by normalized asset path.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Step-by-Step: Incremental Auto-Scroll Collector Script</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Open DevTools (<code>F12</code> or <code>Cmd+Opt+I</code>), switch to the <strong>Console</strong> tab, and run the script below. It parses <code>srcset</code> width descriptors to select the largest image candidate, checks CSS backgrounds, paces scrolling smoothly, stops automatically when the page height stops growing for five consecutive checks, and copies the deduplicated URL list to your clipboard (in Chromium DevTools via <code>copy()</code>).
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>(async () =&gt; {
+  const collected = new Map();
+  const minWidth = 400; // Raise to 800+ for high-res photography
+
+  const pickLargestFromSrcset = (srcset) =&gt; {
+    if (!srcset) return null;
+    return srcset
+      .split(',')
+      .map((entry) =&gt; {
+        const [url, desc] = entry.trim().split(/\s+/);
+        const weight = desc &amp;&amp; desc.endsWith('w') ? parseInt(desc, 10)
+          : desc &amp;&amp; desc.endsWith('x') ? parseFloat(desc) * 1000 : 0;
+        return { url, weight };
+      })
+      .filter((item) =&gt; item.url &amp;&amp; !item.url.startsWith('data:'))
+      .sort((a, b) =&gt; b.weight - a.weight)[0]?.url || null;
+  };
+
+  const scanRoot = (root = document) =&gt; {
+    root.querySelectorAll('img').forEach((img) =&gt; {
+      if (!img.complete || img.naturalWidth &lt; minWidth) return;
+      const best =
+        pickLargestFromSrcset(img.srcset) ||
+        img.dataset.src ||
+        img.currentSrc ||
+        img.src;
+      if (best &amp;&amp; best.startsWith('http')) {
+        const key = best.split('?')[0];
+        if (!collected.has(key)) collected.set(key, best);
+      }
+    });
+
+    root.querySelectorAll('[style*="background-image"]').forEach((el) =&gt; {
+      const bg = getComputedStyle(el).backgroundImage;
+      const match = bg &amp;&amp; bg.match(/url\(["']?(https?:[^"')]+)["']?\)/);
+      if (match &amp;&amp; el.clientWidth &gt;= minWidth) {
+        const key = match[1].split('?')[0];
+        if (!collected.has(key)) collected.set(key, match[1]);
+      }
+    });
+  };
+
+  const observer = new MutationObserver(() =&gt; scanRoot(document));
+  observer.observe(document.body, { childList: true, subtree: true, attributes: true });
+
+  let unchangedRounds = 0;
+  let lastHeight = 0;
+  while (unchangedRounds &lt; 5) {
+    scanRoot(document);
+    window.scrollBy({ top: Math.floor(window.innerHeight * 0.75), behavior: 'instant' });
+    await new Promise((r) =&gt; setTimeout(r, 900));
+
+    const currentHeight = document.documentElement.scrollHeight;
+    if (currentHeight === lastHeight &amp;&amp; window.innerHeight + window.scrollY &gt;= currentHeight - 10) {
+      unchangedRounds += 1;
+    } else {
+      unchangedRounds = 0;
+      lastHeight = currentHeight;
+    }
+  }
+
+  observer.disconnect();
+  scanRoot(document);
+  const urls = Array.from(collected.values());
+  console.log(`Captured ${urls.length} unique high-res image URLs:`, urls);
+  if (typeof copy === 'function') {
+    copy(urls.join('\n'));
+    console.log('Copied URL list to clipboard.');
+  }
+})();</code></pre>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Why Keying by Base Path Avoids Duplicate Variants</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Many CDNs append viewport-dependent query tokens like <code>?w=640&amp;q=75</code> when scrolled initially, then swap to <code>?w=1600&amp;q=85</code> once visible. Note that stripping query strings for deduplication works well for standard path-based assets, though if a gallery uses signed presigned URLs (<code>?X-Amz-Signature=...</code>) or ID queries (<code>?id=4829</code>), change the map key to <code>best</code> directly so distinct photos are not collapsed together.
+    </p>
+  </section>
+
+  <section id="network-har-api-extraction" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      DOM scraping is not always the cleanest path. When a gallery renders images inside a <code>&lt;canvas&gt;</code> element, obfuscates element attributes, or stalls after 100 scroll cycles, inspecting the network transport layer reveals the raw JSON data feeding the UI.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Exporting a HAR Archive to Extract Every Raw Asset URL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      In DevTools, open the <strong>Network</strong> tab, check <strong>Preserve log</strong>, filter by <strong>Img</strong> or <strong>Fetch/XHR</strong>, and scroll through the gallery. Once loaded, right-click any entry and choose <strong>Save all as HAR with content</strong>. A HAR file is plain JSON containing every requested image URL and API response body. You can extract every unique image URL locally in seconds with a short Node.js script:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>// extract-har.mjs — run with: node extract-har.mjs gallery.har &gt; urls.txt
+import fs from 'fs';
+
+const har = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const urls = new Set();
+
+for (const entry of har.log.entries) {
+  const mime = entry.response?.content?.mimeType || '';
+  const url = entry.request?.url || '';
+  if (mime.startsWith('image/') &amp;&amp; !mime.includes('svg')) {
+    const size = entry.response?.content?.size || 0;
+    if (size &gt; 25000) urls.add(url); // Skip files under 25 KB (icons/beacons)
+  }
+}
+
+console.log([...urls].join('\n'));</code></pre>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Batch Downloading the Extracted Manifest with aria2c</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Once you have <code>urls.txt</code> from either the DevTools console script or the HAR parser, avoid triggering 500 concurrent browser downloads that freeze your tab. Use a resilient CLI downloader like <code>aria2c</code> with polite concurrency limits, automatic retries, and resume support:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>aria2c -i urls.txt -d ./gallery-downloads -j 4 -x 2 --auto-file-renaming=true --retry-wait=3 --max-tries=5</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      If the CDN validates hotlinking via the <code>Referer</code> header, pass <code>--header="Referer: https://example.com/"</code> so every asset request mirrors a legitimate gallery page load.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. Comparing Infinite Scroll Extraction Workflows</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      Choosing the right method depends on whether the gallery requires authentication, unmounts off-screen DOM cards, or hides high-resolution URLs inside API responses. Use the comparison matrix below to pick the fastest reliable workflow:
+    </p>
+
+    <div class="table-wrapper" style="margin: 24px 0; overflow-x: auto; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; background: rgba(15, 23, 42, 0.7);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+        <thead>
+          <tr style="background: rgba(6, 182, 212, 0.12); color: #fff;">
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">Method</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">Handles Virtualized DOM</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">Uses Logged-In Session</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">Captures Full-Res Srcset</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">Best For</th>
+          </tr>
+        </thead>
+        <tbody style="color: #d1d5db;">
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong><a href="/" style="color: #38bdf8; text-decoration: none;">imagedownloader.org Web Tool</a></strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">No (initial HTML only)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Public URLs only</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Static galleries &amp; quick checks</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong><a href="/chrome-extension" style="color: #38bdf8; text-decoration: none;">Browser Extension (Chrome/Firefox)</a></strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes (with scroll scan)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes (HD resolver + filters)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Visual filtering &amp; 1-click ZIP</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong>DevTools MutationObserver Script</strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes (real-time Set)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Yes (custom parser)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">Windowed React/Vue feeds</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px;"><strong>Network HAR + aria2c</strong></td>
+            <td style="padding: 14px 16px;">Yes (network layer)</td>
+            <td style="padding: 14px 16px;">Yes</td>
+            <td style="padding: 14px 16px;">Raw transferred bytes</td>
+            <td style="padding: 14px 16px;">Large 1,000+ item archives</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Production galleries introduce subtle quirks. Fix the most common blockers below when you download images from infinite scroll galleries:
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Inner Scroll Containers Instead of Window</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      In app-shell layouts, <code>window.scrollY</code> stays at <code>0</code> because scrolling happens inside a nested container with <code>overflow-y: auto</code>. Locate the element where <code>el.scrollHeight &gt; el.clientHeight</code> and replace <code>window.scrollBy(...)</code> with <code>container.scrollBy(...)</code>.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">Blob URLs, Data URIs, and Expiring Presigned Links</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Some galleries render temporary <code>blob:https://...</code> handles that only resolve inside the active tab, or S3 links with short-lived signatures (<code>Expires=...</code>) that return HTTP <code>403</code> later. See our guide on <a href="/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8; text-decoration: underline;">how to download blob and data URL images</a>, or run <code>aria2c</code> immediately after extraction.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">HTTP 429 Throttling and Stalled Load-More Gates</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Many sites pause auto-loading after 3–5 batches behind a <em>Show more</em> button, or return <code>429 Too Many Requests</code> if polled too fast. Keep scroll pauses at <code>800ms</code>–<code>1500ms</code>, cap CLI threads at <code>-j 4</code>, and click any visible load-more button inside your loop.
+    </p>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?</summary>
+        <p>Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup.</p>
+      </details>
+      <details>
+        <summary>How do I download images from a virtualized gallery that removes off-screen elements?</summary>
+        <p>Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling.</p>
+      </details>
+      <details>
+        <summary>Is a web-based image downloader or a browser extension better for infinite scroll pages?</summary>
+        <p>A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response.</p>
+      </details>
+      <details>
+        <summary>How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?</summary>
+        <p>Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths.</p>
+      </details>
+      <details>
+        <summary>Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?</summary>
+        <p>Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP.</p>
+      </details>
+      <details>
+        <summary>What should I do if an auto-scroll script stops loading new images before the gallery ends?</summary>
+        <p>Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

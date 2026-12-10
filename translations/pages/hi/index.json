@@ -1,0 +1,1761 @@
+{
+  "routePath": "/",
+  "sourceFile": "index.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "8d43ffdeb33955d0e544954fcddd81933f0a94405a6d29937f48ffe25d8e1e23",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-07",
+  "createdAt": "2026-12-07T03:57:17.951Z",
+  "updatedAt": "2026-12-07T03:58:07.463Z",
+  "segments": {
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org का लोगो",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "मुख पृष्ठ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "इमेज डाउनलोडर",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "एक्सटेंशन ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "Chrome एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "Firefox एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "Edge एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "Brave एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "Opera एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "मोबाइल ऐप",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "परिचय",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "Pro लें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "attr:placeholder:1": {
+      "id": "attr:placeholder:1",
+      "kind": "attr",
+      "sourceText": "Paste website URL here (e.g., https://unsplash.com)",
+      "translatedText": "वेबसाइट का URL यहाँ पेस्ट करें (जैसे, https://unsplash.com)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "\r\n                Extract Images\r\n              ",
+      "translatedText": "\r\n                इमेज निकालें\r\n              ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Fetching webpage and parsing assets...",
+      "translatedText": "वेबपेज लिया जा रहा है और एसेट्स को पार्स किया जा रहा है...",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Search / Filter by Name",
+      "translatedText": "नाम के आधार पर खोजें / फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:placeholder:2": {
+      "id": "attr:placeholder:2",
+      "kind": "attr",
+      "sourceText": "Filter by keyword...",
+      "translatedText": "कीवर्ड के आधार पर फ़िल्टर करें...",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Min Width: ",
+      "translatedText": "न्यूनतम चौड़ाई: ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0px",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Min Height: ",
+      "translatedText": "दांया पिघलें ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.96
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0px",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Filter by Format",
+      "translatedText": "फ़ॉर्मेट के आधार पर फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Showing 0 images",
+      "translatedText": "0 इमेज दिखाई जा रही हैं",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "सभी चुनें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Deselect All",
+      "translatedText": "सभी अचयनित करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Download Selected ZIP (0)",
+      "translatedText": "चुनी हुई ZIP फ़ाइल डाउनलोड करें (0)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "Feature",
+      "translatedText": "प्रस्तुत करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "Get Firefox Addon",
+      "translatedText": "Firefox ऐडऑन पाएँ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime ($9.99)",
+      "translatedText": "Pro लाइफ़टाइम खरीदें ($9.99)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "इमेज डाउनलोडर",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Extract Images",
+      "translatedText": "इमेज निकालें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Downloading: 0 of 0 images (0%)",
+      "translatedText": "डाउनलोड हो रहा है: 0 में से 0 इमेज (0%)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:alt:4": {
+      "id": "attr:alt:4",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org का लोगो",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:aria-label:5": {
+      "id": "attr:aria-label:5",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "Google Play पर इमेज डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:alt:6": {
+      "id": "attr:alt:6",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "Google Play से इसे इंस्टॉल करें.",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.98
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "Chrome एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "Firefox ऐडऑन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "Edge एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "Brave एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "Opera एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनियता नीति",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "सहायता",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 1
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "सपोर्ट टीम से संपर्क करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो प्राइसिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "एक्सटेंशन इंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. सभी अधिकार सुरक्षित।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "प्राइवेसी को ध्यान में रखकर बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader - Save Web Images | imagedownloader.org",
+      "translatedText": "इमेज डाउनलोडर - वेब इमेज सेव करें | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Free image downloader tool. Paste any URL to download images from any website instantly. Filter by size and format, save as ZIP. No signup needed.",
+      "translatedText": "मुफ़्त इमेज डाउनलोडर टूल। किसी भी वेबसाइट से तुरंत इमेज डाउनलोड करने के लिए कोई भी URL पेस्ट करें। साइज़ और फ़ॉर्मेट के आधार पर फ़िल्टर करें, ZIP के रूप में सेव करें। साइन अप करने की ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader — Download Any Web Image",
+      "translatedText": "इमेज डाउनलोडर — कोई भी वेब इमेज डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader, image downloader online, download images from website, free image downloader, bulk image downloader, save images from webpage, photo downloader, image saver, extract images from URL",
+      "translatedText": "इमेज डाउनलोडर, इमेज डाउनलोडर ऑनलाइन, वेबसाइट से इमेज डाउनलोड करें, मुफ़्त इमेज डाउनलोडर, बल्क इमेज डाउनलोडर, वेबपेज से इमेज सेव करें, फ़ोटो डाउनलोडर, इमेज सेवर, URL से इमेज निकालें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader — Download Any Web Image",
+      "translatedText": "इमेज डाउनलोडर — कोई भी वेब इमेज डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Free image downloader. Paste any URL to extract, filter, and download all images from any website. Save as ZIP. No signup needed.",
+      "translatedText": "मुफ़्त इमेज डाउनलोडर। किसी भी वेबसाइट से सभी इमेज निकालने, फ़िल्टर करने और डाउनलोड करने के लिए कोई भी URL पेस्ट करें। ZIP के रूप में सेव करें। साइन अप करने की ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader — imagedownloader.org",
+      "translatedText": "इमेज डाउनलोडर — imagedownloader.org",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Free image downloader. Extract, filter, and download all website images instantly. No signup required.",
+      "translatedText": "फ़्री इमेज डाउनलोडर। सभी वेबसाइट इमेज को तुरंत एक्सट्रैक्ट करें, फ़िल्टर करें और डाउनलोड करें। साइन अप करने की ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:1.@graph[0].description": {
+      "id": "jsonld:1.@graph[0].description",
+      "kind": "jsonld",
+      "sourceText": "Free browser extension to download images from any website. Available on Chrome, Firefox, and Edge.",
+      "translatedText": "किसी भी वेबसाइट से इमेज डाउनलोड करने के लिए मुफ़्त ब्राउज़र एक्सटेंशन। Chrome, Firefox और Edge पर उपलब्ध है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Free image downloader tool. Paste any website URL to extract, filter, and download all images instantly. Save as ZIP.",
+      "translatedText": "मुफ़्त इमेज डाउनलोडर टूल। सभी इमेज को तुरंत निकालने, फ़िल्टर करने और डाउनलोड करने के लिए किसी भी वेबसाइट का URL पेस्ट करें। ZIP के रूप में सेव करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[0].name": {
+      "id": "jsonld:2.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is this online image downloader free?",
+      "translatedText": "क्या यह ऑनलाइन इमेज डाउनलोडर मुफ़्त है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes! The online tool on our homepage is 100% free. You can paste any website URL and extract and download images without registration or limits.",
+      "translatedText": "हाँ! हमारे होमपेज पर मौजूद ऑनलाइन टूल 100% मुफ़्त है। आप किसी भी वेबसाइट का URL पेस्ट कर सकते हैं और बिना रजिस्ट्रेशन या किसी सीमा के इमेज निकाल सकते हैं और डाउनलोड कर सकते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[1].name": {
+      "id": "jsonld:2.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Does it work on all websites?",
+      "translatedText": "क्या यह सभी वेबसाइटों पर काम करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, our tool extracts images from almost any public website. If a site uses custom loading blocks, you can download our Chrome or Firefox extensions to bypass browser restrictions and scrape them locally.",
+      "translatedText": "हाँ, हमारा टूल लगभग किसी भी सार्वजनिक वेबसाइट से इमेज निकालता है। अगर कोई साइट कस्टम लोडिंग ब्लॉक का इस्तेमाल करती है, तो आप ब्राउज़र की पाबंदियों को दरकिनार करने और उन्हें स्थानीय रूप से स्क्रैप करने के लिए हमारे Chrome या Firefox एक्सटेंशन डाउनलोड कर सकते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[2].name": {
+      "id": "jsonld:2.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "What image formats does it support?",
+      "translatedText": "यह किन इमेज फ़ॉर्मेट को सपोर्ट करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "It supports and extracts all web-based image formats including PNG, JPG/JPEG, WEBP, SVG, GIF, BMP, and ICO files.",
+      "translatedText": "यह PNG, JPG/JPEG, WEBP, SVG, GIF, BMP और ICO फ़ाइलों सहित सभी वेब-आधारित इमेज फ़ॉर्मेट को सपोर्ट करता है और उन्हें एक्सट्रैक्ट करता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[3].name": {
+      "id": "jsonld:2.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Can I download images in a ZIP format?",
+      "translatedText": "क्या मैं इमेज को ZIP फ़ॉर्मेट में डाउनलोड कर सकता/सकती हूँ?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Absolutely. You can select individual images or click 'Select All' and download them compiled together in a single ZIP file instantly.",
+      "translatedText": "बिल्कुल। आप अलग-अलग इमेज चुन सकते हैं या 'सभी चुनें' पर क्लिक करके उन्हें तुरंत एक ही ZIP फ़ाइल में इकट्ठा करके डाउनलोड कर सकते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[4].name": {
+      "id": "jsonld:2.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "इमेज डाउनलोडर क्या होता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[5].name": {
+      "id": "jsonld:2.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "How do I download images from a URL?",
+      "translatedText": "मैं किसी URL से इमेज कैसे डाउनलोड करूँ?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "An image downloader is a tool that lets you extract and save images from any website. Instead of right-clicking and saving each image one by one, an image downloader scans the entire webpage, shows you all images, and lets you download them individually or all at once as a ZIP file.",
+      "translatedText": "इमेज डाउनलोडर एक ऐसा टूल है, जिसकी मदद से आप किसी भी वेबसाइट से इमेज निकाल सकते हैं और उन्हें सेव कर सकते हैं। हर इमेज पर राइट-क्लिक करके उसे एक-एक करके सेव करने के बजाय, इमेज डाउनलोडर पूरे वेबपेज को स्कैन करता है, आपको सभी इमेज दिखाता है और आपको उन्हें अलग-अलग या एक साथ ZIP फ़ाइल के रूप में डाउनलोड करने की सुविधा देता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "\r\n          100% Free Online Image Downloader\r\n        ",
+      "translatedText": "\r\n          100% मुफ़्त ऑनलाइन इमेज डाउनलोडर\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "jsonld:2.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Go to imagedownloader.org, paste the webpage URL into the input box, and click Extract Images. Our image downloader will scan the page and show you every image found. Select the ones you want and click download — it is completely free and requires no signup.",
+      "translatedText": "imagedownloader.org पर जाएँ, वेबपेज का URL इनपुट बॉक्स में पेस्ट करें और 'इमेजेज़ निकालें' पर क्लिक करें। हमारा इमेज डाउनलोडर पेज को स्कैन करेगा और आपको हर एक इमेज दिखाएगा, जो उसे मिलेगी। आप जिन इमेज को डाउनलोड करना चाहते हैं, उन्हें चुनें और डाउनलोड पर क्लिक करें — यह पूरी तरह से मुफ़्त है और इसके लिए साइन अप करने की कोई ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Instantly.",
+      "translatedText": "तुरंत",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.97
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Image Downloader — Download Images ",
+      "translatedText": "इमेज डाउनलोडर — इमेज डाउनलोड करें ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "The #1 free image downloader tool. Paste any website URL to extract, filter, and download all images instantly. Save individually or as a ZIP archive. No signup required.",
+      "translatedText": "नंबर 1 मुफ़्त इमेज डाउनलोडर टूल। सभी इमेज को तुरंत निकालने, फ़िल्टर करने और डाउनलोड करने के लिए किसी भी वेबसाइट का URL पेस्ट करें। अलग-अलग या ZIP आर्काइव के रूप में सेव करें। साइन अप करने की ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "How Our Image Downloader Works",
+      "translatedText": "हमारा इमेज डाउनलोडर कैसे काम करता है",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "Extracting images from any website has never been easier. Just follow these three simple steps.",
+      "translatedText": "किसी भी वेबसाइट से इमेज निकालना कभी इतना आसान नहीं रहा। बस इन तीन आसान चरणों का पालन करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Paste the Link",
+      "translatedText": "लिंक पेस्ट करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "Copy any webpage link containing the images you want, paste it into our input box above, and click Extract.",
+      "translatedText": "अपनी मनचाही इमेज वाले किसी भी वेबपेज का लिंक कॉपी करें, उसे ऊपर दिए गए हमारे इनपुट बॉक्स में पेस्ट करें और 'एक्सट्रैक्ट करें' पर क्लिक करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "Filter & Select",
+      "translatedText": "फ़िल्टर करें और चुनें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Bulk Download",
+      "translatedText": "बल्क डाउनलोड",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Use our advanced filters to sort by image dimensions (width/height), type, or name. Toggle selection checklist.",
+      "translatedText": "इमेज के डाइमेंशन (चौड़ाई/ऊँचाई), प्रकार या नाम के आधार पर सॉर्ट करने के लिए हमारे एडवांस फ़िल्टर का इस्तेमाल करें। सिलेक्शन चेकलिस्ट को टॉगल करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Image Downloader Features",
+      "translatedText": "इमेज डाउनलोडर की खूबियाँ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Download individual files directly or export all selected assets packed neatly inside a single ZIP file.",
+      "translatedText": "अलग-अलग फ़ाइलों को सीधे डाउनलोड करें या चुनी हुई सभी एसेट्स को एक ही ZIP फ़ाइल में व्यवस्थित ढंग से पैक करके एक्सपोर्ट करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "Bulk ZIP Export",
+      "translatedText": "बल्क ZIP एक्सपोर्ट",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "The ultimate image downloader toolkit to scrape and save image assets for designers, web developers, and marketing experts.",
+      "translatedText": "डिजाइनर्स, वेब डेवलपर्स और मार्केटिंग एक्सपर्ट्स के लिए इमेज एसेट्स को स्क्रैप करने और सेव करने का बेहतरीन इमेज डाउनलोडर टूलकिट।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Compile all selected files into a single, light ZIP archive without any rate limits.",
+      "translatedText": "सभी चुनी हुई फ़ाइलों को बिना किसी रेट लिमिट के एक ही, हल्की-फुल्की ZIP आर्काइव में कंपाइल करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Smart URL Resolving",
+      "translatedText": "स्मार्ट URL रिज़ॉल्यूशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Automatically resolves relative links (`/images/pic.png`) and sources into fully valid absolute URLs.",
+      "translatedText": "रिलेटिव लिंक्स (`/images/pic.png`) और सोर्स को अपने-आप पूरी तरह से मान्य ऐब्सल्यूट URL में बदल देता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "Resolution Filtering",
+      "translatedText": "रिज़ॉल्यूशन फ़िल्टरिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "Lazy-load Extraction",
+      "translatedText": "लेज़ी-लोड एक्सट्रैक्शन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Quickly ignore tiny icons, tracking pixels, or layout files by setting minimum width/height rules.",
+      "translatedText": "न्यूनतम चौड़ाई/ऊँचाई के नियम सेट करके छोटे आइकन्स, ट्रैकिंग पिक्सल या लेआउट फ़ाइलों को तुरंत अनदेखा करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Alt Text Searching",
+      "translatedText": "ऑल्ट टेक्स्ट सर्चिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Extracts files matching advanced web standards: standard `src`, lazy `data-src`, or inline background images.",
+      "translatedText": "एडवांस्ड वेब स्टैंडर्ड से मेल खाने वाली फ़ाइलें निकालें: स्टैंडर्ड `src`, लेज़ी `data-src`, या इनलाइन बैकग्राउंड इमेज।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Client-side Processing",
+      "translatedText": "क्लाइंट-साइड प्रोसेसिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Search image filenames and context alt tags dynamically to find specific visuals faster.",
+      "translatedText": "खास विज़ुअल्स को तेज़ी से ढूँढने के लिए इमेज फ़ाइल नामों और कॉन्टेक्स्ट alt टैग्स में डायनामिक रूप से सर्च करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "Your privacy is guaranteed. Images are rendered and zipped entirely inside your browser locally.",
+      "translatedText": "आपकी निजता की गारंटी है। इमेजेज़ को पूरी तरह से आपके ब्राउज़र के अंदर ही लोकल रूप से रेंडर और ज़िप किया जाता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Image Downloader: Online Tool vs Browser Extension",
+      "translatedText": "इमेज डाउनलोडर: ऑनलाइन टूल बनाम ब्राउज़र एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "While our online image downloader is free, browser security constraints limit what it can scan. Upgrade to the browser extension for ultimate access.",
+      "translatedText": "हालाँकि हमारा ऑनलाइन इमेज डाउनलोडर मुफ़्त है, लेकिन ब्राउज़र की सुरक्षा से जुड़ी पाबंदियाँ इसकी स्कैनिंग क्षमता को सीमित करती हैं। बेहतरीन ऐक्सेस के लिए ब्राउज़र एक्सटेंशन पर अपग्रेड करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Online Tool (Free)",
+      "translatedText": "ऑनलाइन टूल (मुफ़्त)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Extension (Pro - $9.99)",
+      "translatedText": "एक्सटेंशन (प्रो - $9.99)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Extension (Free)",
+      "translatedText": "एक्सटेंशन (मुफ़्त)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " (Unlimited)",
+      "translatedText": " अनलिमिटेड",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Bulk Download Page Images",
+      "translatedText": "पेज की इमेज बल्क में डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Filter by dimensions & format",
+      "translatedText": "डाइमेंशन और फ़ॉर्मेट के आधार पर फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Bypass logins/captchas",
+      "translatedText": "लॉगिन/कैप्चा को बाइपास करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": " (Fails on auth pages)",
+      "translatedText": " (ऑथ पेज पर काम नहीं करता)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " (Runs in tab)",
+      "translatedText": " (टैब में चलता है)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Instagram, Pinterest, Amazon HD Resolvers",
+      "translatedText": "Instagram, Pinterest, Amazon HD रिज़ॉल्वर",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " (Fetches full-size)",
+      "translatedText": " (फ़ुल-साइज़ लाता है)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Auto-scroll lazy loading",
+      "translatedText": "ऑटो-स्क्रॉल लेज़ी लोडिंग",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "WebP to JPG converter tool",
+      "translatedText": "WebP से JPG में कन्वर्ट करने का टूल",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Download the Image Downloader Extension",
+      "translatedText": "इमेज डाउनलोडर एक्सटेंशन डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Automate page scroll, bypass CORS restrictions on protected domains, and fetch full-size HD sources on Instagram, Amazon, Pinterest, and Shopify.",
+      "translatedText": "पेज स्क्रॉल को ऑटोमेट करें, सुरक्षित डोमेन पर CORS प्रतिबंधों को बाइपास करें और Instagram, Amazon, Pinterest और Shopify पर फ़ुल-साइज़ HD सोर्स फ़ेच करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "Chrome एक्सटेंशन इंस्टॉल करें",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "The Comprehensive Web Image Scraping Manual",
+      "translatedText": "व्यापक वेब इमेज स्क्रैपिंग मैनुअल",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "\r\n          The ",
+      "translatedText": "\r\n          खेत ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.99
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "\r\n          In the modern digital landscape, visual content is a cornerstone of branding, web development, research, and communication. Whether you are a web designer constructing mood boards, a product owner conducting variant audits, or an AI researcher gathering datasets for computer vision models, manually right-clicking and saving individual images is a major bottleneck. \r\n        ",
+      "translatedText": "\r\n          आधुनिक डिजिटल परिदृश्य में, विज़ुअल कॉन्टेंट ब्रांडिंग, वेब डेवलपमेंट, रिसर्च और कम्युनिकेशन का आधार है। चाहे आप मूड बोर्ड बनाने वाले वेब डिज़ाइनर हों, वैरिएंट ऑडिट करने वाले प्रोडक्ट ओनर हों या कंप्यूटर विज़न मॉडल के लिए डेटासेट इकट्ठा करने वाले AI रिसर्चर हों, मैन्युअल रूप से राइट-क्लिक करके अलग-अलग इमेज सेव करना एक बड़ी रुकावट है। \r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": " utility on ",
+      "translatedText": " यूटिलिटी चालू है ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " is engineered to eliminate this manual workflow. By parsing webpage HTML document models in real-time, our tool identifies every embedded image path, layout background style, and vector icon. This guide details how to leverage our online engine and browser extensions to optimize your asset collection workflow.\r\n        ",
+      "translatedText": " इस मैन्युअल वर्कफ़्लो को खत्म करने के लिए डिज़ाइन किया गया है। वेबपेज के HTML डॉक्यूमेंट मॉडल को रीयल-टाइम में पार्स करके, हमारा टूल हर एम्बेडेड इमेज के पाथ, लेआउट की बैकग्राउंड स्टाइल और वेक्टर आइकन की पहचान करता है। इस गाइड में बताया गया है कि अपने एसेट कलेक्शन वर्कफ़्लो को ऑप्टिमाइज़ करने के लिए हमारे ऑनलाइन इंजन और ब्राउज़र एक्सटेंशन का फ़ायदा कैसे उठाया जाए।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "1. Step-by-Step Bulk Download Workflow",
+      "translatedText": "1. स्टेप-बाय-स्टेप बल्क डाउनलोड वर्कफ़्लो",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\r\n          To begin scraping, navigate to the top of our homepage, paste the target website link into the URL input bar, and click ",
+      "translatedText": "\r\n          स्क्रैपिंग शुरू करने के लिए, हमारे होमपेज के सबसे ऊपर जाएँ, टारगेट वेबसाइट का लिंक URL इनपुट बार में पेस्ट करें और क्लिक करें ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": ". Our remote parsing nodes will retrieve the page content, inspect all element tags, and compile a responsive preview gallery grid of all visual elements within seconds.\r\n        ",
+      "translatedText": ". हमारे रिमोट पार्सिंग नोड पेज की सामग्री को रिट्रीव करेंगे, सभी एलिमेंट टैग्स की जाँच करेंगे और कुछ ही सेकंड में सभी विज़ुअल एलिमेंट्स की एक रिस्पॉन्सिव प्रीव्यू गैलरी ग्रिड तैयार करेंगे।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "\r\n          Once the preview grid loads, you can use our dynamic controls to refine your download list:\r\n        ",
+      "translatedText": "\r\n          प्रीव्यू ग्रिड लोड होने के बाद, आप अपनी डाउनलोड लिस्ट को बेहतर बनाने के लिए हमारे डायनामिक कंट्रोल का इस्तेमाल कर सकते हैं:\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Resolution Filtering:",
+      "translatedText": "रिज़ॉल्यूशन फ़िल्टरिंग:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Keyword Search:",
+      "translatedText": "कीवर्ड से खोजें:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " Move the width and height sliders to establish a minimum size threshold (e.g. 300px). This instantly filters out tracking pixels, divider lines, and interface icons, leaving only high-quality photos.",
+      "translatedText": " न्यूनतम आकार की सीमा (जैसे 300px) तय करने के लिए चौड़ाई और ऊँचाई के स्लाइडर को चलाएँ। इससे ट्रैकिंग पिक्सल, डिवाइडर लाइनों और इंटरफ़ेस आइकन तुरंत फ़िल्टर हो जाते हैं और सिर्फ़ उच्च गुणवत्ता वाली फ़ोटो ही बचती हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Format Selection:",
+      "translatedText": "फ़ॉर्मेट का चयन:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " Type specific words into the search input. The grid will dynamically filter filenames and image alt attributes, letting you locate target assets immediately.",
+      "translatedText": " सर्च इनपुट में खास शब्द टाइप करें। ग्रिड फ़ाइल नाम और इमेज के alt एट्रीब्यूट को डायनामिक रूप से फ़िल्टर करेगा, जिससे आप टारगेट एसेट्स को तुरंत ढूँढ सकेंगे।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "2. Bypassing Cross-Origin (CORS) Blockages",
+      "translatedText": "2. क्रॉस-ओरिजिन (CORS) ब्लॉकेज को बाइपास करना",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " Toggle PNG, JPG, or WEBP checkboxes to target only preferred file formats.",
+      "translatedText": " सिर्फ़ पसंदीदा फ़ाइल फ़ॉर्मेट को टारगेट करने के लिए PNG, JPG या WEBP चेकबॉक्स टॉगल करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "\r\n          Web security protocols, specifically **Cross-Origin Resource Sharing (CORS)**, restrict websites from loading files from other domains unless explicit permission headers are sent. When using online web tools to scrape images, CORS blockages can cause preview elements to render blank or block download scripts.\r\n        ",
+      "translatedText": "\r\n          वेब सुरक्षा प्रोटोकॉल, विशेष रूप से **क्रॉस-ओरिजिन रिसोर्स शेयरिंग (CORS)**, वेबसाइटों को अन्य डोमेन से फ़ाइलें लोड करने से रोकते हैं, जब तक कि स्पष्ट अनुमति हेडर न भेजे जाएँ। इमेज को स्क्रैप करने के लिए ऑनलाइन वेब टूल्स का इस्तेमाल करते समय, CORS ब्लॉकेज की वजह से प्रीव्यू एलिमेंट खाली दिखाई दे सकते हैं या डाउनलोड स्क्रिप्ट ब्लॉक हो सकती हैं।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "\r\n          Our browser extensions solve this security challenge. Because extensions execute client-side directly within your active browser tab, they inherit your browser's cross-origin trust permissions. This enables the extension to read and download images from any CDN or third-party host without triggering CORS errors, providing access that traditional online scrapers cannot match.\r\n        ",
+      "translatedText": "\r\n          हमारे ब्राउज़र एक्सटेंशन इस सुरक्षा चुनौती का समाधान करते हैं। चूँकि एक्सटेंशन क्लाइंट-साइड पर सीधे आपके सक्रिय ब्राउज़र टैब के अंदर ही काम करते हैं, इसलिए वे आपके ब्राउज़र की क्रॉस-ओरिजिन ट्रस्ट परमिशन को अपना लेते हैं। यह एक्सटेंशन को किसी भी CDN या थर्ड-पार्टी होस्ट से CORS एरर को ट्रिगर किए बिना इमेज को पढ़ने और डाउनलोड करने में सक्षम बनाता है, जिससे ऐसी एक्सेस मिलती है, जो पारंपरिक ऑनलाइन स्क्रैपर्स के लिए संभव नहीं है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "3. Optimizing for E-Commerce and Social Media Domains",
+      "translatedText": "3. ई-कॉमर्स और सोशल मीडिया डोमेन के लिए ऑप्टिमाइज़ करना",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "\r\n          Different platforms structure their visual media assets in unique ways. ImageMaster includes built-in resolvers optimized for the web's most popular visual platforms:\r\n        ",
+      "translatedText": "\r\n          अलग-अलग प्लैटफ़ॉर्म अपने विज़ुअल मीडिया एसेट्स को अलग-अलग तरीकों से स्ट्रक्चर करते हैं। ImageMaster में वेब के सबसे लोकप्रिय विज़ुअल प्लैटफ़ॉर्म के लिए ऑप्टिमाइज़ किए गए बिल्ट-इन रिज़ॉल्वर शामिल हैं:\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Shopify & WooCommerce Platforms",
+      "translatedText": "Shopify और WooCommerce प्लैटफ़ॉर्म",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "\r\n              Online stores often display variants of products in small thumbnail carousels, while serving original high-definition files in the background. Our scraper detects e-commerce image patterns and automatically swaps out thumbnail source paths for the primary high-resolution files, allowing you to save master product photos in one click.\r\n            ",
+      "translatedText": "\r\n              ऑनलाइन स्टोर अक्सर उत्पादों के वैरिएंट को छोटे थंबनेल कैरोसेल में दिखाते हैं, जबकि बैकग्राउंड में ओरिजिनल हाई-डेफ़िनिशन फ़ाइलें सर्व करते हैं। हमारा स्क्रैपर ई-कॉमर्स इमेज पैटर्न का पता लगाता है और थंबनेल सोर्स पाथ को अपने-आप प्राइमरी हाई-रिज़ॉल्यूशन फ़ाइलों से बदल देता है, जिससे आप सिर्फ़ एक क्लिक में मास्टर प्रोडक्ट फ़ोटो सेव कर सकते हैं।\r\n            ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "Pinterest, Behance & Dribbble boards",
+      "translatedText": "Pinterest, Behance और Dribbble बोर्ड",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Social Media Feeds (Instagram, Twitter/X)",
+      "translatedText": "सोशल मीडिया फ़ीड (Instagram, Twitter/X)",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "\r\n              Creative portfolio sites protect visual files by disabling standard context menus or placing transparent pointer-event cover divs over images. ImageMaster bypasses these layers by scanning the HTML elements directly. This allows designers to download layout examples and mood board templates in high quality.\r\n            ",
+      "translatedText": "\r\n              क्रिएटिव पोर्टफ़ोलियो साइटें स्टैंडर्ड कॉन्टेक्स्ट मेन्यू को डिसेबल करके या इमेज के ऊपर ट्रांसपेरेंट पॉइंटर-इवेंट कवर div रखकर विज़ुअल फ़ाइलों की सुरक्षा करती हैं। ImageMaster सीधे HTML एलिमेंट्स को स्कैन करके इन लेयर्स को बाईपास कर देता है। इससे डिज़ाइनर्स को उच्च गुणवत्ता में लेआउट के उदाहरण और मूड बोर्ड के टेम्पलेट डाउनलोड करने की सुविधा मिलती है।\r\n            ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "4. Dynamic JavaScript & Lazy-Loaded Content",
+      "translatedText": "4. डायनेमिक JavaScript और लेज़ी-लोडेड कॉन्टेंट",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "\r\n              Social networks hide their images behind login portals and write-protect scripts. Since our browser extensions run within your authenticated tab session, you can open the extension popup while browsing your feed and extract the loaded graphics immediately.\r\n            ",
+      "translatedText": "\r\n              सोशल नेटवर्क अपने इमेज को लॉगिन पोर्टल्स और राइट-प्रोटेक्ट स्क्रिप्ट के पीछे छिपाते हैं। चूँकि हमारे ब्राउज़र एक्सटेंशन आपके ऑथेंटिकेटेड टैब सेशन के अंदर काम करते हैं, इसलिए आप अपनी फ़ीड ब्राउज़ करते समय एक्सटेंशन पॉपअप खोल सकते हैं और लोड किए गए ग्राफ़िक्स को तुरंत निकाल सकते हैं।\r\n            ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "\r\n          Many modern websites use dynamic rendering frameworks (like React, Vue, or Angular) and implement **lazy loading** to optimize initial load times. Under a lazy-loading setup, images are only loaded from the server as the user scrolls down the page.\r\n        ",
+      "translatedText": "\r\n          कई आधुनिक वेबसाइटें डायनामिक रेंडरिंग फ़्रेमवर्क (जैसे React, Vue, या Angular) का इस्तेमाल करती हैं और शुरुआती लोड होने के समय को ऑप्टिमाइज़ करने के लिए **लेज़ी लोडिंग** को लागू करती हैं। लेज़ी-लोडिंग सेटअप के तहत, इमेज सर्वर से तभी लोड की जाती हैं, जब यूज़र पेज पर नीचे की ओर स्क्रॉल करता है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\r\n          If you run a scraper on a lazy-loaded page immediately upon opening it, you will only capture the top-most images. To solve this, our Pro Extension features an **Auto-Scroll** utility. Once activated, it automatically scrolls down the page at a controlled rate, triggering all lazy-load hooks and compiling the entire gallery of images for download.\r\n        ",
+      "translatedText": "\r\n          अगर आप किसी लेज़ी-लोडेड पेज को खोलते ही उस पर स्क्रैपर चलाते हैं, तो आपको सिर्फ़ सबसे ऊपर की इमेजें ही कैप्चर होंगी। इसे हल करने के लिए, हमारे Pro एक्सटेंशन में **ऑटो-स्क्रॉल** यूटिलिटी मौजूद है। एक बार सक्रिय होने के बाद, यह नियंत्रित गति से स्वचालित रूप से पेज को नीचे स्क्रोल करता है, जिससे सभी लेज़ी-लोड हुक ट्रिगर होते हैं और डाउनलोड के लिए इमेज की पूरी गैलरी को कंपाइल किया जाता है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "5. Format Conversion: WebP to JPG/PNG",
+      "translatedText": "5. फ़ॉर्मेट कन्वर्ज़न: WebP से JPG/PNG में",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "\r\n          Modern web standards encourage sites to serve images in Google's **WebP** format due to its superior compression. However, many editing programs and offline databases still require traditional JPG or PNG files.\r\n        ",
+      "translatedText": "\r\n          आधुनिक वेब स्टैंडर्ड साइट्स को Google के **WebP** फ़ॉर्मेट में इमेज सर्व करने के लिए प्रोत्साहित करते हैं, क्योंकि इसमें कम्प्रेशन की बेहतर सुविधा होती है। हालाँकि, कई एडिटिंग प्रोग्राम और ऑफ़लाइन डेटाबेस के लिए अभी भी पारंपरिक JPG या PNG फ़ाइलों की ज़रूरत होती है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "\r\n          ImageMaster features a built-in client-side format converter. Free users can drag and drop downloaded WebP images into the app's converter pane to convert them to JPG or PNG files. Pro users can enable automated bulk conversion, which translates WebP graphics to PNG/JPG on the fly during the download process.\r\n        ",
+      "translatedText": "\r\n          ImageMaster में एक बिल्ट-इन क्लाइंट-साइड फ़ॉर्मेट कन्वर्टर मौजूद है। फ़्री यूज़र डाउनलोड की गई WebP इमेज को ऐप के कन्वर्टर पेन में ड्रैग एंड ड्रॉप करके उन्हें JPG या PNG फ़ाइलों में कन्वर्ट कर सकते हैं। Pro यूज़र ऑटोमेटेड बल्क कन्वर्ज़न को चालू कर सकते हैं, जो डाउनलोड की प्रक्रिया के दौरान WebP ग्राफ़िक्स को तुरंत PNG/JPG में बदल देता है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "6. Intellectual Property & Copyright Compliance",
+      "translatedText": "6. बौद्धिक संपदा और कॉपीराइट का अनुपालन",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "\r\n          When utilizing an image downloader to compile visual resources from across the web, it is essential to understand that downloading an asset does not grant you ownership or licensing rights. Bypassing right-click protection scripts or downloading images from Google search index databases does not substitute for obtaining legal permission from creators.\r\n        ",
+      "translatedText": "\r\n          जब वेब से विज़ुअल रिसोर्स इकट्ठा करने के लिए इमेज डाउनलोडर का इस्तेमाल किया जाता है, तो यह समझना ज़रूरी है कि किसी एसेट को डाउनलोड करने से आपको उसका मालिकाना हक या लाइसेंसिंग अधिकार नहीं मिलते। राइट-क्लिक प्रोटेक्शन स्क्रिप्ट को बाइपास करना या Google सर्च इंडेक्स डेटाबेस से इमेज डाउनलोड करना, क्रिएटर्स से कानूनी अनुमति लेने का विकल्प नहीं है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "\r\n          Before incorporating downloaded visuals into commercial websites, marketing flyers, client presentations, or social media campaigns, verify the asset's license:\r\n        ",
+      "translatedText": "\r\n          डाउनलोड किए गए विज़ुअल को कमर्शियल वेबसाइटों, मार्केटिंग फ़्लायर्स, क्लाइंट प्रेज़ेंटेशन या सोशल मीडिया कैम्पेन में शामिल करने से पहले, एसेट के लाइसेंस की पुष्टि करें:\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Creative Commons Zero (CC0):",
+      "translatedText": "क्रिएटिव कॉमन्स ज़ीरो (CC0):",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": " Visuals marked as CC0 or public domain can be used freely for both personal and commercial projects without requiring attribution.",
+      "translatedText": " CC0 या सार्वजनिक डोमेन के रूप में चिह्नित विज़ुअल का इस्तेमाल व्यक्तिगत और व्यावसायिक दोनों तरह के प्रोजेक्ट्स के लिए बिना किसी एट्रिब्यूशन की ज़रूरत के किया जा सकता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "Attribution Needed (CC-BY):",
+      "translatedText": "एट्रीब्यूशन ज़रूरी है (CC-BY):",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " You are free to use and modify the file, but you must provide credit to the original creator.",
+      "translatedText": " आप फ़ाइल का इस्तेमाल करने और उसमें बदलाव करने के लिए स्वतंत्र हैं, लेकिन आपको इसके मूल निर्माता को श्रेय देना होगा।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Non-Commercial (CC-NC):",
+      "translatedText": "गैर-वाणिज्यिक (CC-NC):",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": " Visual assets are restricted to personal or educational projects only; they cannot be utilized to generate profit.",
+      "translatedText": " विज़ुअल एसेट्स का इस्तेमाल सिर्फ़ निजी या शैक्षणिक प्रोजेक्ट्स के लिए किया जा सकता है; उनका इस्तेमाल मुनाफ़ा कमाने के लिए नहीं किया जा सकता।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "7. Post-Download Image Optimization Tips",
+      "translatedText": "7. डाउनलोड के बाद इमेज ऑप्टिमाइज़ेशन से जुड़े सुझाव",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Resize to fit dimensions:",
+      "translatedText": "आयामों के मुताबिक आकार बदलने के लिए:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "\r\n          Extracting files is merely the first phase of the design workflow. Placing large, uncompressed 10MB camera assets directly onto a web server causes server load delays and hurts SEO rankings. Once you have bulk saved your visual resources, apply these optimization strategies:\r\n        ",
+      "translatedText": "\r\n          फ़ाइलों को एक्सट्रैक्ट करना डिज़ाइन वर्कफ़्लो का बस पहला चरण है। बड़े, अनकम्प्रेस्ड 10MB के कैमरा एसेट्स को सीधे वेब सर्वर पर रखने से सर्वर लोड में देरी होती है और इससे SEO रैंकिंग पर बुरा असर पड़ता है। अपने विज़ुअल रिसोर्स बल्क में सेव करने के बाद, इन ऑप्टिमाइज़ेशन रणनीतियों को लागू करें:\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "Run compression algorithms:",
+      "translatedText": "कम्प्रेशन एल्गोरिदम चलाएँ:",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " If an image container on your landing page is only 400px wide, do not serve a 4000px wide asset. Downscale the file using standard image editors before deploying it to production.\r\n        ",
+      "translatedText": " अगर आपके लैंडिंग पेज पर मौजूद इमेज कंटेनर की चौड़ाई सिर्फ़ 400 पिक्सेल है, तो 4000 पिक्सेल चौड़ी कोई एसेट सर्व न करें। फ़ाइल को प्रोडक्शन में भेजने से पहले स्टैंडर्ड इमेज एडिटर्स का इस्तेमाल करके उसका आकार छोटा करें।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "8. Troubleshooting CDN & Firewall Security Blocks",
+      "translatedText": "8. CDN और फ़ायरवॉल सिक्योरिटी ब्लॉक से जुड़ी समस्याओं का समाधान करना",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": " Run your image batches through client-side lossy compressors to strip out metadata headers and optimize file size without sacrificing noticeable visual quality.\r\n        ",
+      "translatedText": " अपने इमेज बैच को क्लाइंट-साइड लॉस-युक्त कंप्रेशर्स के ज़रिए रन करें, ताकि मेटाडेटा हेडर हटाए जा सकें और फ़ाइल का आकार ऑप्टिमाइज़ किया जा सके, बिना विज़ुअल क्वालिटी में किसी तरह के ध्यान देने लायक बदलाव के।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "\r\n          Some websites restrict traffic requests using security layers like Cloudflare, Akamai, or AWS Shield. If you paste a URL into our online web tool and receive an empty list or error code, the target site's firewall is likely blocking the automated query.\r\n        ",
+      "translatedText": "\r\n          कुछ वेबसाइटें Cloudflare, Akamai या AWS Shield जैसे सुरक्षा लेयर्स का इस्तेमाल करके ट्रैफ़िक अनुरोधों पर पाबंदियाँ लगाती हैं। अगर आप हमारे ऑनलाइन वेब टूल में कोई URL पेस्ट करते हैं और आपको एक खाली लिस्ट या एरर कोड मिलता है, तो ऐसा इसलिए हो सकता है क्योंकि टारगेट साइट का फ़ायरवॉल ऑटोमेटेड क्वेरी को ब्लॉक कर रहा है।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "\r\n          To scrape these protected websites, switch to our browser extension. Because the extension runs inside your local browser tab instance, it routes traffic through your human-verified IP address. This bypasses automated firewall challenges and CAPTCHA locks, ensuring that you can save visual assets without being blocked.\r\n        ",
+      "translatedText": "\r\n          इन सुरक्षित वेबसाइटों को स्क्रैप करने के लिए, हमारे ब्राउज़र एक्सटेंशन पर स्विच करें। चूँकि एक्सटेंशन आपके लोकल ब्राउज़र टैब इंस्टेंस के अंदर चलता है, इसलिए यह ट्रैफ़िक को आपके ह्यूमन-वेरिफ़ाइड IP पते के ज़रिए रूट करता है। यह स्वचालित फ़ायरवॉल चुनौतियों और CAPTCHA लॉक को बाईपास करता है, जिससे यह पक्का हो जाता है कि आप ब्लॉक किए बिना विज़ुअल एसेट्स सेव कर सकते हैं।\r\n        ",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Image Downloader — Frequently Asked Questions",
+      "translatedText": "इमेज डाउनलोडर — अक्सर पूछे जाने वाले सवाल",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Is this online image downloader free?",
+      "translatedText": "क्या यह ऑनलाइन इमेज डाउनलोडर मुफ़्त है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Find quick answers to common questions about our image downloader and bulk downloading image assets.",
+      "translatedText": "हमारे इमेज डाउनलोडर और इमेज एसेट्स को बल्क में डाउनलोड करने से जुड़े आम सवालों के झटपट जवाब पाएँ।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "Does it work on all websites?",
+      "translatedText": "क्या यह सभी वेबसाइटों पर काम करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Yes. The web tool at imagedownloader.org is completely free, with no signup required and no daily constraints on individual files download.",
+      "translatedText": "हाँ। imagedownloader.org पर मौजूद वेब टूल पूरी तरह से मुफ़्त है, इसके लिए साइन अप करने की ज़रूरत नहीं है और अलग-अलग फ़ाइलों को डाउनलोड करने पर कोई दैनिक सीमाएँ नहीं लगाई गई हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "What image formats does it support?",
+      "translatedText": "यह किन इमेज फ़ॉर्मेट को सपोर्ट करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "It works on almost all public-facing webpages. However, some protected, paywalled, or login-required pages (like private social feeds or admin dashboards) cannot be scraped via the online tool. For those, we recommend installing our browser extension, which runs directly inside your browser window.",
+      "translatedText": "यह लगभग सभी सार्वजनिक वेबपेजों पर काम करता है। हालाँकि, कुछ सुरक्षित, पेवॉल वाले या लॉग इन की आवश्यकता वाले पेज (जैसे निजी सोशल फ़ीड या एडमिन डैशबोर्ड) को ऑनलाइन टूल के ज़रिए स्क्रैप नहीं किया जा सकता। उन पेजों के लिए, हम अपने ब्राउज़र एक्सटेंशन को इंस्टॉल करने की सलाह देते हैं, जो सीधे आपके ब्राउज़र विंडो के अंदर चलता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "How many images can I download at once?",
+      "translatedText": "मैं एक बार में कितनी इमेज डाउनलोड कर सकता हूँ?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "It extracts and supports popular web image formats including JPG, PNG, WEBP, GIF, SVG, BMP, and ICO. You can choose to download all files or filter by type.",
+      "translatedText": "यह JPG, PNG, WEBP, GIF, SVG, BMP और ICO जैसे लोकप्रिय वेब इमेज फ़ॉर्मेट्स को एक्सट्रैक्ट करता है और उन्हें सपोर्ट करता है। आप सभी फ़ाइलें डाउनलोड करने या उन्हें प्रकार के आधार पर फ़िल्टर करने का विकल्प चुन सकते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Do I need to create an account?",
+      "translatedText": "क्या मुझे अकाउंट बनाना होगा?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Our online bulk tool does not have any strict limits. However, download zip requests larger than 100 images can take a few seconds to compile depending on your connection speed. We throttle fetches internally to prevent rate-limiting by hosts.",
+      "translatedText": "हमारे ऑनलाइन बल्क टूल पर कोई सख्त सीमाएँ लागू नहीं होती हैं। हालाँकि, 100 से ज़्यादा इमेज वाले ज़िप डाउनलोड अनुरोधों को आपकी कनेक्शन स्पीड के आधार पर कंपाइल होने में कुछ सेकंड लग सकते हैं। हम होस्ट्स द्वारा रेट-लिमिटिंग को रोकने के लिए फ़ेच को आंतरिक रूप से थ्रॉटल करते हैं।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Is my data private?",
+      "translatedText": "क्या मेरा डेटा निजी है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "No, there is no email registration or account required. Paste the URL, filter the files, and download what you need instantly.",
+      "translatedText": "नहीं, ईमेल रजिस्ट्रेशन या अकाउंट की कोई ज़रूरत नहीं है। URL पेस्ट करें, फ़ाइलों को फ़िल्टर करें और अपनी ज़रूरत की चीज़ें तुरंत डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "इमेज डाउनलोडर क्या होता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "An image downloader is a tool that lets you extract and save images from any website. Instead of right-clicking and saving each image one by one, an image downloader scans the entire webpage, shows you all images, and lets you download them individually or all at once as a ZIP file.",
+      "translatedText": "इमेज डाउनलोडर एक ऐसा टूल है, जिसकी मदद से आप किसी भी वेबसाइट से इमेज निकाल सकते हैं और उन्हें सेव कर सकते हैं। हर इमेज पर राइट-क्लिक करके उसे एक-एक करके सेव करने के बजाय, इमेज डाउनलोडर पूरे वेबपेज को स्कैन करता है, आपको सभी इमेज दिखाता है और आपको उन्हें अलग-अलग या एक साथ ZIP फ़ाइल के रूप में डाउनलोड करने की सुविधा देता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "How do I download images from a URL?",
+      "translatedText": "मैं किसी URL से इमेज कैसे डाउनलोड करूँ?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "Go to imagedownloader.org, paste the webpage URL into the input box, and click \"Extract Images\". Our image downloader will scan the page and show you every image found. Select the ones you want and click download — it's completely free and requires no signup.",
+      "translatedText": "imagedownloader.org पर जाएँ, इनपुट बॉक्स में वेबपेज का URL पेस्ट करें और \"इमेज निकालें\" पर क्लिक करें। हमारा इमेज डाउनलोडर पेज को स्कैन करेगा और आपको हर मिली हुई इमेज दिखाएगा। आप जिन इमेज को डाउनलोड करना चाहते हैं, उन्हें चुनें और डाउनलोड पर क्लिक करें — यह पूरी तरह से मुफ़्त है और इसके लिए साइन अप करने की कोई ज़रूरत नहीं है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Absolutely. We do not store or track any URLs you paste, nor do we host or look at your images. The entire extraction and downloading process happens locally on your computer via client-side JavaScript execution.",
+      "translatedText": "बिल्कुल। हम आपके द्वारा पेस्ट किए गए किसी भी URL को स्टोर या ट्रैक नहीं करते हैं, न ही हम आपकी इमेज को होस्ट करते हैं या उन्हें देखते हैं। पूरा एक्सट्रैक्शन और डाउनलोडिंग प्रोसेस क्लाइंट-साइड जावास्क्रिप्ट निष्पादन के ज़रिए आपके कंप्यूटर पर लोकल रूप से होता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Does this online image downloader work on mobile devices?",
+      "translatedText": "क्या यह ऑनलाइन इमेज डाउनलोडर मोबाइल डिवाइस पर काम करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Yes, absolutely. The web utility on imagedownloader.org is fully responsive and runs on iOS Safari, Android Chrome, and other mobile web platforms. Additionally, for Android users seeking system-wide share sheet integration, we offer a dedicated native Android application available for free download on the Google Play Store.",
+      "translatedText": "हाँ, बिल्कुल। imagedownloader.org पर मौजूद वेब यूटिलिटी पूरी तरह से रिस्पॉन्सिव है और iOS Safari, Android Chrome और अन्य मोबाइल वेब प्लैटफ़ॉर्म पर काम करती है। इसके अलावा, सिस्टम-व्यापी शेयर शीट इंटीग्रेशन की सुविधा चाहने वाले Android यूज़र्स के लिए, हम एक समर्पित नेटिव Android ऐप्लिकेशन ऑफ़र करते हैं, जिसे Google Play स्टोर से मुफ़्त में डाउनलोड किया जा सकता है।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "How does the ZIP compression option function?",
+      "translatedText": "ZIP कम्प्रेशन विकल्प कैसे काम करता है?",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "When you trigger a bulk download, instead of requesting your browser to initiate dozens of separate file downloads, our client-side utility uses a compression engine to pack all selected image files into a single ZIP archive. Your browser then receives a single file named `images.zip`, saving you from approving dozens of separate file downloads.",
+      "translatedText": "जब आप बल्क डाउनलोड ट्रिगर करते हैं, तो आपके ब्राउज़र से दर्जनों अलग-अलग फ़ाइलों के डाउनलोड शुरू करने का अनुरोध करने के बजाय, हमारी क्लाइंट-साइड यूटिलिटी एक कम्प्रेशन इंजन का इस्तेमाल करके चुनी गई सभी इमेज फ़ाइलों को एक ही ZIP आर्काइव में पैक कर देती है। फिर आपके ब्राउज़र को `images.zip` नाम की एक ही फ़ाइल मिलती है, जिससे आपको दर्जनों अलग-अलग फ़ाइलों के डाउनलोड को मंज़ूरी देने की ज़रूरत नहीं पड़ती।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org एक मुफ़्त इमेज डाउनलोडर है — यह डिज़ाइनर्स, डेवलपर्स और शोधकर्ताओं के लिए एक वेब टूल और ब्राउज़र एक्सटेंशन है, जिसकी मदद से वे किसी भी वेबसाइट से बल्क में इमेज डाउनलोड कर सकते हैं। ConverterWordToPDF लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "mymemory",
+      "match": 0.85
+    }
+  }
+}

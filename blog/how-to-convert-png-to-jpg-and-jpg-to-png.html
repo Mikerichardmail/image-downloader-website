@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- PRIMARY SEO -->
+  <title>How to Convert PNG to JPG and JPG to PNG: Complete Technical Guide | imagedownloader.org</title>
+  <meta name="description" content="Learn how to convert PNG to JPG and JPG to PNG cleanly across browser, CLI, and desktop tools. Preserve color, flatten alpha, and try our free tool." />
+  <meta name="keywords" content="how to convert png to jpg and jpg to png, png to jpg, jpg to png, image format conversion, flatten png transparency, imagemagick png to jpg, sharp convert png jpg" />
+  <link rel="canonical" href="https://imagedownloader.org/blog/how-to-convert-png-to-jpg-and-jpg-to-png" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="How to Convert PNG to JPG and JPG to PNG: Complete Technical Guide" />
+  <meta property="og:description" content="Learn how to convert PNG to JPG and JPG to PNG cleanly across browser, CLI, and desktop tools. Preserve color, flatten alpha, and try our free tool." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-convert-png-to-jpg-and-jpg-to-png.png" />
+  <meta property="og:url" content="https://imagedownloader.org/blog/how-to-convert-png-to-jpg-and-jpg-to-png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Convert PNG to JPG and JPG to PNG: Complete Technical Guide" />
+  <meta name="twitter:description" content="Learn how to convert PNG to JPG and JPG to PNG cleanly across browser, CLI, and desktop tools. Preserve color, flatten alpha, and try our free tool." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-convert-png-to-jpg-and-jpg-to-png.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/css/fonts.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Convert PNG to JPG and JPG to PNG",
+        "item": "https://imagedownloader.org/blog/how-to-convert-png-to-jpg-and-jpg-to-png"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Convert PNG to JPG and JPG to PNG: Complete Technical Guide",
+    "description": "Learn how to convert PNG to JPG and JPG to PNG cleanly across browser, CLI, and desktop tools. Preserve color, flatten alpha, and try our free tool.",
+    "image": "https://imagedownloader.org/og/how-to-convert-png-to-jpg-and-jpg-to-png.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Convert PNG to JPG and JPG to PNG Without Quality or Color Loss",
+  "description": "Learn how to convert PNG to JPG and JPG to PNG cleanly across browser, CLI, and desktop tools. Preserve color, flatten alpha, and try our free tool.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Verify Actual File Headers and Color Space",
+      "text": "Inspect magic bytes and embedded ICC profiles to ensure disguised WebP or CMYK files are decoded properly before conversion."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Flatten PNG Alpha Transparency Before JPG Encoding",
+      "text": "Composite transparent PNG regions onto a solid white (#FFFFFF) or target background color so hidden transparent pixels do not turn black in JPEG."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Set JPEG Quality and Chroma Subsampling",
+      "text": "Encode photographic JPGs at quality 85–92 with 4:2:0 subsampling, or switch to 4:4:4 subsampling for crisp UI screenshots and typography."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Bake EXIF Orientation When Converting JPG to PNG",
+      "text": "Apply lossless EXIF auto-orientation and convert to sRGB before writing lossless PNG so portrait photos never rotate sideways."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Automate Batches via CLI or Bulk Extraction",
+      "text": "Use ImageMagick, Node.js Sharp, or Python Pillow for deterministic folder batches, and use imagedownloader.org extensions to gather clean web source files first."
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the fastest way to convert PNG to JPG and JPG to PNG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For single files, use macOS Preview, Windows Photos, or an HTML5 browser canvas. For large batches, use ImageMagick (magick mogrify), Node.js Sharp, or Python Pillow to flatten alpha transparency, normalize sRGB profiles, and lock quality flags deterministically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a transparent PNG turn black when converted to JPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JPG lacks an alpha channel. Transparent PNG pixels often store hidden RGB values of (0, 0, 0) behind alpha = 0; dropping alpha without compositing onto a matte exposes black pixels. Always flatten onto white (#FFFFFF) or a brand background before encoding JPG."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does converting JPG to PNG improve image quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. JPG uses lossy 8x8 DCT quantization and chroma subsampling that permanently discard detail. Converting JPG to PNG preserves existing artifacts losslessly—preventing further generational decay during edits, but increasing file size 3x to 8x without restoring sharpness."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What quality setting and chroma subsampling should I use when converting PNG to JPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use quality 85 to 92 with 4:2:0 chroma subsampling for photography to shrink payloads 60% to 85%. For UI screenshots, diagrams, or sharp red and blue text, switch to 4:4:4 subsampling at quality 90+ so colored edges stay crisp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do converted JPG or PNG images sometimes rotate sideways or look washed out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sideways images occur when converters strip EXIF metadata before baking the EXIF Orientation tag (1–8) into pixels. Washed-out colors happen when Display P3, Adobe RGB, or CMYK profiles are stripped instead of converted to sRGB IEC61966-2.1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I download website images as clean PNG or JPG files when sites serve WebP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CDNs often deliver WebP or AVIF dynamically via Accept headers even on .png or .jpg URLs. Use imagedownloader.org or its Chrome and Firefox extensions to extract full-resolution masters in bulk, inspect file headers, and batch-convert them locally."
+      }
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/chrome-extension">Chrome Extension</a></li>
+        <li><a href="/firefox-extension">Firefox Addon</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">Install Extension</a>
+        <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Image Conversion &bull; imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">How to Convert PNG to JPG and JPG to PNG: Complete Technical Guide</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>By imagedownloader.org Team</span>
+      <span>&bull;</span>
+      <span>Updated December 2026</span>
+      <span>&bull;</span>
+      <span>9 min read</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">Quick Answer: How to Convert PNG to JPG and JPG to PNG</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      Knowing <strong>how to convert PNG to JPG and JPG to PNG</strong> comes down to controlling transparency, color profiles, and compression math. To convert <strong>PNG to JPG</strong>, composite transparent pixels onto a solid matte color (usually <code>#FFFFFF</code>), transform Display P3 or CMYK profiles to sRGB, and encode at quality <code>85–92</code>. To convert <strong>JPG to PNG</strong>, bake EXIF orientation into the pixels and save losslessly—understanding it prevents future re-encoding loss rather than restoring detail already discarded by JPEG.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">Table of Contents</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#png-vs-jpg-architecture" style="color: #06b6d4; text-decoration: none;">1. PNG vs. JPG Under the Hood: What Actually Changes During Conversion</a></li>
+      <li><a href="#how-to-convert-png-to-jpg" style="color: #06b6d4; text-decoration: none;">2. How to Convert PNG to JPG Without Black Backgrounds or Color Shifts</a></li>
+      <li><a href="#how-to-convert-jpg-to-png" style="color: #06b6d4; text-decoration: none;">3. How to Convert JPG to PNG (And When It Actually Makes Sense)</a></li>
+      <li><a href="#cli-and-code-workflows" style="color: #06b6d4; text-decoration: none;">4. Batch CLI &amp; Code Workflows: ImageMagick, Sharp, and Pillow</a></li>
+      <li><a href="#conversion-methods-comparison" style="color: #06b6d4; text-decoration: none;">5. PNG-to-JPG &amp; JPG-to-PNG Conversion Methods Comparison Table</a></li>
+      <li><a href="#edge-cases-and-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. Edge Cases &amp; Troubleshooting: Halos, EXIF Rotation, and Fake Extensions</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. Frequently Asked Questions</a></li>
+    </ul>
+  </div>
+
+  <section id="png-vs-jpg-architecture" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. PNG vs. JPG Under the Hood: What Actually Changes During Conversion</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Most conversion errors happen because teams treat <strong>how to convert PNG to JPG and JPG to PNG</strong> as a simple filename swap. In reality, renaming <code>hero.png</code> to <code>hero.jpg</code> changes nothing inside the binary stream—browsers inspect magic bytes (<code>89 50 4E 47</code> for PNG vs. <code>FF D8 FF</code> for JPEG), while strict desktop apps, CMS uploaders, and print RIPs reject mismatched headers outright.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Real transcoding decodes the source into an uncompressed RGBA or RGB raster buffer in memory and re-encodes it under an entirely different mathematical model:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>PNG (Lossless Scanline Filtering + DEFLATE):</strong> Stores exact RGB values plus an optional 8-bit or 16-bit alpha channel (or a 256-color palette in PNG-8). Predictive row filters (Sub, Up, Average, Paeth) compress flat fills, UI borders, and crisp text via DEFLATE without altering a single pixel.</li>
+      <li><strong>JPG (Lossy 8&times;8 DCT + Chroma Subsampling):</strong> Converts RGB into luminance (<code>Y</code>) and chrominance (<code>Cb</code>, <code>Cr</code>), usually halving color resolution horizontally and vertically (<code>4:2:0</code>) before quantizing <code>8&times;8</code> frequency blocks. High-frequency edges—like 1px borders or small text—lose energy and develop ringing noise.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      For a broader architectural breakdown of how raster codecs trade bit depth for payload size, review <a href="/blog/jpg-vs-png-vs-webp" style="color: #38bdf8;">JPG vs PNG vs WebP</a> and our reference on <a href="/blog/image-file-formats-explained" style="color: #38bdf8;">image file formats explained</a>.
+    </p>
+  </section>
+
+  <section id="how-to-convert-png-to-jpg" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. How to Convert PNG to JPG Without Black Backgrounds or Color Shifts</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Converting a multi-megabyte PNG screenshot or studio cutout into a fast-loading JPG cuts file size by 65% to 90%, provided you handle three steps deliberately before encoding.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Step 1: Composite Alpha Transparency Onto a Solid Matte</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      JPEG has no alpha channel. When a PNG contains transparent regions, many tools store hidden RGB values of <code>(0, 0, 0)</code> behind <code>alpha = 0</code>. If a converter drops the alpha channel directly instead of alpha-blending over a background color, transparent areas turn pitch black and semi-transparent drop shadows form ugly dark fringes. Always flatten onto white (<code>#FFFFFF</code>) or your target page surface color first.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Step 2: Choose Quality 85–92 and Match Chroma Subsampling</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Avoid setting JPEG quality to <code>100</code>—it bloats file sizes near PNG while still performing lossy math. For photography, <code>quality = 85–90</code> with progressive encoding and <code>4:2:0</code> subsampling is optimal. For UI mockups, charts, or red-on-white typography, set <code>-sampling-factor 4:4:4</code> to keep color edges sharp.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Step 3: Desktop, Browser Canvas, and Source Extraction Workflows</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>macOS Preview &amp; Windows Photos:</strong> In Preview, choose <em>File &rarr; Export</em>, pick <strong>JPEG</strong>, and set Quality to 85–90% (alpha flattens onto white). In Windows Photos or Paint, use <em>Save As &rarr; JPEG picture</em> and inspect soft-shadow edges.</li>
+      <li><strong>Zero-Upload Browser Canvas:</strong> Draw the PNG onto an HTML5 <code>&lt;canvas&gt;</code>: fill <code>#FFFFFF</code> with <code>ctx.fillRect()</code>, call <code>ctx.drawImage()</code>, and export via <code>canvas.toBlob(cb, 'image/jpeg', 0.9)</code>.</li>
+      <li><strong>Sourcing Clean Web PNGs:</strong> Extract full-resolution assets across web pages using the <a href="/" style="color: #38bdf8;">imagedownloader.org homepage</a> or <a href="/image-downloader" style="color: #38bdf8;">online image downloader tool</a> before converting.</li>
+    </ul>
+  </section>
+
+  <section id="how-to-convert-jpg-to-png" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. How to Convert JPG to PNG (And When It Actually Makes Sense)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Understanding the reverse half of <strong>how to convert PNG to JPG and JPG to PNG</strong> requires busting a persistent myth: saving a compressed JPG as a PNG will <em>never</em> magically reconstruct lost detail, remove blockiness, or turn a grainy web photo into a crisp studio master. Every compression artifact baked into the JPG gets preserved bit-for-bit inside a PNG container that is typically 3&times; to 8&times; larger.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      Even so, converting JPG to PNG is the right engineering decision in four specific scenarios:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>Iterative Editing:</strong> If a photo needs multiple crops, annotations, or compositing passes, convert to PNG once upfront to prevent repeated JPEG re-compression.</li>
+      <li><strong>Alpha Masking:</strong> Background-removal workflows take a flat JPG subject, generate an 8-bit alpha mask, and export RGBA PNG to preserve hair and glass edges.</li>
+      <li><strong>Legacy &amp; OCR Pipelines:</strong> Document-signing tools, CAD textures, and OCR engines often require lossless PNG headers without chroma subsampling.</li>
+      <li><strong>Artifact Cleanup:</strong> Run mild edge-preserving denoise on noisy JPG text before saving PNG, then crunch losslessly per our guide on <a href="/blog/how-to-compress-images-without-losing-quality" style="color: #38bdf8;">how to compress images without losing quality</a>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px; margin-bottom: 0;">
+      <p style="color: #e5e7eb; line-height: 1.7; margin: 0;">
+        <strong>Built-In OS Shortcut (Zero Software Needed):</strong> On macOS, select hundreds of files in Finder, right-click &rarr; <em>Quick Actions &rarr; Convert Image</em>, or run <code>sips -s format png photo.jpg --out photo.png</code> in Terminal. Note that <code>sips</code> automatically preserves color profiles while translating pixels cleanly.
+      </p>
+    </div>
+  </section>
+
+  <section id="cli-and-code-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. Batch CLI &amp; Code Workflows: ImageMagick, Sharp, and Pillow</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      GUI converters choke when you need deterministic flags across 500 product shots or CI asset pipelines. Use these battle-tested command-line and programmatic recipes for both directions.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ImageMagick 7: Safe Alpha Flattening &amp; Profile-Aware Batching</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      Use <code>-background white -alpha remove -alpha off</code> so transparent PNGs never turn black, enforce progressive scan order with <code>-interlace Plane</code>, and strip bulky PNG text chunks while keeping orientation intact:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Batch PNG -&gt; JPG (white matte, sRGB, progressive, 4:2:0, quality 88)
+magick mogrify -path ./out-jpg -format jpg \
+  -auto-orient -background "#ffffff" -alpha remove -alpha off \
+  -colorspace sRGB -sampling-factor 4:2:0 -interlace Plane -quality 88 -strip *.png
+
+# Batch JPG -&gt; PNG (bake EXIF orientation into pixels first, strip camera EXIF)
+magick mogrify -path ./out-png -format png -auto-orient -strip *.jpg</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Node.js (Sharp / libvips): High-Throughput Server &amp; Build Scripts</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      <code>sharp</code> runs on <code>libvips</code>, streaming scanlines in a fraction of the RAM ImageMagick consumes. Always call <code>.rotate()</code> (with no arguments) to bake EXIF orientation before stripping metadata, and <code>.flatten()</code> before <code>.jpeg()</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>import sharp from 'sharp';
+
+// PNG -&gt; JPG with white background flatten &amp; MozJPEG trellis quantization
+await sharp('input.png')
+  .rotate()
+  .toColourspace('srgb')
+  .flatten({ background: '#ffffff' })
+  .jpeg({ quality: 88, mozjpeg: true, chromaSubsampling: '4:2:0' })
+  .toFile('output.jpg');
+
+// JPG -&gt; PNG (truecolor lossless, max zlib compression)
+await sharp('input.jpg')
+  .rotate()
+  .toColourspace('srgb')
+  .png({ compressionLevel: 9, adaptiveFiltering: true })
+  .toFile('output.png');</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Python Pillow: Explicit Alpha Compositing</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      In Python Pillow, calling <code>.convert('RGB')</code> directly on an RGBA PNG drops the alpha mask onto black—instead, paste onto a white canvas using the alpha mask, and call <code>ImageOps.exif_transpose()</code> on JPGs before exporting PNG:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>from PIL import Image, ImageOps
+
+# Safe PNG -&gt; JPG
+img = Image.open('input.png').convert('RGBA')
+canvas = Image.new('RGB', img.size, (255, 255, 255))
+canvas.paste(img, mask=img.split()[3])
+canvas.save('output.jpg', 'JPEG', quality=88, optimize=True, progressive=True)
+
+# Safe JPG -&gt; PNG
+jpg = ImageOps.exif_transpose(Image.open('input.jpg'))
+jpg.save('output.png', 'PNG', optimize=True)</code></pre>
+  </section>
+
+  <section id="conversion-methods-comparison" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. PNG-to-JPG &amp; JPG-to-PNG Conversion Methods Comparison Table</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Choose the right workflow based on batch size, alpha safety, and whether your assets start on disk or across live web pages:
+    </p>
+    <div style="overflow-x: auto; margin-top: 16px; margin-bottom: 16px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 12px 14px; color: #38bdf8;">Method / Tool</th>
+            <th style="padding: 12px 14px;">Alpha &amp; Color Control</th>
+            <th style="padding: 12px 14px;">Batch Throughput</th>
+            <th style="padding: 12px 14px;">Privacy</th>
+            <th style="padding: 12px 14px;">Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Node.js <code>sharp</code> (libvips)</td>
+            <td style="padding: 12px 14px;">Full (matte, ICC, 4:4:4, MozJPEG)</td>
+            <td style="padding: 12px 14px;">10,000+ files (Fastest)</td>
+            <td style="padding: 12px 14px;">100% Local</td>
+            <td style="padding: 12px 14px;">Build pipelines &amp; huge catalogs</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">ImageMagick (<code>magick</code>)</td>
+            <td style="padding: 12px 14px;">Full (custom ICC &amp; subsampling)</td>
+            <td style="padding: 12px 14px;">1,000+ files via <code>mogrify</code></td>
+            <td style="padding: 12px 14px;">100% Local</td>
+            <td style="padding: 12px 14px;">One-off terminal batch jobs</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">HTML5 Canvas / OS Preview</td>
+            <td style="padding: 12px 14px;">Basic (white fill + fixed quality)</td>
+            <td style="padding: 12px 14px;">1–50 files</td>
+            <td style="padding: 12px 14px;">100% Local</td>
+            <td style="padding: 12px 14px;">Quick single-image swaps</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <td style="padding: 12px 14px; font-weight: 600;">Python Pillow / FFmpeg</td>
+            <td style="padding: 12px 14px;">High (explicit RGBA compositing)</td>
+            <td style="padding: 12px 14px;">1,000+ files</td>
+            <td style="padding: 12px 14px;">100% Local</td>
+            <td style="padding: 12px 14px;">ML datasets &amp; Python ETLs</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 14px; font-weight: 600;"><a href="/" style="color: #38bdf8;">imagedownloader.org</a> + Extensions</td>
+            <td style="padding: 12px 14px;">Preserves original web masters</td>
+            <td style="padding: 12px 14px;">Hundreds of URLs into ZIP</td>
+            <td style="padding: 12px 14px;">No tracking</td>
+            <td style="padding: 12px 14px;">Sourcing clean web assets first</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-and-troubleshooting" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. Edge Cases &amp; Troubleshooting: Halos, EXIF Rotation, and Fake Extensions</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      Even experienced developers hit subtle visual regressions when automating <strong>how to convert PNG to JPG and JPG to PNG</strong> across mixed real-world image folders. Watch out for these production traps:
+    </p>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 16px;">
+      <h3 style="font-size: 18px; color: #38bdf8; margin-top: 0; margin-bottom: 8px;">1. CMYK JPEGs Turning Neon When Saved as PNG</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 0;">
+        Print-ready JPEGs often use a 4-channel CMYK colorspace, which PNG does not support. Converting CMYK directly without an ICC profile transformation (<code>-profile sRGB.icc</code>) produces garish cyan and magenta shifts. Always transform CMYK to sRGB using an ICC profile before encoding PNG.
+      </p>
+    </div>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 16px;">
+      <h3 style="font-size: 18px; color: #38bdf8; margin-top: 0; margin-bottom: 8px;">2. Indexed PNG-8 &amp; 16-Bit PNG-48 Quirks</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 0;">
+        Indexed PNG-8 icons store transparency in a <code>tRNS</code> chunk rather than a full 8-bit alpha channel, while medical or HDR renders use 16-bit-per-channel PNGs. Promote both to 8-bit RGBA (<code>-depth 8</code>) before flattening onto a matte and encoding 8-bit JPEG so encoders do not drop partial transparency or clip highlights.
+      </p>
+    </div>
+
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 16px;">
+      <h3 style="font-size: 18px; color: #38bdf8; margin-top: 0; margin-bottom: 8px;">3. WebP Files Disguised as .png or .jpg</h3>
+      <p style="color: #d1d5db; line-height: 1.7; margin-bottom: 0;">
+        When you save images from Shopify, Amazon, or WordPress CDNs, the server frequently returns a <code>RIFF....WEBP</code> payload even if the URL ends in <code>.png</code> or <code>.jpg</code>. Run <code>file *.jpg</code> or check magic bytes first, and review our guide on <a href="/blog/how-to-download-webp-images" style="color: #38bdf8;">how to download WebP images</a> when legacy tools refuse to open disguised files.
+      </p>
+    </div>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      <strong>Bulk Web Workflow Tip:</strong> If you are gathering reference graphics, product photos, or UI assets across dozens of web pages before batch-converting them, skip right-click saving. Install our <a href="/chrome-extension" style="color: #38bdf8;">Chrome Extension</a> or <a href="/firefox-extension" style="color: #38bdf8;">Firefox Add-on</a>, filter out tiny spacer icons by minimum resolution, and export clean ZIP archives in one click—or explore <a href="/pricing" style="color: #38bdf8;">Pro multi-URL batch extraction</a> for larger workflows.
+    </p>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. Frequently Asked Questions</h2>
+    <div class="faq-accordion" style="display: flex; flex-direction: column; gap: 14px;">
+      
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">What is the fastest way to convert PNG to JPG and JPG to PNG?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">For single files, use macOS Preview, Windows Photos, or an HTML5 browser canvas. For large batches, use ImageMagick (magick mogrify), Node.js Sharp, or Python Pillow to flatten alpha transparency, normalize sRGB profiles, and lock quality flags deterministically.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Why does a transparent PNG turn black when converted to JPG?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">JPG lacks an alpha channel. Transparent PNG pixels often store hidden RGB values of (0, 0, 0) behind alpha = 0; dropping alpha without compositing onto a matte exposes black pixels. Always flatten onto white (#FFFFFF) or a brand background before encoding JPG.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Does converting JPG to PNG improve image quality?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">No. JPG uses lossy 8x8 DCT quantization and chroma subsampling that permanently discard detail. Converting JPG to PNG preserves existing artifacts losslessly—preventing further generational decay during edits, but increasing file size 3x to 8x without restoring sharpness.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">What quality setting and chroma subsampling should I use when converting PNG to JPG?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Use quality 85 to 92 with 4:2:0 chroma subsampling for photography to shrink payloads 60% to 85%. For UI screenshots, diagrams, or sharp red and blue text, switch to 4:4:4 subsampling at quality 90+ so colored edges stay crisp.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">Why do converted JPG or PNG images sometimes rotate sideways or look washed out?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">Sideways images occur when converters strip EXIF metadata before baking the EXIF Orientation tag (1–8) into pixels. Washed-out colors happen when Display P3, Adobe RGB, or CMYK profiles are stripped instead of converted to sRGB IEC61966-2.1.</p>
+      </details>
+      <details style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 20px;">
+        <summary style="color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none;">How can I download website images as clean PNG or JPG files when sites serve WebP?</summary>
+        <p style="color: #d1d5db; line-height: 1.7; margin-top: 12px; margin-bottom: 0;">CDNs often deliver WebP or AVIF dynamically via Accept headers even on .png or .jpg URLs. Use imagedownloader.org or its Chrome and Firefox extensions to extract full-resolution masters in bulk, inspect file headers, and batch-convert them locally.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">Need to Bulk Download from Hundreds of URLs?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn-primary" style="padding: 12px 28px;">Use Free Online Tool</a>
+          <a href="/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">Install Chrome Extension</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org Logo" width="24" height="24" style="border-radius: 5px; object-fit: cover;">
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Download Image Downloader on Google Play">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Get it on Google Play" loading="lazy" width="185" height="55">
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Extensions</div>
+          <ul>
+            <li><a href="/chrome-extension">Chrome Extension</a></li>
+            <li><a href="/firefox-extension">Firefox Addon</a></li>
+            <li><a href="/edge-extension">Edge Extension</a></li>
+            <li><a href="/brave-extension">Brave Extension</a></li>
+            <li><a href="/opera-extension">Opera Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Legal</div>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">Support</div>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Support</a></li>
+            <li><a href="/pricing">Pro Pricing</a></li>
+            <li><a href="/install">Extension Installed</a></li>
+            <li><a href="/uninstall">Extension Uninstalled</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 imagedownloader.org. All rights reserved.</p>
+        <p>Built with privacy in mind. No trackers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
