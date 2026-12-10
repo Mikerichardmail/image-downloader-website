@@ -57,12 +57,18 @@
 ├── blog/                          # 68 English HTML files (blog/index.html + 67 guide articles)
 ├── hi/                            # Published Hindi localized HTML pages (index, 7 core pages, blog/index, 1 blog post)
 │
-├── lib/translation/               # Build-time i18n engine (translators, HTML processor, sitemap, validation)
-├── scripts/                       # SEO, GSC, keyword research, blog generation, & translation CLI scripts
+├── lib/
+│   ├── seo/                       # DataForSEO v3 API client (Basic auth, Labs, On-Page, Backlinks, Keywords)
+│   └── translation/               # Build-time i18n engine (translators, HTML processor, sitemap, validation)
+├── scripts/                       # SEO, GSC, DataForSEO, keyword research, blog generation, & translation CLI scripts
 │   └── translation/               # CLI runners for package.json translate:* commands
 ├── translations/                  # Language registry, glossary, SHA-256 cache, quota, per-page JSONs
-├── tests/translation.test.js      # Translation unit & integration tests
-├── reports/translation-status/    # Generated latest.json and latest.md translation coverage reports
+├── tests/
+│   ├── dataforseo.test.js         # DataForSEO client unit tests
+│   └── translation.test.js        # Translation unit & integration tests
+├── reports/
+│   ├── seo/                       # Generated DataForSEO detailed JSON & Markdown reports
+│   └── translation-status/        # Generated latest.json and latest.md translation coverage reports
 └── .github/workflows/             # ci.yml (PR/push verify) & auto-translate.yml (daily 00:30 UTC cron)
 ```
 
@@ -168,10 +174,13 @@ See `TRANSLATION_SYSTEM.md` for full details. Key design points:
 - `npm run deploy` — Build and deploy to Cloudflare Workers (`npm run build && wrangler deploy`)
 - `npm test` — Run performance/font/badge verification suite (`node --test test.cjs`)
 - `npm run test:translation` — Run i18n unit & integration tests (`node --test tests/translation.test.js`)
+- `npm run test:seo` — Run DataForSEO client unit tests (`node --test tests/dataforseo.test.js`)
+- `npm run seo:status` — Check DataForSEO API credentials & account balance (`scripts/dataforseo-audit.js --mode=account`)
+- `npm run seo:report` — Run detailed DataForSEO domain, keyword, backlink, and on-page audit (`scripts/dataforseo-audit.js --mode=full`)
 - Translation CLIs: `translate:status`, `translate:auto`, `translate:language`, `translate:page`, `translate:validate`, `translate:publish`, `translate:sitemap`
 
 ### SEO & Maintenance Scripts (`scripts/`)
-- Audits & GSC: `audit-main-pages.js`, `audit-seo.js`, `auth.js`, `bulk-inspect.js`, `bulk-pagespeed.js`, `submit-sitemap.js`, `seo-content-decay.js`, `seo-low-ctr.js`, `seo-striking-distance.js`, `fix-orphaned-blogs.js`, `fix-seo.js`
+- DataForSEO & Audits: `dataforseo-audit.js`, `audit-main-pages.js`, `audit-seo.js`, `auth.js`, `bulk-inspect.js`, `bulk-pagespeed.js`, `submit-sitemap.js`, `seo-content-decay.js`, `seo-low-ctr.js`, `seo-striking-distance.js`, `fix-orphaned-blogs.js`, `fix-seo.js`
 - Keywords & Content: `find-long-tail-keywords.js`, `find-product-keywords.js`, `keyword-planner.js`, `generate-blog.js`, `write-blog-1.js`, `rewrite-*.js`
 
 ### GitHub Actions (`.github/workflows/`)

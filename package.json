@@ -18,7 +18,10 @@
     "translate:validate": "node scripts/translation/validate.js",
     "translate:publish": "node scripts/translation/publish.js",
     "translate:sitemap": "node scripts/translation/generate-sitemap.js",
-    "test:translation": "node --test tests/translation.test.js"
+    "test:translation": "node --test tests/translation.test.js",
+    "seo:status": "node scripts/dataforseo-audit.js --mode=account",
+    "seo:report": "node scripts/dataforseo-audit.js --mode=full",
+    "test:seo": "node --test tests/dataforseo.test.js"
   },
   "dependencies": {
     "googleapis": "^178.0.0",
