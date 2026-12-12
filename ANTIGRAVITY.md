@@ -12,7 +12,7 @@
 - **Tech Stack:**
   - **Build Tool:** Vite 6 (`vite.config.js`) multi-page static HTML build outputting to `dist/`
   - **Runtime & Hosting:** Cloudflare Workers with Assets (`wrangler.jsonc`, entrypoint `src/worker.js`, `compatibility_date: "2026-05-22"`, `nodejs_compat`)
-  - **Storage:** Cloudflare KV namespace `FORMS_DB` (ID `88b72b02cd7d4b959b1e1c7889cf892e`) for contact/feedback form submissions
+  - **Storage:** Cloudflare KV namespace `FORMS_DB` (ID `8e066d676b6f4a588ab09da21408cb70`) for contact/feedback form submissions
   - **Client Libraries:** Vanilla ES modules (`src/js/main.js`, `src/js/downloader.js`) + `jszip` (for bulk `.zip` archive generation)
   - **Dev/SEO/Build Deps:** `@cloudflare/vite-plugin`, `wrangler`, `sharp`, `googleapis`
 
