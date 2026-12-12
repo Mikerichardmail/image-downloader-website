@@ -32,14 +32,21 @@ async function main() {
     return;
   }
 
+  const logger = {
+    info: (m) => console.log(m),
+    warn: (m) => console.warn(`WARN: ${m}`),
+    error: (m) => console.error(`ERROR: ${m}`)
+  };
+
   const out = await translateLanguageBatch(process.cwd(), {
     targetLangCode: lang,
     concurrency,
     publish,
-    limit
+    limit,
+    logger
   });
 
-  console.log(`Processed ${out.results.length} page(s) for "${lang}".`);
+  console.log(`Processed ${out.results.length} page(s) for "${lang}" (skipped ${out.skippedCount} already up-to-date).`);
   for (const r of out.results) {
     console.log(
       ` - ${r.routePath}: status=${r.record.status}, apiChars=${r.apiCharsUsed}, cacheHits=${r.cacheHits}, failed=${r.failedCount}`

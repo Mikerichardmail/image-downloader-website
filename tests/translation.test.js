@@ -9,7 +9,7 @@ import {
   splitTextIntoUtf8Segments,
   utf8ByteLength
 } from '../lib/translation/segmenter.js';
-import { getConfiguredContactEmail, getTranslationEnvConfig } from '../lib/translation/env.js';
+import { describeTranslationEnv, getConfiguredContactEmail, getTranslationEnvConfig } from '../lib/translation/env.js';
 import { MyMemoryTranslator, QuotaExhaustedError } from '../lib/translation/mymemory-client.js';
 import {
   CLOUDFLARE_HARD_MAX_BYTES,
@@ -29,7 +29,7 @@ import {
   validateSitemapXml,
   validateSourceCanonicals
 } from '../lib/translation/sitemap.js';
-import { translateLanguageBatch } from '../lib/translation/translator-service.js';
+import { generateStatusReport, translateLanguageBatch } from '../lib/translation/translator-service.js';
 
 test('UTF-8 segmenter enforces byte cap on multibyte Hindi and emoji text', () => {
   // Hindi Devanagari characters are 3 bytes each in UTF-8
@@ -475,6 +475,111 @@ test('Sitemap omits ignored priority/changefreq, omits single-lang xhtml:link, a
     assert.ok(!res.xml.includes('<xhtml:link'));
     const check = validateSitemapXml(res.xml);
     assert.equal(check.valid, true, check.errors.join('; '));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Provider preflight, env diagnostics, skip-up-to-date limit, and fast auth-abort behave accurately', async () => {
+  // 1. Env diagnostics flags partial Cloudflare config without leaking secret values
+  const partialEnv = describeTranslationEnv(process.cwd(), {
+    CLOUDFLARE_ACCOUNT_ID: 'secret-account-value',
+    CLOUDFLARE_API_TOKEN: ''
+  });
+  assert.equal(partialEnv.secrets.CLOUDFLARE_ACCOUNT_ID, 'SET');
+  assert.equal(partialEnv.secrets.CLOUDFLARE_API_TOKEN, 'MISSING');
+  assert.ok(partialEnv.warnings.some((w) => w.includes('partially configured')));
+  assert.ok(!JSON.stringify(partialEnv.secrets).includes('secret-account-value'));
+
+  // 2. Cloudflare preflight reports auth errors cleanly
+  const badAuthCf = new CloudflareWorkersAiTranslator({
+    accountId: 'acc_123',
+    apiToken: 'bad_tok',
+    retryBaseDelayMs: 5,
+    fetchImpl: async () =>
+      new Response(
+        JSON.stringify({ success: false, errors: [{ code: 10000, message: 'Authentication error' }] }),
+        { status: 401 }
+      )
+  });
+  const badPf = await badAuthCf.preflight('en', { model: badAuthCf.indicModel, isIndic: true, targetCode: 'hin_Deva' });
+  assert.equal(badPf.ok, false);
+  assert.equal(badPf.isAuthError, true);
+  assert.equal(badPf.httpStatus, 401);
+  assert.ok(badPf.error.includes('10000'));
+
+  // 3. translateLanguageBatch skips already-published pages when applying limit and fast-aborts on auth error
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-batch-test-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'translations'), { recursive: true });
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'languages.json'), path.join(tmpDir, 'translations', 'languages.json'));
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'glossary.json'), path.join(tmpDir, 'translations', 'glossary.json'));
+
+    fs.writeFileSync(
+      path.join(tmpDir, 'about.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>About</title><meta name="description" content="About" /><link rel="canonical" href="https://imagedownloader.org/about" /></head><body><h1>About</h1></body></html>'
+    );
+    fs.writeFileSync(
+      path.join(tmpDir, 'contact.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Contact</title><meta name="description" content="Contact" /><link rel="canonical" href="https://imagedownloader.org/contact" /></head><body><h1>Contact</h1></body></html>'
+    );
+
+    const okProvider = {
+      name: 'mock',
+      version: 'mock-v1',
+      dailyCharLimit: 5000,
+      async translateSegment(text) {
+        return { ok: true, translatedText: `HI:${text}`, match: 1, charsUsed: text.length };
+      }
+    };
+
+    // Translate only 1 page (/contact comes after /about in ROOT_ROUTE_FILES)
+    const first = await translateLanguageBatch(tmpDir, {
+      targetLangCode: 'hi',
+      limit: 1,
+      publish: true,
+      providerOverride: okProvider
+    });
+    assert.equal(first.results.length, 1);
+    assert.equal(first.results[0].routePath, '/about');
+
+    // Second batch with limit=1 must skip /about and translate /contact
+    const second = await translateLanguageBatch(tmpDir, {
+      targetLangCode: 'hi',
+      limit: 1,
+      publish: true,
+      providerOverride: okProvider
+    });
+    assert.equal(second.skippedCount, 1);
+    assert.equal(second.results.length, 1);
+    assert.equal(second.results[0].routePath, '/contact');
+
+    // Unchanged status report preserves generatedAt without dirtying disk
+    const rep1 = generateStatusReport(tmpDir);
+    await new Promise((r) => setTimeout(r, 20));
+    const rep2 = generateStatusReport(tmpDir);
+    assert.equal(rep2.generatedAt, rep1.generatedAt);
+
+    // Auth failure on an untranslated page aborts immediately without retrying remaining segments
+    fs.writeFileSync(
+      path.join(tmpDir, 'pricing.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Pricing</title><meta name="description" content="Pricing" /><link rel="canonical" href="https://imagedownloader.org/pricing" /></head><body><h1>Pricing</h1><p>One</p><p>Two</p><p>Three</p></body></html>'
+    );
+    let authCalls = 0;
+    const authFailProvider = {
+      name: 'cloudflare',
+      version: 'cf-ai-v1',
+      dailyCharLimit: 5000,
+      async translateSegment() {
+        authCalls++;
+        return { ok: false, failed: true, isAuthError: true, error: 'HTTP 401 Authentication error', charsUsed: 0 };
+      }
+    };
+    await assert.rejects(
+      () => translateLanguageBatch(tmpDir, { targetLangCode: 'hi', providerOverride: authFailProvider }),
+      /401|Authentication/i
+    );
+    assert.equal(authCalls, 1, 'Auth error must abort on first failed segment');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

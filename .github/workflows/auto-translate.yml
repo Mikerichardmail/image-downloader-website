@@ -10,8 +10,25 @@ on:
         description: 'Optional target language code (leave blank for all enabled languages)'
         required: false
         default: ''
+      max_pages:
+        description: 'Optional max pages per run (leave blank for time-budgeted incremental batch)'
+        required: false
+        default: ''
+      time_budget_mins:
+        description: 'Max translation minutes per run before saving & committing progress'
+        required: false
+        default: '25'
+      concurrency:
+        description: 'Concurrent segment requests (recommended: 2 for Cloudflare, 1 for MyMemory)'
+        required: false
+        default: '2'
       auto_enable_next:
         description: 'Automatically enable the next language once current enabled languages finish'
+        type: boolean
+        required: false
+        default: false
+      dry_run:
+        description: 'Run diagnostics, provider preflight, and dry-run estimate without writing files or deploying'
         type: boolean
         required: false
         default: false
@@ -31,6 +48,7 @@ concurrency:
 jobs:
   translate-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -47,29 +65,90 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Check provider credentials
+      - name: Check provider credentials & configuration
         id: creds
         env:
+          TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER || 'auto' }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_DEPLOY_TOKEN: ${{ secrets.CLOUDFLARE_DEPLOY_TOKEN }}
           MYMEMORY_CONTACT_EMAIL: ${{ secrets.MYMEMORY_CONTACT_EMAIL }}
           LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
+          GSC_OAUTH_CREDENTIALS: ${{ secrets.GSC_OAUTH_CREDENTIALS }}
+          GSC_TOKEN: ${{ secrets.GSC_TOKEN }}
+          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '260000' }}
+          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
         run: |
-          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ] && [ -n "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-            echo "provider=cloudflare" >> "$GITHUB_OUTPUT"
-          elif [ -n "$LIBRETRANSLATE_URL" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-            echo "provider=libretranslate" >> "$GITHUB_OUTPUT"
-          elif [ -n "$MYMEMORY_CONTACT_EMAIL" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-            echo "provider=mymemory" >> "$GITHUB_OUTPUT"
-          else
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "No provider credentials configured in GitHub Secrets. See SETUP_CHECKLIST.md." >> "$GITHUB_STEP_SUMMARY"
+          flag() { if [ -n "$1" ]; then echo "SET"; else echo "MISSING"; fi; }
+
+          CF_ACC=$(flag "$CLOUDFLARE_ACCOUNT_ID")
+          CF_TOK=$(flag "$CLOUDFLARE_API_TOKEN")
+          CF_DEP=$(flag "$CLOUDFLARE_DEPLOY_TOKEN")
+          MM_MAIL=$(flag "$MYMEMORY_CONTACT_EMAIL")
+          LT_URL=$(flag "$LIBRETRANSLATE_URL")
+          LT_KEY=$(flag "$LIBRETRANSLATE_API_KEY")
+          GSC_CR=$(flag "$GSC_OAUTH_CREDENTIALS")
+          GSC_TK=$(flag "$GSC_TOKEN")
+
+          echo "=== GitHub Actions Secrets & Variables Check ==="
+          echo "TRANSLATION_PROVIDER       : $TRANSLATION_PROVIDER"
+          echo "CLOUDFLARE_ACCOUNT_ID      : $CF_ACC"
+          echo "CLOUDFLARE_API_TOKEN       : $CF_TOK"
+          echo "CLOUDFLARE_DEPLOY_TOKEN    : $CF_DEP"
+          echo "CLOUDFLARE_DAILY_CHAR_BUDGET: $CLOUDFLARE_DAILY_CHAR_BUDGET"
+          echo "MYMEMORY_CONTACT_EMAIL     : $MM_MAIL"
+          echo "LIBRETRANSLATE_URL         : $LT_URL"
+          echo "LIBRETRANSLATE_API_KEY     : $LT_KEY"
+          echo "GSC_OAUTH_CREDENTIALS      : $GSC_CR"
+          echo "GSC_TOKEN                  : $GSC_TK"
+          echo "AUTO_ENABLE_NEXT_LANGUAGE  : $AUTO_ENABLE_NEXT_LANGUAGE"
+
+          if [ "$CF_ACC" = "SET" ] && [ "$CF_TOK" = "MISSING" ]; then
+            echo "::warning::CLOUDFLARE_ACCOUNT_ID is set, but CLOUDFLARE_API_TOKEN is MISSING."
+          elif [ "$CF_ACC" = "MISSING" ] && [ "$CF_TOK" = "SET" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN is set, but CLOUDFLARE_ACCOUNT_ID is MISSING."
           fi
 
+          PROVIDER=""
+          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ] && [ -n "$CLOUDFLARE_API_TOKEN" ] && { [ "$TRANSLATION_PROVIDER" = "auto" ] || [ "$TRANSLATION_PROVIDER" = "cloudflare" ]; }; then
+            PROVIDER="cloudflare"
+          elif [ -n "$LIBRETRANSLATE_URL" ] && { [ "$TRANSLATION_PROVIDER" = "auto" ] || [ "$TRANSLATION_PROVIDER" = "libretranslate" ]; }; then
+            PROVIDER="libretranslate"
+          elif [ -n "$MYMEMORY_CONTACT_EMAIL" ] && { [ "$TRANSLATION_PROVIDER" = "auto" ] || [ "$TRANSLATION_PROVIDER" = "mymemory" ]; }; then
+            PROVIDER="mymemory"
+          elif [ "$TRANSLATION_PROVIDER" = "mymemory" ]; then
+            echo "::warning::TRANSLATION_PROVIDER=mymemory forced without MYMEMORY_CONTACT_EMAIL; limited to 5,000 chars/day anonymous quota."
+            PROVIDER="mymemory"
+          fi
+
+          if [ -z "$PROVIDER" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "provider=none" >> "$GITHUB_OUTPUT"
+            echo "::error::No usable translation provider credentials found in GitHub Secrets! Add CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN (or MYMEMORY_CONTACT_EMAIL / LIBRETRANSLATE_URL) under Settings -> Secrets and variables -> Actions. See SETUP_CHECKLIST.md."
+            {
+              echo "## Translation Configuration Error"
+              echo "No usable translation provider credentials found in GitHub Secrets."
+              echo ""
+              echo "| Secret / Variable | Status |"
+              echo "|---|---|"
+              echo "| \`CLOUDFLARE_ACCOUNT_ID\` | $CF_ACC |"
+              echo "| \`CLOUDFLARE_API_TOKEN\` | $CF_TOK |"
+              echo "| \`MYMEMORY_CONTACT_EMAIL\` | $MM_MAIL |"
+              echo "| \`LIBRETRANSLATE_URL\` | $LT_URL |"
+              echo "| \`TRANSLATION_PROVIDER\` | \`$TRANSLATION_PROVIDER\` |"
+              echo ""
+              echo "Add \`CLOUDFLARE_ACCOUNT_ID\` + \`CLOUDFLARE_API_TOKEN\` in **Repository Settings -> Secrets and variables -> Actions** (see \`SETUP_CHECKLIST.md\`)."
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+          echo "provider=$PROVIDER" >> "$GITHUB_OUTPUT"
+          echo "::notice::Resolved translation provider: $PROVIDER"
+
       - name: Run incremental translation batch
+        id: translate
         if: steps.creds.outputs.ready == 'true'
         env:
           TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER || 'auto' }}
@@ -79,53 +158,91 @@ jobs:
           MYMEMORY_CONTACT_EMAIL: ${{ secrets.MYMEMORY_CONTACT_EMAIL }}
           LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
           LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
-          AUTO_ENABLE_NEXT_LANGUAGE: ${{ inputs.auto_enable_next || vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
+          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
         run: |
-          LANG_ARG=""
+          ARGS=("--concurrency=${{ inputs.concurrency || '2' }}" "--time-budget-mins=${{ inputs.time_budget_mins || '25' }}")
           if [ -n "${{ inputs.language }}" ]; then
-            LANG_ARG="--lang=${{ inputs.language }}"
+            ARGS+=("--lang=${{ inputs.language }}")
           fi
-          npm run translate:auto -- $LANG_ARG --concurrency=1
+          if [ -n "${{ inputs.max_pages }}" ]; then
+            ARGS+=("--max-pages=${{ inputs.max_pages }}")
+          fi
+          if [ "${{ inputs.auto_enable_next }}" = "true" ]; then
+            ARGS+=("--auto-enable-next")
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS+=("--dry-run")
+          fi
+          echo "Running: npm run translate:auto -- ${ARGS[*]}"
+          npm run translate:auto -- "${ARGS[@]}"
 
       - name: Run translation test suite
+        id: tests
         run: npm run test:translation
 
       - name: Validate all published translations
+        id: validate
         run: npm run translate:validate
 
       - name: Build production site and multilingual sitemap
+        id: build
         run: |
           npm run build
           npm run translate:sitemap
 
       - name: Commit updated translations and localized HTML
         id: commit_changes
+        if: inputs.dry_run != true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          echo "=== Git Working Tree Changes ==="
+          git status --short
+
           git add -A
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No translation changes to commit."
+            echo "::notice::No translation changes to commit."
           else
             git commit -m "chore(i18n): automated incremental translation update [skip ci]"
-            git push
+            BRANCH="${GITHUB_REF_NAME:-main}"
+            git pull --rebase --autostash origin "$BRANCH" || {
+              echo "::error::Failed to rebase onto origin/$BRANCH before pushing."
+              exit 1
+            }
+            git push origin "HEAD:$BRANCH" || {
+              echo "::error::git push failed! Check Settings -> Actions -> General -> Workflow permissions (Read and write permissions) and branch protection rules for $BRANCH."
+              exit 1
+            }
             echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "commit_sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+            echo "::notice::Committed and pushed translation update $(git rev-parse --short HEAD) to $BRANCH."
           fi
 
       - name: Deploy to Cloudflare Workers
+        id: deploy
         if: |
+          inputs.dry_run != true &&
           (github.event_name == 'schedule' || inputs.deploy_after == true) &&
-          steps.commit_changes.outputs.changed == 'true' &&
-          (secrets.CLOUDFLARE_DEPLOY_TOKEN != '' || secrets.CLOUDFLARE_API_TOKEN != '') &&
-          secrets.CLOUDFLARE_ACCOUNT_ID != ''
+          steps.commit_changes.outputs.changed == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_DEPLOY_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx wrangler deploy
+        run: |
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::Skipping Cloudflare Workers deploy because CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN / CLOUDFLARE_DEPLOY_TOKEN is missing."
+            exit 0
+          fi
+          npx wrangler deploy || {
+            echo "::error::Cloudflare Workers deploy failed. If CLOUDFLARE_API_TOKEN only has Workers AI permissions, add a CLOUDFLARE_DEPLOY_TOKEN secret with Workers Scripts: Edit and Workers KV Storage: Edit permissions."
+            exit 1
+          }
 
       - name: Submit updated sitemap to Google Search Console (optional)
+        id: gsc
         if: |
+          inputs.dry_run != true &&
           steps.commit_changes.outputs.changed == 'true' &&
           secrets.GSC_OAUTH_CREDENTIALS != '' &&
           secrets.GSC_TOKEN != ''
@@ -137,3 +254,21 @@ jobs:
           printf '%s' "$GSC_TOKEN" > token.json
           node scripts/submit-sitemap.js
           rm -f oauth-credentials.json token.json
+
+      - name: Publish workflow diagnostics summary
+        if: always()
+        run: |
+          {
+            echo ""
+            echo "## Workflow Step Outcomes"
+            echo "| Step | Outcome |"
+            echo "|---|---|"
+            echo "| Credentials & Config Check | \`${{ steps.creds.outcome }}\` (provider=\`${{ steps.creds.outputs.provider || 'none' }}\`) |"
+            echo "| Translation Batch | \`${{ steps.translate.outcome }}\` |"
+            echo "| Translation Tests | \`${{ steps.tests.outcome }}\` |"
+            echo "| Translation Validation | \`${{ steps.validate.outcome }}\` |"
+            echo "| Vite Build & Sitemap | \`${{ steps.build.outcome }}\` |"
+            echo "| Git Commit & Push | \`${{ steps.commit_changes.outcome }}\` (changed=\`${{ steps.commit_changes.outputs.changed || 'false' }}\`) |"
+            echo "| Cloudflare Deploy | \`${{ steps.deploy.outcome }}\` |"
+            echo "| GSC Sitemap Ping | \`${{ steps.gsc.outcome }}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
