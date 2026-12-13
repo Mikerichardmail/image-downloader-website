@@ -1423,14 +1423,30 @@ footer {
   .hero {
     padding: 120px 0 40px 0;
   }
+  .hero.hero-home {
+    padding: 88px 0 12px 0;
+  }
+  .hero.hero-home h1 {
+    font-size: 2.1rem;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .hero.hero-home p {
+    font-size: 0.98rem;
+    line-height: 1.45;
+    margin-bottom: 4px;
+  }
+  .tool-section {
+    padding: 8px 0 64px 0;
+  }
   .tool-card {
-    padding: 24px 18px;
+    padding: 18px 14px;
     border-radius: 20px;
   }
   .extract-highlights {
     grid-template-columns: repeat(2, 1fr);
-    gap: 16px 8px;
-    margin-bottom: 22px;
+    gap: 10px 8px;
+    margin-bottom: 16px;
   }
   .extract-highlight-item:not(:last-child)::after {
     display: none;
