@@ -149,6 +149,15 @@ test('Glossary & placeholders survive protection and restoration', () => {
   assert.ok(restored.text.includes('imagedownloader.org'));
   assert.ok(restored.text.includes('Chrome एक्सटेंशन'));
   assert.ok(restored.text.includes('ZIP'));
+
+  // Trailing punctuation stays outside masked email/URL tokens, and dropped outer brackets still restore
+  const emailCase = protectTokens('Contact us at admin@imagedownloader.org. Visit https://imagedownloader.org/about.', glossary, 'hi');
+  assert.equal(emailCase.tokens[0], 'https://imagedownloader.org/about');
+  assert.equal(emailCase.tokens[1], 'admin@imagedownloader.org');
+  assert.equal(emailCase.maskedText, 'Contact us at [[1]]. Visit [[0]].');
+  const bracketDropRestored = restoreTokens('हमें [[1] पर संपर्क करें। [[0] देखें।', emailCase.tokens);
+  assert.equal(bracketDropRestored.missingTokens.length, 0);
+  assert.equal(bracketDropRestored.text, 'हमें admin@imagedownloader.org पर संपर्क करें। https://imagedownloader.org/about देखें।');
 });
 
 test('HTML processor sets lang, dir=rtl, self-canonical, hreflang, and avoids broken switcher links', () => {
