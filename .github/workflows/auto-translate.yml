@@ -145,6 +145,11 @@ jobs:
 
           echo "ready=true" >> "$GITHUB_OUTPUT"
           echo "provider=$PROVIDER" >> "$GITHUB_OUTPUT"
+          if [ "$GSC_CR" = "SET" ] && [ "$GSC_TK" = "SET" ]; then
+            echo "gsc_ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "gsc_ready=false" >> "$GITHUB_OUTPUT"
+          fi
           echo "::notice::Resolved translation provider: $PROVIDER"
 
       - name: Run incremental translation batch
@@ -244,8 +249,7 @@ jobs:
         if: |
           inputs.dry_run != true &&
           steps.commit_changes.outputs.changed == 'true' &&
-          secrets.GSC_OAUTH_CREDENTIALS != '' &&
-          secrets.GSC_TOKEN != ''
+          steps.creds.outputs.gsc_ready == 'true'
         env:
           GSC_OAUTH_CREDENTIALS: ${{ secrets.GSC_OAUTH_CREDENTIALS }}
           GSC_TOKEN: ${{ secrets.GSC_TOKEN }}
