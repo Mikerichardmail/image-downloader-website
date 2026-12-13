@@ -143,6 +143,11 @@
 
   <link rel="prefetch" href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm">
   <link rel="prefetch" href="https://addons.mozilla.org/en-US/firefox/addon/allimagedownloader/">
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/image-downloader" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/image-downloader" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/image-downloader" />
+  <!-- I18N_SEO_END -->
 </head>
 <body>
   <div class="bg-gradient-overlay"></div>
@@ -173,6 +178,18 @@
         <li><a href="/about">About</a></li>
       </ul>
       <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>EN</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/image-downloader" hreflang="en" class="active">English (EN)</a></li>
+            <li><a href="/hi/image-downloader" hreflang="hi">हिन्दी (HI)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
         <a href="/pricing" class="btn btn-outline-cyan">Get Pro</a>
       </div>
       <div class="menu-toggle" id="menu-toggle">

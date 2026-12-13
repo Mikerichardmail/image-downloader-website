@@ -1,0 +1,2211 @@
+{
+  "routePath": "/blog/download-images-from-infinite-scroll-galleries",
+  "sourceFile": "blog/download-images-from-infinite-scroll-galleries.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "5927d197bb80f7bfe07b0d1729f0d2bf932cf3562cbbe79d5ef62fd1bb8d07e5",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-13",
+  "createdAt": "2026-12-13T17:13:27.082Z",
+  "updatedAt": "2026-12-13T17:28:24.863Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "आलसी-लोडेड या वर्चुअलाइज्ड फ़ाइलों को खोए बिना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करना सीखें। प्रत्येक फ़ोटो को पकड़ने के लिए हमारे एक्सटेंशन या स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "आलसी-लोडेड या वर्चुअलाइज्ड फ़ाइलों को खोए बिना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करना सीखें। प्रत्येक फ़ोटो को पकड़ने के लिए हमारे एक्सटेंशन या स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "आलसी-लोडेड या वर्चुअलाइज्ड फ़ाइलों को खोए बिना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करना सीखें। प्रत्येक फ़ोटो को पकड़ने के लिए हमारे एक्सटेंशन या स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "आलसी-लोडेड या वर्चुअलाइज्ड फ़ाइलों को खोए बिना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करना सीखें। प्रत्येक फ़ोटो को पकड़ने के लिए हमारे एक्सटेंशन या स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "आलसी-लोडेड या वर्चुअलाइज्ड फ़ाइलों को खोए बिना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करना सीखें। प्रत्येक फ़ोटो को पकड़ने के लिए हमारे एक्सटेंशन या स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "विस्तार संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "प्रो प्राप्त करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Complete Guide)",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ कैसे डाउनलोड करें (पूर्ण मार्गदर्शिका)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org टीम द्वारा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "दिसंबर 2026 को अद्यतन किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 मिनट पढ़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "विषय-वस्तु की तालिका",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Enable Deep Scan:",
+      "translatedText": "गहरा स्कैन सक्रिय करेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Network",
+      "translatedText": "नेटवर्क",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Img",
+      "translatedText": "आई. एम. जी.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Method",
+      "translatedText": "विधि",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "के लिए सबसे अच्छा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "सैकड़ों यू. आर. एल. से थोक में डाउनलोड करने की आवश्यकता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "पूर्ण-रिज़ॉल्यूशन फ़ोटो निकालें, अक्षम करने के लिए राइट-क्लिक को बायपास करें, और सेकंड में हजारों छवियों को साफ ज़िप फ़ाइलों के रूप में डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "निःशुल्क ऑनलाइन उपकरण का उपयोग करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org एक मुफ्त छवि डाउनलोडर है-डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए किसी भी वेबसाइट से छवियों को थोक में डाउनलोड करने के लिए एक वेब उपकरण और ब्राउज़र विस्तार। कन्वर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "इसे गूगल प्ले पर प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनीयता नीति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "संपर्क समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो मूल्य निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "विस्तार संस्थापित किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide) | imagedownloader.org",
+      "translatedText": "अनंत स्क्रॉल गैलरी से छवियाँ कैसे डाउनलोड करें (पूर्ण मार्गदर्शिका)। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "download images from infinite scroll galleries, infinite scroll image downloader, extract lazy loaded images, virtualized gallery scraper, bulk download infinite scroll images",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ डाउनलोड करें, अनंत स्क्रॉल छवि डाउनलोडर, आलसी भरी हुई छवियाँ निकालें, वर्चुअलाइज़्ड गैलरी स्क्रैपर, थोक में अनंत स्क्रॉल छवियाँ डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ कैसे डाउनलोड करें (पूर्ण मार्गदर्शिका)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ कैसे डाउनलोड करें (पूर्ण मार्गदर्शिका)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ कैसे डाउनलोड करें (पूर्ण मार्गदर्शिका)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "Download Images from Infinite Scroll Galleries",
+      "translatedText": "इनफाइनाइट स्क्रॉल गैलरी से छवियाँ डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Identify the gallery loading pattern",
+      "translatedText": "गैलरी लोडिंग पैटर्न की पहचान करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries",
+      "translatedText": "इनफाइनाइट स्क्रॉल गैलरी से छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Capture assets incrementally during scroll",
+      "translatedText": "स्क्रॉल के दौरान परिसंपत्तियों को वृद्धिशील रूप से पकड़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Check in Browser DevTools whether the infinite scroll gallery appends nodes permanently or uses DOM virtualization to unmount off-screen items.",
+      "translatedText": "ब्राउज़र DevTools में जाँच करें कि क्या अनंत स्क्रॉल गैलरी स्थायी रूप से नोड्स को जोड़ती है या ऑफ-स्क्रीन वस्तुओं को उतारने के लिए डी. ओ. एम. वर्चुअलाइजेशन का उपयोग करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Use an auto-scrolling browser extension or a MutationObserver console script that records src, largest srcset, and background-image URLs into a deduplicated Set.",
+      "translatedText": "ऑटो-स्क्रॉलिंग ब्राउज़र एक्सटेंशन या म्यूटेशनऑब्सर्वर कंसोल स्क्रिप्ट का उपयोग करें जो एस. आर. सी., सबसे बड़े एस. आर. सी. सेट और पृष्ठभूमि-छवि यू. आर. एल. को एक अनुमानित सेट में रिकॉर्ड करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Resolve full-resolution URLs and filter noise",
+      "translatedText": "पूर्ण-रिज़ॉल्यूशन यू. आर. एल. को हल करें और शोर को छानें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Export via extension ZIP or batch CLI downloader",
+      "translatedText": "विस्तार ज़िप या बैच सी. एल. आई. डाउनलोडर के माध्यम से निर्यात करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Skip low-quality image placeholders, tracking pixels, and UI icons by checking naturalWidth and selecting the highest-width srcset or raw CDN URL.",
+      "translatedText": "प्राकृतिक चौड़ाई की जाँच करके और उच्चतम चौड़ाई वाले एस. आर. सी. एस. टी. या कच्चे सी. डी. एन. यू. आर. एल. का चयन करके निम्न-गुणवत्ता वाले छवि प्लेसहोल्डर, ट्रैकिंग पिक्सेल और यू. आई. आइकन को छोड़ दें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?",
+      "translatedText": "मानक एक्सट्रैक्टर एक अनंत स्क्रॉल गैलरी से केवल पहले 20 से 50 छवियों को ही क्यों लेते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Package the collected URLs into a ZIP archive with the extension or pipe the exported URL list into aria2c with rate-limiting enabled.",
+      "translatedText": "एकत्रित यू. आर. एल. को ज़िप संग्रह में विस्तार के साथ पैक करें या निर्यात की गई यू. आर. एल. सूची को रेट-लिमिटिंग सक्षम करके ए. आर. ए. 2. सी. में पाइप करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How do I download images from a virtualized gallery that removes off-screen elements?",
+      "translatedText": "मैं आभासी गैलरी से छवियों को कैसे डाउनलोड करूं जो ऑफ-स्क्रीन तत्वों को हटा देता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup.",
+      "translatedText": "अधिकांश सर्वर-साइड एक्सट्रैक्टर केवल प्रारंभिक एच. टी. एम. एल. दस्तावेज़ प्राप्त करते हैं। अनंत स्क्रॉल दीर्घाएं पहले बैच को लोड पर प्रस्तुत करती हैं और जैसे ही आप स्क्रॉल करते हैं, फेच या ग्राफक्यूएल अनुरोधों के माध्यम से बाद के बैचों को प्राप्त करती हैं, इसलिए प्रारंभिक मार्कअप में कभी भी बिना देखे गए आइटम मौजूद नहीं होते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Is a web-based image downloader or a browser extension better for infinite scroll pages?",
+      "translatedText": "क्या अनंत स्क्रॉल पृष्ठों के लिए वेब-आधारित छवि डाउनलोडर या ब्राउज़र एक्सटेंशन बेहतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling.",
+      "translatedText": "वर्चुअलाइज्ड ग्रिड शीर्ष डी. ओ. एम. नोड्स को अनमाउंट करता है जब आप स्मृति को बचाने के लिए उनके पास से स्क्रॉल करते हैं। प्रत्येक फ़ाइल को वृद्धिशील कैप्चर या एक डेवटूल्स म्यूटेशनऑब्सर्वर स्क्रिप्ट के साथ ब्राउज़र एक्सटेंशन का उपयोग करके कैप्चर करें जो स्वचालित रूप से स्क्रॉल करते समय प्रत्येक यू. आर. एल. को एक सेट में संग्रहीत करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response.",
+      "translatedText": "एक ब्राउज़र एक्सटेंशन अनंत स्क्रॉल और लॉग-इन फ़ीड के लिए बेहतर है क्योंकि यह आपके सक्रिय टैब के अंदर चलता है जब आप स्क्रॉल करते हैं। एक वेब यूआरएल एक्सट्रैक्टर स्थिर पृष्ठों के लिए सबसे अच्छा काम करता है जिसमें पहली एचटीएमएल प्रतिक्रिया में सभी छवि टैग शामिल होते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?",
+      "translatedText": "ऑटो-स्क्रॉल के दौरान मैं धुंधले प्लेसहोल्डर और ट्रैकिंग पिक्सेल डाउनलोड करने से कैसे बचूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?",
+      "translatedText": "क्या मैं अनंत स्क्रॉल फीड से व्यूपोर्ट थंबनेल के बजाय मूल पूर्ण-रिज़ॉल्यूशन वाली छवियाँ डाउनलोड कर सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths.",
+      "translatedText": "डेटा छोड़ देंः छवि/एस. वी. जी. + एक्स. एम. एल. और इनलाइन बेस64 पूर्वावलोकन, प्रत्येक छवि के डिकोड होने तक प्रतीक्षा करें ताकि प्राकृतिक चौड़ाई पूरी फ़ाइल को प्रतिबिंबित करे, और सामान्य आइकन पथों को फ़िल्टर करते समय न्यूनतम पिक्सेल चौड़ाई (जैसे 400 पी. एक्स.) लागू करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "What should I do if an auto-scroll script stops loading new images before the gallery ends?",
+      "translatedText": "अगर गैलरी समाप्त होने से पहले ऑटो-स्क्रॉल स्क्रिप्ट नई छवियों को लोड करना बंद कर देती है तो मुझे क्या करना चाहिए?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP.",
+      "translatedText": "हां। एस. आर. सी. के बजाय सबसे व्यापक उम्मीदवार को चुनने के लिए एस. आर. सी. सेट पार्स करें, कच्चे सी. डी. एन. कुंजियों के लिए फेच/एक्स. एच. आर. जे. एस. ओ. एन. पेलोड का निरीक्षण करें, या ज़िप निर्यात करने से पहले अपने विस्तार में एच. डी. रिज़ॉल्यूशन पुनर्लेखन को सक्षम करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination.",
+      "translatedText": "सत्यापित करें कि क्या स्क्रॉलिंग विंडो के बजाय एक आंतरिक कंटेनर के अंदर होती है, स्क्रॉल चरणों के बीच देरी को बढ़ाएं ताकि नेटवर्क अनुरोध निपट सकें, और आगे के पृष्ठांकन के लिए किसी भी लोड मोर बटन पर क्लिक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Web Extraction Guide &bull; imagedownloader.org",
+      "translatedText": "वेब एक्सट्रैक्शन गाइड & बैल; imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      To reliably ",
+      "translatedText": "\n      विश्वसनीय रूप से ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Download Images from Infinite Scroll Galleries",
+      "translatedText": "त्वरित उत्तरः अनंत स्क्रॉल दीर्घाओं से छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "download images from infinite scroll galleries",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "while",
+      "translatedText": "जबकि",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", you cannot rely on a static page fetch—you must capture assets ",
+      "translatedText": ", आप एक स्थिर पृष्ठ लाने पर भरोसा नहीं कर सकते हैं-आपको परिसंपत्तियों पर कब्जा करना होगा ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "browser extension",
+      "translatedText": "ब्राउज़र का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " the feed paginates. Open the gallery in a desktop browser, run an incremental ",
+      "translatedText": " फ़ीड पेजिनेट। गैलरी को डेस्कटॉप ब्राउज़र में खोलें, एक वृद्धिशील पेज चलाएँ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": " or a DevTools ",
+      "translatedText": " या एक DevTools ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": " scroll script that records every decoded ",
+      "translatedText": " स्क्रॉल स्क्रिप्ट जो हर डिकोड को रिकॉर्ड करती है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "1. Why Infinite Scroll Galleries Break Standard Downloaders",
+      "translatedText": "1. क्यों अनंत स्क्रॉल दीर्घा मानक डाउनलोडरों को तोड़ती है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": " URL into a deduplicated list, filter out small icons and blurry placeholders, and export the full-resolution batch as a ZIP or URL manifest.\n    ",
+      "translatedText": " यू. आर. एल. को एक डिडुप्लिकेटेड सूची में डालें, छोटे आइकन और धुंधले प्लेसहोल्डर को छान लें, और पूर्ण-रिज़ॉल्यूशन बैच को ज़िप या यू. आर. एल. मैनिफेस्ट के रूप में निर्यात करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "2. Method 1: Automated Scroll-and-Capture via Browser Extension",
+      "translatedText": "2. विधि 1: ब्राउज़र एक्सटेंशन के माध्यम से स्वचालित स्क्रॉल-एंड-कैप्चर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script",
+      "translatedText": "3. विधि 2: एक डेव टूल्स स्क्रॉल स्क्रिप्ट के साथ वर्चुअलाइज्ड ग्रिड को पकड़ना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay",
+      "translatedText": "4. विधि 3: नेटवर्क टैब, एच. ए. आर. निर्यात और कर्सर-पेजिनेशन रिप्ले",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "5. Comparing Infinite Scroll Extraction Workflows",
+      "translatedText": "5. अनंत स्क्रॉल निष्कर्षण कार्यप्रवाहों की तुलना करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "1. Why Infinite Scroll Galleries Break Standard Downloaders",
+      "translatedText": "1. क्यों अनंत स्क्रॉल दीर्घा मानक डाउनलोडरों को तोड़ती है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits",
+      "translatedText": "6. समस्या निवारण वर्चुअलाइजेशन, एल. क्यू. आई. पी. ब्लॉब्स और दर सीमाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "download images from infinite scroll galleries",
+      "translatedText": "अनंत स्क्रॉल दीर्घाओं से छवियाँ डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "\n      Trying to ",
+      "translatedText": "\n      कोशिश की जा रही है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Cursor-Based API Pagination and IntersectionObserver",
+      "translatedText": "कर्सर-आधारित एपीआई पृष्ठांकन और अंतःच्छेदन पर्यवेक्षक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " with a standard save-page command or static scraper rarely works: a 1,200-image moodboard often yields only 24 thumbnails. Modern portfolios and lookbooks do not ship their catalog in a single HTML response; instead, three front-end patterns block naive extraction:\n    ",
+      "translatedText": " एक मानक सेव-पेज कमांड या स्टैटिक स्क्रैपर के साथ शायद ही कभी काम करता हैः एक 1,200-छवि मूडबोर्ड अक्सर केवल 24 लघुचित्र देता है। आधुनिक पोर्टफोलियो और लुकबुक अपने कैटलॉग को एक ही एच. टी. एम. एल. प्रतिक्रिया में नहीं भेजते हैं; इसके बजाय, तीन फ्रंट-एंड पैटर्न सरल निष्कर्षण को रोकते हैंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "\n      Infinite feeds place an invisible sentinel near the bottom of the viewport. When an ",
+      "translatedText": "\n      अनंत फ़ीड व्यूपोर्ट के निचले हिस्से के पास एक अदृश्य प्रहरी को रखते हैं। जब एक ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " detects it, the app fires a background ",
+      "translatedText": " इसका पता लगाता है, ऐप एक पृष्ठभूमि को चालू करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " or GraphQL request with a cursor token (e.g., ",
+      "translatedText": " या कर्सर टोकन के साथ ग्राफक्यूएल अनुरोध (जैसे, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "online image downloader",
+      "translatedText": "ऑनलाइन छवि डाउनलोडर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "). A server-side URL tool like our ",
+      "translatedText": "). एक सर्वर-साइड यू. आर. एल. उपकरण जैसे हमारा ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "Lazy-Loaded Placeholders and Responsive Srcset Switching",
+      "translatedText": "आलसी-लोडेड प्लेसहोल्डर्स और प्रतिक्रियाशील एसआरसीसेट स्विचिंग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " inspects the initial HTML immediately, but cannot trigger scroll events inside a logged-in session.\n    ",
+      "translatedText": " प्रारंभिक एच. टी. एम. एल. का तुरंत निरीक्षण करता है, लेकिन लॉग-इन सत्र के भीतर स्क्रॉल घटनाओं को ट्रिगर नहीं कर सकता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "\n      Off-screen cards often start with ",
+      "translatedText": "\n      ऑफ-स्क्रीन कार्ड अक्सर शुरू होते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": ", a ",
+      "translatedText": ", ए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " while hiding full masters inside ",
+      "translatedText": " अंदर पूरे मालिकों को छिपाते हुए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": ". Learn how to resolve originals in our guide on how to ",
+      "translatedText": "हमारी मार्गदर्शिका में मूल को हल करना सीखें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " attribute, or a 20px base64 blur-up preview. Responsive grids also assign a cropped thumbnail to ",
+      "translatedText": " एट्रिब्यूट, या 20 पी. एक्स. बेस64 ब्लर-अप पूर्वावलोकन. उत्तरदायी ग्रिड भी एक क्रॉप किए गए लघुचित्र को निर्दिष्ट करते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "find full-size images instead of thumbnails",
+      "translatedText": "लघुचित्रों के बजाय पूर्ण आकार की छवियाँ ढूंढें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "DOM Virtualization (Windowing) Unmounts Earlier Images",
+      "translatedText": "डी. ओ. एम. वर्चुअलाइजेशन (विंडोइंग) पहले की छवियों को अनमाउंट करता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "2. Method 1: Automated Scroll-and-Capture via Browser Extension",
+      "translatedText": "2. विधि 1: ब्राउज़र एक्सटेंशन के माध्यम से स्वचालित स्क्रॉल-एंड-कैप्चर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "\n      Running an extension inside your live browser tab is the quickest no-code way to download images from infinite scroll galleries. It inherits your login cookies, ignores right-click blockers, and indexes assets continuously as the feed expands:\n    ",
+      "translatedText": "\n      अपने लाइव ब्राउज़र टैब के अंदर एक एक्सटेंशन चलाना अनंत स्क्रॉल दीर्घाओं से छवियों को डाउनलोड करने का सबसे तेज़ नो-कोड तरीका है। यह आपकी लॉगिन कुकीज़ को विरासत में प्राप्त करता है, राइट-क्लिक ब्लॉकर्स को अनदेखा करता है, और फ़ीड के विस्तार के साथ लगातार परिसंपत्तियों को अनुक्रमित करता हैः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Open the Gallery Tab:",
+      "translatedText": "गैलरी टैब खोलेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " Install our ",
+      "translatedText": " हमारा इंस्टॉल करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "\n      Libraries like React Virtualized and TanStack Virtual keep only 30–60 visible cards in the DOM. Once you scroll to item #400, items #1–#340 are unmounted and replaced with spacer divs, so a single scan at the bottom captures only the final viewport.\n    ",
+      "translatedText": "\n      रिएक्ट वर्चुअलाइज्ड और टैनस्टैक वर्चुअल जैसे पुस्तकालय डी. ओ. एम. में केवल 30-60 दिखाई देने वाले कार्ड रखते हैं। एक बार जब आप आइटम #400 पर स्क्रॉल करते हैं, तो आइटम #1-#340 को अनमाउंट कर दिया जाता है और स्पेसर डिव्स के साथ बदल दिया जाता है, इसलिए नीचे एक एकल स्कैन केवल अंतिम व्यूपोर्ट को पकड़ता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": " (works on Edge and Brave) or ",
+      "translatedText": " (एज एंड ब्रेव पर काम करता है) या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": ", then load and log into the gallery.",
+      "translatedText": ", फिर गैलरी में लोड और लॉग इन करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " tiles, ",
+      "translatedText": " टाइल्स, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": " Open the extension before scrolling and toggle dynamic scanning so CSS ",
+      "translatedText": " स्क्रॉल करने से पहले एक्सटेंशन खोलें और डायनेमिक स्कैनिंग को टॉगल करें ताकि सीएसएस हो। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " sources, and newly mounted nodes are captured.",
+      "translatedText": " स्रोत, और नए घुड़सवार नोड्स को पकड़ लिया जाता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Pace Your Scroll:",
+      "translatedText": "अपने स्क्रॉल को गति देंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " Scroll smoothly, pausing briefly per screen so lazy-loaded cards swap placeholder ",
+      "translatedText": " सुचारू रूप से स्क्रॉल करें, प्रति स्क्रीन कुछ समय के लिए रुकें ताकि आलसी-लोडेड कार्ड प्लेसहोल्डर को बदल दें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Filter Noise:",
+      "translatedText": "शोर को छानेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " Set a minimum width (",
+      "translatedText": " न्यूनतम चौड़ाई निर्धारित करें (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " URIs for full CDN URLs before virtualization recycles them.",
+      "translatedText": " वर्चुअलाइजेशन से पहले पूर्ण सी. डी. एन. यू. आर. एल. के लिए यू. आर. आई. उन्हें रीसायकल करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": ") to drop avatars and badges. See our guide on ",
+      "translatedText": ") अवतार और बैज छोड़ने के लिए। पर हमारी मार्गदर्शिका देखें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "filtering icons and tracking pixels",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को छानना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " for exact rules.",
+      "translatedText": " सटीक नियमों के लिए।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Export as ZIP:",
+      "translatedText": "ज़िप के रूप में निर्यातः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Pro pricing page",
+      "translatedText": "प्रो मूल्य निर्धारण पृष्ठ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Pro Tip: Watch Your Scroll Speed",
+      "translatedText": "प्रो टिपः अपनी स्क्रॉल गति देखें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": " Select the verified assets and click Download All. For multi-thousand-image ZIP exports, compare batch limits on our ",
+      "translatedText": " सत्यापित परिसंपत्तियों का चयन करें और सभी डाउनलोड करें पर क्लिक करें। बहु-हजार-छवि ज़िप निर्यात के लिए, हमारे पर बैच सीमा की तुलना करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "\n        Jumping straight to ",
+      "translatedText": "\n        सीधे कूदते हुए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script",
+      "translatedText": "3. विधि 2: एक डेव टूल्स स्क्रॉल स्क्रिप्ट के साथ वर्चुअलाइज्ड ग्रिड को पकड़ना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " often skips observer thresholds. Scrolling in 70% viewport steps gives every lazy-loader time to decode.\n      ",
+      "translatedText": " अक्सर पर्यवेक्षक सीमा छोड़ देता है। 70 प्रतिशत व्यूपोर्ट चरणों में स्क्रॉल करने से हर आलसी-लोडर को डिकोड करने का समय मिलता है।\n      ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " combined with a periodic sweep inside Chrome or Firefox DevTools Console ",
+      "translatedText": " क्रोम या फ़ायरफ़ॉक्स डिवटूल्स कंसोल के अंदर एक आवधिक स्वीप के साथ संयुक्त ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "before",
+      "translatedText": "इससे पहले",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n      When a site uses aggressive DOM virtualization—deleting nodes from the top of the page as new ones load at the bottom—even a post-scroll DOM scan misses 80% of the gallery. The clean technical solution is to attach a ",
+      "translatedText": "\n      जब कोई साइट आक्रामक डी. ओ. एम. वर्चुअलाइजेशन का उपयोग करती है-पृष्ठ के शीर्ष से नोड्स को हटाना जब नए नीचे लोड होते हैं-यहां तक कि एक पोस्ट-स्क्रॉल डी. ओ. एम. स्कैन भी गैलरी का 80 प्रतिशत चूक जाता है। साफ तकनीकी समाधान एक संलग्न करना है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " keyed by normalized asset path.\n    ",
+      "translatedText": " सामान्यीकृत परिसंपत्ति पथ द्वारा कुंजीकृत।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": " auto-scrolling, storing every discovered full-resolution URL in a JavaScript ",
+      "translatedText": " स्वतः स्क्रॉल करना, प्रत्येक खोजे गए पूर्ण-रिज़ॉल्यूशन यू. आर. एल. को जावास्क्रिप्ट में संग्रहीत करना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "\n      Open DevTools (",
+      "translatedText": "\n      DevTools खोलें (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Step-by-Step: Incremental Auto-Scroll Collector Script",
+      "translatedText": "चरण-दर-चरणः वृद्धिशील स्वतः-स्क्रॉल कलेक्टर स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "), switch to the ",
+      "translatedText": "), पर स्विच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Console",
+      "translatedText": "कंसोल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " tab, and run the script below. It parses ",
+      "translatedText": " टैब लगाएँ और नीचे स्क्रिप्ट चलाएँ। यह पार्स करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Why Keying by Base Path Avoids Duplicate Variants",
+      "translatedText": "आधार पथ द्वारा कुंजीकरण डुप्लिकेट रूपों से क्यों बचता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": " width descriptors to select the largest image candidate, checks CSS backgrounds, paces scrolling smoothly, stops automatically when the page height stops growing for five consecutive checks, and copies the deduplicated URL list to your clipboard (in Chromium DevTools via ",
+      "translatedText": " सबसे बड़े छवि उम्मीदवार का चयन करने के लिए चौड़ाई वर्णनकर्ता, सी. एस. एस. पृष्ठभूमि की जांच करते हैं, आसानी से स्क्रॉल करते हैं, स्वचालित रूप से बंद हो जाते हैं जब पृष्ठ की ऊंचाई लगातार पांच जांचों के लिए बढ़ना बंद हो जाती है, और आपके क्लिपबोर्ड पर अनुमानित यू. आर. एल. सूची की प्रतिलिपि बनाते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "\n      Many CDNs append viewport-dependent query tokens like ",
+      "translatedText": "\n      कई सी. डी. एन. व्यूपोर्ट-निर्भर क्वेरी टोकन जोड़ते हैं जैसे ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " when scrolled initially, then swap to ",
+      "translatedText": " जब शुरू में स्क्रॉल किया जाता है, तो इसे अदला-बदली करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": ") or ID queries (",
+      "translatedText": ") या आई. डी. प्रश्न (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "), change the map key to ",
+      "translatedText": "), मानचित्र कुंजी को बदल दें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " directly so distinct photos are not collapsed together.\n    ",
+      "translatedText": " सीधे इसलिए अलग-अलग तस्वीरें एक साथ ध्वस्त नहीं होती हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay",
+      "translatedText": "4. विधि 3: नेटवर्क टैब, एच. ए. आर. निर्यात और कर्सर-पेजिनेशन रिप्ले",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " once visible. Note that stripping query strings for deduplication works well for standard path-based assets, though if a gallery uses signed presigned URLs (",
+      "translatedText": " एक बार दिखाई देने के बाद। ध्यान दें कि कटौती के लिए प्रश्न स्ट्रिंग को अलग करना मानक पथ-आधारित परिसंपत्तियों के लिए अच्छी तरह से काम करता है, हालांकि यदि कोई गैलरी हस्ताक्षरित पूर्व निर्धारित यू. आर. एल. का उपयोग करती है (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "\n      DOM scraping is not always the cleanest path. When a gallery renders images inside a ",
+      "translatedText": "\n      डी. ओ. एम. स्क्रैपिंग हमेशा सबसे साफ रास्ता नहीं होता है। जब कोई गैलरी किसी चित्र के अंदर चित्र प्रस्तुत करती है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Exporting a HAR Archive to Extract Every Raw Asset URL",
+      "translatedText": "प्रत्येक कच्चा परिसंपत्ति यू. आर. एल. निकालने के लिए एच. ए. आर. संग्रह का निर्यात करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " element, obfuscates element attributes, or stalls after 100 scroll cycles, inspecting the network transport layer reveals the raw JSON data feeding the UI.\n    ",
+      "translatedText": " तत्व, तत्व विशेषताओं को अस्पष्ट करता है, या 100 स्क्रॉल चक्रों के बाद रुक जाता है, नेटवर्क परिवहन परत का निरीक्षण करने से यू. आई. को फ़ीड करने वाले कच्चे जे. एस. ओ. एन. डेटा का पता चलता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " tab, check ",
+      "translatedText": " टैब, जाँच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\n      In DevTools, open the ",
+      "translatedText": "\n      DevTools में, खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Preserve log",
+      "translatedText": "लॉग को सुरक्षित रखें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": ", filter by ",
+      "translatedText": ", द्वारा फ़िल्टर करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Fetch/XHR",
+      "translatedText": "लाना/एक्स. एच. आर.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "Save all as HAR with content",
+      "translatedText": "सामग्री के साथ सभी को एच. ए. आर. के रूप में सहेजें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": ", and scroll through the gallery. Once loaded, right-click any entry and choose ",
+      "translatedText": ", और गैलरी के माध्यम से स्क्रॉल करें। एक बार लोड होने के बाद, किसी भी प्रविष्टि पर राइट-क्लिक करें और चुनें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Batch Downloading the Extracted Manifest with aria2c",
+      "translatedText": "एरीआ2सी के साथ निकाले गए मैनिफेस्ट को डाउनलोड करने का बैच",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "\n      Once you have ",
+      "translatedText": "\n      एक बार आपके पास ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": ". A HAR file is plain JSON containing every requested image URL and API response body. You can extract every unique image URL locally in seconds with a short Node.js script:\n    ",
+      "translatedText": ". एक एच. ए. आर. फाइल सादा जे. एस. ओ. एन. होती है जिसमें प्रत्येक अनुरोधित छवि यू. आर. एल. और ए. पी. आई. प्रतिक्रिया निकाय होता है। आप प्रत्येक अद्वितीय छवि यू. आर. एल. को स्थानीय रूप से सेकंडों में एक छोटी Node.js स्क्रिप्ट के साथ निकाल सकते हैंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " from either the DevTools console script or the HAR parser, avoid triggering 500 concurrent browser downloads that freeze your tab. Use a resilient CLI downloader like ",
+      "translatedText": " या तो DevTools कंसोल स्क्रिप्ट या HAR पार्सर से, 500 समवर्ती ब्राउज़र डाउनलोड को ट्रिगर करने से बचें जो आपके टैब को फ्रीज कर देते हैं। एक लचीला CLI डाउनलोडर का उपयोग करें जैसे ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "\n      If the CDN validates hotlinking via the ",
+      "translatedText": "\n      यदि सी. डी. एन. के माध्यम से हॉटलिंकिंग को मान्य करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": " with polite concurrency limits, automatic retries, and resume support:\n    ",
+      "translatedText": " विनम्र समवर्ती सीमाओं के साथ, स्वचालित रूप से पुनः प्रयास करें और समर्थन फिर से शुरू करेंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " header, pass ",
+      "translatedText": " हेडर, पास ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "5. Comparing Infinite Scroll Extraction Workflows",
+      "translatedText": "5. अनंत स्क्रॉल निष्कर्षण कार्यप्रवाहों की तुलना करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " so every asset request mirrors a legitimate gallery page load.\n    ",
+      "translatedText": " इसलिए प्रत्येक परिसंपत्ति अनुरोध एक वैध गैलरी पेज लोड को प्रतिबिंबित करता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Handles Virtualized DOM",
+      "translatedText": "वर्चुअलाइज्ड डी. ओ. एम. को संभालता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Uses Logged-In Session",
+      "translatedText": "लॉग-इन सत्र का उपयोग करता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Captures Full-Res Srcset",
+      "translatedText": "फुल-रेस सर्सेट को पकड़ता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Web Tool",
+      "translatedText": "imagedownloader.org वेब टूल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "\n      Choosing the right method depends on whether the gallery requires authentication, unmounts off-screen DOM cards, or hides high-resolution URLs inside API responses. Use the comparison matrix below to pick the fastest reliable workflow:\n    ",
+      "translatedText": "\n      सही विधि का चयन इस बात पर निर्भर करता है कि क्या गैलरी को प्रमाणीकरण की आवश्यकता है, ऑफ-स्क्रीन डी. ओ. एम. कार्ड को अनमाउंट करता है, या ए. पी. आई. प्रतिक्रियाओं के अंदर उच्च-रिज़ॉल्यूशन यू. आर. एल. को छुपाता है। सबसे तेज़ विश्वसनीय कार्यप्रवाह चुनने के लिए नीचे दिए गए तुलना मैट्रिक्स का उपयोग करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "No (initial HTML only)",
+      "translatedText": "नहीं (केवल प्रारंभिक एच. टी. एम. एल.)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "Public URLs only",
+      "translatedText": "केवल सार्वजनिक यू. आर. एल.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Static galleries &amp; quick checks",
+      "translatedText": "स्थैतिक दीर्घाएँ और त्वरित जाँच",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Browser Extension (Chrome/Firefox)",
+      "translatedText": "ब्राउज़र एक्सटेंशन (क्रोम/फ़ायरफ़ॉक्स)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Yes (with scroll scan)",
+      "translatedText": "हाँ (स्क्रॉल स्कैन के साथ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Yes (HD resolver + filters)",
+      "translatedText": "हाँ (एच. डी. समाधानकर्ता + फिल्टर)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Visual filtering &amp; 1-click ZIP",
+      "translatedText": "विजुअल फ़िल्टरिंग 1-क्लिक ज़िप",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "DevTools MutationObserver Script",
+      "translatedText": "DevTools म्यूटेशनऑब्सर्वर स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Yes (real-time Set)",
+      "translatedText": "हाँ (वास्तविक समय सेट)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "Yes (custom parser)",
+      "translatedText": "हाँ (कस्टम पार्सर)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "Windowed React/Vue feeds",
+      "translatedText": "विंडोड रिएक्ट/व्यू फ़ीड",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Network HAR + aria2c",
+      "translatedText": "नेटवर्क एचएआर + एरिया2सी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Raw transferred bytes",
+      "translatedText": "कच्चा स्थानांतरित बाइट्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Yes (network layer)",
+      "translatedText": "हाँ (संजाल परत)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits",
+      "translatedText": "6. समस्या निवारण वर्चुअलाइजेशन, एल. क्यू. आई. पी. ब्लॉब्स और दर सीमाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Large 1,000+ item archives",
+      "translatedText": "1, 000 से अधिक वस्तुओं के बड़े अभिलेखागार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Inner Scroll Containers Instead of Window",
+      "translatedText": "खिड़की के बजाय आंतरिक स्क्रॉल कंटेनर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "\n      Production galleries introduce subtle quirks. Fix the most common blockers below when you download images from infinite scroll galleries:\n    ",
+      "translatedText": "\n      उत्पादन दीर्घाएँ सूक्ष्म विचित्रताएँ प्रस्तुत करती हैं। जब आप अनंत स्क्रॉल दीर्घाओं से छवियाँ डाउनलोड करते हैं तो नीचे सबसे आम अवरोधकों को ठीक करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "\n      In app-shell layouts, ",
+      "translatedText": "\n      ऐप-संक्षिप्त लेआउट में, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": " stays at ",
+      "translatedText": " रहता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": ". Locate the element where ",
+      "translatedText": "तत्व का पता लगाएँ जहाँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": " because scrolling happens inside a nested container with ",
+      "translatedText": " क्योंकि स्क्रॉलिंग एक नेस्टेड कंटेनर के अंदर होती है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": " and replace ",
+      "translatedText": " और प्रतिस्थापित करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": " with ",
+      "translatedText": " के साथ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "\n      Some galleries render temporary ",
+      "translatedText": "\n      कुछ दीर्घाएँ अस्थायी हो जाती हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Blob URLs, Data URIs, and Expiring Presigned Links",
+      "translatedText": "ब्लॉब यू. आर. एल., डेटा यू. आर. आई. और समाप्त हो रहे निर्धारित लिंक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": " handles that only resolve inside the active tab, or S3 links with short-lived signatures (",
+      "translatedText": " हैंडल जो केवल सक्रिय टैब के अंदर हल होते हैं, या अल्पकालिक हस्ताक्षर वाले एस3 लिंक (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": ") that return HTTP ",
+      "translatedText": ") जो HTTP लौटाता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": " later. See our guide on ",
+      "translatedText": " बाद में हमारी मार्गदर्शिका देखें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": ", or run ",
+      "translatedText": ", या भागो ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "how to download blob and data URL images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": " immediately after extraction.\n    ",
+      "translatedText": " निष्कर्षण के तुरंत बाद।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "HTTP 429 Throttling and Stalled Load-More Gates",
+      "translatedText": "एच. टी. टी. पी. 429 थ्रॉटलिंग और रुके हुए लोड-मोर गेट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "\n      Many sites pause auto-loading after 3–5 batches behind a ",
+      "translatedText": "\n      कई साइटें 3 से 5 बैचों के बाद ऑटो-लोडिंग को रोकती हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Show more",
+      "translatedText": "और दिखाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " button, or return ",
+      "translatedText": " बटन, या वापसी ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": " if polled too fast. Keep scroll pauses at ",
+      "translatedText": " यदि मतदान बहुत तेजी से किया जाता है। तो स्क्रॉल पर रुकते रहें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": ", cap CLI threads at ",
+      "translatedText": "सी. एल. आई. थ्रेड्स को कैप करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?",
+      "translatedText": "मानक एक्सट्रैक्टर एक अनंत स्क्रॉल गैलरी से केवल पहले 20 से 50 छवियों को ही क्यों लेते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup.",
+      "translatedText": "अधिकांश सर्वर-साइड एक्सट्रैक्टर केवल प्रारंभिक एच. टी. एम. एल. दस्तावेज़ प्राप्त करते हैं। अनंत स्क्रॉल दीर्घाएं पहले बैच को लोड पर प्रस्तुत करती हैं और जैसे ही आप स्क्रॉल करते हैं, फेच या ग्राफक्यूएल अनुरोधों के माध्यम से बाद के बैचों को प्राप्त करती हैं, इसलिए प्रारंभिक मार्कअप में कभी भी बिना देखे गए आइटम मौजूद नहीं होते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "How do I download images from a virtualized gallery that removes off-screen elements?",
+      "translatedText": "मैं आभासी गैलरी से छवियों को कैसे डाउनलोड करूं जो ऑफ-स्क्रीन तत्वों को हटा देता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling.",
+      "translatedText": "वर्चुअलाइज्ड ग्रिड शीर्ष डी. ओ. एम. नोड्स को अनमाउंट करता है जब आप स्मृति को बचाने के लिए उनके पास से स्क्रॉल करते हैं। प्रत्येक फ़ाइल को वृद्धिशील कैप्चर या एक डेवटूल्स म्यूटेशनऑब्सर्वर स्क्रिप्ट के साथ ब्राउज़र एक्सटेंशन का उपयोग करके कैप्चर करें जो स्वचालित रूप से स्क्रॉल करते समय प्रत्येक यू. आर. एल. को एक सेट में संग्रहीत करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Is a web-based image downloader or a browser extension better for infinite scroll pages?",
+      "translatedText": "क्या अनंत स्क्रॉल पृष्ठों के लिए वेब-आधारित छवि डाउनलोडर या ब्राउज़र एक्सटेंशन बेहतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response.",
+      "translatedText": "एक ब्राउज़र एक्सटेंशन अनंत स्क्रॉल और लॉग-इन फ़ीड के लिए बेहतर है क्योंकि यह आपके सक्रिय टैब के अंदर चलता है जब आप स्क्रॉल करते हैं। एक वेब यूआरएल एक्सट्रैक्टर स्थिर पृष्ठों के लिए सबसे अच्छा काम करता है जिसमें पहली एचटीएमएल प्रतिक्रिया में सभी छवि टैग शामिल होते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?",
+      "translatedText": "ऑटो-स्क्रॉल के दौरान मैं धुंधले प्लेसहोल्डर और ट्रैकिंग पिक्सेल डाउनलोड करने से कैसे बचूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths.",
+      "translatedText": "डेटा छोड़ देंः छवि/एस. वी. जी. + एक्स. एम. एल. और इनलाइन बेस64 पूर्वावलोकन, प्रत्येक छवि के डिकोड होने तक प्रतीक्षा करें ताकि प्राकृतिक चौड़ाई पूरी फ़ाइल को प्रतिबिंबित करे, और सामान्य आइकन पथों को फ़िल्टर करते समय न्यूनतम पिक्सेल चौड़ाई (जैसे 400 पी. एक्स.) लागू करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?",
+      "translatedText": "क्या मैं अनंत स्क्रॉल फीड से व्यूपोर्ट थंबनेल के बजाय मूल पूर्ण-रिज़ॉल्यूशन वाली छवियाँ डाउनलोड कर सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP.",
+      "translatedText": "हां। एस. आर. सी. के बजाय सबसे व्यापक उम्मीदवार को चुनने के लिए एस. आर. सी. सेट पार्स करें, कच्चे सी. डी. एन. कुंजियों के लिए फेच/एक्स. एच. आर. जे. एस. ओ. एन. पेलोड का निरीक्षण करें, या ज़िप निर्यात करने से पहले अपने विस्तार में एच. डी. रिज़ॉल्यूशन पुनर्लेखन को सक्षम करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "What should I do if an auto-scroll script stops loading new images before the gallery ends?",
+      "translatedText": "अगर गैलरी समाप्त होने से पहले ऑटो-स्क्रॉल स्क्रिप्ट नई छवियों को लोड करना बंद कर देती है तो मुझे क्या करना चाहिए?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination.",
+      "translatedText": "सत्यापित करें कि क्या स्क्रॉलिंग विंडो के बजाय एक आंतरिक कंटेनर के अंदर होती है, स्क्रॉल चरणों के बीच देरी को बढ़ाएं ताकि नेटवर्क अनुरोध निपट सकें, और आगे के पृष्ठांकन के लिए किसी भी लोड मोर बटन पर क्लिक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": ", and click any visible load-more button inside your loop.\n    ",
+      "translatedText": ", और अपने लूप के अंदर दिखाई देने वाले किसी भी लोड-मोर बटन पर क्लिक करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}

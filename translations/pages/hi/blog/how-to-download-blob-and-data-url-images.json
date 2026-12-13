@@ -1,0 +1,2562 @@
+{
+  "routePath": "/blog/how-to-download-blob-and-data-url-images",
+  "sourceFile": "blog/how-to-download-blob-and-data-url-images.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "313f1dc1ae901bcdbfbafb7fc5118e69b1a060588d06576653f9876671cd78e7",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-13",
+  "createdAt": "2026-12-13T17:24:10.225Z",
+  "updatedAt": "2026-12-13T17:28:24.874Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+      "translatedText": "डेव टूल्स, जावास्क्रिप्ट, प्लेराइट, या एक्सटेंशन का उपयोग करके ब्लॉब और डेटा यूआरएल छवियों को डाउनलोड करना सीखें। हमारे उपकरण को तेजी से आज़माएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+      "translatedText": "डेव टूल्स, जावास्क्रिप्ट, प्लेराइट, या एक्सटेंशन का उपयोग करके ब्लॉब और डेटा यूआरएल छवियों को डाउनलोड करना सीखें। हमारे उपकरण को तेजी से आज़माएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+      "translatedText": "डेव टूल्स, जावास्क्रिप्ट, प्लेराइट, या एक्सटेंशन का उपयोग करके ब्लॉब और डेटा यूआरएल छवियों को डाउनलोड करना सीखें। हमारे उपकरण को तेजी से आज़माएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+      "translatedText": "डेव टूल्स, जावास्क्रिप्ट, प्लेराइट, या एक्सटेंशन का उपयोग करके ब्लॉब और डेटा यूआरएल छवियों को डाउनलोड करना सीखें। हमारे उपकरण को तेजी से आज़माएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download blob and data URL images using DevTools, JavaScript, Playwright, or extensions. Extract Base64 and blob: assets fast—try our tool.",
+      "translatedText": "डेव टूल्स, जावास्क्रिप्ट, प्लेराइट, या एक्सटेंशन का उपयोग करके ब्लॉब और डेटा यूआरएल छवियों को डाउनलोड करना सीखें। हमारे उपकरण को तेजी से आज़माएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "विस्तार संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "प्रो प्राप्त करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Download Blob and Data URL Images: Complete Technical Guide",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें-पूरी तकनीकी मार्गदर्शिका",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org टीम द्वारा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "दिसंबर 2026 को अद्यतन किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 मिनट पढ़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "how to download blob and data URL images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "विषय-वस्तु की तालिका",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "how to download blob and data URL images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "\n      A ",
+      "translatedText": "\n      ए. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "\n      A ",
+      "translatedText": "\n      ए. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Press ",
+      "translatedText": "प्रेस करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "F12",
+      "translatedText": "एफ12",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Network",
+      "translatedText": "नेटवर्क",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": " tab.",
+      "translatedText": " टैब।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Check ",
+      "translatedText": "जाँच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Preserve log",
+      "translatedText": "लॉग को सुरक्षित रखें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Filter by ",
+      "translatedText": "के द्वारा फ़िल्टर करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "Img",
+      "translatedText": "आई. एम. जी.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Fetch/XHR",
+      "translatedText": "लाना/एक्स. एच. आर.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Size",
+      "translatedText": "आकार.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Open in new tab",
+      "translatedText": "नए टैब में खोलें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " (or ",
+      "translatedText": " (या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "Open in new tab",
+      "translatedText": "नए टैब में खोलें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " (or ",
+      "translatedText": " (या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Console",
+      "translatedText": "कंसोल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "before",
+      "translatedText": "इससे पहले",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "how to download blob and data URL images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": " or the ",
+      "translatedText": " या फिर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "how to download assets from websites",
+      "translatedText": "वेबसाइटों से परिसंपत्तियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Method",
+      "translatedText": "विधि",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "के लिए सबसे अच्छा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "No",
+      "translatedText": "नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "No",
+      "translatedText": "नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": " on ",
+      "translatedText": " पर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:221": {
+      "id": "text:221",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "सैकड़ों यू. आर. एल. से थोक में डाउनलोड करने की आवश्यकता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:222": {
+      "id": "text:222",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "पूर्ण-रिज़ॉल्यूशन फ़ोटो निकालें, अक्षम करने के लिए राइट-क्लिक को बायपास करें, और सेकंड में हजारों छवियों को साफ ज़िप फ़ाइलों के रूप में डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:223": {
+      "id": "text:223",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "निःशुल्क ऑनलाइन उपकरण का उपयोग करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:224": {
+      "id": "text:224",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:225": {
+      "id": "text:225",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org एक मुफ्त छवि डाउनलोडर है-डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए किसी भी वेबसाइट से छवियों को थोक में डाउनलोड करने के लिए एक वेब उपकरण और ब्राउज़र विस्तार। कन्वर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "इसे गूगल प्ले पर प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:226": {
+      "id": "text:226",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:227": {
+      "id": "text:227",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:228": {
+      "id": "text:228",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:229": {
+      "id": "text:229",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:230": {
+      "id": "text:230",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:231": {
+      "id": "text:231",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:232": {
+      "id": "text:232",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:233": {
+      "id": "text:233",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनीयता नीति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:234": {
+      "id": "text:234",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:235": {
+      "id": "text:235",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:236": {
+      "id": "text:236",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:237": {
+      "id": "text:237",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "संपर्क समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:238": {
+      "id": "text:238",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो मूल्य निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:239": {
+      "id": "text:239",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "विस्तार संस्थापित किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:240": {
+      "id": "text:240",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:241": {
+      "id": "text:241",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:242": {
+      "id": "text:242",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Download Blob and Data URL Images (DevTools, JS & Extension Guide) | imagedownloader.org",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें (DevTools, JS और एक्सटेंशन गाइड)। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "how to download blob and data url images, download blob image, save data url image, extract base64 image, blob url image downloader, canvas blob extraction",
+      "translatedText": "ब्लॉब और डेटा यूआरएल छवियों को कैसे डाउनलोड करें, ब्लॉब छवि डाउनलोड करें, डेटा यूआरएल छवि को सहेजें, बेस64 छवि निकालें, ब्लॉब यूआरएल छवि डाउनलोडर, कैनवास ब्लॉब निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें (देवटूल, जे. एस. और एक्सटेंशन गाइड)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें (देवटूल, जे. एस. और एक्सटेंशन गाइड)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Download Blob and Data URL Images (DevTools, JS & Extension Guide)",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें (देवटूल, जे. एस. और एक्सटेंशन गाइड)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Download Blob and Data URL Images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "How to Download Blob and Data URL Images",
+      "translatedText": "ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Inspect the Image Source Scheme",
+      "translatedText": "छवि स्रोत योजना का निरीक्षण करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Capture Upstream Payloads in the Network Tab",
+      "translatedText": "नेटवर्क टैब में अपस्ट्रीम पेलोड को पकड़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Open Browser DevTools and check whether the target image src or CSS background uses an in-memory blob: pointer or an inline data:image/* payload.",
+      "translatedText": "ब्राउज़र DevTools खोलें और देखें कि क्या लक्षित छवि src या CSS पृष्ठभूमि एक इन-मेमोरी ब्लॉबः पॉइंटर या एक इनलाइन डेटाः छवि/* पेलोड का उपयोग करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Run an In-Page Extraction Script or Extension",
+      "translatedText": "इन-पेज एक्सट्रैक्शन स्क्रिप्ट या एक्सटेंशन चलाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Enable Preserve log in the DevTools Network tab, reload the page, and inspect Img or Fetch/XHR responses to locate the source bytes before Blob creation.",
+      "translatedText": "डेव टूल्स नेटवर्क टैब में प्रिसर्व लॉग सक्षम करें, पृष्ठ को फिर से लोड करें, और ब्लॉब बनाने से पहले स्रोत बाइट्स का पता लगाने के लिए IMG या Fetch/XHR प्रतिक्रियाओं का निरीक्षण करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Fetch active blob: URLs or decode data: strings inside the same origin context using the DevTools Console or the imagedownloader.org browser extension.",
+      "translatedText": "सक्रिय ब्लॉब प्राप्त करेंः यू. आर. एल. या डिकोड डेटाः देवटूल कंसोल या imagedownloader.org ब्राउज़र एक्सटेंशन का उपयोग करके एक ही मूल संदर्भ में स्ट्रिंग्स।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Hook createObjectURL for Revoked Blobs",
+      "translatedText": "रद्द किए गए ब्लॉब्स के लिए हुक क्रिएटऑबजेक्टयूआरएल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Save Decoded Assets with Proper MIME Extensions",
+      "translatedText": "डिकोडेड परिसंपत्तियों को उचित एम. आई. एम. ई. विस्तार के साथ सहेजें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "If the site revokes blob URLs immediately after rendering, wrap URL.createObjectURL before loading the gallery so the underlying Blob remains accessible.",
+      "translatedText": "यदि साइट रेंडरिंग के तुरंत बाद ब्लॉब यू. आर. एल. को रद्द कर देती है, तो गैलरी को लोड करने से पहले URL.createObjectURL लपेटें ताकि अंतर्निहित ब्लॉब सुलभ रहे।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Why can I not download a blob: image URL using curl or a new browser tab?",
+      "translatedText": "मैं कर्ल या नए ब्राउज़र टैब का उपयोग करके ब्लॉबः इमेज यू. आर. एल. क्यों डाउनलोड नहीं कर सकता?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "Map each Blob MIME type to its matching extension (.png, .jpg, .webp, .svg, .avif) and download individually or package as a single ZIP file.",
+      "translatedText": "प्रत्येक ब्लॉब एम. आई. एम. ई. प्रकार को उसके मिलान विस्तार (. पी. एन. जी.,. जे. पी. जी.,. वेब. पी.,. एस. वी. जी.,. ए. वी. आई. एफ.) में मैप करें और व्यक्तिगत रूप से डाउनलोड करें या एकल ज़िप फ़ाइल के रूप में पैकेज करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "A blob: URL is an origin-scoped pointer created by URL.createObjectURL() that references binary data in the active tab’s memory. Outside that exact browser session and origin, the pointer resolves to nothing.",
+      "translatedText": "ब्लोबः यू. आर. एल. URL.createObjectURL () द्वारा बनाया गया एक ओरिजिन-स्कोप्ड पॉइंटर है जो सक्रिय टैब की मेमोरी में द्विआधारी डेटा का संदर्भ देता है। उस सटीक ब्राउज़र सत्र और मूल के बाहर, पॉइंटर कुछ भी नहीं करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "What is the difference between a blob: URL and a data: URL image?",
+      "translatedText": "ब्लोबःयू. आर. एल. और डेटाःयू. आर. एल. छवि में क्या अंतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "How do I fix net::ERR_FILE_NOT_FOUND when fetching a blob: URL?",
+      "translatedText": "मैं नेट कैसे ठीक करूंःः ई. आर. आर. _ एफ. आई. एल. _ एन. ओ. टी. _ एफ. ओ. एन. डी. जब ब्लॉबः यू. आर. एल. लाया जाए?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "That error means the page called URL.revokeObjectURL() after rendering. Capture the original response in the DevTools Network tab, or hook URL.createObjectURL before triggering the image load.",
+      "translatedText": "उस त्रुटि का अर्थ है पृष्ठ जिसे प्रस्तुत करने के बाद URL.revokeObjectURL () कहा जाता है। मूल प्रतिक्रिया को DevTools नेटवर्क टैब में पकड़ें, या छवि लोड को ट्रिगर करने से पहले URL.createObjectURL हुक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "A data: URL embeds the image payload directly inside HTML or CSS (typically Base64 or UTF-8 SVG text). A blob: URL is a short pointer referencing an in-memory Blob or File object owned by the current document.",
+      "translatedText": "डेटाः यू. आर. एल. छवि पेलोड को सीधे एच. टी. एम. एल. या सी. एस. एस. (आमतौर पर बेस64 या यू. टी. एफ.-8 एस. वी. जी. पाठ) के अंदर एम्बेड करता है। एक ब्लॉबः यू. आर. एल. एक छोटा सूचक है जो वर्तमान दस्तावेज़ के स्वामित्व वाले इन-मेमोरी ब्लॉब या फाइल ऑब्जेक्ट को संदर्भित करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Can browser extensions download blob and data URL images in bulk?",
+      "translatedText": "क्या ब्राउज़र एक्सटेंशन थोक में ब्लॉब और डेटा यू. आर. एल. छवियों को डाउनलोड कर सकते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Why does canvas.toBlob() throw a SecurityError on some websites?",
+      "translatedText": "canvas.toBlob () कुछ वेबसाइटों पर सुरक्षा त्रुटि क्यों डालता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Content scripts run inside the active tab’s origin, letting extensions read data: URIs, fetch active blob: URLs into buffers, and package extracted files into a ZIP archive.",
+      "translatedText": "हां। सामग्री स्क्रिप्ट सक्रिय टैब के मूल के अंदर चलती है, जो एक्सटेंशन को डेटा पढ़ने देती हैः यू. आर. आई., सक्रिय ब्लॉबः यू. आर. एल. को बफर में लाती है, और निकाली गई फ़ाइलों को ज़िप संग्रह में पैकेज करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "Are Base64 data URL images lossless compared to standard image files?",
+      "translatedText": "क्या मानक छवि फ़ाइलों की तुलना में बेस64 डेटा यू. आर. एल. छवियाँ दोषरहित हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Drawing a cross-origin image without CORS headers taints the HTML5 canvas. Same-origin policy blocks toBlob() and toDataURL() pixel reads, so extract the original asset from the Network tab instead.",
+      "translatedText": "सी. ओ. आर. एस. शीर्षक के बिना एक क्रॉस-ओरिजिन छवि खींचने से एच. टी. एम. एल. 5 कैनवास पर दाग लग जाता है। समान-मूल नीति ब्लॉक से ब्लॉब () और टूडेटा यू. आर. एल. () पिक्सेल पढ़ता है, इसलिए इसके बजाय नेटवर्क टैब से मूल संपत्ति निकालें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Base64 is a binary-to-text encoding scheme, not lossy compression. Decoding a Base64 data:image/png or data:image/webp string restores the exact original bytes.",
+      "translatedText": "हां। बेस64 एक द्विआधारी-से-पाठ एन्कोडिंग योजना है, हानि संपीड़न नहीं। बेस64 डेटा को डिकोडिंग करनाः छवि/पीएनजी या डेटाः छवि/वेबपी स्ट्रिंग सटीक मूल बाइट्स को पुनर्स्थापित करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Technical Extraction &bull; imagedownloader.org",
+      "translatedText": "तकनीकी निष्कर्षण & बैल; imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      To solve ",
+      "translatedText": "\n      हल करने के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Download Blob and Data URL Images",
+      "translatedText": "त्वरित उत्तरः ब्लॉब और डेटा यू. आर. एल. छवियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": ") to inspect ",
+      "translatedText": ") निरीक्षण करने के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", extract them inside the active tab’s origin instead of passing the URL to an external fetcher. Open DevTools (",
+      "translatedText": "बाहरी फ़ेशर को यू. आर. एल. भेजने के बजाय उन्हें सक्रिय टैब के मूल के अंदर निकालें। DevTools खोलें (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " payloads in Elements or upstream bytes in Network, run ",
+      "translatedText": " नेटवर्क में तत्वों या अपस्ट्रीम बाइट्स में पेलोड, चलाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": " in Console, or use the ",
+      "translatedText": " कंसोल में, या उपयोग करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Chrome extension",
+      "translatedText": "imagedownloader.org क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": " assets in bulk.\n    ",
+      "translatedText": " थोक में परिसंपत्तियाँ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": " to decode Base64 and capture live ",
+      "translatedText": " बेस64 को डिकोड करने और लाइव कैप्चर करने के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "1. Why Blob and Data URL Images Break Standard Downloaders",
+      "translatedText": "1. ब्लॉब और डेटा यू. आर. एल. छवियाँ मानक डाउनलोडरों को क्यों तोड़ती हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "2. Method 1: Extracting Blob and Data URLs with Browser DevTools",
+      "translatedText": "2. विधि 1: ब्राउज़र DevTools के साथ ब्लॉब और डेटा यू. आर. एल. निकालना।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "3. Method 2: In-Page JavaScript Console Scripts for Bulk Extraction",
+      "translatedText": "3. विधि 2: थोक निष्कर्षण के लिए इन-पेज जावास्क्रिप्ट कंसोल स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "4. Method 3: Automated Extraction with Browser Extensions",
+      "translatedText": "4. विधि 3: ब्राउज़र विस्तार के साथ स्वचालित निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "5. Method 4: Node.js, Python, and Playwright Automation",
+      "translatedText": "5. विधि 4: Node.js, पायथन और प्लेराइट ऑटोमेशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "6. Comparison: Choosing the Right Extraction Workflow",
+      "translatedText": "6. तुलनाः सही निष्कर्षण कार्यप्रवाह का चयन करना।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "1. Why Blob and Data URL Images Break Standard Downloaders",
+      "translatedText": "1. ब्लॉब और डेटा यू. आर. एल. छवियाँ मानक डाउनलोडरों को क्यों तोड़ती हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "7. Troubleshooting Revoked Blobs, Tainted Canvases, and Batch Limits",
+      "translatedText": "7. समस्या निवारण रद्द किए गए ब्लॉब्स, दूषित कैनवस और बैच सीमाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": " instead of static HTTPS links. Understanding ",
+      "translatedText": " स्थैतिक एच. टी. टी. पी. एस. लिंक के बजाय। समझ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "\n      Modern web apps—including AI generators, cloud photo editors, and React galleries—often render ",
+      "translatedText": "\n      आधुनिक वेब ऐप-जिसमें एआई जनरेटर, क्लाउड फोटो एडिटर और रिएक्ट गैलरी शामिल हैं-अक्सर प्रस्तुत करते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " begins with knowing why ",
+      "translatedText": " यह जानने के साथ शुरू करें कि क्यों ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " and server-side scrapers fail on both schemes.\n    ",
+      "translatedText": " और सर्वर-साइड स्क्रैपर दोनों योजनाओं पर विफल हो जाते हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " URL (W3C File API) is not a network endpoint. After fetching encrypted bytes or exporting a ",
+      "translatedText": " यू. आर. एल. (डब्ल्यू. 3. सी. फाइल ए. पी. आई.) नेटवर्क का अंतिम बिंदु नहीं है। एन्क्रिप्टेड बाइट्स लाने या निर्यात करने के बाद ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": ", JavaScript calls ",
+      "translatedText": "जावास्क्रिप्ट कॉल ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " to generate an origin-bound memory pointer. Closing the tab or calling ",
+      "translatedText": " एक मूल-बद्ध स्मृति सूचक उत्पन्न करने के लिए। टैब को बंद करना या कॉल करना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": " destroys it, so external tools outside that browser session receive protocol errors.\n    ",
+      "translatedText": " इसे नष्ट कर देता है, इसलिए उस ब्राउज़र सत्र के बाहर बाहरी उपकरण प्रोटोकॉल त्रुटियाँ प्राप्त करते हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " URL (RFC 2397) embeds the entire payload inline via ",
+      "translatedText": " यू. आर. एल. (आर. एफ. सी. 2397) पूरे पेलोड को इनलाइन के माध्यम से एम्बेड करता है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "downloading images from protected websites",
+      "translatedText": "संरक्षित वेबसाइटों से छवियाँ डाउनलोड करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "2. Method 1: Extracting Blob and Data URLs with Browser DevTools",
+      "translatedText": "2. विधि 1: ब्राउज़र DevTools के साथ ब्लॉब और डेटा यू. आर. एल. निकालना।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": ". Large Base64 strings can span hundreds of kilobytes, causing naive scrapers to truncate URLs or skip UTF-8 inline SVGs. For broader anti-scraping defenses, see our guide on ",
+      "translatedText": ". बड़े बेस64 तार सैकड़ों किलोबाइट तक फैले हो सकते हैं, जिससे सरल स्क्रैपर यू. आर. एल. को काट सकते हैं या यू. टी. एफ.-8 इनलाइन एस. वी. जी. को छोड़ सकते हैं। व्यापक एंटी-स्क्रैपिंग सुरक्षा के लिए, हमारी मार्गदर्शिका देखें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "\n      When you only need a few specific assets and want zero third-party tools, Chromium DevTools or Firefox Developer Tools can inspect the raw memory and network payloads directly.\n    ",
+      "translatedText": "\n      जब आपको केवल कुछ विशिष्ट परिसंपत्तियों की आवश्यकता होती है और आपको शून्य तृतीय-पक्ष उपकरण चाहिए, तो क्रोमियम डेव टूल्स या फ़ायरफ़ॉक्स डेवलपर टूल्स सीधे रॉ मेमोरी और नेटवर्क पेलोड का निरीक्षण कर सकते हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "\n      Because every ",
+      "translatedText": "\n      क्योंकि हर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Capturing the Source Payload Behind a Blob URL",
+      "translatedText": "ब्लॉब यू. आर. एल. के पीछे स्रोत पेलोड को पकड़ना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": " (Windows/Linux) or ",
+      "translatedText": " (विंडोज/लिनक्स) या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Cmd + Option + I",
+      "translatedText": "सी. एम. डी. + विकल्प + आई",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " (macOS) to open DevTools, then select the ",
+      "translatedText": " (macOS) DevTools खोलने के लिए, फिर चुनें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " image must originate from somewhere—an API response, a WebSocket frame, or client-side rendering—the DevTools Network panel usually captures the upstream binary stream before it ever becomes an object URL:\n    ",
+      "translatedText": " छवि कहीं से उत्पन्न होनी चाहिए-एक एपीआई प्रतिक्रिया, एक वेबसॉकेट फ्रेम, या क्लाइंट-साइड रेंडरिंग-डेवटूल्स नेटवर्क पैनल आमतौर पर ऊपर की ओर द्विआधारी धारा को पकड़ता है इससे पहले कि यह कभी भी एक वस्तु यूआरएल बन जाएः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " and disable cache temporarily so the browser requests fresh payloads on reload.",
+      "translatedText": " और कैश को अस्थायी रूप से अक्षम कर दें ताकि ब्राउज़र फिर से लोड करने पर नए पेलोड का अनुरोध करे।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Reload the page or trigger the gallery action (such as zooming into a high-resolution preview).",
+      "translatedText": "पृष्ठ को फिर से लोड करें या गैलरी कार्रवाई को ट्रिगर करें (जैसे कि उच्च-रिज़ॉल्यूशन पूर्वावलोकन में ज़ूम करना)।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "All",
+      "translatedText": "सभी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " and sort by ",
+      "translatedText": " और इसके द्वारा क्रमबद्ध करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Click a large entry, open the ",
+      "translatedText": "एक बड़ी प्रविष्टि पर क्लिक करें, खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": " first; if the site downloads encrypted or binary chunks before assembling a Blob, switch the filter to ",
+      "translatedText": " सबसे पहले; यदि साइट एक ब्लॉब को इकट्ठा करने से पहले एन्क्रिप्टेड या द्विआधारी भागों को डाउनलोड करती है, तो फ़िल्टर को इस पर स्विच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Preview",
+      "translatedText": "पूर्वावलोकन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Response",
+      "translatedText": "प्रतिक्रिया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Save all as HAR",
+      "translatedText": "सब कुछ एच. ए. आर. के रूप में सहेजें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " tab to verify it is your image, then right-click the request and choose ",
+      "translatedText": " यह सत्यापित करने के लिए टैब कि यह आपकी छवि है, फिर अनुरोध पर राइट-क्लिक करें और चुनें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "\n      For ",
+      "translatedText": "\n      के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Saving Inline Data URL Images from the Elements Panel",
+      "translatedText": "एलिमेंट्स पैनल से इनलाइन डेटा यू. आर. एल. छवियों को सहेजना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " rules, open the ",
+      "translatedText": " नियम, खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Elements",
+      "translatedText": "तत्व",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Inspector",
+      "translatedText": "इंस्पेक्टर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " assets embedded in HTML tags or CSS ",
+      "translatedText": " एच. टी. एम. एल. टैग या सी. एस. एस. में निहित परिसंपत्तियाँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " attribute value, select ",
+      "translatedText": " विशेषता मूल्य, चुनें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": ") tab and use the element picker to click the visual image. Right-click the ",
+      "translatedText": ") टैब करें और दृश्य छवि पर क्लिक करने के लिए तत्व चुनने वाले का उपयोग करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": ", and press ",
+      "translatedText": ", और दबाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Ctrl + S",
+      "translatedText": "सी. टी. आर. एल. + एस.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Cmd + S",
+      "translatedText": "सी. एम. डी. + एस.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "3. Method 2: In-Page JavaScript Console Scripts for Bulk Extraction",
+      "translatedText": "3. विधि 2: थोक निष्कर्षण के लिए इन-पेज जावास्क्रिप्ट कंसोल स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": ") to save the decoded file with its proper extension.\n    ",
+      "translatedText": ") डिकोडेड फ़ाइल को उसके उचित विस्तार के साथ सहेजने के लिए।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "\n      Manual saving breaks down quickly on galleries containing dozens of ",
+      "translatedText": "\n      दर्जनों दीर्घाओं पर हाथ से की गई बचत जल्दी टूट जाती है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " thumbnails or Base64 previews. Running a short script in the DevTools ",
+      "translatedText": " लघुचित्र या बेस64 पूर्वावलोकन. डेव टूल्स में एक छोटी स्क्रिप्ट चला रहा है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " downloads.\n    ",
+      "translatedText": " डाउनलोड करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Unified Console Script for Blob, Data URL, and Canvas Images",
+      "translatedText": "ब्लॉब, डेटा यू. आर. एल. और कैनवस छवियों के लिए एकीकृत कंसोल स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " executes inside the page’s same-origin context, giving JavaScript full permission to resolve active object URLs and decode Base64 strings into binary ",
+      "translatedText": " सक्रिय ऑब्जेक्ट यू. आर. एल. को हल करने और बेस64 स्ट्रिंग्स को द्विआधारी में डिकोड करने के लिए जावास्क्रिप्ट को पूर्ण अनुमति देते हुए, पृष्ठ के समान-मूल संदर्भ में निष्पादित करता है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "\n      The following ES6 snippet scans visible ",
+      "translatedText": "\n      निम्नलिखित ई. एस. 6 स्निपेट स्कैन दिखाई दे रहे हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " elements and CSS ",
+      "translatedText": " तत्व और सी. एस. एस. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": " values for both ",
+      "translatedText": " दोनों के लिए मूल्य ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Hooking URL.createObjectURL Before Blob Revocation",
+      "translatedText": "ब्लॉब रद्द करने से पहले हुक करना URL.createObjectURL",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " schemes, maps the detected MIME type to an accurate file extension, and queues staggered downloads so the browser does not throttle simultaneous saves:\n    ",
+      "translatedText": " योजनाएँ, पता लगाए गए एम. आई. एम. ई. प्रकार को एक सटीक फ़ाइल विस्तार में मानचित्रित करती हैं, और डाउनलोड की कतारें अलग-अलग होती हैं ताकि ब्राउज़र एक साथ बचत न करेः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "\n      Privacy-focused viewers sometimes call ",
+      "translatedText": "\n      गोपनीयता-केंद्रित दर्शक कभी-कभी कॉल करते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": " immediately inside the ",
+      "translatedText": " तुरंत अंदर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " later fails with ",
+      "translatedText": " बाद में विफल हो जाता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " handler. When that happens, running ",
+      "translatedText": " हैंडलर। जब ऐसा होता है, तो दौड़ें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " scrolling or clicking through the gallery:\n    ",
+      "translatedText": " गैलरी के माध्यम से स्क्रॉल या क्लिक करनाः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": ". You can intercept blobs at creation time by pasting this lightweight hook into the Console (or a userscript) ",
+      "translatedText": ". आप इस हल्के हुक को कंसोल (या एक यूजरस्क्रिप्ट) में चिपकाकर निर्माण के समय ब्लॉब्स को रोक सकते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Pro Tip: Exporting Captured Blobs After Hooking",
+      "translatedText": "प्रो टिपः हुक करने के बाद कैप्चर्ड ब्लॉब्स का निर्यात करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "\n        Because ",
+      "translatedText": "\n        क्योंकि ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " retains a direct reference to the underlying ",
+      "translatedText": " अंतर्निहित के लिए एक सीधा संदर्भ रखता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": " and pass each ",
+      "translatedText": " और प्रत्येक को पास करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " into a fresh ",
+      "translatedText": " एक नए में ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " object in memory, revoking the URL string no longer destroys the image bytes. Once you finish browsing, iterate over ",
+      "translatedText": " मेमोरी में ऑब्जेक्ट, यू. आर. एल. स्ट्रिंग को रद्द करने से छवि बाइट्स नष्ट नहीं होते हैं। एक बार जब आप ब्राउज़िंग समाप्त कर लेते हैं, तो इसे दोहराते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "4. Method 3: Automated Extraction with Browser Extensions",
+      "translatedText": "4. विधि 3: ब्राउज़र विस्तार के साथ स्वचालित निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": " call to save it cleanly.\n      ",
+      "translatedText": " इसे साफ-सुथरा रखने के लिए कॉल करें।\n      ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "\n      Pasting scripts into DevTools triggers self-XSS warnings and slows down multi-page work. Dedicated extensions solve ",
+      "translatedText": "\n      DevTools में स्क्रिप्ट चिपकाने से सेल्फ-XSS चेतावनियां सक्रिय हो जाती हैं और कई पृष्ठों के काम की गति धीमी हो जाती है। समर्पित विस्तार समाधान करते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": " by running an isolated content script in the active tab to handle MIME mapping, dimension filters, and ZIP packaging automatically.\n    ",
+      "translatedText": " एम. आई. एम. ई. मानचित्रण, आयाम फिल्टर और ज़िप पैकेजिंग को स्वचालित रूप से संभालने के लिए सक्रिय टैब में एक अलग सामग्री स्क्रिप्ट चलाकर।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Chrome extension",
+      "translatedText": "imagedownloader.org क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "\n      With the ",
+      "translatedText": "\n      के साथ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Firefox add-on",
+      "translatedText": "फ़ायरफ़ॉक्स ऐड-ऑन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": ", you can exclude 1x1 ",
+      "translatedText": ", आप 1x1 को बाहर कर सकते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "free online extractor",
+      "translatedText": "मुफ्त ऑनलाइन एक्सट्रैक्टर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "image downloader toolkit",
+      "translatedText": "छवि डाउनलोडर टूलकिट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": " trackers and export live assets as a ZIP. For standard public URLs, try our ",
+      "translatedText": " ट्रैकर्स और ज़िप के रूप में जीवित परिसंपत्तियों का निर्यात करें। मानक सार्वजनिक यू. आर. एल. के लिए, हमारी कोशिश करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "\n      On dynamic feeds, combine extension scans with our guide on ",
+      "translatedText": "\n      डायनेमिक फ़ीड पर, विस्तार स्कैन को हमारे गाइड के साथ जोड़ें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "downloading images from infinite scroll galleries",
+      "translatedText": "असीम स्क्रॉल दीर्घाओं से छवियाँ डाउनलोड की जा रही हैं",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": ", or view ",
+      "translatedText": ", या देखें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Pro plans",
+      "translatedText": "imagedownloader.org प्रो योजनाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "5. Method 4: Node.js, Python, and Playwright Automation",
+      "translatedText": "5. विधि 4: Node.js, पायथन और प्लेराइट ऑटोमेशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": " for high-volume batch automation.\n    ",
+      "translatedText": " उच्च मात्रा के बैच स्वचालन के लिए।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": " URIs or runtime ",
+      "translatedText": " यू. आर. आई. या रनटाइम ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": " URLs, your tooling choice matters.\n    ",
+      "translatedText": " यू. आर. एल., आपकी टूलिंग पसंद मायने रखती है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "\n      Engineers building archival pipelines or QA visual-regression scrapers often need repeatable command-line workflows instead of manual clicks. Depending on whether the page uses inline ",
+      "translatedText": "\n      अभिलेखीय पाइपलाइनों या क्यू. ए. दृश्य-प्रतिगमन स्क्रैपर्स का निर्माण करने वाले इंजीनियरों को अक्सर मैनुअल क्लिक के बजाय दोहराने योग्य कमांड-लाइन कार्यप्रवाह की आवश्यकता होती है। यह इस बात पर निर्भर करता है कि पृष्ठ इनलाइन का उपयोग करता है या नहीं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Decoding Base64 and SVG Data URLs in Node.js",
+      "translatedText": "Node.js में बेस64 और एस. वी. जी. डेटा यू. आर. एल. को डिकोडिंग करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "\n      If your HTML scraper already extracted raw ",
+      "translatedText": "\n      यदि आपका एच. टी. एम. एल. खुरचनी पहले से ही कच्चा निकाला गया है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Capturing Live Blob URLs with Playwright",
+      "translatedText": "प्लेराइट के साथ लाइव ब्लॉब यू. आर. एल. को पकड़ना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "\n      Because ",
+      "translatedText": "\n      क्योंकि ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": " URLs only exist inside a JavaScript runtime, headless tools like Playwright must evaluate a conversion function inside the browser context and serialize the resulting bytes back to Node.js (or Python):\n    ",
+      "translatedText": " यू. आर. एल. केवल जावास्क्रिप्ट रनटाइम के भीतर मौजूद होते हैं, प्लेराइट जैसे हेडलेस टूल को ब्राउज़र संदर्भ के भीतर एक रूपांतरण कार्य का मूल्यांकन करना चाहिए और परिणामी बाइट्स को वापस Node.js (या पायथन) में क्रमबद्ध करना चाहिएः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": " strings, you do not need a browser at all. Parse the header to separate the MIME type and encoding flag from the payload, then decode either Base64 bytes or percent-encoded UTF-8 SVG markup:\n    ",
+      "translatedText": " स्ट्रिंग्स, आपको ब्राउज़र की बिल्कुल भी आवश्यकता नहीं है। एम. आई. एम. ई. प्रकार और एन्कोडिंग फ्लैग को पेलोड से अलग करने के लिए हेडर को पार्स करें, फिर बेस64 बाइट्स या प्रतिशत-एन्कोडेड यू. टी. एफ.-8 एस. वी. जी. मार्कअप को डिकोड करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "6. Comparison: Choosing the Right Extraction Workflow",
+      "translatedText": "6. तुलनाः सही निष्कर्षण कार्यप्रवाह का चयन करना।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "\n      For broader asset harvesting workflows covering fonts, stylesheets, and media alongside images, see our technical walkthrough on ",
+      "translatedText": "\n      छवियों के साथ-साथ फ़ॉन्ट, स्टाइलशीट और मीडिया को कवर करने वाले व्यापक परिसंपत्ति कटाई कार्यप्रवाह के लिए, हमारी तकनीकी जानकारी देखें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Handles ",
+      "translatedText": "संभालते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "Handles ",
+      "translatedText": "संभालते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "\n      Different pages require different extraction layers. Use the matrix below to match your scenario to the fastest reliable method:\n    ",
+      "translatedText": "\n      अलग-अलग पृष्ठों को अलग-अलग निष्कर्षण परतों की आवश्यकता होती है। अपने परिदृश्य को सबसे तेज़ विश्वसनीय विधि से मिलान करने के लिए नीचे दिए गए मैट्रिक्स का उपयोग करेंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Revoked Blob Fix",
+      "translatedText": "निरस्त ब्लॉब फिक्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "DevTools Network / Elements",
+      "translatedText": "DevTools संजाल/तत्व",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "Via upstream response",
+      "translatedText": "ऊपर की ओर प्रतिक्रिया के माध्यम से",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "Yes (manual)",
+      "translatedText": "हाँ (मैनुअल)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "Yes (if logged)",
+      "translatedText": "हाँ (यदि लॉग किया गया है)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "DevTools Console JS",
+      "translatedText": "DevTools कंसोल JS",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "1–5 protected or dynamic files",
+      "translatedText": "1-5 संरक्षित या गतिशील संचिकाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Yes (active URLs)",
+      "translatedText": "हाँ (सक्रिय यू. आर. एल.)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Yes (batch)",
+      "translatedText": "हाँ (बैच)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "With ",
+      "translatedText": "के साथ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": " hook",
+      "translatedText": " हुक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "Browser Extension",
+      "translatedText": "ब्राउज़र विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": "Developers needing zero installs",
+      "translatedText": "डेवलपर्स को शून्य इंस्टॉल की आवश्यकता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Yes (in-tab context)",
+      "translatedText": "हाँ (इन-टैब संदर्भ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "Yes (filtered)",
+      "translatedText": "हाँ (फ़िल्टर किया गया)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "Partial (canvas/network)",
+      "translatedText": "आंशिक (कैनवास/नेटवर्क)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "Bulk ZIP downloads &amp; filtering",
+      "translatedText": "थोक ज़िप डाउनलोड और फ़िल्टरिंग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "Yes (",
+      "translatedText": "हाँ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Yes (",
+      "translatedText": "हाँ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Playwright / Puppeteer",
+      "translatedText": "नाटककार/कठपुतली कलाकार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": " hook)",
+      "translatedText": " हुक)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Automated pipelines &amp; CI",
+      "translatedText": "स्वचालित पाइपलाइन और सी. आई.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "cURL / Plain HTTP Scraper",
+      "translatedText": "सी. यू. आर. एल./प्लेन एच. टी. टी. पी. स्क्रैपर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Yes (HTML parse)",
+      "translatedText": "हाँ (एच. टी. एम. एल. पार्स)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "7. Troubleshooting Revoked Blobs, Tainted Canvases, and Batch Limits",
+      "translatedText": "7. समस्या निवारण रद्द किए गए ब्लॉब्स, दूषित कैनवस और बैच सीमाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "Static HTML Base64 assets only",
+      "translatedText": "केवल स्थिर एच. टी. एम. एल. आधार 64 परिसंपत्तियाँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": " The site called ",
+      "translatedText": " साइट को कहा जाता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "\n      Here is how to resolve the four most common failure modes during blob and Base64 extraction:\n    ",
+      "translatedText": "\n      यहाँ बताया गया है कि ब्लोब और बेस64 निष्कर्षण के दौरान चार सबसे आम विफलता विधियों को कैसे हल किया जाएः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": " after rendering. Inject the ",
+      "translatedText": " प्रस्तुत करने के बाद। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": " hook via DevTools or Playwright’s ",
+      "translatedText": " डेवटूल्स या प्लेराइट के माध्यम से हुक करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": " before load to retain the underlying ",
+      "translatedText": " अंतर्निहित को बनाए रखने के लिए लोड करने से पहले ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": " and block ",
+      "translatedText": " और ब्लॉक करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": " Cross-origin images without CORS headers taint ",
+      "translatedText": " सी. ओ. आर. एस. शीर्षक के बिना क्रॉस-ओरिजिन छवियाँ दागदार हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "Chrome blocks downloads after 10 files:",
+      "translatedText": "क्रोम 10 फाइलों के बाद डाउनलोड को अवरुद्ध करता हैः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": ". Pull the upstream response from the Network tab or an extension instead.",
+      "translatedText": ". इसके बजाय नेटवर्क टैब या एक्सटेंशन से ऊपर की ओर प्रतिक्रिया को खींचें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": " Add a 250 ms delay between ",
+      "translatedText": " बीच में 250 एमएस देरी जोड़ें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": " triggers or bundle blobs into a single ZIP before saving.",
+      "translatedText": " बचत करने से पहले एक ही ज़िप में ब्लॉब्स को ट्रिगर या बंडल करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Corrupted ",
+      "translatedText": "भ्रष्ट है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": " strings:",
+      "translatedText": " तारः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": " Unencoded UTF-8 SVGs with raw ",
+      "translatedText": " असंक्रमित यू. टी. एफ.-8 एस. वी. जी. कच्चे के साथ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": " when ",
+      "translatedText": " कब ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": " colors fail unless decoded via ",
+      "translatedText": " जब तक इसके माध्यम से डिकोड नहीं किया जाता है तब तक रंग विफल हो जाते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": " is absent.",
+      "translatedText": " अनुपस्थित है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "Responsible Extraction Note",
+      "translatedText": "जिम्मेदार निष्कर्षण नोट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Why can I not download a blob: image URL using curl or a new browser tab?",
+      "translatedText": "मैं कर्ल या नए ब्राउज़र टैब का उपयोग करके ब्लॉबः इमेज यू. आर. एल. क्यों डाउनलोड नहीं कर सकता?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "A blob: URL is an origin-scoped pointer created by URL.createObjectURL() that references binary data in the active tab’s memory. Outside that exact browser session and origin, the pointer resolves to nothing.",
+      "translatedText": "ब्लोबः यू. आर. एल. URL.createObjectURL () द्वारा बनाया गया एक ओरिजिन-स्कोप्ड पॉइंटर है जो सक्रिय टैब की मेमोरी में द्विआधारी डेटा का संदर्भ देता है। उस सटीक ब्राउज़र सत्र और मूल के बाहर, पॉइंटर कुछ भी नहीं करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": "What is the difference between a blob: URL and a data: URL image?",
+      "translatedText": "ब्लोबःयू. आर. एल. और डेटाःयू. आर. एल. छवि में क्या अंतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": "A data: URL embeds the image payload directly inside HTML or CSS (typically Base64 or UTF-8 SVG text). A blob: URL is a short pointer referencing an in-memory Blob or File object owned by the current document.",
+      "translatedText": "डेटाः यू. आर. एल. छवि पेलोड को सीधे एच. टी. एम. एल. या सी. एस. एस. (आमतौर पर बेस64 या यू. टी. एफ.-8 एस. वी. जी. पाठ) के अंदर एम्बेड करता है। एक ब्लॉबः यू. आर. एल. एक छोटा सूचक है जो वर्तमान दस्तावेज़ के स्वामित्व वाले इन-मेमोरी ब्लॉब या फाइल ऑब्जेक्ट को संदर्भित करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "How do I fix net::ERR_FILE_NOT_FOUND when fetching a blob: URL?",
+      "translatedText": "मैं नेट कैसे ठीक करूंःः ई. आर. आर. _ एफ. आई. एल. _ एन. ओ. टी. _ एफ. ओ. एन. डी. जब ब्लॉबः यू. आर. एल. लाया जाए?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": "That error means the page called URL.revokeObjectURL() after rendering. Capture the original response in the DevTools Network tab, or hook URL.createObjectURL before triggering the image load.",
+      "translatedText": "उस त्रुटि का अर्थ है पृष्ठ जिसे प्रस्तुत करने के बाद URL.revokeObjectURL () कहा जाता है। मूल प्रतिक्रिया को DevTools नेटवर्क टैब में पकड़ें, या छवि लोड को ट्रिगर करने से पहले URL.createObjectURL हुक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:215": {
+      "id": "text:215",
+      "kind": "text",
+      "sourceText": "Can browser extensions download blob and data URL images in bulk?",
+      "translatedText": "क्या ब्राउज़र एक्सटेंशन थोक में ब्लॉब और डेटा यू. आर. एल. छवियों को डाउनलोड कर सकते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:216": {
+      "id": "text:216",
+      "kind": "text",
+      "sourceText": "Yes. Content scripts run inside the active tab’s origin, letting extensions read data: URIs, fetch active blob: URLs into buffers, and package extracted files into a ZIP archive.",
+      "translatedText": "हां। सामग्री स्क्रिप्ट सक्रिय टैब के मूल के अंदर चलती है, जो एक्सटेंशन को डेटा पढ़ने देती हैः यू. आर. आई., सक्रिय ब्लॉबः यू. आर. एल. को बफर में लाती है, और निकाली गई फ़ाइलों को ज़िप संग्रह में पैकेज करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:217": {
+      "id": "text:217",
+      "kind": "text",
+      "sourceText": "Why does canvas.toBlob() throw a SecurityError on some websites?",
+      "translatedText": "canvas.toBlob () कुछ वेबसाइटों पर सुरक्षा त्रुटि क्यों डालता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:218": {
+      "id": "text:218",
+      "kind": "text",
+      "sourceText": "Drawing a cross-origin image without CORS headers taints the HTML5 canvas. Same-origin policy blocks toBlob() and toDataURL() pixel reads, so extract the original asset from the Network tab instead.",
+      "translatedText": "सी. ओ. आर. एस. शीर्षक के बिना एक क्रॉस-ओरिजिन छवि खींचने से एच. टी. एम. एल. 5 कैनवास पर दाग लग जाता है। समान-मूल नीति ब्लॉक से ब्लॉब () और टूडेटा यू. आर. एल. () पिक्सेल पढ़ता है, इसलिए इसके बजाय नेटवर्क टैब से मूल संपत्ति निकालें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:219": {
+      "id": "text:219",
+      "kind": "text",
+      "sourceText": "Are Base64 data URL images lossless compared to standard image files?",
+      "translatedText": "क्या मानक छवि फ़ाइलों की तुलना में बेस64 डेटा यू. आर. एल. छवियाँ दोषरहित हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:220": {
+      "id": "text:220",
+      "kind": "text",
+      "sourceText": "Yes. Base64 is a binary-to-text encoding scheme, not lossy compression. Decoding a Base64 data:image/png or data:image/webp string restores the exact original bytes.",
+      "translatedText": "हां। बेस64 एक द्विआधारी-से-पाठ एन्कोडिंग योजना है, हानि संपीड़न नहीं। बेस64 डेटा को डिकोडिंग करनाः छवि/पीएनजी या डेटाः छवि/वेबपी स्ट्रिंग सटीक मूल बाइट्स को पुनर्स्थापित करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "\n        Verify copyright, licensing, and site terms before redistributing extracted assets. Use these workflows for your own media, QA audits, and licensed visuals.\n      ",
+      "translatedText": "\n        निकाले गए परिसंपत्तियों को पुनर्वितरित करने से पहले कॉपीराइट, लाइसेंस और साइट की शर्तों को सत्यापित करें। इन कार्यप्रवाहों का उपयोग अपने स्वयं के मीडिया, क्यू. ए. ऑडिट और लाइसेंस प्राप्त दृश्यों के लिए करें।\n      ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}

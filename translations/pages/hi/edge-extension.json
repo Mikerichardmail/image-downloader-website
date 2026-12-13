@@ -3,13 +3,13 @@
   "sourceFile": "edge-extension.html",
   "sourceLanguage": "en",
   "targetLanguage": "hi",
-  "sourceHash": "b108256017e43f7dd42aa8039883b9000c78177bbb9c3356d05f26f38afa7c83",
+  "sourceHash": "89f4cfe6841fb69b6a7aefb97f72707dc1da5eb57bdbddcfe3a6cfe26b379aec",
   "status": "needs_review",
   "humanReviewed": false,
   "published": true,
-  "lastmod": "2026-12-10",
+  "lastmod": "2026-12-13",
   "createdAt": "2026-12-10T07:40:24.721Z",
-  "updatedAt": "2026-12-10T07:43:17.936Z",
+  "updatedAt": "2026-12-13T17:28:24.853Z",
   "segments": {
     "head:title": {
       "id": "head:title",
@@ -356,8 +356,8 @@
     "text:16": {
       "id": "text:16",
       "kind": "text",
-      "sourceText": "\r\n          Edge & Chromium Fully Supported\r\n        ",
-      "translatedText": "\r\n          किनारा और क्रोमियम पूरी तरह से समर्थित\r\n        ",
+      "sourceText": "\n          Edge & Chromium Fully Supported\n        ",
+      "translatedText": "\n          किनारा और क्रोमियम पूरी तरह से समर्थित\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -392,8 +392,8 @@
     "text:20": {
       "id": "text:20",
       "kind": "text",
-      "sourceText": "\r\n            Add to Edge (Free)\r\n          ",
-      "translatedText": "\r\n            किनारे में जोड़ें (मुफ़्त)\r\n          ",
+      "sourceText": "\n            Add to Edge (Free)\n          ",
+      "translatedText": "\n            किनारे में जोड़ें (मुफ़्त)\n          ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -484,78 +484,6 @@
       "kind": "text",
       "sourceText": "Free Version",
       "translatedText": "निःशुल्क संस्करण",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:56": {
-      "id": "text:56",
-      "kind": "text",
-      "sourceText": "ImageMaster",
-      "translatedText": "ImageMaster",
-      "status": "approved",
-      "provider": "glossary-skip",
-      "match": 1
-    },
-    "text:85": {
-      "id": "text:85",
-      "kind": "text",
-      "sourceText": "Does ImageDownloader work on Microsoft Edge?",
-      "translatedText": "क्या इमेजडाउनलोडर माइक्रोसॉफ्ट एज पर काम करता है?",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "attr:alt:1": {
-      "id": "attr:alt:1",
-      "kind": "attr",
-      "sourceText": "imagedownloader.org Logo",
-      "translatedText": "imagedownloader.org लोगो",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:100": {
-      "id": "text:100",
-      "kind": "text",
-      "sourceText": "Extensions",
-      "translatedText": "विस्तार",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:101": {
-      "id": "text:101",
-      "kind": "text",
-      "sourceText": "Chrome Extension",
-      "translatedText": "क्रोम एक्सटेंशन",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:103": {
-      "id": "text:103",
-      "kind": "text",
-      "sourceText": "Edge Extension",
-      "translatedText": "किनारे का विस्तार",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:104": {
-      "id": "text:104",
-      "kind": "text",
-      "sourceText": "Brave Extension",
-      "translatedText": "साहसी विस्तार",
-      "status": "needs_review",
-      "provider": "cloudflare",
-      "match": null
-    },
-    "text:105": {
-      "id": "text:105",
-      "kind": "text",
-      "sourceText": "Opera Extension",
-      "translatedText": "ओपेरा एक्सटेंशन",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -785,6 +713,15 @@
       "provider": "cloudflare",
       "match": null
     },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "ImageMaster",
+      "translatedText": "ImageMaster",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
     "text:57": {
       "id": "text:57",
       "kind": "text",
@@ -851,8 +788,8 @@
     "text:64": {
       "id": "text:64",
       "kind": "text",
-      "sourceText": "\r\n          Microsoft Edge includes a performance feature called **Sleeping Tabs**, which puts inactive background tabs to sleep to free up system memory and CPU resources. If you are running a long-running scrape session (such as automated auto-scrolling on a large image-heavy catalog page) and switch to a different tab, Edge might sleep the target tab, pausing the scraper.\r\n        ",
-      "translatedText": "\r\n          माइक्रोसॉफ्ट एज में * * स्लीपिंग टैब * * नामक एक प्रदर्शन सुविधा शामिल है, जो सिस्टम मेमोरी और सीपीयू संसाधनों को खाली करने के लिए निष्क्रिय पृष्ठभूमि टैब को सो जाता है। यदि आप लंबे समय से चल रहे स्क्रैप सत्र (जैसे कि एक बड़े छवि-भारी कैटलॉग पृष्ठ पर स्वचालित रूप से स्क्रॉल करना) चला रहे हैं और एक अलग टैब पर स्विच करते हैं, तो एज लक्ष्य टैब को सो सकता है, जिससे स्क्रैपर रुक सकता है।\r\n        ",
+      "sourceText": "\n          Microsoft Edge includes a performance feature called **Sleeping Tabs**, which puts inactive background tabs to sleep to free up system memory and CPU resources. If you are running a long-running scrape session (such as automated auto-scrolling on a large image-heavy catalog page) and switch to a different tab, Edge might sleep the target tab, pausing the scraper.\n        ",
+      "translatedText": "\n          माइक्रोसॉफ्ट एज में * * स्लीपिंग टैब * * नामक एक प्रदर्शन सुविधा शामिल है, जो सिस्टम मेमोरी और सीपीयू संसाधनों को खाली करने के लिए निष्क्रिय पृष्ठभूमि टैब को सो जाता है। यदि आप लंबे समय से चल रहे स्क्रैप सत्र (जैसे कि एक बड़े छवि-भारी कैटलॉग पृष्ठ पर स्वचालित रूप से स्क्रॉल करना) चला रहे हैं और एक अलग टैब पर स्विच करते हैं, तो एज लक्ष्य टैब को सो सकता है, जिससे स्क्रैपर रुक सकता है।\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -860,8 +797,8 @@
     "text:65": {
       "id": "text:65",
       "kind": "text",
-      "sourceText": "\r\n          To ensure uninterrupted downloads, you can add the target domains you are scraping to your Edge Sleeping Tabs exceptions list in your browser settings (under System and Performance). Alternatively, you can open ImageMaster in the native **Edge Sidebar**, allowing you to scan pages, apply filters, and trigger downloads in a dedicated persistent panel that remains active beside your main window.\r\n        ",
-      "translatedText": "\r\n          निर्बाध डाउनलोड सुनिश्चित करने के लिए, आप अपने ब्राउज़र सेटिंग्स (सिस्टम और प्रदर्शन के तहत) में अपने एज स्लीपिंग टैब अपवाद सूची में लक्षित डोमेन जोड़ सकते हैं। वैकल्पिक रूप से, आप मूल * * एज साइडबार * * में इमेजमास्टर खोल सकते हैं, जिससे आप पृष्ठों को स्कैन कर सकते हैं, फ़िल्टर लागू कर सकते हैं और एक समर्पित स्थायी पैनल में डाउनलोड को ट्रिगर कर सकते हैं जो आपकी मुख्य विंडो के बगल में सक्रिय रहता है।\r\n        ",
+      "sourceText": "\n          To ensure uninterrupted downloads, you can add the target domains you are scraping to your Edge Sleeping Tabs exceptions list in your browser settings (under System and Performance). Alternatively, you can open ImageMaster in the native **Edge Sidebar**, allowing you to scan pages, apply filters, and trigger downloads in a dedicated persistent panel that remains active beside your main window.\n        ",
+      "translatedText": "\n          निर्बाध डाउनलोड सुनिश्चित करने के लिए, आप अपने ब्राउज़र सेटिंग्स (सिस्टम और प्रदर्शन के तहत) में अपने एज स्लीपिंग टैब अपवाद सूची में लक्षित डोमेन जोड़ सकते हैं। वैकल्पिक रूप से, आप मूल * * एज साइडबार * * में इमेजमास्टर खोल सकते हैं, जिससे आप पृष्ठों को स्कैन कर सकते हैं, फ़िल्टर लागू कर सकते हैं और एक समर्पित स्थायी पैनल में डाउनलोड को ट्रिगर कर सकते हैं जो आपकी मुख्य विंडो के बगल में सक्रिय रहता है।\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -878,8 +815,8 @@
     "text:67": {
       "id": "text:67",
       "kind": "text",
-      "sourceText": "\r\n          If you download dozens of images from a website, Edge may trigger an alert asking you where to save each file. You can disable this to let the extension download files automatically:\r\n        ",
-      "translatedText": "\r\n          यदि आप किसी वेबसाइट से दर्जनों छवियाँ डाउनलोड करते हैं, तो एज आपको यह पूछने के लिए एक चेतावनी दे सकता है कि प्रत्येक फ़ाइल को कहाँ सहेजना है। आप इसे अक्षम कर सकते हैं ताकि एक्सटेंशन स्वचालित रूप से फ़ाइलों को डाउनलोड कर सकेः\r\n        ",
+      "sourceText": "\n          If you download dozens of images from a website, Edge may trigger an alert asking you where to save each file. You can disable this to let the extension download files automatically:\n        ",
+      "translatedText": "\n          यदि आप किसी वेबसाइट से दर्जनों छवियाँ डाउनलोड करते हैं, तो एज आपको यह पूछने के लिए एक चेतावनी दे सकता है कि प्रत्येक फ़ाइल को कहाँ सहेजना है। आप इसे अक्षम कर सकते हैं ताकि एक्सटेंशन स्वचालित रूप से फ़ाइलों को डाउनलोड कर सकेः\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -959,8 +896,8 @@
     "text:76": {
       "id": "text:76",
       "kind": "text",
-      "sourceText": "\r\n          Once turned off, Edge will automatically save all selected images directly to your designated downloads folder, letting you scrape collections in one click.\r\n        ",
-      "translatedText": "\r\n          एक बार बंद होने के बाद, एज स्वचालित रूप से सभी चयनित छवियों को सीधे आपके निर्दिष्ट डाउनलोड फ़ोल्डर में सेव कर देगा, जिससे आप एक क्लिक में संग्रह को स्क्रैप कर सकते हैं।\r\n        ",
+      "sourceText": "\n          Once turned off, Edge will automatically save all selected images directly to your designated downloads folder, letting you scrape collections in one click.\n        ",
+      "translatedText": "\n          एक बार बंद होने के बाद, एज स्वचालित रूप से सभी चयनित छवियों को सीधे आपके निर्दिष्ट डाउनलोड फ़ोल्डर में सेव कर देगा, जिससे आप एक क्लिक में संग्रह को स्क्रैप कर सकते हैं।\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -977,8 +914,8 @@
     "text:78": {
       "id": "text:78",
       "kind": "text",
-      "sourceText": "\r\n          Microsoft Edge has become a leading browser for enterprise environments, professional web developers, and designers. The ImageMaster extension is built to fit seamlessly into professional workspaces, resolving common scraping requirements:\r\n        ",
-      "translatedText": "\r\n          माइक्रोसॉफ्ट एज उद्यम वातावरण, पेशेवर वेब डेवलपर्स और डिजाइनरों के लिए एक अग्रणी ब्राउज़र बन गया है। इमेजमास्टर एक्सटेंशन को पेशेवर कार्यस्थलों में निर्बाध रूप से फिट करने के लिए बनाया गया है, जो सामान्य स्क्रैपिंग आवश्यकताओं को हल करता हैः\r\n        ",
+      "sourceText": "\n          Microsoft Edge has become a leading browser for enterprise environments, professional web developers, and designers. The ImageMaster extension is built to fit seamlessly into professional workspaces, resolving common scraping requirements:\n        ",
+      "translatedText": "\n          माइक्रोसॉफ्ट एज उद्यम वातावरण, पेशेवर वेब डेवलपर्स और डिजाइनरों के लिए एक अग्रणी ब्राउज़र बन गया है। इमेजमास्टर एक्सटेंशन को पेशेवर कार्यस्थलों में निर्बाध रूप से फिट करने के लिए बनाया गया है, जो सामान्य स्क्रैपिंग आवश्यकताओं को हल करता हैः\n        ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -995,8 +932,8 @@
     "text:80": {
       "id": "text:80",
       "kind": "text",
-      "sourceText": "\r\n              In many corporate environments, installing third-party desktop scrapers or running Python CLI tools is blocked by company security policies. Because ImageMaster is distributed via the official Microsoft Edge Add-ons catalog, corporate designers and marketing researchers can install the utility without requiring local administrator rights. The extension executes entirely in the user-space sandbox, satisfying strict enterprise security standards.\r\n            ",
-      "translatedText": "\r\n              कई कॉर्पोरेट वातावरणों में, तृतीय-पक्ष डेस्कटॉप स्क्रैपर स्थापित करना या पायथन सी. एल. आई. उपकरण चलाना कंपनी की सुरक्षा नीतियों द्वारा अवरुद्ध है। क्योंकि इमेजमास्टर को आधिकारिक माइक्रोसॉफ्ट एज ऐड-ऑन कैटलॉग के माध्यम से वितरित किया जाता है, कॉर्पोरेट डिजाइनर और विपणन शोधकर्ता स्थानीय प्रशासक अधिकारों की आवश्यकता के बिना उपयोगिता स्थापित कर सकते हैं। विस्तार पूरी तरह से उपयोगकर्ता-स्थान सैंडबॉक्स में निष्पादित होता है, जो सख्त उद्यम सुरक्षा मानकों को संतुष्ट करता है।\r\n            ",
+      "sourceText": "\n              In many corporate environments, installing third-party desktop scrapers or running Python CLI tools is blocked by company security policies. Because ImageMaster is distributed via the official Microsoft Edge Add-ons catalog, corporate designers and marketing researchers can install the utility without requiring local administrator rights. The extension executes entirely in the user-space sandbox, satisfying strict enterprise security standards.\n            ",
+      "translatedText": "\n              कई कॉर्पोरेट वातावरणों में, तृतीय-पक्ष डेस्कटॉप स्क्रैपर स्थापित करना या पायथन सी. एल. आई. उपकरण चलाना कंपनी की सुरक्षा नीतियों द्वारा अवरुद्ध है। क्योंकि इमेजमास्टर को आधिकारिक माइक्रोसॉफ्ट एज ऐड-ऑन कैटलॉग के माध्यम से वितरित किया जाता है, कॉर्पोरेट डिजाइनर और विपणन शोधकर्ता स्थानीय प्रशासक अधिकारों की आवश्यकता के बिना उपयोगिता स्थापित कर सकते हैं। विस्तार पूरी तरह से उपयोगकर्ता-स्थान सैंडबॉक्स में निष्पादित होता है, जो सख्त उद्यम सुरक्षा मानकों को संतुष्ट करता है।\n            ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -1013,8 +950,8 @@
     "text:82": {
       "id": "text:82",
       "kind": "text",
-      "sourceText": "\r\n              By leveraging the Edge Sidebar panel integration, you can maintain a persistent photo downloader deck on the side of your monitor screen. When conducting comparative research on visual sites, product listing boards, or competitor stores, you can click images and save them directly in the side-dock without having to toggle popup overlays or switch tabs repeatedly.\r\n            ",
-      "translatedText": "\r\n              एज साइडबार पैनल एकीकरण का लाभ उठाकर, आप अपने मॉनिटर स्क्रीन के किनारे पर एक स्थायी फोटो डाउनलोडर डेक बनाए रख सकते हैं। दृश्य साइटों, उत्पाद सूची बोर्डों, या प्रतियोगी स्टोरों पर तुलनात्मक शोध करते समय, आप छवियों पर क्लिक कर सकते हैं और उन्हें सीधे साइड-डॉक में सहेज सकते हैं, बिना पॉपअप ओवरले को टॉगल किए या बार-बार टैब स्विच किए।\r\n            ",
+      "sourceText": "\n              By leveraging the Edge Sidebar panel integration, you can maintain a persistent photo downloader deck on the side of your monitor screen. When conducting comparative research on visual sites, product listing boards, or competitor stores, you can click images and save them directly in the side-dock without having to toggle popup overlays or switch tabs repeatedly.\n            ",
+      "translatedText": "\n              एज साइडबार पैनल एकीकरण का लाभ उठाकर, आप अपने मॉनिटर स्क्रीन के किनारे पर एक स्थायी फोटो डाउनलोडर डेक बनाए रख सकते हैं। दृश्य साइटों, उत्पाद सूची बोर्डों, या प्रतियोगी स्टोरों पर तुलनात्मक शोध करते समय, आप छवियों पर क्लिक कर सकते हैं और उन्हें सीधे साइड-डॉक में सहेज सकते हैं, बिना पॉपअप ओवरले को टॉगल किए या बार-बार टैब स्विच किए।\n            ",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -1033,6 +970,15 @@
       "kind": "text",
       "sourceText": "Answers to common compatibility and privacy questions.",
       "translatedText": "सामान्य संगतता और गोपनीयता प्रश्नों के उत्तर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Does ImageDownloader work on Microsoft Edge?",
+      "translatedText": "क्या इमेजडाउनलोडर माइक्रोसॉफ्ट एज पर काम करता है?",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
@@ -1154,6 +1100,15 @@
       "provider": "cloudflare",
       "match": null
     },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
     "text:99": {
       "id": "text:99",
       "kind": "text",
@@ -1181,11 +1136,56 @@
       "provider": "cloudflare",
       "match": null
     },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
     "text:102": {
       "id": "text:102",
       "kind": "text",
       "sourceText": "Firefox Addon",
       "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null

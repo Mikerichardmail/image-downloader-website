@@ -1,0 +1,1311 @@
+{
+  "routePath": "/firefox-extension",
+  "sourceFile": "firefox-extension.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "4b02f9916aa7038f9f244ae14787e6b13e07364aa922a5ab740685d2df635f35",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-13",
+  "createdAt": "2026-12-13T17:03:55.964Z",
+  "updatedAt": "2026-12-13T17:28:24.853Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "मुफ़्त।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "प्रो लाइफटाइम",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[0].name": {
+      "id": "jsonld:2.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[1].name": {
+      "id": "jsonld:2.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "छवि डाउनलोडर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "विस्तार ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "फ़ायरफ़ॉक्स एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "मोबाइल ऐप",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "के बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "प्रो प्राप्त करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime ($9.99)",
+      "translatedText": "प्रो लाइफटाइम प्राप्त करें ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "निःशुल्क संस्करण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "अनुशंसित",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "प्रो उन्नयन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "सब कुछ मुफ़्त + में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "स्वतः स्क्रॉलः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "एच. डी. छवि समाधानकर्ताः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime — $9.99",
+      "translatedText": "प्रो लाइफटाइम प्राप्त करें-$9,99",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Click the blue ",
+      "translatedText": "नीले रंग पर क्लिक करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए मुफ्त थोक छवि डाउनलोड करने वाले वेब टूल और ब्राउज़र एक्सटेंशन। कनवर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "इसे गूगल प्ले पर प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनीयता नीति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "संपर्क समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो मूल्य निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "विस्तार संस्थापित किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader Firefox Addon | imagedownloader.org",
+      "translatedText": "छवि डाउनलोडर फ़ायरफ़ॉक्स एडन। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Download the image downloader addon for Firefox. Bulk download images from any webpage. Filter, select, and save as ZIP. Free + Pro available.",
+      "translatedText": "फ़ायरफ़ॉक्स के लिए छवि डाउनलोडर ऐडऑन डाउनलोड करें। किसी भी वेबपृष्ठ से बड़ी संख्या में छवियाँ डाउनलोड करें। फ़िल्टर करें, चुनें और ज़िप के रूप में सहेजें। मुफ़्त + प्रो उपलब्ध है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon | imagedownloader.org",
+      "translatedText": "फ़ायरफ़ॉक्स के लिए छवि डाउनलोडर-मुफ़्त एडन। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader firefox, firefox bulk image downloader, firefox image addon, download images firefox extension",
+      "translatedText": "इमेज डाउनलोडर फ़ायरफ़ॉक्स, फ़ायरफ़ॉक्स बल्क इमेज डाउनलोडर, फ़ायरफ़ॉक्स इमेज ऐडऑन, इमेज फ़ायरफ़ॉक्स एक्सटेंशन डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon",
+      "translatedText": "फ़ायरफ़ॉक्स-फ्री एडन के लिए छवि डाउनलोडर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox. Detect, filter, and download all images from any webpage in one click.",
+      "translatedText": "फ़ायरफ़ॉक्स के लिए सबसे अच्छा थोक छवि डाउनलोडर ऐडऑन। एक क्लिक में किसी भी वेबपृष्ठ से सभी छवियों का पता लगाएं, फ़िल्टर करें और डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox.",
+      "translatedText": "फ़ायरफ़ॉक्स के लिए सबसे अच्छा थोक छवि डाउनलोडर ऐडऑन।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader - Firefox Addon",
+      "translatedText": "छवि डाउनलोडर-फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].name": {
+      "id": "jsonld:1.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "क्या फायरफॉक्स के लिए इमेज डाउनलोडर उपलब्ध है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "The best Firefox addon to download images from any website. Bulk download, right-click save, and all image formats. Free from Firefox Add-ons.",
+      "translatedText": "किसी भी वेबसाइट से छवियों को डाउनलोड करने के लिए सबसे अच्छा फ़ायरफ़ॉक्स ऐडऑन। थोक में डाउनलोड करें, सहेजने के लिए राइट-क्लिक करें और सभी छवि प्रारूप। फ़ायरफ़ॉक्स ऐडऑन से मुक्त।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].name": {
+      "id": "jsonld:1.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "क्या फ़ायरफ़ॉक्स ऐडऑन में क्रोम के समान सुविधाएँ हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes! ImageDownloader is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It works on all versions of Firefox including Firefox ESR.",
+      "translatedText": "हां! इमेजडाउनलोडर आधिकारिक मोज़िला फ़ायरफ़ॉक्स ऐड-ऑन स्टोर (addons.mozilla.org) पर एक मुफ्त ऐड-ऑन के रूप में उपलब्ध है। यह फ़ायरफ़ॉक्स ईएसआर सहित फ़ायरफ़ॉक्स के सभी संस्करणों पर काम करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].name": {
+      "id": "jsonld:1.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "क्या फ़ायरफ़ॉक्स ऐडऑन सुरक्षित है और मोज़िला द्वारा अनुमोदित है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same image grid view, bulk download, size filtering, ZIP export, and format support on Firefox.",
+      "translatedText": "हां, फ़ायरफ़ॉक्स ऐडऑन क्रोम विस्तार के लिए सुविधा-समान है। आपको फ़ायरफ़ॉक्स पर एक ही छवि ग्रिड दृश्य, थोक डाउनलोड, आकार फ़िल्टरिंग, ज़िप निर्यात और प्रारूप समर्थन मिलता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].name": {
+      "id": "jsonld:1.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "मैं फ़ायरफ़ॉक्स पर छवि डाउनलोडर कैसे स्थापित करूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader has been reviewed and approved by Mozilla's addon review team. It collects no personal data and only activates when you click the icon. Your browsing history is never accessed or stored.",
+      "translatedText": "हां। छवि डाउनलोडर की समीक्षा और अनुमोदन मोज़िला के ऐडऑन समीक्षा दल द्वारा किया गया है। यह कोई व्यक्तिगत डेटा एकत्र नहीं करता है और केवल तब सक्रिय होता है जब आप आइकन पर क्लिक करते हैं। आपकी ब्राउज़िंग हिस्ट्री को कभी भी एक्सेस या संग्रहीत नहीं किया जाता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "इस पृष्ठ पर \"फ़ायरफ़ॉक्स में जोड़ें\" बटन पर क्लिक करें या फ़ायरफ़ॉक्स ऐड-ऑन स्टोर पर जाएँ। \"फ़ायरफ़ॉक्स में जोड़ें\" पर क्लिक करें, अनुमतियाँ स्वीकार करें, और एक्सटेंशन कुछ ही सेकंड में आपके टूलबार में दिखाई देगा।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].name": {
+      "id": "jsonld:1.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Does it work on Firefox for Android?",
+      "translatedText": "क्या यह एंड्रॉइड के लिए फ़ायरफ़ॉक्स पर काम करता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "\n          AMO Sandbox Approved Addon\n        ",
+      "translatedText": "\n          ए. एम. ओ. सैंडबॉक्स स्वीकृत एडन\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Bulk Image Downloader for ",
+      "translatedText": "इसके लिए थोक छवि डाउनलोडर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Firefox",
+      "translatedText": "फ़ायरफ़ॉक्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Firefox for Android supports a limited set of extensions. Check the Firefox Add-ons store page for ImageDownloader to see the latest Android compatibility status.",
+      "translatedText": "एंड्रॉइड के लिए फ़ायरफ़ॉक्स एक्सटेंशन के एक सीमित सेट का समर्थन करता है। नवीनतम एंड्रॉइड संगतता स्थिति देखने के लिए इमेजडाउनलोडर के लिए फ़ायरफ़ॉक्स ऐड-ऑन स्टोर पृष्ठ देखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "\n            Add to Firefox (Free)\n          ",
+      "translatedText": "\n            फ़ायरफ़ॉक्स में जोड़ें (मुफ़्त)\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Firefox Gecko Optimized",
+      "translatedText": "फ़ायरफ़ॉक्स गेको अनुकूलित",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "A native Firefox extension built to scan active tabs for images. Grab assets from Pinterest, Instagram, e-commerce platforms, and blogs without any complex scripts.",
+      "translatedText": "छवियों के लिए सक्रिय टैब स्कैन करने के लिए बनाया गया एक देशी फ़ायरफ़ॉक्स विस्तार. बिना किसी जटिल स्क्रिप्ट के पिंटरेस्ट, इंस्टाग्राम, ई-कॉमर्स प्लेटफॉर्म और ब्लॉग से संपत्ति प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Mozilla Security Standards",
+      "translatedText": "मोज़िला सुरक्षा मानक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Our Firefox Addon is built from the ground up to integrate with Mozilla's Gecko layout engine. It consumes minimal RAM, launches instantly without slowing down your active tabs, and integrates with your native browser context menus, allowing you to bulk download images on any website in just one click.",
+      "translatedText": "हमारा फ़ायरफ़ॉक्स एडन मोज़िला के गेको लेआउट इंजन के साथ एकीकृत करने के लिए जमीन से बनाया गया है। यह न्यूनतम रैम की खपत करता है, आपके सक्रिय टैब को धीमा किए बिना तुरंत लॉन्च करता है, और आपके मूल ब्राउज़र संदर्भ मेनू के साथ एकीकृत होता है, जिससे आप केवल एक क्लिक में किसी भी वेबसाइट पर छवियों को थोक में डाउनलोड कर सकते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "Intelligent Resolution Sorting",
+      "translatedText": "बुद्धिमान समाधान छँटाई",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "We comply fully with Mozilla's strict addon policies. All image inspection, compilation, and compression functions execute locally inside your browser's client-side sandbox. We do not use remote telemetry, tracking trackers, or external servers, keeping your downloads 100% private.",
+      "translatedText": "हम मोज़िला की सख्त ऐडऑन नीतियों का पूरी तरह से पालन करते हैं। सभी छवि निरीक्षण, संकलन और संपीड़न कार्य आपके ब्राउज़र के क्लाइंट-साइड सैंडबॉक्स के अंदर स्थानीय रूप से निष्पादित होते हैं। हम आपके डाउनलोड 100% को निजी रखते हुए दूरस्थ टेलीमेट्री, ट्रैकिंग ट्रैकर या बाहरी सर्वर का उपयोग नहीं करते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Gecko's rendering pipeline allows our addon to scan through both traditional page tags and background CSS rules with high precision. You can sort images by size, filter out tiny tracking files, and instantly identify the highest resolution assets available on the webpage.",
+      "translatedText": "गेको की रेंडरिंग पाइपलाइन हमारे ऐडऑन को पारंपरिक पेज टैग और पृष्ठभूमि सीएसएस नियमों दोनों के माध्यम से उच्च सटीकता के साथ स्कैन करने की अनुमति देती है। आप आकार के अनुसार छवियों को क्रमबद्ध कर सकते हैं, छोटी ट्रैकिंग फ़ाइलों को फ़िल्टर कर सकते हैं, और वेबपेज पर उपलब्ध उच्चतम रिज़ॉल्यूशन परिसंपत्तियों की तुरंत पहचान कर सकते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Addon Capabilities",
+      "translatedText": "एडन क्षमताएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": " Scrapes active page tabs for assets",
+      "translatedText": " परिसंपत्तियों के लिए सक्रिय पृष्ठ टैब को काटता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Scrape images with our free utilities or level up with a Pro Upgrade.",
+      "translatedText": "हमारी मुफ्त उपयोगिताओं के साथ छवियों को स्क्रैप करें या प्रो अपग्रेड के साथ स्तर बढ़ाएं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": " Download up to 50 images per scan",
+      "translatedText": " प्रति स्कैन 50 छवियों तक डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": " Filter by dimensions (width & height threshold)",
+      "translatedText": " आयामों द्वारा फ़िल्टर करें (चौड़ाई और ऊंचाई सीमा)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " Clean popup user interface",
+      "translatedText": " पॉपअप यूजर इंटरफेस को साफ करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": " Support for JPEG, PNG, WEBP, SVG, and GIF",
+      "translatedText": " जे. पी. ई. जी., पी. एन. जी., डब्ल्यू. ई. बी. पी., एस. वी. जी. और जी. आई. एफ. के लिए समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "Install Free Addon",
+      "translatedText": "निःशुल्क एडन संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "No download limits",
+      "translatedText": "कोई डाउनलोड सीमा नहीं",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "ZIP export:",
+      "translatedText": "जिप निर्यातः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " (Unlimited files)",
+      "translatedText": " (असीमित फाइलें)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " Automated scrolling for lazy images",
+      "translatedText": " आलसी छवियों के लिए स्वचालित स्क्रॉलिंग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " Compile and pack images into ZIPs",
+      "translatedText": " छवियों को ज़िप में संकलित और पैक करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": " Instagram, Amazon, Pinterest, Shopify",
+      "translatedText": " इंस्टाग्राम, अमेजन, पिंटरेस्ट, शॉपिफाई",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "Format converters:",
+      "translatedText": "परिवर्तक प्रारूपः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " Save WebP as JPG or PNG",
+      "translatedText": " वेबपी को जे. पी. जी. या पी. एन. जी. के रूप में सहेजें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " Lifetime license for both Firefox & Chrome",
+      "translatedText": " फ़ायरफ़ॉक्स और क्रोम दोनों के लिए आजीवन लाइसेंस",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "How to Setup & Configure ImageMaster on Firefox",
+      "translatedText": "फ़ायरफ़ॉक्स पर इमेजमास्टर कैसे सेटअप और कॉन्फ़िगर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "Get started with the official Firefox Add-on in under 60 seconds with our setup guide.",
+      "translatedText": "हमारे सेटअप गाइड के साथ 60 सेकंड से कम समय में आधिकारिक फ़ायरफ़ॉक्स ऐड-ऑन के साथ शुरुआत करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Go to Firefox AMO",
+      "translatedText": "फ़ायरफ़ॉक्स ए. एम. ओ. पर जाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Click our direct install link to visit the official ",
+      "translatedText": "आधिकारिक वेबसाइट पर जाने के लिए हमारे सीधे इंस्टॉल लिंक पर क्लिक करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "Firefox Add-ons (AMO)",
+      "translatedText": "फ़ायरफ़ॉक्स ऐड-ऑन (ए. एम. ओ.)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": " repository page for ImageMaster.",
+      "translatedText": " इमेजमास्टर के लिए रिपॉजिटरी पेज।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "फ़ायरफ़ॉक्स में जोड़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "फ़ायरफ़ॉक्स में जोड़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Scrape Images",
+      "translatedText": "स्क्रैप छवियाँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " button. Review the permissions drop-down and click 'Add' on the browser's native setup prompt.",
+      "translatedText": " बटन। अनुमतियों के ड्रॉप-डाउन की समीक्षा करें और ब्राउज़र के मूल सेटअप प्रॉम्प्ट पर'जोड़ें'पर क्लिक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Navigate to any webpage, click the puzzle extensions icon on your Firefox toolbar, select ImageMaster, and pin it to your toolbar for easy access.",
+      "translatedText": "किसी भी वेबपेज पर जाएँ, अपने फ़ायरफ़ॉक्स टूलबार पर पहेली एक्सटेंशन आइकन पर क्लिक करें, इमेजमास्टर का चयन करें, और आसानी से पहुँचने के लिए इसे अपने टूलबार में पिन करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Firefox Strict Tracking Protection Compatibility",
+      "translatedText": "फ़ायरफ़ॉक्स स्ट्रिक्ट ट्रैकिंग सुरक्षा संगतता",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "\n          Mozilla Firefox includes powerful built-in security features known as **Enhanced Tracking Protection (ETP)**. When set to \"Strict,\" Firefox may block cross-site cookie exchanges or third-party image CDNs (such as Pinterest CDN or Instagram CDN), which can prevent standard web scrapers from resolving HD images.\n        ",
+      "translatedText": "\n          मोज़िला फ़ायरफ़ॉक्स में शक्तिशाली अंतर्निहित सुरक्षा सुविधाएँ शामिल हैं जिन्हें * * एन्हांस्ड ट्रैकिंग प्रोटेक्शन (ई. टी. पी.) * * के रूप में जाना जाता है। जब \"स्ट्रिक्ट\" पर सेट किया जाता है, तो फ़ायरफ़ॉक्स क्रॉस-साइट कुकी एक्सचेंज या थर्ड-पार्टी इमेज सी. डी. एन. (जैसे कि पिंटरेस्ट सी. डी. एन. या इंस्टाग्राम सी. डी. एन.) को अवरुद्ध कर सकता है, जो मानक वेब स्क्रैपर्स को एच. डी. छवियों को हल करने से रोक सकता है।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Pro Tip: Prevent Firefox Download Prompt Spam",
+      "translatedText": "प्रो टिपः फ़ायरफ़ॉक्स डाउनलोड प्रॉम्प्ट स्पैम को रोकें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "\n          Because our Firefox add-on runs client-side inside your active browser tab, it is fully compatible with ETP. However, if you experience blocked thumbnails or empty grid elements on complex platforms, you can click the shield icon located to the left of the Firefox address bar and temporarily toggle Enhanced Tracking Protection **OFF** for that specific website. This allows the extension to retrieve and resolve the files without any security blockages. Toggling it off for a trusted site is completely safe and won't affect your global security preferences.\n        ",
+      "translatedText": "\n          क्योंकि हमारा फ़ायरफ़ॉक्स ऐड-ऑन आपके सक्रिय ब्राउज़र टैब के अंदर क्लाइंट-साइड चलाता है, यह ई. टी. पी. के साथ पूरी तरह से संगत है। हालाँकि, यदि आप जटिल प्लेटफार्मों पर अवरुद्ध थंबनेल या खाली ग्रिड तत्वों का अनुभव करते हैं, तो आप फ़ायरफ़ॉक्स पता पट्टी के बाईं ओर स्थित शील्ड आइकन पर क्लिक कर सकते हैं और अस्थायी रूप से उस विशिष्ट वेबसाइट के लिए एन्हांस्ड ट्रैकिंग प्रोटेक्शन * * ऑफ़ * * को टॉगल कर सकते हैं। यह एक्सटेंशन को बिना किसी सुरक्षा रुकावट के फ़ाइलों को पुनः प्राप्त करने और हल करने की अनुमति देता है। किसी विश्वसनीय साइट के लिए इसे बंद करना पूरी तरह से सुरक्षित है और आपकी वैश्विक सुरक्षा प्राथमिकताओं को प्रभावित नहीं करेगा।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "\n          To allow seamless, silent bulk downloading on Firefox, adjust your browser preferences:\n        ",
+      "translatedText": "\n          फ़ायरफ़ॉक्स पर निर्बाध, मूक थोक डाउनलोड की अनुमति देने के लिए, अपनी ब्राउज़र प्राथमिकताओं को समायोजित करेंः\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "\n          By default, Firefox is configured to ask you \"What should Firefox do with this file?\" for every single file downloaded from an extension. If you attempt to download a batch of 50 images, this defaults to 50 individual prompt windows popping up on your screen.\n        ",
+      "translatedText": "\n          डिफ़ॉल्ट रूप से, फ़ायरफ़ॉक्स आपको यह पूछने के लिए कॉन्फ़िगर किया गया है कि \"फ़ायरफ़ॉक्स को इस फ़ाइल के साथ क्या करना चाहिए?\" एक एक्सटेंशन से डाउनलोड की गई प्रत्येक फ़ाइल के लिए। यदि आप 50 छवियों के एक समूह को डाउनलोड करने का प्रयास करते हैं, तो यह आपकी स्क्रीन पर पॉप अप होने वाली 50 व्यक्तिगत संकेत खिड़कियों के लिए डिफ़ॉल्ट है।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Open your Firefox settings by typing ",
+      "translatedText": "टाइप करके अपनी फ़ायरफ़ॉक्स सेटिंग खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " in the address bar.",
+      "translatedText": " पता पट्टी में।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "Scroll down to the ",
+      "translatedText": "नीचे की ओर स्क्रॉल करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Files and Applications",
+      "translatedText": "फाइल और अनुप्रयोग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " section.",
+      "translatedText": " अनुभाग।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Find the settings list for **Downloads**.",
+      "translatedText": "* * डाउनलोड * * के लिए सेटिंग सूची खोजें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Ensure that the checkbox for **\"Always ask you where to save files\"** is **unchecked**.",
+      "translatedText": "सुनिश्चित करें कि \"हमेशा आपसे पूछें कि फ़ाइलों को कहाँ सहेजना है\" के लिए चेकबॉक्स * * अनचेक है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "\n          With this option disabled, Firefox will silently download all selected images directly into your primary Downloads directory in one clean batch operation.\n        ",
+      "translatedText": "\n          इस विकल्प को अक्षम करने के साथ, फ़ायरफ़ॉक्स एक स्वच्छ बैच ऑपरेशन में सभी चयनित छवियों को सीधे आपकी प्राथमिक डाउनलोड निर्देशिका में डाउनलोड कर लेगा।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Optimized Workflows for Firefox Power Users",
+      "translatedText": "फ़ायरफ़ॉक्स पावर उपयोगकर्ताओं के लिए इष्टतम कार्यप्रवाह",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "Support for Firefox Multi-Account Containers",
+      "translatedText": "फ़ायरफ़ॉक्स मल्टी-अकाउंट कंटेनरों के लिए समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "\n          Firefox has long been a favorite browser for developers, open-source advocates, and power users. The ImageMaster addon is tailored to support advanced browser features unique to the Firefox ecosystem:\n        ",
+      "translatedText": "\n          फ़ायरफ़ॉक्स लंबे समय से डेवलपर्स, ओपन-सोर्स अधिवक्ताओं और बिजली उपयोगकर्ताओं के लिए एक पसंदीदा ब्राउज़र रहा है। इमेजमास्टर ऐडऑन फ़ायरफ़ॉक्स पारिस्थितिकी तंत्र के लिए अद्वितीय उन्नत ब्राउज़र सुविधाओं का समर्थन करने के लिए तैयार किया गया हैः\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "Gecko Page Inspector Integration",
+      "translatedText": "गेको पृष्ठ निरीक्षक एकीकरण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "\n              Firefox Container Tabs let you isolate your browsing activity into colored tabs (e.g., Work, Personal, Shopping). Our addon runs seamlessly inside container sessions. This allows you to scrape variants from multiple social profiles or client dashboards simultaneously without cookie cross-contamination, a key efficiency boost for digital marketing teams.\n            ",
+      "translatedText": "\n              फ़ायरफ़ॉक्स कंटेनर टैब आपको अपनी ब्राउज़िंग गतिविधि को रंगीन टैब में अलग करने देता है (जैसे, काम, व्यक्तिगत, खरीदारी)। हमारा ऐडऑन कंटेनर सत्रों के अंदर निर्बाध रूप से चलता है। यह आपको कुकी क्रॉस-संदूषण के बिना एक साथ कई सामाजिक प्रोफाइल या क्लाइंट डैशबोर्ड से संस्करणों को स्क्रैप करने की अनुमति देता है, जो डिजिटल विपणन टीमों के लिए एक प्रमुख दक्षता बढ़ावा है।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Firefox Addon FAQ",
+      "translatedText": "फ़ायरफ़ॉक्स एडन अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Commonly asked questions regarding browser compatibility and features.",
+      "translatedText": "ब्राउज़र संगतता और सुविधाओं के बारे में आम तौर पर पूछे जाने वाले प्रश्न।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "क्या फायरफॉक्स के लिए इमेज डाउनलोडर उपलब्ध है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "\n              Firefox Developer Edition users can leverage ImageMaster in parallel with Firefox's advanced inspector tools. If a website embeds graphics inside dynamic styles or SVG markup, the addon scans the DOM nodes parsed by Gecko and returns them in a visual list, saving developers from manually copying raw code strings from the inspector console.\n            ",
+      "translatedText": "\n              फ़ायरफ़ॉक्स डेवलपर संस्करण उपयोगकर्ता फ़ायरफ़ॉक्स के उन्नत निरीक्षक उपकरणों के समानांतर इमेजमास्टर का लाभ उठा सकते हैं। यदि कोई वेबसाइट गतिशील शैलियों या एस. वी. जी. मार्कअप के अंदर ग्राफिक्स एम्बेड करती है, तो ऐडऑन गेको द्वारा पार्स किए गए डी. ओ. एम. नोड्स को स्कैन करता है और उन्हें एक दृश्य सूची में वापस करता है, जिससे डेवलपर्स को इंस्पेक्टर कंसोल से रॉ कोड स्ट्रिंग्स को मैन्युअल रूप से कॉपी करने से बचाया जा सकता है।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "क्या फ़ायरफ़ॉक्स ऐडऑन में क्रोम के समान सुविधाएँ हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same responsive image grid preview, bulk zip download option, width/height resolution sliders, and format selectors on Firefox.",
+      "translatedText": "हां, फ़ायरफ़ॉक्स ऐडऑन क्रोम एक्सटेंशन के समान है। आपको फ़ायरफ़ॉक्स पर समान प्रतिक्रियाशील छवि ग्रिड पूर्वावलोकन, थोक ज़िप डाउनलोड विकल्प, चौड़ाई/ऊंचाई रिज़ॉल्यूशन स्लाइडर और प्रारूप चयनकर्ता मिलते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "क्या फ़ायरफ़ॉक्स ऐडऑन सुरक्षित है और मोज़िला द्वारा अनुमोदित है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Yes! ImageMaster is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It is fully optimized for Firefox and receives regular updates to keep compatibility with the latest browser versions.",
+      "translatedText": "हां! इमेजमास्टर आधिकारिक मोज़िला फ़ायरफ़ॉक्स ऐड-ऑन स्टोर (addons.mozilla.org) पर एक मुफ्त ऐडऑन के रूप में उपलब्ध है। यह फ़ायरफ़ॉक्स के लिए पूरी तरह से अनुकूलित है और नवीनतम ब्राउज़र संस्करणों के साथ संगतता बनाए रखने के लिए नियमित रूप से अद्यतन प्राप्त करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "मैं फ़ायरफ़ॉक्स पर छवि डाउनलोडर कैसे स्थापित करूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "इस पृष्ठ पर \"फ़ायरफ़ॉक्स में जोड़ें\" बटन पर क्लिक करें या फ़ायरफ़ॉक्स ऐड-ऑन स्टोर पर जाएँ। \"फ़ायरफ़ॉक्स में जोड़ें\" पर क्लिक करें, अनुमतियाँ स्वीकार करें, और एक्सटेंशन कुछ ही सेकंड में आपके टूलबार में दिखाई देगा।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Can I use my Pro Lifetime license key on both Chrome and Firefox?",
+      "translatedText": "क्या मैं अपनी प्रो लाइफटाइम लाइसेंस कुंजी का उपयोग क्रोम और फ़ायरफ़ॉक्स दोनों पर कर सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Yes. ImageMaster undergoes review by Mozilla's security and policy teams before every release. It collects no personal data, runs entirely client-side, and only activates when you click the extension icon in your toolbar.",
+      "translatedText": "हां। इमेजमास्टर प्रत्येक रिलीज से पहले मोज़िला की सुरक्षा और नीति टीमों द्वारा समीक्षा से गुजरता है। यह कोई व्यक्तिगत डेटा एकत्र नहीं करता है, पूरी तरह से क्लाइंट-साइड चलता है, और केवल तभी सक्रिय होता है जब आप अपने टूलबार में एक्सटेंशन आइकन पर क्लिक करते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Does it work inside Firefox Private Windows?",
+      "translatedText": "क्या यह फ़ायरफ़ॉक्स प्राइवेट विंडोज़ के अंदर काम करता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Yes! Our Pro Lifetime license key is cross-platform. When you buy Pro, the license key sent to you can be used to activate Pro features on up to 5 concurrent browsers, regardless of whether they are Google Chrome, Mozilla Firefox, Microsoft Edge, or Brave.",
+      "translatedText": "हां! हमारी प्रो लाइफटाइम लाइसेंस कुंजी क्रॉस-प्लेटफ़ॉर्म है। जब आप प्रो खरीदते हैं, तो आपको भेजी गई लाइसेंस कुंजी का उपयोग 5 समवर्ती ब्राउज़रों पर प्रो सुविधाओं को सक्रिय करने के लिए किया जा सकता है, चाहे वे गूगल क्रोम, मोज़िला फ़ायरफ़ॉक्स, माइक्रोसॉफ्ट एज, या ब्रेव हों।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Yes, but you must grant the extension permission to run in private windows. Open the Firefox menu, go to \"Add-ons and themes\" (or type ",
+      "translatedText": "हां, लेकिन आपको निजी खिड़कियों में चलाने के लिए विस्तार की अनुमति देनी होगी। फ़ायरफ़ॉक्स मेनू खोलें, \"ऐड-ऑन और थीम\" पर जाएँ (या टाइप करें) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "), select ImageMaster, and check the option labeled \"Allow in Private Windows.\"",
+      "translatedText": "), इमेजमास्टर चुनें, और \"निजी विंडोज में अनुमति दें\" लेबल वाले विकल्प की जाँच करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "Can I set a keyboard shortcut to open the addon in Firefox?",
+      "translatedText": "क्या मैं फ़ायरफ़ॉक्स में ऐडऑन खोलने के लिए कीबोर्ड शॉर्टकट सेट कर सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Yes, Firefox allows you to define custom key bindings for any addon. To configure this, open ",
+      "translatedText": "हां, फ़ायरफ़ॉक्स आपको किसी भी ऐडऑन के लिए कस्टम कुंजी बाइंडिंग को परिभाषित करने की अनुमति देता है। इसे कॉन्फ़िगर करने के लिए, खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " in your address bar, click the gear icon in the top right of the extensions dashboard, and select \"Manage Extension Shortcuts.\" From there, locate ImageMaster and assign your preferred hotkey combination (e.g. Ctrl+Shift+I).",
+      "translatedText": " अपने पता पट्टी में, एक्सटेंशन डैशबोर्ड के ऊपरी दाईं ओर गियर आइकन पर क्लिक करें, और \"एक्सटेंशन शॉर्टकट प्रबंधित करें\" का चयन करें। वहाँ से, इमेजमास्टर का पता लगाएं और अपने पसंदीदा हॉटकी संयोजन (जैसे. सी. टी. आर. एल. + शिफ्ट + आई) को निर्दिष्ट करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}
