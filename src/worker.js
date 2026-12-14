@@ -2,6 +2,18 @@ import { onRequest as extractRequest } from '../api/extract.js';
 import { onRequest as proxyRequest } from '../api/proxy.js';
 import { onRequest as submitFormRequest } from '../api/submit-form.js';
 
+const SECURITY_HEADERS = {
+  'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',
+  'Content-Security-Policy': "upgrade-insecure-requests; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+  'X-Frame-Options': 'SAMEORIGIN',
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
+  'X-XSS-Protection': '1; mode=block',
+  'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',
+  'Cross-Origin-Resource-Policy': 'same-site'
+};
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -44,6 +56,18 @@ export default {
 
     // Clone response to make headers mutable
     const newResponse = new Response(response.body, response);
+
+    // Apply security headers to non-API pages/assets (API endpoints manage their own CORS)
+    if (!url.pathname.startsWith('/api/')) {
+      for (const [key, value] of Object.entries(SECURITY_HEADERS)) {
+        if (!newResponse.headers.has(key)) {
+          newResponse.headers.set(key, value);
+        }
+      }
+    } else {
+      newResponse.headers.set('X-Content-Type-Options', 'nosniff');
+      newResponse.headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+    }
 
     // Apply Cache-Control headers for static assets
     if (response.status >= 200 && response.status < 300) {
