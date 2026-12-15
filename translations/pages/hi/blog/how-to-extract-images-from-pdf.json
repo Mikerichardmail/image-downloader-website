@@ -1,0 +1,2283 @@
+{
+  "routePath": "/blog/how-to-extract-images-from-pdf",
+  "sourceFile": "blog/how-to-extract-images-from-pdf.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "0164c7fbf76e1c60a4b76a6637a50c69b8c7c7565e627f64e9a9d4af883c24bb",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-15",
+  "createdAt": "2026-12-15T19:53:13.168Z",
+  "updatedAt": "2026-12-15T20:10:29.559Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to extract images from PDF files at full resolution using pdfimages, Python PyMuPDF, and browser tools. Pull clean assets fast with our guide!",
+      "translatedText": "पी. डी. एफ. छवियों, पायथन पी. यू. पी. डी. एफ. और ब्राउज़र उपकरणों का उपयोग करके पूर्ण रिज़ॉल्यूशन पर पी. डी. एफ. फ़ाइलों से छवियों को निकालना सीखें। हमारे गाइड के साथ परिसंपत्तियों को तेजी से साफ़ करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to extract images from PDF files at full resolution using pdfimages, Python PyMuPDF, and browser tools. Pull clean assets fast with our guide!",
+      "translatedText": "पी. डी. एफ. छवियों, पायथन पी. यू. पी. डी. एफ. और ब्राउज़र उपकरणों का उपयोग करके पूर्ण रिज़ॉल्यूशन पर पी. डी. एफ. फ़ाइलों से छवियों को निकालना सीखें। हमारे गाइड के साथ परिसंपत्तियों को तेजी से साफ़ करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to extract images from PDF files at full resolution using pdfimages, Python PyMuPDF, and browser tools. Pull clean assets fast with our guide!",
+      "translatedText": "पी. डी. एफ. छवियों, पायथन पी. यू. पी. डी. एफ. और ब्राउज़र उपकरणों का उपयोग करके पूर्ण रिज़ॉल्यूशन पर पी. डी. एफ. फ़ाइलों से छवियों को निकालना सीखें। हमारे गाइड के साथ परिसंपत्तियों को तेजी से साफ़ करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to extract images from PDF files at full resolution using pdfimages, Python PyMuPDF, and browser tools. Pull clean assets fast with our guide!",
+      "translatedText": "पी. डी. एफ. छवियों, पायथन पी. यू. पी. डी. एफ. और ब्राउज़र उपकरणों का उपयोग करके पूर्ण रिज़ॉल्यूशन पर पी. डी. एफ. फ़ाइलों से छवियों को निकालना सीखें। हमारे गाइड के साथ परिसंपत्तियों को तेजी से साफ़ करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "विस्तार संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "प्रो प्राप्त करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Document Extraction &bull; imagedownloader.org",
+      "translatedText": "दस्तावेज़ निष्कर्षण & बैल; imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org टीम द्वारा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "दिसंबर 2026 को अद्यतन किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 मिनट पढ़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "how to extract images from PDF",
+      "translatedText": "पी. डी. एफ. से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "विषय-वस्तु की तालिका",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "how to extract images from PDF",
+      "translatedText": "पी. डी. एफ. से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "reuse images from old worksheets for a new quiz",
+      "translatedText": "एक नई प्रश्नोत्तरी के लिए पुरानी कार्यपत्रकों से छवियों का पुनः उपयोग करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "imagedownloader.org web extractor",
+      "translatedText": "imagedownloader.org वेब एक्सट्रैक्टर",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Image Downloader feature overview",
+      "translatedText": "छवि डाउनलोडर विशेषता अवलोकन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "फ़ायरफ़ॉक्स एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " Press ",
+      "translatedText": " प्रेस करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Network",
+      "translatedText": "नेटवर्क",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "how to extract images from Word",
+      "translatedText": "वर्ड से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Pro pricing page",
+      "translatedText": "प्रो मूल्य निर्धारण पृष्ठ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Check ",
+      "translatedText": "जाँच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Use ",
+      "translatedText": "उपयोग करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": " If ",
+      "translatedText": " अगर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "how to extract images from PDF",
+      "translatedText": "पी. डी. एफ. से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "Method / Tool",
+      "translatedText": "विधि/औजार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "के लिए सबसे अच्छा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "how to extract text from an image",
+      "translatedText": "छवि से पाठ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "सैकड़ों यू. आर. एल. से थोक में डाउनलोड करने की आवश्यकता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "पूर्ण-रिज़ॉल्यूशन फ़ोटो निकालें, अक्षम करने के लिए राइट-क्लिक को बायपास करें, और सेकंड में हजारों छवियों को साफ ज़िप फ़ाइलों के रूप में डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "निःशुल्क ऑनलाइन उपकरण का उपयोग करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org एक मुफ्त छवि डाउनलोडर है-डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए किसी भी वेबसाइट से छवियों को थोक में डाउनलोड करने के लिए एक वेब उपकरण और ब्राउज़र विस्तार। कन्वर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "इसे गूगल प्ले पर प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनीयता नीति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "संपर्क समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो मूल्य निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "विस्तार संस्थापित किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Extract Images from PDF Files Without Losing Quality | imagedownloader.org",
+      "translatedText": "गुणवत्ता खोए बिना पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Images from PDF",
+      "translatedText": "पी. डी. एफ. से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "how to extract images from pdf, extract embedded images from pdf, pdfimages, pymupdf extract images, save pictures from pdf, pdf image extraction",
+      "translatedText": "पी. डी. एफ. से छवियाँ कैसे निकालें, पी. डी. एफ. से एम्बेडेड छवियाँ कैसे निकालें, पी. डी. एफ. छवियाँ, पी. एम. यू. पी. डी. एफ. छवियाँ कैसे निकालें, पी. डी. एफ. से चित्रों को कैसे सहेजें, पी. डी. एफ. छवि निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Audit Embedded Image Objects",
+      "translatedText": "अंतःस्थापित छवि वस्तुओं का लेखापरीक्षा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step technical workflow to extract lossless embedded images from PDF documents using pdfimages, Python PyMuPDF, and web preview tools.",
+      "translatedText": "पी. डी. एफ. छवियों, पायथन पी. यू. पी. डी. एफ. और वेब पूर्वावलोकन उपकरणों का उपयोग करके पी. डी. एफ. दस्तावेजों से दोषरहित एम्बेडेड छवियों को निकालने के लिए चरण-दर-चरण तकनीकी कार्यप्रवाह।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Extract Lossless Image Streams",
+      "translatedText": "हानिरहित छवि धाराएँ निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -all input.pdf ./extracted/fig to save embedded JPEG, JPEG 2000, and PNG streams directly to disk without recompression.",
+      "translatedText": "एम्बेडेड जे. पी. ई. जी., जे. पी. ई. जी. 2000, और पी. एन. जी. धाराओं को बिना पुनः संपीड़न के सीधे डिस्क में सहेजने के लिए पी. डी. चित्र चलाएँ-सभी input.pdf./निकाले गए/अंजीर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -list on your target PDF to inspect native pixel dimensions, compression filters (DCTDecode, JPXDecode, FlateDecode), color spaces, and transparency masks.",
+      "translatedText": "देशी पिक्सेल आयाम, संपीड़न फिल्टर (डी. सी. टी. डीकोड, जे. पी. एक्स. डीकोड, फ्लैटडीकोड), रंग स्थान और पारदर्शिता मास्क का निरीक्षण करने के लिए अपने लक्षित पी. डी. एफ. पर पी. डी. छवियाँ-सूची चलाएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Handle CMYK and Alpha Transparency Masks",
+      "translatedText": "सीएमवाईके और अल्फा पारदर्शिता मास्क को संभालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Deduplicate and Filter Small Artifacts",
+      "translatedText": "छोटी कलाकृतियों को घटाकर फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "In batch workflows, track PDF xref identifiers and SHA-256 hashes while setting a minimum pixel threshold to exclude repeated logos, spacer fills, and bullet icons.",
+      "translatedText": "बैच वर्कफ्लो में, बार-बार लोगो, स्पेसर भरने और बुलेट आइकन को बाहर करने के लिए न्यूनतम पिक्सेल सीमा निर्धारित करते हुए पीडीएफ एक्सआरईएफ पहचानकर्ताओं और एसएचए-256 हैश को ट्रैक करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Render Vector Diagrams Separately",
+      "translatedText": "वेक्टर आरेख अलग से प्रस्तुत करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Use pdfimages -png or a Python PyMuPDF script to composite separate SMask alpha layers and normalize CMYK profiles into standard sRGB RGBA PNGs.",
+      "translatedText": "अलग-अलग एस. एम. ए. के. अल्फा परतों को संयोजित करने और सी. एम. वाई. के. प्रोफाइल को मानक एस. आर. जी. बी. आर. जी. बी. ए. पी. एन. जी. में सामान्य बनाने के लिए पी. डी. एफ. इमेजेस-पी. एन. जी. या पायथन पी. एम. यू. पी. डी. एफ. स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "How do I extract images from a PDF without losing quality?",
+      "translatedText": "मैं गुणवत्ता खोए बिना पीडीएफ से छवियाँ कैसे निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "For charts or CAD drawings composed of PDF vector paths rather than raster XObjects, rasterize the target page at 300 DPI with pdftoppm or export to SVG.",
+      "translatedText": "रेखापुंज या रास्टर एक्सओब्जेक्ट्स के बजाय पीडीएफ वेक्टर पथों से बने सीएडी चित्रों के लिए, लक्ष्य पृष्ठ को पी. डी. एफ. टी. ओ. पी. एम. के साथ 300 डी. पी. आई. पर रेखापुंज करें या एस. वी. जी. को निर्यात करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Why are extracted PDF images showing inverted colors or black backgrounds?",
+      "translatedText": "निकाले गए पी. डी. एफ. छवियों को उल्टा रंग या काली पृष्ठभूमि क्यों दिखाया जाता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Pull the embedded Image XObject streams directly using Poppler's pdfimages -all command or Python's PyMuPDF (fitz) library instead of taking screenshots. This copies original JPEG, JPEG 2000, or lossless Flate raster bytes untouched.",
+      "translatedText": "एम्बेडेड इमेज एक्सऑबजेक्ट स्ट्रीम को सीधे पॉप्लर के पीडीफिमेज-ऑल कमांड या पायथन के पायमूपीडीएफ (फिट्ज) लाइब्रेरी का उपयोग करके खींचें बजाय स्क्रीनशॉट लेने के। यह मूल जेपीईजी, जेपीईजी 2000, या दोषरहित फ्लैट रेखापुंज बाइट्स को अछूता कॉपी करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Inverted colors occur when a print PDF embeds a CMYK JPEG with a custom Decode array, while black backgrounds happen when RGB pixels and alpha transparency (SMask) are stored separately. Using pdfimages -png or compositing the SMask in PyMuPDF resolves both issues.",
+      "translatedText": "उल्टा रंग तब आता है जब एक प्रिंट पीडीएफ एक कस्टम डिकोड सरणी के साथ एक सीएमवाईके जेपीईजी को एम्बेड करता है, जबकि काली पृष्ठभूमि तब होती है जब आरजीबी पिक्सेल और अल्फा पारदर्शिता (एस. एम. ए. एस. के.) को अलग से संग्रहीत किया जाता है। पी. डी.-पी. एन. जी. का उपयोग करना या पी. एम. यू. पी. डी. एफ. में एस. एम. ए. एस. के. को संयोजित करना दोनों समस्याओं का समाधान करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Can I extract vector graphics and charts using pdfimages?",
+      "translatedText": "क्या मैं पी. डी. छवियों का उपयोग करके वेक्टर ग्राफिक्स और चार्ट निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How can I extract images from a PDF viewed inside Chrome or Firefox?",
+      "translatedText": "मैं क्रोम या फ़ायरफ़ॉक्स के अंदर देखी गई पी. डी. एफ. से छवियाँ कैसे निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "No. The pdfimages utility only extracts embedded raster Image XObjects. For vector charts or CAD diagrams, use pdftoppm -png -r 300 to render at high DPI or export to SVG with pdf2svg or Inkscape.",
+      "translatedText": "नहीं. पी. डी. इमेजेस उपयोगिता केवल एम्बेडेड रेखापुंज छवि एक्सओब्जेक्ट्स को निकालती है। वेक्टर चार्ट या सी. ए. डी. आरेखों के लिए, उच्च डी. पी. आई. पर प्रस्तुत करने के लिए पी. डी. एफ. टी. ओ. पी. एम.-पी. एन. जी.-आर. 300 का उपयोग करें या पी. डी. एफ. 2एस. वी. जी. या इंकस्केप के साथ एस. वी. जी. को निर्यात करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Browser PDF viewers render inside a sandboxed plugin frame, blocking DOM extensions from reading internal XObjects. Download the PDF file (or save it from DevTools Network) and run pdfimages locally, or use imagedownloader.org on HTML document previews.",
+      "translatedText": "ब्राउज़र पी. डी. एफ. दर्शक सैंडबॉक्स प्लगइन फ्रेम के अंदर प्रस्तुत करते हैं, डी. ओ. एम. एक्सटेंशन को आंतरिक एक्सओब्जेक्ट्स को पढ़ने से रोकते हैं। पी. डी. एफ. फ़ाइल डाउनलोड करें (या इसे डेव टूल्स नेटवर्क से सहेजें) और स्थानीय रूप से पी. डी. चित्र चलाएँ, या एच. टी. एम. एल. दस्तावेज़ पूर्वावलोकन पर imagedownloader.org का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "How do I avoid extracting hundreds of tiny icons and duplicate watermarks?",
+      "translatedText": "मैं सैकड़ों छोटे आइकन और डुप्लिकेट वॉटरमार्क निकालने से कैसे बचूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "What is the difference between extracting embedded PDF images and rendering pages as images?",
+      "translatedText": "एम्बेडेड पीडीएफ छवियों को निकालने और पृष्ठों को छवियों के रूप में प्रस्तुत करने में क्या अंतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Audit dimensions first with pdfimages -list, or run a PyMuPDF script that tracks seen xref IDs and SHA-256 hashes while skipping images smaller than 120 to 150 pixels.",
+      "translatedText": "लेखापरीक्षा आयामों को पहले पीडीफिमेज-सूची के साथ चलाएँ, या एक पी. आई. एम. यू. पी. डी. एफ. स्क्रिप्ट चलाएँ जो 120 से 150 पिक्सेल से छोटी छवियों को छोड़ते हुए देखे गए एक्स. आर. ई. एफ. आई. डी. और एस. एच. ए.-256 हैश को ट्रैक करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Extracting embedded images retrieves only the raw raster assets stored inside the PDF at their native resolution. Rendering pages as images flattens text, vectors, clipping masks, and photos into a single composite bitmap at your target DPI.",
+      "translatedText": "एम्बेडेड छवियों को निकालने से केवल पीडीएफ के अंदर संग्रहीत कच्चे रेखापुंज परिसंपत्तियों को उनके मूल रिज़ॉल्यूशन पर पुनर्प्राप्त किया जाता है। छवियों के रूप में पृष्ठों को प्रस्तुत करना आपके लक्षित डी. पी. आई. पर एक एकल समग्र बिटमैप में पाठ, वैक्टर, क्लिपिंग मास्क और तस्वीरों को समतल करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Extract Images from PDF Files",
+      "translatedText": "त्वरित उत्तरः पी. डी. एफ. फाइलों से छवियाँ कैसे निकालें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      The cleanest method for ",
+      "translatedText": "\n      सबसे स्वच्छ विधि ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": " files without losing resolution is pulling the raw embedded image streams rather than taking screenshots. Run ",
+      "translatedText": " रिज़ॉल्यूशन खोए बिना फाइलें स्क्रीनशॉट लेने के बजाय कच्चे एम्बेडेड इमेज स्ट्रीम को खींच रही हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": " via Poppler for lossless extraction, use a Python PyMuPDF (",
+      "translatedText": " हानिरहित निष्कर्षण के लिए पॉप्लर के माध्यम से, पायथन पायएमयूपीडीएफ का उपयोग करें (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": ") script to deduplicate assets and merge alpha masks, or use ",
+      "translatedText": ") परिसंपत्तियों को घटाने और अल्फा मास्क का विलय करने के लिए स्क्रिप्ट, या उपयोग करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": " for web-hosted PDF previews.\n    ",
+      "translatedText": " वेब-होस्टेड पी. डी. एफ. पूर्वावलोकन के लिए।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "1. How PDFs Store Images (And Why Screenshots Ruin Quality)",
+      "translatedText": "1. पी. डी. एफ. छवियों को कैसे संग्रहीत करता है (और स्क्रीनशॉट की खराब गुणवत्ता क्यों)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "2. How to Extract Images from PDF via Browser &amp; Web Workflows",
+      "translatedText": "2. ब्राउज़र और वेब कार्यप्रवाह के माध्यम से पीडीएफ से छवियों को कैसे निकाला जाए",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "4. Automated Batch Extraction with Python &amp; PyMuPDF",
+      "translatedText": "4. पायथन और पीयएमयूपीडीएफ के साथ स्वचालित बैच निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "3. Lossless CLI Extraction with Poppler (pdfimages)",
+      "translatedText": "3. पॉप्लर के साथ हानिरहित सी. एल. आई. निष्कर्षण (पी. डी. चित्र)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "5. PDF Image Extraction Methods Compared",
+      "translatedText": "5. पी. डी. एफ. छवि निष्कर्षण विधियों की तुलना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "1. How PDFs Store Images (And Why Screenshots Ruin Quality)",
+      "translatedText": "1. पी. डी. एफ. छवियों को कैसे संग्रहीत करता है (और स्क्रीनशॉट की खराब गुणवत्ता क्यों)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Alpha Masks, CMYK, Vectors &amp; Scans",
+      "translatedText": "6. अल्फा मास्क, सीएमवाईके, वेक्टर और स्कैन की समस्या निवारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "\n      If you have ever taken a screenshot of a PDF diagram only to get blurry edges, you already know why learning ",
+      "translatedText": "\n      यदि आपने कभी केवल धुंधले किनारों को पाने के लिए पीडीएफ आरेख का स्क्रीनशॉट लिया है, तो आप पहले से ही जानते हैं कि सीखना क्यों है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Image XObjects",
+      "translatedText": "छवि एक्सऑब्जेक्ट्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": ") alongside vector paths and text operators.\n    ",
+      "translatedText": ") वेक्टर पथ और पाठ प्रचालक के साथ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " internals matters. Under ISO 32000, a PDF is an object container, not a flat bitmap. Photos, scans, and logos live inside as independent binary ",
+      "translatedText": " आंतरिक मामले। आई. एस. ओ. 32000 के तहत, एक पी. डी. एफ. एक वस्तु पात्र है, न कि एक सपाट बिटमैप। फोटो, स्कैन और लोगो स्वतंत्र द्विआधारी के रूप में अंदर रहते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " Standard JPEG bitstreams copied bit-for-bit with zero recompression loss.",
+      "translatedText": " मानक जेपीईजी बिटस्ट्रीम ने शून्य पुनः संपीड़न हानि के साथ बिट-फॉर-बिट की प्रतिलिपि बनाई।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "\n      Each Image XObject preserves its native pixel dimensions and stream encoding regardless of display scale on the page:\n    ",
+      "translatedText": "\n      प्रत्येक छवि XObject पृष्ठ पर प्रदर्शन पैमाने की परवाह किए बिना अपने मूल पिक्सेल आयामों और स्ट्रीम एन्कोडिंग को संरक्षित करता हैः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " Lossless compressed raster buffers used for screenshots, indexed graphics, and separate alpha masks.",
+      "translatedText": " स्क्रीनशॉट, अनुक्रमित ग्राफिक्स और अलग अल्फा मास्क के लिए उपयोग किए जाने वाले दोषरहित संपीड़ित रेखापुंज बफर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " JPEG 2000 streams common in archival publications and medical PDFs.",
+      "translatedText": " जे. पी. ई. जी. 2000 अभिलेखीय प्रकाशनों और चिकित्सा पी. डी. एफ. में आम है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "\n      Because PDF placement relies on a coordinate transformation matrix (the ",
+      "translatedText": "\n      क्योंकि पी. डी. एफ. प्लेसमेंट एक समन्वय परिवर्तन मैट्रिक्स पर निर्भर करता है ( ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " 1-bit monochrome streams generated by document scanners and OCR pipelines.",
+      "translatedText": " दस्तावेज़ स्कैनर और ओ. सी. आर. पाइपलाइनों द्वारा उत्पन्न 1-बिट मोनोक्रोम धाराएँ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "Form XObjects",
+      "translatedText": "फॉर्म एक्सऑब्जेक्ट्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": ", which wrap reusable header graphics or multi-layer figures. See our comparison of ",
+      "translatedText": ", जो पुनः प्रयोज्य हेडर ग्राफिक्स या बहु-परत आकृतियों को लपेटता है। हमारी तुलना देखें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " operator), a designer might drop a 3000&times;2000 photograph into a 2-inch sidebar box without reducing its stored pixels. Taking a screenshot or exporting a full page as PNG forces your viewer to rasterize at monitor DPI, discarding that hidden resolution. By contrast, pulling the raw XObject extracts the full 3000&times;2000 master—though you should also watch out for nested ",
+      "translatedText": " प्रचालक), एक डिजाइनर 3000 बार की 2000 तस्वीर को 2 इंच के साइडबार बॉक्स में उसके संग्रहीत पिक्सेल को कम किए बिना छोड़ सकता है। एक स्क्रीनशॉट लेना या एक पूर्ण पृष्ठ को पी. एन. जी. के रूप में निर्यात करना आपके दर्शक को मॉनिटर डी. पी. आई. पर उस छिपे हुए रिज़ॉल्यूशन को फेंकने के लिए मजबूर करता है। इसके विपरीत, कच्चे एक्स. ओ. ऑब्जेक्ट को खींचने से पूरे 3000 बार निकलते हैं-हालांकि आपको नेस्टेड के लिए भी ध्यान देना चाहिए। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "पी. डी. एफ. एम्बेडेड छवियाँ बनाम प्रस्तुत किए गए पृष्ठ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " to choose the right strategy—especially when educators ",
+      "translatedText": " सही रणनीति चुनने के लिए-विशेष रूप से जब शिक्षक ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "2. How to Extract Images from PDF via Browser &amp; Web Workflows",
+      "translatedText": "2. ब्राउज़र और वेब कार्यप्रवाह के माध्यम से पीडीएफ से छवियों को कैसे निकाला जाए",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " without resampling artifacts.\n    ",
+      "translatedText": " कलाकृतियों के पुनः नमूने के बिना।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "\n      Many workflows begin in a browser portal or cloud document viewer rather than a local terminal.\n    ",
+      "translatedText": "\n      कई कार्यप्रवाह स्थानीय टर्मिनल के बजाय ब्राउज़र पोर्टल या क्लाउड दस्तावेज़ दर्शक में शुरू होते हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Method A: Web-Hosted PDFs, HTML Previews &amp; Browser Extensions",
+      "translatedText": "विधि एः वेब-होस्टेड पी. डी. एफ., एच. टी. एम. एल. पूर्वावलोकन और ब्राउज़र विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": " or explore the ",
+      "translatedText": " या इसका पता लगाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "\n      When platforms publish HTML5 brochure previews or web galleries alongside a PDF, use the ",
+      "translatedText": "\n      जब प्लेटफॉर्म पी. डी. एफ. के साथ एच. टी. एम. एल. 5 ब्रोशर पूर्वावलोकन या वेब गैलरी प्रकाशित करते हैं, तो इसका उपयोग करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": " to scan rendered image layers, filter icons, and download a ZIP archive.\n    ",
+      "translatedText": " प्रस्तुत छवि परतों को स्कैन करने, प्रतीकों को फ़िल्टर करने और ज़िप संग्रह डाउनलोड करने के लिए।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "\n      For authenticated portals or PDF.js previews, install the ",
+      "translatedText": "\n      प्रमाणित पोर्टल या PDF.js पूर्वावलोकन के लिए, स्थापित करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Check for Web Previews First:",
+      "translatedText": "वेब पूर्वावलोकन के लिए पहले जाँच करेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": ". Keep one browser boundary in mind: Chrome's built-in PDFium viewer runs inside a sandboxed plugin frame where DOM extensions cannot inspect internal XObjects directly. Follow this quick browser workflow instead:\n    ",
+      "translatedText": ". एक ब्राउज़र सीमा को ध्यान में रखेंः क्रोम का अंतर्निहित पीडीएफियम दर्शक एक सैंडबॉक्स प्लगइन फ्रेम के अंदर चलता है जहाँ डीओएम एक्सटेंशन सीधे आंतरिक एक्सओब्जेक्ट्स का निरीक्षण नहीं कर सकते हैं। इसके बजाय इस त्वरित ब्राउज़र कार्यप्रवाह का पालन करेंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Capture the Source PDF:",
+      "translatedText": "स्रोत पी. डी. एफ. को पकड़ेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": ", open the ",
+      "translatedText": ", खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " tab, filter by ",
+      "translatedText": " टैब, द्वारा फ़िल्टर करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " If the host renders HTML pages or SVG thumbnails alongside the document, scan the active tab with our extension to grab clean ZIP archives immediately.",
+      "translatedText": " यदि मेजबान दस्तावेज़ के साथ एच. टी. एम. एल. पृष्ठों या एस. वी. जी. लघुचित्रों को प्रस्तुत करता है, तो तुरंत साफ ज़िप अभिलेखागार प्राप्त करने के लिए हमारे विस्तार के साथ सक्रिय टैब को स्कैन करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Extract Losslessly Locally:",
+      "translatedText": "स्थानीय रूप से हानिरहित रूप से निकालें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": ", and reload to download the original PDF binary—even when toolbar download buttons are hidden.",
+      "translatedText": ", और मूल पी. डी. एफ. द्विआधारी डाउनलोड करने के लिए पुनः लोड करें-तब भी जब टूलबार डाउनलोड बटन छिपे हों।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": " Pass that saved ",
+      "translatedText": " पास जो सहेजा गया ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": " file into ",
+      "translatedText": " में फाइल करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Method B: Office Conversion Fallback",
+      "translatedText": "विधि बीः ऑफिस कन्वर्जन फॉलबैक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": " or Python (Sections 3 and 4) for bit-exact assets.",
+      "translatedText": " या बिट-सटीक परिसंपत्तियों के लिए पायथन (अनुभाग 3 और 4)।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "\n      Microsoft Word and LibreOffice Draw can import standard PDFs and save them as ",
+      "translatedText": "\n      माइक्रोसॉफ्ट वर्ड और लिबरऑफिस ड्रा मानक पी. डी. एफ. आयात कर सकते हैं और उन्हें इस रूप में सहेज सकते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": ", allowing you to unzip the ",
+      "translatedText": ", आपको ज़िप हटाने की अनुमति देता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": " folder as explained in our guide on ",
+      "translatedText": " फ़ोल्डर जैसा कि हमारी मार्गदर्शिका में बताया गया है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "3. Lossless CLI Extraction with Poppler (pdfimages)",
+      "translatedText": "3. पॉप्लर के साथ हानिरहित सी. एल. आई. निष्कर्षण (पी. डी. चित्र)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": ". Avoid this fallback for CMYK print layouts, as Word may resample clipped assets. High-volume teams can check batch limits on our ",
+      "translatedText": "सी. एम. वाई. के. प्रिंट लेआउट के लिए इस फॉलबैक से बचें, क्योंकि वर्ड क्लिप की गई परिसंपत्तियों का पुनः नमूना ले सकता है। उच्च मात्रा वाली टीमें हमारे पर बैच सीमा की जांच कर सकती हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "\n      For exact bit-for-bit extraction from local PDFs, ",
+      "translatedText": "\n      स्थानीय पी. डी. एफ. से सटीक बिट-दर-बिट निष्कर्षण के लिए, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "\n      Install Poppler via ",
+      "translatedText": "\n      इसके माध्यम से पॉप्लर संस्थापित करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " (macOS), ",
+      "translatedText": " (macOS), ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " (Ubuntu/Debian), or ",
+      "translatedText": " (उबुन्टू/डेबियन), या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " (Poppler utilities) is the standard CLI tool. It reads the PDF cross-reference table and dumps embedded raster streams without re-encoding.\n    ",
+      "translatedText": " (पॉप्लर उपयोगिताएँ) मानक सी. एल. आई. उपकरण है। यह पी. डी. एफ. क्रॉस-रेफेरेंस टेबल को पढ़ता है और बिना री-एन्कोडिंग के एम्बेडेड रेखापुंज धाराओं को डंप करता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "\n      In ",
+      "translatedText": "\n      में। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " (Windows), then audit before extracting:\n    ",
+      "translatedText": " (विंडोज), फिर निकालने से पहले ऑडिटः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": " output, inspect ",
+      "translatedText": " आउटपुट, निरीक्षण करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "), and ",
+      "translatedText": "), और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "). Rows labeled ",
+      "translatedText": "). पंक्तियाँ लेबल की गई हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " are soft-mask alpha channels paired with the preceding image.\n    ",
+      "translatedText": " सॉफ्ट-मास्क अल्फा चैनल हैं जो पिछली छवि के साथ जोड़े गए हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Always pass ",
+      "translatedText": "हमेशा पास करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " Omitting format flags outputs massive uncompressed ",
+      "translatedText": " प्रारूप झंडे को छोड़ने से बड़े पैमाने पर असंकुचित आउटपुट मिलता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " bitmaps.",
+      "translatedText": " बिटमैप।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " Skip tiny 1&times;1 or 8&times;8 ",
+      "translatedText": " छोटा 1 बार छोड़ें; 1 या 8 बार; 8 ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": " entries, which are gradient strips or spacer fills.",
+      "translatedText": " प्रविष्टियाँ, जो ग्रेडिएंट स्ट्रिप्स या स्पेसर फिल हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " for vectors:",
+      "translatedText": " वैक्टर के लिएः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "4. Automated Batch Extraction with Python &amp; PyMuPDF",
+      "translatedText": "4. पायथन और पीयएमयूपीडीएफ के साथ स्वचालित बैच निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": " returns no rows on chart pages, those graphics are vector paths, not Image XObjects.",
+      "translatedText": " चार्ट पृष्ठों पर कोई पंक्ति नहीं देता है, वे ग्राफिक्स वेक्टर पथ हैं, न कि छवि XObjects।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "PyMuPDF",
+      "translatedText": "पी. आई. एम. यू. पी. डी. एफ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "\n      For multi-PDF pipelines, filtering out repeated header logos, skipping small icons, and merging split alpha masks, ",
+      "translatedText": "\n      बहु-पी. डी. एफ. पाइपलाइनों के लिए, बार-बार हेडर लोगो को छानना, छोटे आइकनों को छोड़ना और विभाजित अल्फा मास्क का विलय करना, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": ") gives you full programmatic control.\n    ",
+      "translatedText": ") आपको पूर्ण कार्यक्रम संबंधी नियंत्रण देता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "\n      This script deduplicates repeated assets by ",
+      "translatedText": "\n      यह लिपि बार-बार की गई परिसंपत्तियों को इस प्रकार घटाती है - ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " and SHA-256 hash, enforces a minimum pixel threshold, and composites any ",
+      "translatedText": " और SHA-256 हैश, न्यूनतम पिक्सेल सीमा को लागू करता है, और किसी भी संयोजन को लागू करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": " transparency layer into a clean RGBA PNG:\n    ",
+      "translatedText": " स्वच्छ आर. जी. बी. ए. पी. एन. जी. में पारदर्शिता परतः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": " preserves original JPEG bytes whenever no alpha mask exists, while masked logos export cleanly as RGBA PNGs labeled by page number and dimensions. If your serverless environment restricts native C extensions (such as lightweight AWS Lambda workers), pure-Python ",
+      "translatedText": " जब भी कोई अल्फा मास्क मौजूद नहीं होता है तो मूल जे. पी. ई. जी. बाइट्स को संरक्षित करता है, जबकि नकाबपोश लोगो पृष्ठ संख्या और आयामों द्वारा लेबल किए गए आर. जी. बी. ए. पी. एन. जी. के रूप में स्वच्छ रूप से निर्यात करते हैं। यदि आपका सर्वर रहित वातावरण देशी सी एक्सटेंशन (जैसे हल्के ए. डब्ल्यू. एस. लैम्ब्डा कार्यकर्ता) को प्रतिबंधित करता है, तो शुद्ध-पायथन ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": ") offers a zero-binary fallback for basic JPEG and PNG extraction, though it lacks PyMuPDF's fast ",
+      "translatedText": ") बुनियादी जे. पी. ई. जी. और पी. एन. जी. निष्कर्षण के लिए एक शून्य-द्विआधारी फॉलबैक प्रदान करता है, हालांकि इसमें पी. आई. एम. यू. पी. डी. एफ. का तेज अभाव है। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "5. PDF Image Extraction Methods Compared",
+      "translatedText": "5. पी. डी. एफ. छवि निष्कर्षण विधियों की तुलना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "\n      Match your workflow for ",
+      "translatedText": "\n      अपने कार्यप्रवाह का मिलान करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": " compositing for complex CMYK and soft-mask blends.\n    ",
+      "translatedText": " जटिल सीएमवाईके और सॉफ्ट-मास्क मिश्रणों के लिए संयोजन।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Original Quality",
+      "translatedText": "मूल गुणवत्ता",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": " files to the asset structure inside your document:\n    ",
+      "translatedText": " आपके दस्तावेज़ के अंदर परिसंपत्ति संरचना के लिए फाइलेंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Vectors / Charts",
+      "translatedText": "वेक्टर/चार्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Alpha &amp; CMYK",
+      "translatedText": "अल्फा और सीएमवाईके",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Poppler ",
+      "translatedText": "पॉप्लर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Lossless native stream",
+      "translatedText": "हानिरहित देशी धारा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "Good (use ",
+      "translatedText": "अच्छा (उपयोग करें) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " for CMYK)",
+      "translatedText": " सीएमवाईके के लिए)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "No (raster XObjects only)",
+      "translatedText": "नहीं (केवल रेखापुंज एक्सऑब्जेक्ट्स)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Fast, exact extraction from local PDFs",
+      "translatedText": "स्थानीय पी. डी. एफ. से तेजी से, सटीक निष्कर्षण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Python PyMuPDF (",
+      "translatedText": "पायथन पी. आई. एम. यू. पी. डी. एफ. (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Lossless + RGBA merge",
+      "translatedText": "हानि-रहित + आर. जी. बी. ए. विलय",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Excellent (auto SMask &amp; CS)",
+      "translatedText": "उत्कृष्ट (ऑटो एस. एम. मास्क और सी. एस.)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Optional via ",
+      "translatedText": "वैकल्पिक माध्यम से ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Batch deduplication &amp; filtering",
+      "translatedText": "बैच डिडुप्लिकेशन और फ़िल्टरिंग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Web / Browser Extension",
+      "translatedText": "वेब/ब्राउज़र विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Matches hosted web asset",
+      "translatedText": "मैच होस्ट की गई वेब संपत्ति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Browser-composited",
+      "translatedText": "ब्राउज़र-संगत",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "Captures inline SVGs too",
+      "translatedText": "इनलाइन एस. वी. जी. को भी पकड़ता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "HTML doc previews &amp; web viewers",
+      "translatedText": "एच. टी. एम. एल. दस्तावेज़ पूर्वावलोकन और वेब दर्शक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Adobe Acrobat / Office",
+      "translatedText": "एडोब एक्रोबेट/ऑफिस",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Varies by export preset",
+      "translatedText": "निर्यात पूर्वनिर्धारित के आधार पर भिन्न होता है",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Good (may re-encode)",
+      "translatedText": "अच्छा (पुनः कूटबद्ध किया जा सकता है)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Rasterizes on export",
+      "translatedText": "निर्यात में फेरबदल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "Poppler ",
+      "translatedText": "पॉप्लर ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Non-technical single-file edits",
+      "translatedText": "गैर-तकनीकी एकल-फाइल संपादन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Full composite page",
+      "translatedText": "पूर्ण समग्र पृष्ठ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Resampled at target DPI",
+      "translatedText": "लक्ष्य डी. पी. आई. पर पुनः नमूना लिया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Yes (renders vector + text)",
+      "translatedText": "हाँ (वेक्टर + पाठ प्रस्तुत करता है)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Alpha Masks, CMYK, Vectors &amp; Scans",
+      "translatedText": "6. अल्फा मास्क, सीएमवाईके, वेक्टर और स्कैन की समस्या निवारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Vector charts, CAD &amp; composite pages",
+      "translatedText": "वेक्टर चार्ट, सीएडी और समग्र पृष्ठ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "\n      Commercial brochures and legacy scans often trigger four specific extraction quirks:\n    ",
+      "translatedText": "\n      वाणिज्यिक ब्रोशर और विरासत स्कैन अक्सर चार विशिष्ट निष्कर्षण विचित्रताओं को ट्रिगर करते हैंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Black Boxes from Split ",
+      "translatedText": "स्प्लिट से ब्लैक बॉक्स ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": " Alpha:",
+      "translatedText": " अल्फाः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": " PDFs store transparent graphics as separate RGB and opacity objects. Run ",
+      "translatedText": " पी. डी. एफ. पारदर्शी ग्राफिक्स को अलग आर. जी. बी. और अपारदर्शिता वस्तुओं के रूप में संग्रहीत करते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": " or composite the mask via PyMuPDF to restore true transparency.",
+      "translatedText": " या वास्तविक पारदर्शिता बहाल करने के लिए पी. आई. एम. यू. पी. डी. एफ. के माध्यम से मास्क को संयोजित करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Inverted CMYK Colors:",
+      "translatedText": "उल्टा सीएमवाईके रंगः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": " Print PDFs embed ",
+      "translatedText": " प्रिंट पी. डी. एफ. एम्बेड करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": " JPEGs with inverted ",
+      "translatedText": " उल्टे के साथ जे. पी. ई. जी. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": " arrays that render like negatives in browsers. Export via ",
+      "translatedText": " सरणी जो ब्राउज़र में नकारात्मक की तरह प्रस्तुत करती है। के माध्यम से निर्यात करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": " or normalize with ImageMagick: ",
+      "translatedText": " या इमेजमैजिक के साथ सामान्यीकृत करेंः ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "Tiled Strips &amp; Vector Diagrams:",
+      "translatedText": "टाइल्ड स्ट्रिप्स और वेक्टर आरेखः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": " When ",
+      "translatedText": " कब ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": " or convert to SVG using ",
+      "translatedText": " या एस. वी. जी. में परिवर्तित करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": " outputs horizontal slices or skips vector charts, rasterize the target page at 300 DPI with ",
+      "translatedText": " क्षैतिज स्लाइस आउटपुट करता है या वेक्टर चार्ट को छोड़ देता है, लक्ष्य पृष्ठ को 300 डी. पी. आई. पर रास्टराइज करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Full-Page Scanned PDFs:",
+      "translatedText": "पूर्ण पृष्ठ स्कैन की गई पी. डी. एफ.:",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": " If an entire page is a single 1-bit ",
+      "translatedText": " यदि एक पूरा पृष्ठ एकल 1-बिट है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": " is at least 300 in ",
+      "translatedText": " कम से कम 300 इंच है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": " scan containing both diagrams and paragraphs, verify its ",
+      "translatedText": " रेखाचित्र और पैराग्राफ दोनों को स्कैन करें, इसकी पुष्टि करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "Pro Tip: Inspect Clipping Paths Before Republishing",
+      "translatedText": "प्रो टिपः पुनः प्रकाशन से पहले क्लिपिंग पथ का निरीक्षण करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": ", crop the figures cleanly, and run OCR on the text blocks—see our guide on ",
+      "translatedText": ", आकृतियों को साफ तरीके से क्रॉप करें, और टेक्स्ट ब्लॉकों पर ओसीआर चलाएं-इस पर हमारी मार्गदर्शिका देखें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "PDFs frequently apply clipping masks (",
+      "translatedText": "पी. डी. एफ. अक्सर क्लिपिंग मास्क लगाते हैं (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "How do I extract images from a PDF without losing quality?",
+      "translatedText": "मैं गुणवत्ता खोए बिना पीडीएफ से छवियाँ कैसे निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Pull the embedded Image XObject streams directly using Poppler's pdfimages -all command or Python's PyMuPDF (fitz) library instead of taking screenshots. This copies original JPEG, JPEG 2000, or lossless Flate raster bytes untouched.",
+      "translatedText": "एम्बेडेड इमेज एक्सऑबजेक्ट स्ट्रीम को सीधे पॉप्लर के पीडीफिमेज-ऑल कमांड या पायथन के पायमूपीडीएफ (फिट्ज) लाइब्रेरी का उपयोग करके खींचें बजाय स्क्रीनशॉट लेने के। यह मूल जेपीईजी, जेपीईजी 2000, या दोषरहित फ्लैट रेखापुंज बाइट्स को अछूता कॉपी करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "Why are extracted PDF images showing inverted colors or black backgrounds?",
+      "translatedText": "निकाले गए पी. डी. एफ. छवियों को उल्टा रंग या काली पृष्ठभूमि क्यों दिखाया जाता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Inverted colors occur when a print PDF embeds a CMYK JPEG with a custom Decode array, while black backgrounds happen when RGB pixels and alpha transparency (SMask) are stored separately. Using pdfimages -png or compositing the SMask in PyMuPDF resolves both issues.",
+      "translatedText": "उल्टा रंग तब आता है जब एक प्रिंट पीडीएफ एक कस्टम डिकोड सरणी के साथ एक सीएमवाईके जेपीईजी को एम्बेड करता है, जबकि काली पृष्ठभूमि तब होती है जब आरजीबी पिक्सेल और अल्फा पारदर्शिता (एस. एम. ए. एस. के.) को अलग से संग्रहीत किया जाता है। पी. डी.-पी. एन. जी. का उपयोग करना या पी. एम. यू. पी. डी. एफ. में एस. एम. ए. एस. के. को संयोजित करना दोनों समस्याओं का समाधान करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Can I extract vector graphics and charts using pdfimages?",
+      "translatedText": "क्या मैं पी. डी. छवियों का उपयोग करके वेक्टर ग्राफिक्स और चार्ट निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "No. The pdfimages utility only extracts embedded raster Image XObjects. For vector charts or CAD diagrams, use pdftoppm -png -r 300 to render at high DPI or export to SVG with pdf2svg or Inkscape.",
+      "translatedText": "नहीं. पी. डी. इमेजेस उपयोगिता केवल एम्बेडेड रेखापुंज छवि एक्सओब्जेक्ट्स को निकालती है। वेक्टर चार्ट या सी. ए. डी. आरेखों के लिए, उच्च डी. पी. आई. पर प्रस्तुत करने के लिए पी. डी. एफ. टी. ओ. पी. एम.-पी. एन. जी.-आर. 300 का उपयोग करें या पी. डी. एफ. 2एस. वी. जी. या इंकस्केप के साथ एस. वी. जी. को निर्यात करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "How can I extract images from a PDF viewed inside Chrome or Firefox?",
+      "translatedText": "मैं क्रोम या फ़ायरफ़ॉक्स के अंदर देखी गई पी. डी. एफ. से छवियाँ कैसे निकाल सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Browser PDF viewers render inside a sandboxed plugin frame, blocking DOM extensions from reading internal XObjects. Download the PDF file (or save it from DevTools Network) and run pdfimages locally, or use imagedownloader.org on HTML document previews.",
+      "translatedText": "ब्राउज़र पी. डी. एफ. दर्शक सैंडबॉक्स प्लगइन फ्रेम के अंदर प्रस्तुत करते हैं, डी. ओ. एम. एक्सटेंशन को आंतरिक एक्सओब्जेक्ट्स को पढ़ने से रोकते हैं। पी. डी. एफ. फ़ाइल डाउनलोड करें (या इसे डेव टूल्स नेटवर्क से सहेजें) और स्थानीय रूप से पी. डी. चित्र चलाएँ, या एच. टी. एम. एल. दस्तावेज़ पूर्वावलोकन पर imagedownloader.org का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "How do I avoid extracting hundreds of tiny icons and duplicate watermarks?",
+      "translatedText": "मैं सैकड़ों छोटे आइकन और डुप्लिकेट वॉटरमार्क निकालने से कैसे बचूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "Audit dimensions first with pdfimages -list, or run a PyMuPDF script that tracks seen xref IDs and SHA-256 hashes while skipping images smaller than 120 to 150 pixels.",
+      "translatedText": "लेखापरीक्षा आयामों को पहले पीडीफिमेज-सूची के साथ चलाएँ, या एक पी. आई. एम. यू. पी. डी. एफ. स्क्रिप्ट चलाएँ जो 120 से 150 पिक्सेल से छोटी छवियों को छोड़ते हुए देखे गए एक्स. आर. ई. एफ. आई. डी. और एस. एच. ए.-256 हैश को ट्रैक करती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "What is the difference between extracting embedded PDF images and rendering pages as images?",
+      "translatedText": "एम्बेडेड पीडीएफ छवियों को निकालने और पृष्ठों को छवियों के रूप में प्रस्तुत करने में क्या अंतर है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Extracting embedded images retrieves only the raw raster assets stored inside the PDF at their native resolution. Rendering pages as images flattens text, vectors, clipping masks, and photos into a single composite bitmap at your target DPI.",
+      "translatedText": "एम्बेडेड छवियों को निकालने से केवल पीडीएफ के अंदर संग्रहीत कच्चे रेखापुंज परिसंपत्तियों को उनके मूल रिज़ॉल्यूशन पर पुनर्प्राप्त किया जाता है। छवियों के रूप में पृष्ठों को प्रस्तुत करना आपके लक्षित डी. पी. आई. पर एक एकल समग्र बिटमैप में पाठ, वैक्टर, क्लिपिंग मास्क और तस्वीरों को समतल करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": ") that hide outer portions of a larger embedded photo. Always review extracted files—sometimes you gain extra bleed, and other times you need to re-crop hidden margins.",
+      "translatedText": ") जो एक बड़े एम्बेडेड फोटो के बाहरी हिस्सों को छुपाता है। हमेशा निकाली गई फ़ाइलों की समीक्षा करें-कभी-कभी आपको अतिरिक्त रक्तस्राव होता है, और कभी-कभी आपको छिपे हुए मार्जिन को फिर से क्रॉप करने की आवश्यकता होती है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}

@@ -175,7 +175,6 @@
     ]
   }
   </script>
-
   <meta property="og:locale" content="hi_IN" />
   <!-- I18N_SEO_START -->
   <link rel="alternate" hreflang="en" href="https://imagedownloader.org/chrome-extension" />
@@ -184,6 +183,7 @@
   <!-- I18N_SEO_END -->
 </head>
 <body>
+  <a class="skip-link" href="#main">विषय-वस्तु पर जाएँ</a>
   <div class="bg-gradient-overlay"></div>
 
   <!-- HEADER -->
@@ -194,22 +194,22 @@
         <span>imagedownloader.org</span>
       </a>
             <ul class="nav-links" id="nav-links">
-        <li><a href="/hi/">मुख पृष्ठ</a></li>
-        <li><a href="/hi/image-downloader">इमेज डाउनलोडर</a></li>
+        <li><a href="/hi/">घर।</a></li>
+        <li><a href="/hi/image-downloader">छवि डाउनलोडर</a></li>
         <li class="dropdown">
-          <a href="#" class="dropdown-trigger active">एक्सटेंशन <span class="chevron">▼</span></a>
+          <a href="#" class="dropdown-trigger active">विस्तार <span class="chevron">▼</span></a>
           <ul class="dropdown-menu">
-            <li><a href="/hi/chrome-extension" class="active">Chrome एक्सटेंशन</a></li>
-            <li><a href="/hi/firefox-extension">Firefox एक्सटेंशन</a></li>
-            <li><a href="/hi/edge-extension">Edge एक्सटेंशन</a></li>
-            <li><a href="/hi/brave-extension">Brave एक्सटेंशन</a></li>
-            <li><a href="/hi/opera-extension">Opera एक्सटेंशन</a></li>
+            <li><a href="/hi/chrome-extension" class="active">क्रोम एक्सटेंशन</a></li>
+            <li><a href="/hi/firefox-extension">फ़ायरफ़ॉक्स एक्सटेंशन</a></li>
+            <li><a href="/hi/edge-extension">किनारे का विस्तार</a></li>
+            <li><a href="/hi/brave-extension">साहसी विस्तार</a></li>
+            <li><a href="/hi/opera-extension">ओपेरा एक्सटेंशन</a></li>
           </ul>
         </li>
         <li><a href="/hi/mobile-app">मोबाइल ऐप</a></li>
-        <li><a href="/pricing">कीमत</a></li>
+        <li><a href="/hi/pricing">कीमत निर्धारण</a></li>
         <li><a href="/hi/blog">ब्लॉग</a></li>
-        <li><a href="/hi/about">परिचय</a></li>
+        <li><a href="/hi/about">के बारे में</a></li>
       </ul>
       <div class="header-actions">
         <!-- I18N_SWITCHER_START -->
@@ -224,7 +224,7 @@
           </ul>
         </div>
         <!-- I18N_SWITCHER_END -->
-        <a href="/pricing" class="btn btn-outline-cyan">Pro लें</a>
+        <a href="/hi/pricing" class="btn btn-outline-cyan">प्रो प्राप्त करें</a>
       </div>
       <div class="menu-toggle" id="menu-toggle">
         <span></span>
@@ -234,7 +234,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- HERO SECTION -->
     <section class="hero" style="padding-bottom: 30px;">
       <div class="container">
@@ -245,8 +245,8 @@
           </svg>
           संस्करण 1.4.2-अद्यतन मई 2026
         </div>
-        <h1>के लिए सबसे अच्छा इमेज डाउनलोडर <span>Chrome</span></h1>
-        <p>किसी भी सक्रिय ब्राउज़र टैब पर मौजूद हर इमेज को ब्राउज़ करें, उसकी जाँच करें और उसे डाउनलोड करें। चौड़ाई, ऊँचाई और फ़ॉर्मेट के आधार पर फ़िल्टर करें या फ़ाइलों को तुरंत कन्वर्ट करें। बिना किसी ट्रैकिंग के साफ़-सुथरा इंटरफ़ेस।</p>
+        <h1>सर्वश्रेष्ठ छवि डाउनलोडर <span>क्रोम</span></h1>
+        <p>किसी भी सक्रिय ब्राउज़र टैब पर प्रत्येक छवि को ब्राउज़ करें, निरीक्षण करें और डाउनलोड करें। चौड़ाई, ऊंचाई और प्रारूप द्वारा फ़िल्टर करें, या फ़ाइलों को तुरंत परिवर्तित करें। बिना ट्रैकिंग के इंटरफेस को साफ करें।</p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
           <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" class="btn btn-glow btn-large">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -256,7 +256,7 @@
             </svg>
             क्रोम में जोड़ें (मुफ़्त)
           </a>
-          <a href="/pricing" class="btn btn-secondary btn-large">प्रो में अपग्रेड करें ($9.99)</a>
+          <a href="/hi/pricing" class="btn btn-secondary btn-large">प्रो में अपग्रेड करें ($9,99)</a>
         </div>
       </div>
     </section>
@@ -266,16 +266,16 @@
       <div class="container">
         <div class="steps-grid">
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">ImageMaster क्या है?</h3>
-            <p>ImageMaster एक शक्तिशाली, हल्का ब्राउज़र एक्सटेंशन है, जिसे खास तौर पर Google Chrome वेब ब्राउज़र के लिए डिज़ाइन किया गया है। यह सभी एम्बेडेड, लेज़ी-लोडेड और बैकग्राउंड CSS इमेज फ़ाइलों के लिए सक्रिय टैब को स्कैन करता है और उन्हें आसानी से इकट्ठा करने के लिए एक सुंदर विज़ुअल ग्रिड में प्रस्तुत करता है। इससे क्रिएटर्स को Chrome डेवलपर टूल्स में गहराई तक जाने, स्टाइलशीट ढूँढ़ने या रिसोर्स एलिमेंट्स को मैन्युअल रूप से कॉपी करने की ज़रूरत नहीं पड़ती।</p>
+            <h3 style="color: var(--accent-cyan); margin-bottom: 12px;">इमेजमास्टर क्या है?</h3>
+            <p>इमेजमास्टर एक शक्तिशाली, हल्का ब्राउज़र विस्तार है जिसे विशेष रूप से गूगल क्रोम वेब ब्राउज़र के लिए डिज़ाइन किया गया है। यह सभी एम्बेडेड, आलसी-लोडेड और पृष्ठभूमि सीएसएस छवि फ़ाइलों के लिए सक्रिय टैब को स्कैन करता है, उन्हें आसान संग्रह के लिए एक सुंदर दृश्य ग्रिड में प्रस्तुत करता है। यह रचनाकारों को क्रोम डेवलपर टूल के माध्यम से खुदाई करने, स्टाइलशीट देखने या संसाधन तत्वों को मैन्युअल रूप से कॉपी करने से बचने में सक्षम बनाता है।</p>
           </div>
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">एक्सटेंशन का इस्तेमाल क्यों करें?</h3>
-            <p>वेब स्क्रैपिंग टूल्स के विपरीत, ब्राउज़र एक्सटेंशन आपके पेज टैब के अंदर लोकल रूप से चलता है। इसका मतलब है कि यह लॉगिन गेट्स को बाइपास कर सकता है, प्राइवेट फ़ोरम के अंदर मौजूद इमेज को स्क्रैप कर सकता है, CAPTCHA को बाइपास कर सकता है और ओरिजिन सर्वर फ़ायरवॉल द्वारा ब्लॉक किए बिना सुरक्षित एसेट्स को डाउनलोड कर सकता है। यह आपके मौजूदा सेशन कुकीज़ का इस्तेमाल करके वही लाता है, जो आपको दिखाई देता है और पासवर्ड से सुरक्षित पोर्टलों के साथ पूरी तरह से संगत रहता है।</p>
+            <h3 style="color: var(--accent-indigo); margin-bottom: 12px;">एक्सटेंशन का उपयोग क्यों करें?</h3>
+            <p>वेब स्क्रैपिंग टूल के विपरीत, एक ब्राउज़र एक्सटेंशन आपके पेज टैब के अंदर स्थानीय रूप से चलता है। इसका मतलब है कि यह लॉगिन गेट को बायपास कर सकता है, निजी फ़ोरम के अंदर छवियों को स्क्रैप कर सकता है, कैप्चा को बायपास कर सकता है, और मूल सर्वर फ़ायरवॉल द्वारा अवरुद्ध किए बिना संरक्षित परिसंपत्तियों को डाउनलोड कर सकता है। यह आपके मौजूदा सत्र कुकीज़ का उपयोग आप जो देखते हैं उसे प्राप्त करने के लिए करता है, पासवर्ड-सुरक्षित पोर्टलों के साथ पूरी संगतता बनाए रखता है।</p>
           </div>
           <div class="step-card" style="text-align: left;">
-            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">प्राइवेसी पर फ़ोकस करने वाला स्क्रैपिंग</h3>
-            <p>उन ऑनलाइन वेब स्क्रैपर्स के विपरीत, जिनके लिए आपको टारगेट URL को उनके रिमोट डेटाबेस में सबमिट करना पड़ता है, हमारा Chrome एक्सटेंशन सभी स्कैन आपके कंप्यूटर पर लोकल रूप से करता है। हम आपके द्वारा स्कैन की जाने वाली वेबसाइटों, आपकी सर्च या आपके द्वारा सेव की जाने वाली विज़ुअल एसेट्स के लॉग कभी भी स्टोर नहीं करते, जिससे आपके दैनिक रिसर्च कार्यों के लिए पूरी सुरक्षा और निजता सुनिश्चित होती है।</p>
+            <h3 style="color: var(--accent-emerald); margin-bottom: 12px;">गोपनीयता-केंद्रित स्क्रैपिंग</h3>
+            <p>ऑनलाइन वेब स्क्रैपर्स के विपरीत, जिनके लिए आपको अपने दूरस्थ डेटाबेस में लक्षित यू. आर. एल. जमा करने की आवश्यकता होती है, हमारा क्रोम एक्सटेंशन आपके कंप्यूटर पर सभी स्कैन को स्थानीय रूप से निष्पादित करता है। हम कभी भी आपके द्वारा स्कैन की गई वेबसाइटों, आपकी खोजों, या आपके द्वारा सहेजी गई दृश्य संपत्तियों के लॉग को संग्रहीत नहीं करते हैं, जिससे आपके दैनिक शोध कार्यों के लिए पूरी सुरक्षा और गोपनीयता का आश्वासन मिलता है।</p>
           </div>
         </div>
       </div>
@@ -285,40 +285,40 @@
     <section class="features-section" style="background-color: rgba(255,255,255,0.01);">
       <div class="container">
         <div class="section-header">
-          <h2>एक्सटेंशन की सुविधाएँ</h2>
-          <p>मुफ़्त में शुरुआत करें या ImageMaster Pro की पूरी ताकत अनलॉक करें।</p>
+          <h2>विस्तार विशेषताएँ</h2>
+          <p>मुफ्त में शुरू करें या इमेजमास्टर प्रो की पूरी शक्ति को खोलें।</p>
         </div>
         <div class="steps-grid">
           <div class="pricing-card" style="background-color: var(--bg-secondary);">
             <div class="pricing-header">
-              <h3 style="color: var(--text-secondary);">मुफ़्त वर्ज़न</h3>
+              <h3 style="color: var(--text-secondary);">निःशुल्क संस्करण</h3>
             </div>
             <ul class="pricing-features">
-              <li><span class="check-icon">✓</span> ऐक्टिव टैब से एक-क्लिक में बल्क डाउनलोड</li>
-              <li><span class="check-icon">✓</span> प्रति पेज अधिकतम 50 इमेज स्कैन करें</li>
-              <li><span class="check-icon">✓</span> साइज़ के आयामों (चौड़ाई/ऊँचाई) के आधार पर फ़िल्टर करें</li>
-              <li><span class="check-icon">✓</span> फ़ाइल फ़ॉर्मेट (PNG, JPG, SVG, GIF) के आधार पर फ़िल्टर करें</li>
-              <li><span class="check-icon">✓</span> रिस्पॉन्सिव विज़ुअल इमेज गैलरी का प्रीव्यू</li>
-              <li><span class="check-icon">✓</span> ड्रैग-एंड-ड्रॉप फ़ॉर्मेट कन्वर्टर (WebP से JPG/PNG)</li>
+              <li><span class="check-icon">✓</span> सक्रिय टैब से एक-क्लिक थोक डाउनलोड करें</li>
+              <li><span class="check-icon">✓</span> प्रति पृष्ठ 50 छवियों तक स्कैन करें</li>
+              <li><span class="check-icon">✓</span> आकार आयामों (चौड़ाई/ऊँचाई) के अनुसार फ़िल्टर करें</li>
+              <li><span class="check-icon">✓</span> फाइल प्रारूप (पी. एन. जी., जे. पी. जी., एस. वी. जी., जी. आई. एफ.) द्वारा फ़िल्टर करें</li>
+              <li><span class="check-icon">✓</span> प्रतिक्रियाशील दृश्य छवि गैलरी पूर्वावलोकन</li>
+              <li><span class="check-icon">✓</span> ड्रैग-एंड-ड्रॉप प्रारूप कनवर्टर (वेबपी से जे. पी. जी./पी. एन. जी.)</li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" class="btn btn-secondary" style="margin-top: auto;">मुफ़्त एक्सटेंशन इंस्टॉल करें</a>
+            <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" class="btn btn-secondary" style="margin-top: auto;">निःशुल्क विस्तार संस्थापित करें</a>
           </div>
 
           <div class="pricing-card popular" style="background-color: var(--bg-secondary);">
             <span class="popular-badge">अनुशंसित</span>
             <div class="pricing-header">
-              <h3 style="color: var(--accent-indigo);">प्रो अपग्रेड</h3>
+              <h3 style="color: var(--accent-indigo);">प्रो उन्नयन</h3>
             </div>
             <ul class="pricing-features">
-              <li><span class="check-icon">✓</span> <strong>फ़्री + में मौजूद सभी सुविधाएँ</strong></li>
-              <li><span class="check-icon">✓</span> <strong>असीमित स्कैन और डाउनलोड</strong> (कोई कैपिटल अक्षर नहीं)</li>
-              <li><span class="check-icon">✓</span> <strong>HD इमेज रिज़ॉल्वर:</strong> Amazon, Twitter/X, Instagram, Pinterest, Shopify, AliExpress</li>
-              <li><span class="check-icon">✓</span> <strong>सभी को ZIP आर्काइव के रूप में डाउनलोड करें</strong></li>
-              <li><span class="check-icon">✓</span> <strong>ऑटो-स्क्रॉल:</strong> लेज़ी-लोडेड एसेट्स को कैप्चर करने के लिए ऑटो-स्क्रॉलिंग ट्रिगर करें</li>
-              <li><span class="check-icon">✓</span> <strong>बल्क फ़ॉर्मेट कन्वर्टर</strong> (PNG, JPG, WEBP)</li>
-              <li><span class="check-icon">✓</span> प्राथमिकता के आधार पर अपडेट और सहायता</li>
+              <li><span class="check-icon">✓</span> <strong>सब कुछ मुफ़्त + में</strong></li>
+              <li><span class="check-icon">✓</span> <strong>असीमित स्कैन और डाउनलोड</strong> (कोई कैप नहीं)</li>
+              <li><span class="check-icon">✓</span> <strong>एच. डी. छवि समाधानकर्ताः</strong> अमेज़न, ट्विटर/एक्स, इंस्टाग्राम, पिंटरेस्ट, शॉपिफ़ाई, अलीएक्सप्रेस</li>
+              <li><span class="check-icon">✓</span> <strong>सभी को ज़िप संग्रह के रूप में डाउनलोड करें</strong></li>
+              <li><span class="check-icon">✓</span> <strong>स्वतः स्क्रॉलः</strong> आलसी-भरी हुई परिसंपत्तियों को पकड़ने के लिए स्वतः-स्क्रॉल करने को ट्रिगर करें</li>
+              <li><span class="check-icon">✓</span> <strong>थोक प्रारूप कनवर्टर</strong> (पी. एन. जी., जे. पी. जी., डब्ल्यू. ई. बी. पी.)</li>
+              <li><span class="check-icon">✓</span> प्राथमिकता अद्यतन और समर्थन</li>
             </ul>
-            <a href="/pricing" class="btn btn-primary" style="margin-top: auto;">Pro लाइफ़टाइम पाएँ — $9.99</a>
+            <a href="/hi/pricing" class="btn btn-primary" style="margin-top: auto;">प्रो लाइफटाइम प्राप्त करें-$9,99</a>
           </div>
         </div>
       </div>
@@ -328,24 +328,24 @@
     <section class="process-section">
       <div class="container">
         <div class="section-header">
-          <h2>Google Chrome पर ImageMaster को कैसे इंस्टॉल और कॉन्फ़िगर करें</h2>
-          <p>हमारी क्विक-स्टार्ट वॉकथ्रू की मदद से सेटअप करें और एक मिनट से भी कम समय में इमेज डाउनलोड करना शुरू करें।</p>
+          <h2>गूगल क्रोम पर इमेजमास्टर को कैसे इंस्टॉल और कॉन्फ़िगर करें</h2>
+          <p>तैयार हो जाएँ और हमारे क्विक-स्टार्ट वॉकथ्रू के साथ एक मिनट से भी कम समय में छवियाँ डाउनलोड करना शुरू कर दें।</p>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Chrome वेब स्टोर खोलें</h3>
-            <p>के लिए आधिकारिक Chrome वेब स्टोर पेज पर जाने के लिए हमारे डायरेक्ट इंस्टॉल लिंक पर क्लिक करें <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>. पक्का करें कि आप Google Chrome या Chromium-आधारित ब्राउज़र का इस्तेमाल कर रहे हैं।</p>
+            <h3>क्रोम वेब स्टोर खोलें।</h3>
+            <p>आधिकारिक क्रोम वेब स्टोर पेज पर जाने के लिए हमारे सीधे इंस्टॉल लिंक पर क्लिक करें। <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" target="_blank" style="color: var(--accent-indigo);">ImageMaster</a>सुनिश्चित करें कि आप गूगल क्रोम या क्रोमियम-आधारित ब्राउज़र का उपयोग कर रहे हैं।</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
-            <h3>एक्सटेंशन जोड़ें</h3>
-            <p>स्पष्ट रूप से दिखाई देने वाले नीले रंग के बटन पर क्लिक करें <strong>Chrome में जोड़ें</strong> ऊपर दाएँ कोने में मौजूद बटन। परमिशन पॉप-अप की समीक्षा करें और इंस्टॉलेशन कन्फ़र्म करें। ब्राउज़र कुछ ही सेकंड में सेटअप को अपने-आप पूरा कर देगा।</p>
+            <h3>विस्तार जोड़ें</h3>
+            <p>प्रमुख नीले रंग पर क्लिक करें <strong>क्रोम में जोड़ें</strong> ऊपर दाईं ओर बटन। अनुमतियों की समीक्षा करें और स्थापना की पुष्टि करें। ब्राउज़र सेकंडों में स्वचालित रूप से सेटअप को संभाल लेगा।</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
-            <h3>एक्सटेंशन आइकन पिन करें</h3>
-            <p>अपने Chrome टूलबार पर पज़ल के आकार वाले एक्सटेंशन आइकन पर क्लिक करें (यह आपके पता बार के दाईं ओर मौजूद होता है)। खोजें <strong>ImageMaster</strong> ड्रॉप-डाउन मेन्यू में और बस एक टैप में तुरंत ऐक्सेस करने के लिए पिन आइकन पर क्लिक करें।</p>
+            <h3>एक्सटेंशन आइकन को पिन करें</h3>
+            <p>अपने क्रोम टूलबार (आपके पता पट्टी के दाईं ओर स्थित) पर पहेली के आकार के एक्सटेंशन आइकन पर क्लिक करें। खोजें। <strong>ImageMaster</strong> ड्रॉप-डाउन मेनू में और त्वरित एक-टैप पहुँच के लिए पिन आइकन पर क्लिक करें।</p>
           </div>
         </div>
       </div>
@@ -354,9 +354,9 @@
     <!-- CORE CHROME PERMISSIONS EXPLAINED -->
     <section style="padding: 60px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
       <div class="container" style="max-width: 800px;">
-        <h2 style="text-align: center; margin-bottom: 30px;">Chrome वेब स्टोर अनुमतियाँ अस्वीकरण</h2>
+        <h2 style="text-align: center; margin-bottom: 30px;">क्रोम वेब स्टोर अनुमतियाँ अस्वीकरण</h2>
         <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
-          गूगल क्रोम पर इमेजमास्टर संस्थापित करते समय, ब्राउज़र एक मानक अनुमति चेतावनी प्रदर्शित करता हैः <em>"आपके द्वारा देखी जाने वाली वेबसाइटों पर अपना सारा डेटा पढ़ें और बदलें।"</em> हालांकि यह संदेश खतरनाक लग सकता है, यह किसी भी एक्सटेंशन के लिए क्रोम द्वारा उत्पन्न एक तकनीकी डिफ़ॉल्ट है जिसे आपके सक्रिय टैब के डीओएम तत्वों के साथ बातचीत करने की आवश्यकता होती है।
+          गूगल क्रोम पर इमेजमास्टर संस्थापित करते समय, ब्राउज़र एक मानक अनुमति चेतावनी प्रदर्शित करता हैः <em>"जिन वेबसाइटों पर आप जाते हैं, उन पर अपने सभी डेटा को पढ़ें और बदलें।"</em> हालांकि यह संदेश खतरनाक लग सकता है, यह किसी भी एक्सटेंशन के लिए क्रोम द्वारा उत्पन्न एक तकनीकी डिफ़ॉल्ट है जिसे आपके सक्रिय टैब के डीओएम तत्वों के साथ बातचीत करने की आवश्यकता होती है।
         </p>
         <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
           छवियों को स्कैन करने और निकालने के लिए, हमारे विस्तार को छवि स्रोत पथ को पढ़ना चाहिए (<code>src</code> विशेषताएँ) और सक्रिय वेबपृष्ठ पर पृष्ठभूमि शैली चर। हम गारंटी देते हैं कि यह निरीक्षण पूरी तरह से आपके ब्राउज़र टैब सैंडबॉक्स के अंदर क्लाइंट-साइड होता है। हम आपके कीस्ट्रोक की निगरानी नहीं करते हैं, फॉर्म प्रविष्टियों को रोकते हैं, सक्रिय कुकीज़ को पकड़ते हैं, या आपके ब्राउज़िंग इतिहास को बाहरी सर्वर पर नहीं भेजते हैं। आपका डेटा 100% निजी रहता है।
@@ -367,7 +367,7 @@
     <!-- PRO TIP: CONFIGURE DOWNLOAD FOLDERS -->
     <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
       <div class="container" style="max-width: 800px;">
-        <h2 style="text-align: center; margin-bottom: 25px;">प्रो टिप: Chrome सेव डायलॉग स्पैम को रोकें</h2>
+        <h2 style="text-align: center; margin-bottom: 25px;">प्रो टिपः क्रोम सेव डायलॉग स्पैम को रोकें</h2>
         <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 15px;">
           बड़े पैमाने पर छवियों को डाउनलोड करते समय एक आम निराशा तब होती है जब क्रोम प्रत्येक छवि के लिए एक फ़ाइल सेव डायलॉग एक्सप्लोरर विंडो खोलता है। यदि आप 100 छवियों को डाउनलोड करने का प्रयास करते हैं, तो इसके परिणामस्वरूप 100 पॉप-अप अलर्ट मिलते हैं।
         </p>
@@ -375,9 +375,9 @@
           इससे बचने के लिए और स्वचालित एक-क्लिक बचत की अनुमति देने के लिए, आपको अपनी क्रोम प्राथमिकताओं में एक सेटिंग को टॉगल करना होगाः
         </p>
         <ol style="margin-left: 24px; color: var(--text-secondary); line-height: 1.8;">
-          <li>अपना क्रोम सेटिंग पेज खोलें (टाइप करें <code>chrome://settings</code> (पता बार में)।</li>
-          <li>यहाँ जाएँ: <strong>डाउनलोड</strong> बाईं ओर मौजूद साइडबार में सेक्शन।</li>
-          <li>इस नाम का विकल्प ढूँढें <strong>डाउनलोड करने से पहले प्रत्येक फ़ाइल को सहेजने का स्थान पूछें</strong>.</li>
+          <li>अपना क्रोम सेटिंग पृष्ठ खोलें (टाइप करें) <code>chrome://settings</code> पता पट्टी में)।</li>
+          <li>के लिए नेविगेट करें <strong>डाउनलोड करें</strong> बाएँ साइडबार में अनुभाग।</li>
+          <li>लेबल किए गए विकल्प को ढूंढें <strong>"डाउनलोड करने से पहले पूछें कि प्रत्येक फ़ाइल को कहाँ सहेजना है"</strong>.</li>
           <li>इस विकल्प को टॉगल करें <strong>बंद करें</strong>.</li>
         </ol>
         <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 15px;">
@@ -389,14 +389,14 @@
     <!-- PROFESSIONAL WORKFLOWS -->
     <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
       <div class="container" style="max-width: 800px;">
-        <h2 style="text-align: center; margin-bottom: 30px;">Google Chrome पर प्रोफेशनल स्क्रैपर वर्कफ़्लो</h2>
+        <h2 style="text-align: center; margin-bottom: 30px;">गूगल क्रोम पर पेशेवर स्क्रैपर कार्यप्रवाह</h2>
         <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
           क्रोम लाखों डिजिटल पेशेवरों के लिए पसंदीदा वेब ब्राउज़र है। इमेजमास्टर विस्तार को विशेषज्ञ रचनात्मक और तकनीकी विकास कार्यप्रवाह में निर्बाध रूप से फिट होने के लिए बनाया गया है, जो आम स्क्रैपिंग चुनौतियों को हल करता हैः
         </p>
         
         <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
           <div>
-            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">UI/UX डिज़ाइन एसेट कलेक्शन</h3>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">यू. आई./यू. एक्स. डिजाइन परिसंपत्ति संग्रह</h3>
             <p style="color: var(--text-secondary); line-height: 1.6;">
               एक नया यू. आई./यू. एक्स. परियोजना शुरू करते समय, डिज़ाइनर अक्सर मूड बोर्ड बनाते हैं या लेआउट संदर्भों से आइकन किट संकलित करते हैं। पृष्ठभूमि छवियों का पता लगाने या वेक्टर एस. वी. जी. तत्वों को व्यक्तिगत रूप से डाउनलोड करने के लिए सी. एस. एस. फ़ाइलों का मैन्युअल रूप से निरीक्षण करने के बजाय, डिज़ाइनर वेबपेज से सभी चित्रमय तत्वों को प्राप्त करने के लिए इमेजमास्टर का उपयोग कर सकते हैं। अंतर्निर्मित आकार फ़िल्टर के साथ, आप ट्रैकिंग आइकन को अनदेखा कर सकते हैं और केवल लक्षित लेआउट फ़ोटो, वेक्टर चित्रण और ब्रांड रंग ब्लॉक डाउनलोड कर सकते हैं।
             </p>
@@ -410,7 +410,7 @@
           </div>
           
           <div>
-            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">शैक्षणिक और डेटा साइंस डेटासेट</h3>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">अकादमिक और डेटा विज्ञान डेटासेट</h3>
             <p style="color: var(--text-secondary); line-height: 1.6;">
               कंप्यूटर दृष्टि मॉडल को प्रशिक्षित करने वाले शोधकर्ताओं और डेटा वैज्ञानिकों को अक्सर बड़े दृश्य डेटासेट की आवश्यकता होती है। अकादमिक ब्लॉग या डेटाबेस टेबल से सैकड़ों संदर्भ छवियों को हाथ से एकत्र करना अव्यावहारिक है। इमेजमास्टर प्रो की स्वतः-स्क्रॉल सुविधा का लाभ उठाकर, शोधकर्ता स्वचालित रूप से आलसी-लोडेड छवि सूचियों को अनंत स्क्रॉल फीड पर लोड कर सकते हैं, पूरे डेटासेट का चयन कर सकते हैं, और सभी फ़ाइलों को सीधे क्रोम के पेज सैंडबॉक्स से एक संरचित ज़िप संग्रह में संकलित कर सकते हैं।
             </p>
@@ -423,45 +423,45 @@
     <section class="faq-section">
       <div class="container">
         <div class="section-header">
-          <h2>Chrome एक्सटेंशन से जुड़े अक्सर पूछे जाने वाले सवाल</h2>
-          <p>सामान्य तकनीकी और निजता से जुड़े सवालों के जवाब।</p>
+          <h2>क्रोम एक्सटेंशन एफ. ए. क्यू.</h2>
+          <p>सामान्य तकनीकी और गोपनीयता प्रश्नों के उत्तर।</p>
         </div>
         <div class="faq-accordion">
           <details>
-            <summary>क्या ImageDownloader Chrome के लिए मुफ़्त है?</summary>
-            <p>हाँ, ImageMaster का स्टैंडर्ड वर्ज़न Google Chrome पर इंस्टॉल करने और इस्तेमाल करने के लिए पूरी तरह से मुफ़्त है। कोई सब्सक्रिप्शन नहीं है और यूज़र रजिस्ट्रेशन की भी कोई ज़रूरत नहीं है। Chrome वेब स्टोर से इंस्टॉलेशन के तुरंत बाद आप पेज स्कैन कर सकते हैं, एसेट्स फ़िल्टर कर सकते हैं और फ़ाइलें डाउनलोड कर सकते हैं।</p>
+            <summary>क्या क्रोम के लिए इमेज डाउनलोडर मुफ़्त है?</summary>
+            <p>हां, इमेजमास्टर का मानक संस्करण गूगल क्रोम पर स्थापित करने और उपयोग करने के लिए पूरी तरह से स्वतंत्र है। कोई सदस्यता नहीं है, और कोई उपयोगकर्ता पंजीकरण की आवश्यकता नहीं है। आप क्रोम वेब स्टोर से पृष्ठों को स्कैन कर सकते हैं, परिसंपत्तियों को फ़िल्टर कर सकते हैं, और इंस्टॉल करने के तुरंत बाद फ़ाइलों को डाउनलोड कर सकते हैं।</p>
           </details>
           <details>
-            <summary>मैं Chrome पर ImageDownloader कैसे इंस्टॉल करूँ?</summary>
-            <p>Chrome वेब स्टोर पर जाएँ और "ImageMaster" खोजें या इस पेज पर 'इंस्टॉल करें' बटन पर क्लिक करें। "Chrome में जोड़ें" पर क्लिक करें और अनुमतियों की पुष्टि करें। यह एक्सटेंशन 60 सेकंड से भी कम समय में इंस्टॉल हो जाता है और तुरंत आपके ब्राउज़र के टूलबार में दिखाई देने लगता है।</p>
+            <summary>मैं क्रोम पर इमेजडाउनलोडर कैसे स्थापित करूं?</summary>
+            <p>क्रोम वेब स्टोर पर जाएँ और "इमेजमास्टर" खोजें, या इस पृष्ठ पर इंस्टॉल बटन पर क्लिक करें। "क्रोम में जोड़ें" पर क्लिक करें और अनुमतियों की पुष्टि करें। एक्सटेंशन 60 सेकंड के भीतर इंस्टॉल हो जाता है और तुरंत आपके ब्राउज़र टूलबार में दिखाई देता है।</p>
           </details>
           <details>
-            <summary>क्या मैं Chrome एक्सटेंशन की मदद से एक साथ कई इमेज डाउनलोड कर सकता हूँ?</summary>
-            <p>हाँ। किसी भी वेबपेज पर ImageMaster आइकन पर क्लिक करके उस पेज पर मौजूद सभी इमेज की ग्रिड देखी जा सकती है। आप अलग-अलग इमेज चुन सकते हैं या "सभी चुनें" पर क्लिक कर सकते हैं, फिर उन्हें एक साथ डाउनलोड कर सकते हैं। इमेज आपके डिवाइस पर ZIP फ़ाइल के रूप में सेव की जाती हैं।</p>
+            <summary>क्या मैं क्रोम एक्सटेंशन के साथ थोक में छवियाँ डाउनलोड कर सकता हूँ?</summary>
+            <p>हां। उस पृष्ठ पर सभी छवियों का ग्रिड देखने के लिए किसी भी वेबपेज पर इमेजमास्टर आइकन पर क्लिक करें। आप अलग-अलग छवियों का चयन कर सकते हैं या "सभी का चयन करें" पर क्लिक कर सकते हैं, फिर उन सभी को एक बार में डाउनलोड कर सकते हैं। छवियों को आपके उपकरण में ज़िप फ़ाइल के रूप में सहेजा जाता है।</p>
           </details>
           <details>
-            <summary>Chrome एक्सटेंशन किन इमेज फ़ॉर्मेट को सपोर्ट करता है?</summary>
-            <p>ImageMaster JPG/JPEG, PNG, WebP, GIF, SVG और BMP सहित सभी प्रमुख इमेज फ़ॉर्मेट को सपोर्ट करता है। यह फ़ॉर्मेट की परवाह किए बिना पेज पर मौजूद सभी इमेज को डिटेक्ट करता है और डाउनलोड करता है।</p>
+            <summary>क्रोम एक्सटेंशन किस छवि प्रारूप का समर्थन करता है?</summary>
+            <p>इमेजमास्टर जे. पी. जी./जे. पी. ई. जी., पी. एन. जी., वेब. पी., जी. आई. एफ., एस. वी. जी. और बी. एम. पी. सहित सभी प्रमुख छवि प्रारूपों का समर्थन करता है। यह प्रारूप की परवाह किए बिना पृष्ठ पर सभी छवियों का पता लगाता है और डाउनलोड करता है।</p>
           </details>
           <details>
-            <summary>क्या Chrome एक्सटेंशन सुरक्षित है? क्या यह मेरा डेटा इकट्ठा करता है?</summary>
-            <p>ImageMaster का इस्तेमाल करना सुरक्षित है। यह सिर्फ़ तब सक्रिय होता है, जब आप आइकन पर क्लिक करते हैं — यह बैकग्राउंड में नहीं चलता और न ही आपकी ब्राउज़िंग को ट्रैक करता है। यह किसी भी तरह का व्यक्तिगत डेटा इकट्ठा नहीं करता, स्टोर नहीं करता या शेयर नहीं करता। इस एक्सटेंशन की Chrome वेब स्टोर द्वारा समीक्षा की गई है और इसे मंज़ूरी दी गई है।</p>
+            <summary>क्या क्रोम एक्सटेंशन सुरक्षित है? क्या यह मेरा डेटा एकत्र करता है?</summary>
+            <p>इमेजमास्टर उपयोग करने के लिए सुरक्षित है। यह केवल तभी सक्रिय होता है जब आप आइकन पर क्लिक करते हैं-यह पृष्ठभूमि में नहीं चलता है या आपकी ब्राउज़िंग को ट्रैक नहीं करता है। यह किसी भी व्यक्तिगत डेटा को एकत्र, संग्रहीत या साझा नहीं करता है। विस्तार की समीक्षा की गई है और क्रोम वेब स्टोर द्वारा अनुमोदित किया गया है।</p>
           </details>
           <details>
-            <summary>मैं कुछ वेबसाइटों से इमेज क्यों डाउनलोड नहीं कर सकता?</summary>
-            <p>कुछ वेबसाइटें सुरक्षा नीतियों (CSP हेडर) का इस्तेमाल करके अपनी इमेज तक पहुँच को ब्लॉक करती हैं या फिर सुरक्षित CDN से इमेज सर्व करती हैं। ऐसे मामलों में, हो सकता है कि ImageMaster इमेज फ़ाइलों को सीधे ऐक्सेस न कर पाए। हमारा सुझाव है कि आप सिर्फ़ उन्हीं इमेज को डाउनलोड करें, जिन्हें इस्तेमाल करने की अनुमति आपको मिली हुई है।</p>
+            <summary>मैं कुछ वेबसाइटों से चित्र क्यों डाउनलोड नहीं कर सकता?</summary>
+            <p>कुछ वेबसाइटें सुरक्षा नीतियों (सी. एस. पी. हेडर) का उपयोग करके अपनी छवियों तक पहुंच को अवरुद्ध करती हैं या संरक्षित सी. डी. एन. से छवियों को पेश करती हैं। इन मामलों में, इमेजमास्टर सीधे छवि फ़ाइलों तक पहुंचने में सक्षम नहीं हो सकता है। हम केवल उन छवियों को डाउनलोड करने की सलाह देते हैं जिन्हें उपयोग करने की अनुमति है।</p>
           </details>
           <details>
-            <summary>क्या एक्सटेंशन Chrome के Incognito मोड में काम करता है?</summary>
-            <p>हाँ, लेकिन आपको इसे अपने Chrome एक्सटेंशन सेटिंग्स में मैन्युअल रूप से चालू करना होगा। खोलें <code>chrome://extensions</code>, ImageMaster खोजें, "विवरण" पर क्लिक करें और "इनकॉग्निटो में अनुमति दें" स्विच को चालू पर टॉगल करें। इससे आप प्राइवेट टैब के अंदर मौजूद इमेज को स्क्रैप कर सकते हैं।</p>
+            <summary>क्या विस्तार क्रोम के गुप्त मोड में काम करता है?</summary>
+            <p>हां, लेकिन आपको इसे अपनी क्रोम एक्सटेंशन सेटिंग्स में मैन्युअल रूप से सक्षम करना होगा। खोलें। <code>chrome://extensions</code>इमेजमास्टर खोजें, "डिटेल्स" पर क्लिक करें और "अलॉव इन इनकॉग्निटो" स्विच को चालू करें। यह आपको निजी टैब के अंदर छवियों को स्क्रैप करने की अनुमति देता है।</p>
           </details>
           <details>
-            <summary>मैं छोटे आइकॉन और ट्रैकिंग पिक्सल को कैसे फ़िल्टर करूँ?</summary>
-            <p>इस एक्सटेंशन में इंटरफ़ेस के टॉप पर चौड़ाई और ऊँचाई के स्लाइडर शामिल होते हैं। न्यूनतम रिज़ॉल्यूशन थ्रेशोल्ड (जैसे 300px) सेट करने के लिए स्लाइडर को चलाएँ। गैलरी ग्रिड इस आकार से छोटे किसी भी एसेट को तुरंत छिपा देगा, जिससे ट्रैकिंग पिक्सल और छोटे इंटरफ़ेस एलिमेंट फ़िल्टर हो जाएँगे।</p>
+            <summary>मैं छोटे आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करूं?</summary>
+            <p>एक्सटेंशन में इंटरफेस के शीर्ष पर चौड़ाई और ऊंचाई स्लाइडर शामिल हैं। न्यूनतम रिज़ॉल्यूशन सीमा निर्धारित करने के लिए स्लाइडर को स्थानांतरित करें (जैसे 300 पीएक्स)। गैलरी ग्रिड इस आकार से नीचे की किसी भी संपत्ति को तुरंत छिपा देगा, ट्रैकिंग पिक्सेल और छोटे इंटरफेस तत्वों को फ़िल्टर करेगा।</p>
           </details>
           <details>
-            <summary>क्या Chrome एक्सटेंशन पासवर्ड से सुरक्षित पेजों से डाउनलोड करने की सुविधा देता है?</summary>
-            <p>हाँ, बिल्कुल। चूँकि ImageMaster एक्सटेंशन क्लाइंट-साइड पर सीधे आपके सक्रिय ब्राउज़र टैब के अंदर चलता है, इसलिए यह आपके मौजूदा कुकी ऑथराइज़ेशन और लॉग इन की गई स्थितियों का उपयोग करता है। इससे आप निजी डैशबोर्ड, स्कूल पोर्टलों और केवल सदस्यों के लिए उपलब्ध गैलरियों से इमेज को स्क्रैप कर सकते हैं, जिन तक रिमोट वेबसाइट स्क्रैपर URL की पहुँच ब्लॉक होती है।</p>
+            <summary>क्या क्रोम एक्सटेंशन पासवर्ड-संरक्षित पृष्ठों से डाउनलोड करने का समर्थन करता है?</summary>
+            <p>हां, बिल्कुल। क्योंकि इमेजमास्टर एक्सटेंशन सीधे आपके सक्रिय ब्राउज़र टैब के भीतर क्लाइंट-साइड चलाता है, यह आपके मौजूदा कुकी प्राधिकरणों और लॉग-इन राज्यों का उपयोग करता है। यह आपको निजी डैशबोर्ड, स्कूल पोर्टलों और केवल सदस्य-दीर्घाओं से छवियों को स्क्रैप करने की अनुमति देता है जो दूरस्थ वेबसाइट स्क्रैपर यूआरएल को एक्सेस करने से अवरुद्ध हैं।</p>
           </details>
         </div>
       </div>
@@ -477,7 +477,7 @@
         <img src="/images/app-logo.webp" alt="imagedownloader.org का लोगो" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
         <span>imagedownloader.org</span>
       </a>
-          <p>डिज़ाइनर्स, डेवलपर्स और शोधकर्ताओं के लिए इमेज को बल्क में डाउनलोड करने का मुफ़्त वेब टूल और ब्राउज़र एक्सटेंशन। ConverterWordToPDF Labs द्वारा बनाया गया।</p>
+          <p>डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए मुफ्त थोक छवि डाउनलोड करने वाले वेब टूल और ब्राउज़र एक्सटेंशन। कनवर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।</p>
           <div class="footer-app-badge">
             <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="Google Play पर इमेज डाउनलोडर डाउनलोड करें">
               <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="Google Play से इसे इंस्टॉल करें." loading="lazy" width="185" height="55" />
@@ -485,36 +485,36 @@
           </div>
         </div>
         <div class="footer-links">
-          <div class="footer-title">एक्सटेंशन</div>
+          <div class="footer-title">विस्तार</div>
           <ul>
-            <li><a href="/hi/chrome-extension">Chrome एक्सटेंशन</a></li>
-            <li><a href="/hi/firefox-extension">Firefox ऐडऑन</a></li>
-            <li><a href="/hi/edge-extension">Edge एक्सटेंशन</a></li>
-            <li><a href="/hi/brave-extension">Brave एक्सटेंशन</a></li>
-            <li><a href="/hi/opera-extension">Opera एक्सटेंशन</a></li>
+            <li><a href="/hi/chrome-extension">क्रोम एक्सटेंशन</a></li>
+            <li><a href="/hi/firefox-extension">फ़ायरफ़ॉक्स एडन</a></li>
+            <li><a href="/hi/edge-extension">किनारे का विस्तार</a></li>
+            <li><a href="/hi/brave-extension">साहसी विस्तार</a></li>
+            <li><a href="/hi/opera-extension">ओपेरा एक्सटेंशन</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <div class="footer-title">कानूनी</div>
           <ul>
-            <li><a href="/privacy-policy">गोपनियता नीति</a></li>
-            <li><a href="/terms-of-service">सेवा की शर्तें</a></li>
+            <li><a href="/hi/privacy-policy">गोपनीयता नीति</a></li>
+            <li><a href="/hi/terms-of-service">सेवा की शर्तें</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <div class="footer-title">सहायता</div>
+          <div class="footer-title">समर्थन</div>
           <ul>
             <li><a href="/hi/about">हमारे बारे में</a></li>
-            <li><a href="/hi/contact">सपोर्ट टीम से संपर्क करें</a></li>
-            <li><a href="/pricing">प्रो प्राइसिंग</a></li>
-            <li><a href="/install">एक्सटेंशन इंस्टॉल किया गया</a></li>
+            <li><a href="/hi/contact">संपर्क समर्थन</a></li>
+            <li><a href="/hi/pricing">प्रो मूल्य निर्धारण</a></li>
+            <li><a href="/install">विस्तार संस्थापित किया गया</a></li>
             <li><a href="/uninstall">एक्सटेंशन अनइंस्टॉल किया गया</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 imagedownloader.org. सभी अधिकार सुरक्षित।</p>
-        <p>प्राइवेसी को ध्यान में रखकर बनाया गया है। कोई ट्रैकर नहीं।</p>
+        <p>& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।</p>
+        <p>गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।</p>
       </div>
     </div>
   </footer>

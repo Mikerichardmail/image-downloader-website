@@ -1,0 +1,2517 @@
+{
+  "routePath": "/blog/how-to-filter-icons-and-tracking-pixels",
+  "sourceFile": "blog/how-to-filter-icons-and-tracking-pixels.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "hi",
+  "sourceHash": "781431d719593e0d7b8222629a2146b6cb88d93cd6e70457e342e4f9a633d2ea",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-15",
+  "createdAt": "2026-12-15T19:59:20.170Z",
+  "updatedAt": "2026-12-15T20:10:29.563Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!",
+      "translatedText": "आयतन नियमों, एम. आई. एम. ई. फिल्टर, देवटूल और सी. एल. आई. स्क्रिप्ट का उपयोग करके वेबसाइट छवियों को थोक में डाउनलोड करते समय आइकन और ट्रैकिंग पिक्सेल को फ़िल्टर करना सीखें। स्वतंत्र रूप से प्रयास करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!",
+      "translatedText": "आयतन नियमों, एम. आई. एम. ई. फिल्टर, देवटूल और सी. एल. आई. स्क्रिप्ट का उपयोग करके वेबसाइट छवियों को थोक में डाउनलोड करते समय आइकन और ट्रैकिंग पिक्सेल को फ़िल्टर करना सीखें। स्वतंत्र रूप से प्रयास करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!",
+      "translatedText": "आयतन नियमों, एम. आई. एम. ई. फिल्टर, देवटूल और सी. एल. आई. स्क्रिप्ट का उपयोग करके वेबसाइट छवियों को थोक में डाउनलोड करते समय आइकन और ट्रैकिंग पिक्सेल को फ़िल्टर करना सीखें। स्वतंत्र रूप से प्रयास करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts. Try free!",
+      "translatedText": "आयतन नियमों, एम. आई. एम. ई. फिल्टर, देवटूल और सी. एल. आई. स्क्रिप्ट का उपयोग करके वेबसाइट छवियों को थोक में डाउनलोड करते समय आइकन और ट्रैकिंग पिक्सेल को फ़िल्टर करना सीखें। स्वतंत्र रूप से प्रयास करें!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "घर।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "कीमत निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ब्लॉग",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "विस्तार संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "प्रो प्राप्त करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Filter Icons and Tracking Pixels: Clean Bulk Image Extraction Guide",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर किया जाएः क्लीन बल्क इमेज एक्सट्रैक्शन गाइड",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org टीम द्वारा",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "दिसंबर 2026 को अद्यतन किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "& बैल;",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 मिनट पढ़ें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      Learning ",
+      "translatedText": "\n      सीखना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "how to filter icons and tracking pixels",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "विषय-वस्तु की तालिका",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " to ",
+      "translatedText": " करने के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "downloading website logos, favicons, and social images",
+      "translatedText": "वेबसाइट लोगो, फेविकन और सामाजिक छवियाँ डाउनलोड करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "how to filter icons and tracking pixels",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "फ़ायरफ़ॉक्स एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": ", or ",
+      "translatedText": ", या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "how to download assets from websites",
+      "translatedText": "वेबसाइटों से परिसंपत्तियाँ कैसे डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "\n      Press ",
+      "translatedText": "\n      प्रेस करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " on macOS), open the ",
+      "translatedText": " macOS पर), खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Network",
+      "translatedText": "नेटवर्क",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Disable cache",
+      "translatedText": "कैश निष्क्रिय करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Img",
+      "translatedText": "आई. एम. जी.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "Console",
+      "translatedText": "कंसोल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "\n      Checking ",
+      "translatedText": "\n      जाँच की जा रही है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": " for ",
+      "translatedText": " के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "No",
+      "translatedText": "नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "हां।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": ", or ",
+      "translatedText": ", या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " या ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": ", and ",
+      "translatedText": ", और ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. अक्सर पूछे जाने वाले प्रश्न",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:216": {
+      "id": "text:216",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "सैकड़ों यू. आर. एल. से थोक में डाउनलोड करने की आवश्यकता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:217": {
+      "id": "text:217",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "पूर्ण-रिज़ॉल्यूशन फ़ोटो निकालें, अक्षम करने के लिए राइट-क्लिक को बायपास करें, और सेकंड में हजारों छवियों को साफ ज़िप फ़ाइलों के रूप में डाउनलोड करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:218": {
+      "id": "text:218",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "निःशुल्क ऑनलाइन उपकरण का उपयोग करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:219": {
+      "id": "text:219",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन संस्थापित करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org लोगो",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:220": {
+      "id": "text:220",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org एक मुफ्त छवि डाउनलोडर है-डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए किसी भी वेबसाइट से छवियों को थोक में डाउनलोड करने के लिए एक वेब उपकरण और ब्राउज़र विस्तार। कन्वर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "इसे गूगल प्ले पर प्राप्त करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:221": {
+      "id": "text:221",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:222": {
+      "id": "text:222",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "क्रोम एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:223": {
+      "id": "text:223",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "फ़ायरफ़ॉक्स एडन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:224": {
+      "id": "text:224",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "किनारे का विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:225": {
+      "id": "text:225",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "साहसी विस्तार",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:226": {
+      "id": "text:226",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ओपेरा एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:227": {
+      "id": "text:227",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "कानूनी",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:228": {
+      "id": "text:228",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "गोपनीयता नीति",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:229": {
+      "id": "text:229",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "सेवा की शर्तें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:230": {
+      "id": "text:230",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:231": {
+      "id": "text:231",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "हमारे बारे में",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:232": {
+      "id": "text:232",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "संपर्क समर्थन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:233": {
+      "id": "text:233",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "प्रो मूल्य निर्धारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:234": {
+      "id": "text:234",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "विस्तार संस्थापित किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:235": {
+      "id": "text:235",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "एक्सटेंशन अनइंस्टॉल किया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:236": {
+      "id": "text:236",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "& प्रतिलिपि; 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:237": {
+      "id": "text:237",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Filter Icons and Tracking Pixels During Bulk Extraction | imagedownloader.org",
+      "translatedText": "थोक निष्कर्षण के दौरान आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Filter Icons and Tracking Pixels During Bulk Extraction",
+      "translatedText": "थोक निष्कर्षण के दौरान आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Filter Icons and Tracking Pixels During Bulk Extraction",
+      "translatedText": "थोक निष्कर्षण के दौरान आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "How to Filter Icons and Tracking Pixels",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Filter Icons and Tracking Pixels During Bulk Extraction",
+      "translatedText": "थोक निष्कर्षण के दौरान आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "how to filter icons and tracking pixels, filter tracking pixels bulk download, exclude website icons image downloader, remove 1x1 tracking pixels, clean image extraction",
+      "translatedText": "आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें, ट्रैकिंग पिक्सेल थोक डाउनलोड को फ़िल्टर करें, वेबसाइट आइकन छवि डाउनलोडर को बाहर करें, 1x1 ट्रैकिंग पिक्सेल को हटाएं, छवि निष्कर्षण को साफ करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Filter Icons and Tracking Pixels During Bulk Image Extraction",
+      "translatedText": "बल्क इमेज एक्सट्रैक्शन के दौरान आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Scroll to Resolve Lazy-Loaded Image Placeholders",
+      "translatedText": "आलसी-लोडेड छवि प्लेसहोल्डर्स को हल करने के लिए स्क्रॉल करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to filter icons and tracking pixels when bulk downloading website images using dimension rules, MIME filters, DevTools, and CLI scripts.",
+      "translatedText": "आयाम नियमों, एम. आई. एम. ई. फिल्टर, देवटूल और सी. एल. आई. स्क्रिप्ट का उपयोग करके वेबसाइट छवियों को थोक में डाउनलोड करते समय आइकन और ट्रैकिंग पिक्सेल को फ़िल्टर करना सीखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Apply Minimum Intrinsic Width and Height Rules",
+      "translatedText": "न्यूनतम आंतरिक चौड़ाई और ऊंचाई नियम लागू करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Scroll the page so 1x1 Base64 lazy-load stubs swap into full-resolution URLs before any size filter runs.",
+      "translatedText": "पृष्ठ को स्क्रॉल करें ताकि 1x1 बेस64 आलसी-लोड स्टब किसी भी आकार के फ़िल्टर के चलने से पहले पूर्ण-रिज़ॉल्यूशन यू. आर. एल. में बदल जाए।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Enforce a File-Size Floor and Aspect-Ratio Cap",
+      "translatedText": "फाइल-साइज फ्लोर और एस्पेक्ट-रेशियो कैप को लागू करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Set naturalWidth and naturalHeight minimums to at least 150px to 200px to strip 1x1 beacons and 16px-64px navigation icons.",
+      "translatedText": "1x1 बीकन और 16x-64x नेविगेशन आइकन को हटाने के लिए प्राकृतिक चौड़ाई और प्राकृतिक ऊंचाई न्यूनतम को कम से कम 150पीएक्स से 200पीएक्स पर सेट करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Filter by MIME Type, File Extension, and Tracker Blocklist",
+      "translatedText": "एम. आई. एम. ई. प्रकार, फाइल विस्तार और ट्रैकर ब्लॉकलिस्ट द्वारा फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Require at least 10 KB per image and reject extreme aspect ratios above 8:1 to drop Retina UI badges and 1px divider strips.",
+      "translatedText": "रेटिना यू. आई. बैज और 1 पी. एक्स. डिवाइडर स्ट्रिप्स को छोड़ने के लिए प्रति छवि कम से कम 10 के. बी. की आवश्यकता होती है और 8:1 से ऊपर के चरम पहलू अनुपात को अस्वीकार कर दें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Exclude .ico files, 1x1 GIFs, small inline SVGs, and analytics hostnames such as google-analytics.com, doubleclick.net, and facebook.com/tr.",
+      "translatedText": ". आई. सी. ओ. फाइल, 1x1 जी. आई. एफ., छोटे इनलाइन एस. वी. जी. और एनालिटिक्स मेज़बान नाम जैसे google-analytics.com, doubleclick.net और facebook.com/tr को हटा दें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Automate Cleanup in DevTools, Playwright, or Python",
+      "translatedText": "डेवटूल्स, प्लेराइट या पायथन में स्वचालित सफाई करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What minimum image dimensions best filter out website icons and tracking pixels?",
+      "translatedText": "वेबसाइट आइकन और ट्रैकिंग पिक्सेल को कौन से न्यूनतम छवि आयाम सबसे अच्छा फ़िल्टर करते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "Use Chrome DevTools larger-than:10k filters, Playwright request interception, or a Pillow post-processing script to export a clean image archive.",
+      "translatedText": "साफ छवि संग्रह को निर्यात करने के लिए 10k से बड़े फिल्टर, प्लेराइट अनुरोध अवरोधन, या एक पिलो पोस्ट-प्रोसेसिंग स्क्रिप्ट का उपयोग करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How do I identify a 1x1 tracking pixel before downloading images?",
+      "translatedText": "छवियाँ डाउनलोड करने से पहले मैं 1x1 ट्रैकिंग पिक्सेल की पहचान कैसे करूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Setting both minimum natural width and minimum natural height to 150px–200px removes all 1x1 tracking pixels, 16px–48px navigation icons, and small rating badges while keeping editorial thumbnails and product photography intact.",
+      "translatedText": "न्यूनतम प्राकृतिक चौड़ाई और न्यूनतम प्राकृतिक ऊंचाई दोनों को 150 पी. एक्स.-200 पी. एक्स. पर सेट करने से सभी 1x1 ट्रैकिंग पिक्सेल, 16 पी. एक्स.-48 पी. एक्स. नेविगेशन आइकन और छोटे रेटिंग बैज को हटा दिया जाता है, जबकि संपादकीय लघुचित्र और उत्पाद फोटोग्राफी को अक्षुण्ण रखा जाता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Why do lazy-loaded websites look like they only have 1x1 placeholder GIFs?",
+      "translatedText": "आलसी वेबसाइटों को ऐसा क्यों लगता है कि उनके पास केवल 1x1 प्लेसहोल्डर जीआईएफ हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Check the image's naturalWidth and naturalHeight in the DOM (both equal 1 or 0), inspect the response size in DevTools Network (typically under 1 KB), and watch for analytics endpoints such as /tr, /collect, doubleclick.net, or google-analytics.com.",
+      "translatedText": "डी. ओ. एम. में छवि की प्राकृतिक चौड़ाई और प्राकृतिक ऊंचाई की जाँच करें (दोनों 1 या 0 के बराबर), देव टूल्स नेटवर्क में प्रतिक्रिया आकार का निरीक्षण करें (आमतौर पर 1 के. बी. के तहत), और विश्लेषणात्मक अंतिम बिंदुओं जैसे/टी. आर.,/संग्रह, doubleclick.net, या google-analytics.com के लिए देखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Can I filter out icons while keeping large SVG illustrations or logos?",
+      "translatedText": "क्या मैं बड़े एस. वी. जी. चित्र या लोगो रखते हुए प्रतीकों को छान सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Many sites place a 1x1 Base64 GIF stub in the src attribute and defer the real high-resolution URL inside data-src or IntersectionObserver callbacks. Always scroll through the page or hydrate lazy attributes before running your dimension filter.",
+      "translatedText": "कई साइटें एस. आर. सी. विशेषता में 1x1 बेस64 जी. आई. एफ. स्टब रखती हैं और डेटा-एस. आर. सी. या इंटरसेक्शनऑब्सर्वर कॉलबैक के अंदर वास्तविक उच्च-रिज़ॉल्यूशन यू. आर. एल. को टाल देती हैं। अपने आयाम फ़िल्टर को चलाने से पहले हमेशा पृष्ठ पर स्क्रॉल करें या आलसी विशेषताओं को हाइड्रेट करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "How do I exclude tracking pixels in Chrome DevTools Network without an extension?",
+      "translatedText": "मैं बिना किसी विस्तार के क्रोम डेवटूल्स नेटवर्क में ट्रैकिंग पिक्सेल को कैसे हटा सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Measure inline and external SVGs by rendered bounding-box dimensions (for example, keeping SVGs >= 200px wide) and exclude vectors located inside button, nav, or aria-hidden UI containers.",
+      "translatedText": "हां। इनलाइन और बाहरी एस. वी. जी. को बाउंडिंग-बॉक्स आयामों द्वारा मापें (उदाहरण के लिए, एस. वी. जी.> = 200 पी. एक्स. चौड़ा रखते हुए) और बटन, एनएवी, या आरिया-हिडन यू. आई. कंटेनरों के अंदर स्थित वैक्टर को बाहर रखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Open the Network panel, click the Img filter, and type larger-than:10k along with negative domain filters such as -domain:*.google-analytics.com -domain:www.facebook.com to hide small beacons and telemetry requests.",
+      "translatedText": "नेटवर्क पैनल खोलें, आईएमजी फिल्टर पर क्लिक करें, और छोटे बीकन और टेलीमेट्री अनुरोधों को छिपाने के लिए नकारात्मक डोमेन फिल्टर जैसे-डोमैनः *. गूगल-analytics.com-डोमैनः www.facebook.com के साथ 10के से बड़ा टाइप करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "Does filtering by file size alone remove all UI icons?",
+      "translatedText": "क्या अकेले फ़ाइल आकार द्वारा फ़िल्टर करने से सभी यू. आई. आइकन हटा दिए जाते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Workflow Optimization &bull; imagedownloader.org",
+      "translatedText": "कार्यप्रवाह अनुकूलन & बुल; imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Filter Icons and Tracking Pixels",
+      "translatedText": "त्वरित उत्तरः प्रतीक चिन्हों को कैसे फ़िल्टर करें और पिक्सलों पर नज़र कैसे रखें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Usually, yes for small 1 KB–4 KB icons, but high-resolution PNG sprite sheets or uncompressed 3x Retina badges can exceed 15 KB. Combining a 10 KB file-size floor with a 200x200px dimension threshold and URL path exclusions provides much cleaner results.",
+      "translatedText": "आम तौर पर, छोटे 1 के. बी.-4 के. बी. आइकन के लिए हां, लेकिन उच्च-रिज़ॉल्यूशन पी. एन. जी. स्प्राइट शीट या असंकुचित 3x रेटिना बैज 15 के. बी. से अधिक हो सकते हैं। 10 के. बी. फ़ाइल आकार के फर्श को 200x200पी. एक्स. आयाम सीमा और यू. आर. एल. पथ बहिष्करण के साथ जोड़ना अधिक स्वच्छ परिणाम प्रदान करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": " comes down to three layered rules: enforce minimum natural dimensions (",
+      "translatedText": " यह तीन स्तरित नियमों पर आता हैः न्यूनतम प्राकृतिक आयामों को लागू करना (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "), set a file-size floor (",
+      "translatedText": "), एक फ़ाइल-आकार का तल निर्धारित करें (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "), and block ",
+      "translatedText": "), और ब्लॉक करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": " files, ",
+      "translatedText": " फाइल, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": ", our ",
+      "translatedText": ", हमारा ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": " Base64 GIFs, and analytics domains. Automate these filters in ",
+      "translatedText": " बेस64 जी. आई. एफ. और एनालिटिक्स डोमेन। इन फिल्टरों को स्वचालित करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "image downloader workspace",
+      "translatedText": "छवि डाउनलोडर कार्यस्थल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": ", DevTools, or Playwright.\n    ",
+      "translatedText": ", देव टूल्स, या प्लेराइट।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "1. Why UI Icons and Tracking Pixels Pollute Bulk Downloads",
+      "translatedText": "1. यू. आई. आइकन और पिक्सल ट्रैकिंग से भारी मात्रा में डाउनलोड क्यों प्रदूषित होते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "3. Filtering the Live DOM &amp; Network Layer via Chrome DevTools",
+      "translatedText": "3. क्रोम डिवटूल्स के माध्यम से लाइव डी. ओ. एम. और नेटवर्क परत को छानना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "2. How to Filter Icons and Tracking Pixels with Extensions &amp; Online Tools",
+      "translatedText": "2. एक्सटेंशन और ऑनलाइन उपकरणों के साथ आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर किया जाए",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "5. Filtering Rules &amp; Method Comparison Matrix",
+      "translatedText": "5. फ़िल्टरिंग नियम और विधि तुलना मैट्रिक्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "4. Automated Filtering in CLI Pipelines: Playwright &amp; Python",
+      "translatedText": "4. सी. एल. आई. पाइपलाइनों में स्वचालित फ़िल्टरिंगः प्लेराइट और पायथन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "1. Why UI Icons and Tracking Pixels Pollute Bulk Downloads",
+      "translatedText": "1. यू. आई. आइकन और पिक्सल ट्रैकिंग से भारी मात्रा में डाउनलोड क्यों प्रदूषित होते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "6. Edge Cases &amp; Troubleshooting False Positives",
+      "translatedText": "6. गंभीर मामले और गलत सकारात्मक मामलों का निवारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "\n      Four categories of visual noise cause almost all extraction clutter:\n    ",
+      "translatedText": "\n      दृश्य शोर की चार श्रेणियां लगभग सभी निष्कर्षण अव्यवस्था का कारण बनती हैंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "1&times;1 Tracking Pixels &amp; Beacons:",
+      "translatedText": "1 बार 1 ट्रैकिंग पिक्सेल और बीकनः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "\n      On e-commerce catalogs, SaaS landing pages, and news sites, real content photography often makes up under 25% of loaded image requests. Without pre-export rules, a bulk ZIP archive fills up with beacons, navigation chrome, and placeholder stubs.\n    ",
+      "translatedText": "\n      ई-कॉमर्स कैटलॉग, सास लैंडिंग पेज और समाचार साइटों पर, वास्तविक सामग्री फोटोग्राफी अक्सर लोड किए गए छवि अनुरोधों का 25 प्रतिशत से कम होती है। पूर्व-निर्यात नियमों के बिना, एक थोक ज़िप संग्रह बीकन, नेविगेशन क्रोम और प्लेसहोल्डर स्टब से भर जाता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " Meta Pixel, Google Analytics, LinkedIn Insight Tag, and ad networks fire invisible ",
+      "translatedText": " मेटा पिक्सेल, गूगल एनालिटिक्स, लिंक्डइन इनसाइट टैग और विज्ञापन नेटवर्क अदृश्य हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " GIF or PNG requests (e.g., ",
+      "translatedText": " जी. आई. एफ. या पी. एन. जी. अनुरोध (जैसे, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": ") to log impressions.",
+      "translatedText": ") छापों को दर्ज करने के लिए।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "UI Micro-Icons &amp; Chrome:",
+      "translatedText": "यू. आई. माइक्रो-आइकन और क्रोमः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": ", or up to ",
+      "translatedText": ", या तक ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": " Chevrons, star ratings, social share buttons, and payment badges typically span ",
+      "translatedText": " शेवरॉन, स्टार रेटिंग, सोशल शेयर बटन और भुगतान बैज आमतौर पर फैले होते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " for Retina variants.",
+      "translatedText": " रेटिना प्रकारों के लिए।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Lazy-Load Shimmers &amp; Spacers:",
+      "translatedText": "आलसी-भार शिमर और स्पेसरः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": " Frameworks often place a 1&times;1 Base64 GIF (",
+      "translatedText": " फ्रेमवर्क अक्सर 1 और 1 बेस64 जी. आई. एफ. (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": ") or tiny blurred SVG inside ",
+      "translatedText": ") या अंदर छोटा धुंधला एस. वी. जी. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " before scrolling swaps in the real URL.",
+      "translatedText": " वास्तविक यू. आर. एल. में स्क्रोलिंग अदला-बदली से पहले।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Favicons &amp; Sprites:",
+      "translatedText": "फेविकन्स और स्प्रिट्सः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " Browser ",
+      "translatedText": " ब्राउज़र ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "\n      Because browsers fetch a ",
+      "translatedText": "\n      क्योंकि ब्राउज़र एक प्राप्त करते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": " files, Apple touch icons, and CSS sprite sheets sit in metadata and stylesheets. If you intentionally want brand icons instead, read our guide on ",
+      "translatedText": " फाइल, एप्पल टच आइकन, और सी. एस. एस. स्प्राइट शीट मेटाडेटा और स्टाइलशीट में बैठते हैं। यदि आप जानबूझकर इसके बजाय ब्रांड आइकन चाहते हैं, तो हमारी मार्गदर्शिका पढ़ें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": " beacon and a ",
+      "translatedText": " बीकन और ए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " hero photo through the same image pipeline, knowing ",
+      "translatedText": " उसी छवि पाइपलाइन के माध्यम से नायक फोटो, जानते हुए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "2. How to Filter Icons and Tracking Pixels with Extensions &amp; Online Tools",
+      "translatedText": "2. एक्सटेंशन और ऑनलाइन उपकरणों के साथ आइकन और ट्रैकिंग पिक्सेल को कैसे फ़िल्टर किया जाए",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": " upfront prevents messy exports.\n    ",
+      "translatedText": " अग्रिम रूप से खराब निर्यात को रोकता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Step 1: Enforce Natural Dimension &amp; File-Size Thresholds",
+      "translatedText": "चरण 1: प्राकृतिक आयाम और फाइल-आकार सीमा को लागू करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "\n      Sorting hundreds of downloaded thumbnails manually wastes time. Using a smart extractor lets you reject UI chrome and beacons in memory before building your ZIP.\n    ",
+      "translatedText": "\n      डाउनलोड किए गए सैकड़ों लघुचित्रों को हाथ से क्रमबद्ध करने से समय बर्बाद होता है। एक स्मार्ट एक्सट्रैक्टर का उपयोग करने से आप अपनी ज़िप बनाने से पहले मेमोरी में यू. आई. क्रोम और बीकन को अस्वीकार कर सकते हैं।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "\n      Open the target page with our ",
+      "translatedText": "\n      लक्ष्य पृष्ठ को हमारे साथ खोलें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": ". Apply three filters:\n    ",
+      "translatedText": "तीन फ़िल्टर लागू करें।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": ", or paste a public URL into ",
+      "translatedText": ", या इसमें एक सार्वजनिक यू. आर. एल. चिपकाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Minimum Width &amp; Height (150px–200px):",
+      "translatedText": "न्यूनतम चौड़ाई और ऊँचाई (150 पी. एक्स.-200 पी. एक्स.):",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": " Filter by intrinsic ",
+      "translatedText": " आंतरिक रूप से फ़िल्टर करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": ", not CSS size. A ",
+      "translatedText": "सी. एस. एस. आकार नहीं। ए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": " floor eliminates 1&times;1 pixels, 16&times;16 glyphs, and small avatars.",
+      "translatedText": " फर्श 1 गुना 1 पिक्सेल, 16 गुना 16 ग्लिफ और छोटे अवतारों को हटा देता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "10 KB File-Size Minimum:",
+      "translatedText": "10 के. बी. फाइल-आकार न्यूनतमः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " Retina ",
+      "translatedText": " रेटिना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": " icons often ship at ",
+      "translatedText": " प्रतीक प्रायः जहाज पर भेजे जाते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": " byte minimum strips them without touching photos.",
+      "translatedText": " बाइट्स मिनिमम उन्हें तस्वीरों को छुए बिना काट देता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": ", bypassing low pixel cutoffs. Because flat UI icons compress tightly, a ",
+      "translatedText": ", कम पिक्सेल कटऑफ को दरकिनार करते हुए। क्योंकि सपाट UI आइकन कसकर संपीड़ित करते हैं, a ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Aspect-Ratio Cap:",
+      "translatedText": "पहलू-अनुपात सीमाः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " Rejecting ratios above ",
+      "translatedText": " ऊपर दिए गए अनुपातों को अस्वीकार करना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " drops 1px horizontal dividers and thin gradient bars.",
+      "translatedText": " 1 पी. एक्स. क्षैतिज विभाजक और पतली ढाल पट्टियाँ गिरती हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Step 2: Filter by MIME Type, Format &amp; URL Path",
+      "translatedText": "चरण 2: एम. आई. एम. ई. प्रकार, प्रारूप और यू. आर. एल. पथ द्वारा फ़िल्टर करें",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "\n      Next, refine format toggles inside the ",
+      "translatedText": "\n      इसके बाद, अंदर प्रारूप टॉगल को परिष्कृत करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Image Downloader workspace",
+      "translatedText": "छवि डाउनलोडर कार्यस्थल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " Exclude ",
+      "translatedText": " हटा दें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Disable ICO &amp; Tiny GIFs:",
+      "translatedText": "आई. सी. ओ. और छोटे जी. आई. एफ. को निष्क्रिय करेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": " favicons unconditionally and uncheck ",
+      "translatedText": " फेविकॉन बिना शर्त और बिना जाँच के ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Control SVG Extraction:",
+      "translatedText": "एस. वी. जी. निष्कर्षण को नियंत्रित करेंः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " Toggle off ",
+      "translatedText": " बंद करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " unless capturing animations, as legacy trackers still serve 1&times;1 GIFs.",
+      "translatedText": " जब तक एनिमेशन को कैप्चर नहीं किया जाता है, तब तक लीगेसी ट्रैकर अभी भी 1 जी. आई. एफ. की सेवा करते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Block UI Path Keywords:",
+      "translatedText": "यू. आई. पथ कीवर्ड्स को अवरुद्ध कीजिएः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " Exclude URLs containing ",
+      "translatedText": " सम्मिलित यू. आर. एल. को बाहर करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " for photo-only exports, or filter SVGs by bounding box to keep large diagrams while dropping small button icons.",
+      "translatedText": " केवल फोटो निर्यात के लिए, या छोटे बटन आइकन छोड़ते समय बड़े आरेख रखने के लिए बाउंडिंग बॉक्स द्वारा एस. वी. जी. को फ़िल्टर करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Batch Tip: Preserving Clean Filters Across Multi-URL Jobs",
+      "translatedText": "बैच टिपः मल्टी-यूआरएल नौकरियों में स्वच्छ फ़िल्टरों को संरक्षित करना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Teams extracting large catalogs can review our ",
+      "translatedText": "बड़े कैटलॉग निकालने वाली टीमें हमारी समीक्षा कर सकती हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Pro pricing plans",
+      "translatedText": "प्रो मूल्य निर्धारण योजनाएँ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "3. Filtering the Live DOM &amp; Network Layer via Chrome DevTools",
+      "translatedText": "3. क्रोम डिवटूल्स के माध्यम से लाइव डी. ओ. एम. और नेटवर्क परत को छानना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " for saved filter presets across batch URLs—or read our broader guide on ",
+      "translatedText": " बैच यू. आर. एल. में सहेजे गए फ़िल्टर प्रीसेट के लिए-या इस पर हमारी व्यापक मार्गदर्शिका पढ़ें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Method A: Negative Domain &amp; Size Operators in the Network Panel",
+      "translatedText": "विधि एः नेटवर्क पैनल में नकारात्मक डोमेन और आकार प्रचालक",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": " tab, enable ",
+      "translatedText": " टैब, सक्षम करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": ", select the ",
+      "translatedText": ", चुनें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "\n      When debugging stubborn single-page applications or auditing third-party trackers manually, browser Developer Tools let you inspect and filter image payloads right at the network and DOM boundaries.\n    ",
+      "translatedText": "\n      जिद्दी एकल-पृष्ठ अनुप्रयोगों को डीबग करते समय या तृतीय-पक्ष ट्रैकरों को मैन्युअल रूप से ऑडिट करते समय, ब्राउज़र डेवलपर टूल्स आपको नेटवर्क और डीओएम सीमाओं पर छवि पेलोड का निरीक्षण करने और फ़िल्टर करने देता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "\n      Chrome DevTools natively evaluates ",
+      "translatedText": "\n      क्रोम डेवटूल्स मूल रूप से मूल्यांकन करता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": " filter pill, and reload the page. Paste the following filter expression directly into the Network search bar:\n    ",
+      "translatedText": " गोली को फ़िल्टर करें और पृष्ठ को फिर से लोड करें। निम्नलिखित फ़िल्टर अभिव्यक्ति को सीधे नेटवर्क खोज पट्टी में चिपकाएँः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": " exclusions keeps ad-network beacons out of view even if they return bloated tracking payloads.\n    ",
+      "translatedText": " बहिष्करण विज्ञापन-नेटवर्क बीकन को देखने से बाहर रखते हैं, भले ही वे फूले हुए ट्रैकिंग पेलोड लौटाते हों।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " against the transferred response bytes, instantly hiding 43-byte tracking GIFs, 1&times;1 PNG pixels, and tiny UI sprites. Adding ",
+      "translatedText": " स्थानांतरित प्रतिक्रिया बाइट्स के खिलाफ, तुरंत 43-बाइट ट्रैकिंग जी. आई. एफ., 1 पी. एन. जी. पिक्सेल और छोटे यू. आई. स्प्रिट्स को छिपाएँ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Method B: DevTools Console Script for Clean Image Discovery",
+      "translatedText": "विधि बीः स्वच्छ छवि खोज के लिए डेवटूल्स कंसोल स्क्रिप्ट",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " is critical: cross-origin CDNs without a ",
+      "translatedText": " महत्वपूर्ण हैः एक के बिना क्रॉस-मूल सी. डी. एन. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": " header return ",
+      "translatedText": " हेडर वापसी ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": ", so skipping zero values protects valid third-party photos.\n    ",
+      "translatedText": ", इसलिए शून्य मानों को छोड़ना वैध तृतीय-पक्ष फ़ोटो की रक्षा करता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "4. Automated Filtering in CLI Pipelines: Playwright &amp; Python",
+      "translatedText": "4. सी. एल. आई. पाइपलाइनों में स्वचालित फ़िल्टरिंगः प्लेराइट और पायथन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "\n      To extract a clean, deduplicated list of content images from the rendered DOM while stripping icons, inline Base64 spacers, and tracker endpoints, run this snippet in the ",
+      "translatedText": "\n      आइकन, इनलाइन बेस64 स्पेसर और ट्रैकर एंडप्वाइंट को हटाते समय प्रस्तुत किए गए डी. ओ. एम. से सामग्री छवियों की एक साफ, अनुमानित सूची निकालने के लिए, इस स्निपेट को नीचे चलाएँ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "\n      For engineering teams running scheduled asset backups or building clean visual datasets, filtering at the HTTP response and binary-header layers guarantees zero UI clutter reaches disk.\n    ",
+      "translatedText": "\n      इंजीनियरिंग टीमों के लिए अनुसूचित परिसंपत्ति बैकअप चलाने या स्वच्छ दृश्य डेटासेट बनाने के लिए, एचटीटीपी प्रतिक्रिया और द्विआधारी-हेडर परतों पर फ़िल्टरिंग डिस्क तक शून्य यूआई अव्यवस्था की गारंटी देती है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Aborting Trackers &amp; Filtering Responses in Playwright",
+      "translatedText": "प्लेराइट में ट्रैकर्स और फ़िल्टरिंग प्रतिक्रियाओं को छोड़ना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "\n      In headless Playwright, intercept outgoing requests with ",
+      "translatedText": "\n      हेडलेस प्लेराइट में, आउटगोइंग अनुरोधों को इंटरसेप्ट करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " to abort known telemetry domains before they consume bandwidth, then validate image MIME types and payload byte length inside the ",
+      "translatedText": " ज्ञात टेलीमेट्री डोमेन को बैंडविड्थ का उपभोग करने से पहले निरस्त करने के लिए, फिर छवि एम. आई. एम. ई. प्रकारों और पेलोड बाईट की लंबाई को मान्य करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": " listener:\n    ",
+      "translatedText": " श्रोताः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Post-Download Cleanup with Python &amp; Pillow",
+      "translatedText": "पायथन और तकिए के साथ पोस्ट-डाउनलोड सफाई",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "\n      If you already mirrored a directory with ",
+      "translatedText": "\n      यदि आपने पहले से ही किसी निर्देशिका को प्रतिबिंबित किया है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": " or inherited an unfiltered scrape, run a short Python script using ",
+      "translatedText": " या एक अनफ़िल्टर्ड स्क्रैप विरासत में मिला है, इसका उपयोग करके एक छोटी पायथन स्क्रिप्ट चलाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": " to quarantine any downloaded file smaller than ",
+      "translatedText": " इससे छोटी किसी भी डाउनलोड की गई फ़ाइल को संगरोध करने के लिए ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "—and check our guide on creating a ",
+      "translatedText": "- और एक बनाने पर हमारे गाइड की जाँच करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "website image inventory",
+      "translatedText": "वेबसाइट छवि सूची",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": " to audit what remains:\n    ",
+      "translatedText": " जो बचा है उसका लेखा-जोखा करने के लिएः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "\n      Quarantining junk into ",
+      "translatedText": "\n      कबाड़ को संगरोध में डालना ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "5. Filtering Rules &amp; Method Comparison Matrix",
+      "translatedText": "5. फ़िल्टरिंग नियम और विधि तुलना मैट्रिक्स",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": " instead of deleting immediately lets you recover any small legitimate badge if needed.\n    ",
+      "translatedText": " तुरंत हटाने के बजाय आपको आवश्यकता पड़ने पर किसी भी छोटे वैध बैज को पुनर्प्राप्त करने देता है।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Filtering Rule",
+      "translatedText": "फ़िल्टरिंग नियम",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Noise Eliminated",
+      "translatedText": "शोर हटा दिया गया",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "\n      No single heuristic catches every icon, sprite, and tracking beacon cleanly. Compare how each filtering layer behaves so you can combine the right rules for your stack:\n    ",
+      "translatedText": "\n      हर आइकन, स्प्राइट, और ट्रैकिंग बीकन को कोई भी खोजकर्ता साफ-सुथरे तरीके से नहीं पकड़ता है। तुलना करें कि प्रत्येक फ़िल्टरिंग परत कैसे व्यवहार करती है ताकि आप अपने ढेर के लिए सही नियमों को जोड़ सकेंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "False Positive Risk",
+      "translatedText": "गलत सकारात्मक जोखिम",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "Best Layer",
+      "translatedText": "सर्वश्रेष्ठ परत",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Catches Inline SVGs?",
+      "translatedText": "इनलाइन एस. वी. जी. पकड़ता है?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Intrinsic Dimensions (",
+      "translatedText": "आंतरिक आयाम (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Low (may skip small avatars)",
+      "translatedText": "कम (छोटे अवतार छोड़ सकते हैं)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Via ",
+      "translatedText": "के माध्यम से ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "1&times;1 pixels, 16–64px UI icons, favicons",
+      "translatedText": "1 बार; 1 पिक्सेल, 16-64 px UI आइकन, फेविकॉन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Extension / DOM",
+      "translatedText": "विस्तार/डी. ओ. एम.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "File-Size Floor (",
+      "translatedText": "फाइल आकार का तल (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Low-Medium (tiny WebP logos)",
+      "translatedText": "निम्न-मध्यम (छोटे वेबपी लोगो)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Retina 2x icons, 43-byte GIF beacons",
+      "translatedText": "रेटिना 2x आइकन, 43-बाइट जीआईएफ बीकन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "Network / CLI",
+      "translatedText": "नेटवर्क/सी. एल. आई.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "No (use serialized length)",
+      "translatedText": "नहीं (क्रमबद्ध लंबाई का उपयोग करें)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Domain &amp; Path Blocklist",
+      "translatedText": "डोमेन और पथ अवरोधक सूची",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Ad pixels, ",
+      "translatedText": "विज्ञापन पिक्सेल, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Very Low",
+      "translatedText": "बहुत कम",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "Playwright / Network",
+      "translatedText": "नाटककार/नेटवर्क",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "MIME &amp; Format Allowlist",
+      "translatedText": "एम. आई. एम. ई. और प्रारूप अनुमती सूची",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": ", tracking GIFs, SVGs",
+      "translatedText": ", जी. आई. एफ., एस. वी. जी. पर नज़र रखना",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "Low (drops vector art if excluded)",
+      "translatedText": "निम्न (ड्रॉप वेक्टर आर्ट यदि बाहर रखा गया है)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Yes (blocks ",
+      "translatedText": "हाँ (ब्लॉक) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Extension / CLI",
+      "translatedText": "विस्तार/सी. एल. आई.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "Aspect Ratio &amp; DOM Context",
+      "translatedText": "पहलू अनुपात और डी. ओ. एम. संदर्भ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": "1px dividers, ",
+      "translatedText": "1 पी. एक्स. विभाजक, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": " icons",
+      "translatedText": " आइकन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "Low (adjust for panoramas)",
+      "translatedText": "कम (पैनोरमा के लिए समायोजित करें)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "6. Edge Cases &amp; Troubleshooting False Positives",
+      "translatedText": "6. गंभीर मामले और गलत सकारात्मक मामलों का निवारण",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "DOM / Console",
+      "translatedText": "डी. ओ. एम./कंसोल",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Lazy-Loaded ",
+      "translatedText": "आलसी-भारित ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "\n      Watch for these four production pitfalls when tuning icon and pixel filters:\n    ",
+      "translatedText": "\n      आइकन और पिक्सेल फिल्टर को ट्यून करते समय इन चार उत्पादन नुकसानों पर ध्यान देंः\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": " Stubs:",
+      "translatedText": " स्टबः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": " and defers the real URL in ",
+      "translatedText": " और वास्तविक यू. आर. एल. को टाल देता है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": " If an image puts a Base64 GIF in ",
+      "translatedText": " यदि कोई छवि बेस64 जी. आई. एफ. लगाती है ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "our browser extension",
+      "translatedText": "हमारा ब्राउज़र एक्सटेंशन",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": ", filtering before scrolling drops real photos. Scroll first or use ",
+      "translatedText": ", स्क्रॉल करने से पहले फ़िल्टर करना वास्तविक फ़ोटो गिरा देता है। पहले स्क्रॉल करें या उपयोग करें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": " to resolve deferred URLs.",
+      "translatedText": " विलंबित यू. आर. एल. को हल करने के लिए।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Large CSS Sprite Sheets:",
+      "translatedText": "बड़ी सी. एस. एस. स्प्राइट शीट्सः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": " Multi-icon sprite PNGs can measure ",
+      "translatedText": " मल्टी-आइकन स्प्राइट पी. एन. जी. माप सकते हैं। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": " and weigh ",
+      "translatedText": " और वजन करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": ". Add filename exclusions for ",
+      "translatedText": ". के लिए फ़ाइल नाम बहिष्करण जोड़ें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": " Measure inline ",
+      "translatedText": " इनलाइन को मापें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Inline SVGs Without Intrinsic Size:",
+      "translatedText": "आंतरिक आकार के बिना इनलाइन एस. वी. जी.:",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": " elements with ",
+      "translatedText": " तत्वों के साथ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Ultra-Wide Hero Banners:",
+      "translatedText": "अल्ट्रा-वाइड हीरो बैनरः",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": " and skip vectors inside ",
+      "translatedText": " और वेक्टरों को अंदर छोड़ दें ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": " Panoramic headers can exceed a ",
+      "translatedText": " पैनोरैमिक हेडर एक से अधिक हो सकते हैं ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": " ratio; raise your aspect-ratio cap to ",
+      "translatedText": " अनुपात; अपनी पहलू-अनुपात सीमा को बढ़ाएँ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": " when archiving full-bleed banners.",
+      "translatedText": " जब पूर्ण रक्त वाले बैनर संग्रहित किए जाते हैं।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "Combine ",
+      "translatedText": "संयोजन करें। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Recommended Default Preset",
+      "translatedText": "अनुशंसित पूर्वनिर्धारित",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": ", while blocking ",
+      "translatedText": ", अवरुद्ध करते समय ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "What minimum image dimensions best filter out website icons and tracking pixels?",
+      "translatedText": "वेबसाइट आइकन और ट्रैकिंग पिक्सेल को कौन से न्यूनतम छवि आयाम सबसे अच्छा फ़िल्टर करते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Setting both minimum natural width and minimum natural height to 150px–200px removes all 1x1 tracking pixels, 16px–48px navigation icons, and small rating badges while keeping editorial thumbnails and product photography intact.",
+      "translatedText": "न्यूनतम प्राकृतिक चौड़ाई और न्यूनतम प्राकृतिक ऊंचाई दोनों को 150 पी. एक्स.-200 पी. एक्स. पर सेट करने से सभी 1x1 ट्रैकिंग पिक्सेल, 16 पी. एक्स.-48 पी. एक्स. नेविगेशन आइकन और छोटे रेटिंग बैज को हटा दिया जाता है, जबकि संपादकीय लघुचित्र और उत्पाद फोटोग्राफी को अक्षुण्ण रखा जाता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "How do I identify a 1x1 tracking pixel before downloading images?",
+      "translatedText": "छवियाँ डाउनलोड करने से पहले मैं 1x1 ट्रैकिंग पिक्सेल की पहचान कैसे करूं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "Check the image's naturalWidth and naturalHeight in the DOM (both equal 1 or 0), inspect the response size in DevTools Network (typically under 1 KB), and watch for analytics endpoints such as /tr, /collect, doubleclick.net, or google-analytics.com.",
+      "translatedText": "डी. ओ. एम. में छवि की प्राकृतिक चौड़ाई और प्राकृतिक ऊंचाई की जाँच करें (दोनों 1 या 0 के बराबर), देव टूल्स नेटवर्क में प्रतिक्रिया आकार का निरीक्षण करें (आमतौर पर 1 के. बी. के तहत), और विश्लेषणात्मक अंतिम बिंदुओं जैसे/टी. आर.,/संग्रह, doubleclick.net, या google-analytics.com के लिए देखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "Why do lazy-loaded websites look like they only have 1x1 placeholder GIFs?",
+      "translatedText": "आलसी वेबसाइटों को ऐसा क्यों लगता है कि उनके पास केवल 1x1 प्लेसहोल्डर जीआईएफ हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Many sites place a 1x1 Base64 GIF stub in the src attribute and defer the real high-resolution URL inside data-src or IntersectionObserver callbacks. Always scroll through the page or hydrate lazy attributes before running your dimension filter.",
+      "translatedText": "कई साइटें एस. आर. सी. विशेषता में 1x1 बेस64 जी. आई. एफ. स्टब रखती हैं और डेटा-एस. आर. सी. या इंटरसेक्शनऑब्सर्वर कॉलबैक के अंदर वास्तविक उच्च-रिज़ॉल्यूशन यू. आर. एल. को टाल देती हैं। अपने आयाम फ़िल्टर को चलाने से पहले हमेशा पृष्ठ पर स्क्रॉल करें या आलसी विशेषताओं को हाइड्रेट करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "Can I filter out icons while keeping large SVG illustrations or logos?",
+      "translatedText": "क्या मैं बड़े एस. वी. जी. चित्र या लोगो रखते हुए प्रतीकों को छान सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": "Yes. Measure inline and external SVGs by rendered bounding-box dimensions (for example, keeping SVGs >= 200px wide) and exclude vectors located inside button, nav, or aria-hidden UI containers.",
+      "translatedText": "हां। इनलाइन और बाहरी एस. वी. जी. को बाउंडिंग-बॉक्स आयामों द्वारा मापें (उदाहरण के लिए, एस. वी. जी.> = 200 पी. एक्स. चौड़ा रखते हुए) और बटन, एनएवी, या आरिया-हिडन यू. आई. कंटेनरों के अंदर स्थित वैक्टर को बाहर रखें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": "How do I exclude tracking pixels in Chrome DevTools Network without an extension?",
+      "translatedText": "मैं बिना किसी विस्तार के क्रोम डेवटूल्स नेटवर्क में ट्रैकिंग पिक्सेल को कैसे हटा सकता हूँ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "Open the Network panel, click the Img filter, and type larger-than:10k along with negative domain filters such as -domain:*.google-analytics.com -domain:www.facebook.com to hide small beacons and telemetry requests.",
+      "translatedText": "नेटवर्क पैनल खोलें, आईएमजी फिल्टर पर क्लिक करें, और छोटे बीकन और टेलीमेट्री अनुरोधों को छिपाने के लिए नकारात्मक डोमेन फिल्टर जैसे-डोमैनः *. गूगल-analytics.com-डोमैनः www.facebook.com के साथ 10के से बड़ा टाइप करें।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": "Does filtering by file size alone remove all UI icons?",
+      "translatedText": "क्या अकेले फ़ाइल आकार द्वारा फ़िल्टर करने से सभी यू. आई. आइकन हटा दिए जाते हैं?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:215": {
+      "id": "text:215",
+      "kind": "text",
+      "sourceText": "Usually, yes for small 1 KB–4 KB icons, but high-resolution PNG sprite sheets or uncompressed 3x Retina badges can exceed 15 KB. Combining a 10 KB file-size floor with a 200x200px dimension threshold and URL path exclusions provides much cleaner results.",
+      "translatedText": "आम तौर पर, छोटे 1 के. बी.-4 के. बी. आइकन के लिए हां, लेकिन उच्च-रिज़ॉल्यूशन पी. एन. जी. स्प्राइट शीट या असंकुचित 3x रेटिना बैज 15 के. बी. से अधिक हो सकते हैं। 10 के. बी. फ़ाइल आकार के फर्श को 200x200पी. एक्स. आयाम सीमा और यू. आर. एल. पथ बहिष्करण के साथ जोड़ना अधिक स्वच्छ परिणाम प्रदान करता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": " URIs, and analytics hosts. This removes 98%+ of UI chrome and tracking pixels cleanly.",
+      "translatedText": " यू. आर. आई. और एनालिटिक्स होस्ट करते हैं। यह 98 प्रतिशत से अधिक यू. आई. क्रोम और ट्रैकिंग पिक्सेल को साफ-सुथरे तरीके से हटा देता है।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}
