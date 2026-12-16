@@ -22,7 +22,8 @@ import { LanguageRegistry } from '../lib/translation/language-registry.js';
 import {
   extractTranslatableSegments,
   injectNavigationAndAlternates,
-  renderLocalizedHtml
+  renderLocalizedHtml,
+  sanitizeTranslatedTextNode
 } from '../lib/translation/html-processor.js';
 import {
   generateMultilingualSitemap,
@@ -158,6 +159,14 @@ test('Glossary & placeholders survive protection and restoration', () => {
   const bracketDropRestored = restoreTokens('हमें [[1] पर संपर्क करें। [[0] देखें।', emailCase.tokens);
   assert.equal(bracketDropRestored.missingTokens.length, 0);
   assert.equal(bracketDropRestored.text, 'हमें admin@imagedownloader.org पर संपर्क करें। https://imagedownloader.org/about देखें।');
+
+  // HTML entities are decoded before MT and malformed MT output is sanitized on HTML render
+  const entityMasked = protectTokens('Card on 8.5&times;11-inch page &rarr; &copy; 2026', glossary, 'hi');
+  assert.equal(entityMasked.maskedText, 'Card on 8.5×11-inch page → © 2026');
+  assert.equal(
+    sanitizeTranslatedTextNode('8.5&times पर <आई. डी. 1> &copy; 2026'),
+    '8.5&amp;times पर &lt;आई. डी. 1&gt; &copy; 2026'
+  );
 });
 
 test('HTML processor sets lang, dir=rtl, self-canonical, hreflang, and avoids broken switcher links', () => {
