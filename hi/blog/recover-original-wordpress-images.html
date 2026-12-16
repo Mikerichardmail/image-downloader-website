@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Hindi (hi) | status: needs_review | humanReviewed: false -->
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें (पूर्ण-समाधान गाइड)। imagedownloader.org</title>
+  <meta name="description" content="मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए-WxH और-स्केल किए गए प्रत्यय को अलग करना, REST API को क्वेरी करना और फ़ाइलों को सत्यापित करना सीखें। आज ही हमारे मुफ्त उपकरण को आज़माएँ।" />
+  <meta name="keywords" content="मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें, वर्डप्रेस पूर्ण आकार की छवि यूआरएल, स्केल किए गए प्रत्यय वर्डप्रेस को हटा दें, डब्ल्यूपी-सामग्री मूल छवि अपलोड करती है, वर्डप्रेस रेस्ट एपीआई मीडिया" />
+  <link rel="canonical" href="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें (पूर्ण-रिज़ॉल्यूशन गाइड)" />
+  <meta property="og:description" content="मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए-WxH और-स्केल किए गए प्रत्यय को अलग करना, REST API को क्वेरी करना और फ़ाइलों को सत्यापित करना सीखें। आज ही हमारे मुफ्त उपकरण को आज़माएँ।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें (पूर्ण-रिज़ॉल्यूशन गाइड)" />
+  <meta name="twitter:description" content="मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए-WxH और-स्केल किए गए प्रत्यय को अलग करना, REST API को क्वेरी करना और फ़ाइलों को सत्यापित करना सीखें। आज ही हमारे मुफ्त उपकरण को आज़माएँ।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "घर।",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ब्लॉग",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें",
+        "item": "https://imagedownloader.org/blog/recover-original-wordpress-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें (पूर्ण-रिज़ॉल्यूशन गाइड)",
+    "description": "मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए-WxH और-स्केल किए गए प्रत्यय को अलग करना, REST API को क्वेरी करना और फ़ाइलों को सत्यापित करना सीखें। आज ही हमारे मुफ्त उपकरण को आज़माएँ।",
+    "image": "https://imagedownloader.org/og/recover-original-wordpress-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/hi/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें",
+    "description": "मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए चरण-दर-चरण तकनीकी गाइड-WxH और-स्केल किए गए प्रत्यय को हटाकर, CDN को खोलकर, WP REST API से पूछताछ करके, और WP-CLI के माध्यम से निर्यात करके।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "किनारे के सी. डी. एन. और ऑप्टिमाइज़र यू. आर. एल. को हटा दें",
+        "text": "अंतर्निहित/डब्ल्यू. पी.-सामग्री/अपलोड/पथ को उजागर करने के लिए जेटपैक फोटॉन उपसर्ग (i0.wp.com), क्लाउडफ्लेयर/सी. डी. एन.-सी. जी. आई./इमेज/सेगमेंट, शॉर्टपिक्सेल/स्पाई/पाथ, और ट्रेलिंग. वेब. पी. एक्सटेंशन को हटा दें।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "स्ट्रिप वर्डप्रेस आयाम और-स्केल किए गए प्रत्यय",
+        "text": "- 1 जैसे टकराव काउंटरों को संरक्षित करते हुए फ़ाइल विस्तार से पहले पीछे-डब्ल्यूएक्सएच आयाम,-स्केल्ड,-रोटेटेड, या-ई एपोक संपादक टैग हटा दें।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "वर्डप्रेस रेस्ट एपीआई या सर्वर पोस्टमेटा से पूछताछ करें",
+        "text": "सार्वजनिक साइटों पर media_details.original_image के लिए/wp-json/wp/v2/मीडिया का निरीक्षण करें, या जब आपके पास सर्वर पहुंच हो तो WP-CLI के माध्यम से wp _ गेट _ ओरिजिनल _ इमेज _ पाथ () चलाएं।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "एच. टी. टी. पी. शीर्षक और थोक निर्यात की जाँच करें",
+        "text": "एच. टी. टी. पी. 200, छवि/* सामग्री-प्रकार, और बड़े बाइट आकार की पुष्टि करने के लिए एच. टी. टी. पी. हेड जांच चलाएँ, या ज़िप के रूप में पूर्ण-रिज़ॉल्यूशन दीर्घाओं को फ़िल्टर और डाउनलोड करने के लिए imagedownloader.org एक्सटेंशन का उपयोग करें।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "मैं लघुचित्र यू. आर. एल. से मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करूं?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "फ़ाइल विस्तार के तुरंत पहले पीछे के आयाम प्रत्यय जैसे-300x200 या-1024x683 को अंदर/डब्ल्यू. पी.-सामग्री/अपलोड/से हटा दें। यदि परिणामी फ़ाइल नाम अभी भी-स्केल में समाप्त होता है, तो मूल सर्वर से पूर्ण अप्रकाशित अपलोड का अनुरोध करने के लिए-स्केल को भी हटा दें।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "हटाने-स्केल कभी-कभी 404 नहीं मिली त्रुटि क्यों देता है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "जबकि वर्डप्रेस 5.3 + अनसेल्ड मास्टर को डिफ़ॉल्ट रूप से-स्केल्ड डेरिवेटिव के साथ रखता है, डिस्क-सेविंग प्लगइन जैसे इमसैनिटी या होस्ट क्लीनअप स्क्रिप्ट अक्सर मूल अपलोड को हटा देते हैं। उस स्थिति में,-स्केल्ड 2560पीएक्स फ़ाइल तब तक होस्ट की गई उच्चतम रिज़ॉल्यूशन होती है जब तक कि सर्वर पर एक ऑप्टिमाइज़र बैकअप मौजूद न हो।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "जब जेटपैक या क्लाउडफ्लेयर यू. आर. एल. को संशोधित करता है तो मुझे मूल वर्डप्रेस छवियाँ कैसे मिल सकती हैं?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "स्ट्रिप प्रॉक्सी उपसर्ग जैसे https://i0.wp.com/ और जेटपैक के लिए क्वेरी पैरामीटर जैसे \"आकार बदलें = या\" फिट करें = \", या क्लाउडफ्लेयर छवि आकार बदलने के लिए/cdn-cgi/छवि /.../खंड हटाएं। एक बार जब आपके पास साफ/डब्ल्यूपी-सामग्री/अपलोड/यूआरएल हो, तो किसी भी-डब्ल्यूएक्सएच या-स्केल किए गए प्रत्यय को हटा दें।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "क्या वर्डप्रेस आर. ई. एस. टी. ए. पी. आई. अप्रकाशित मूल फ़ाइल नाम को प्रकट कर सकता है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "हां। सार्वजनिक संलग्नक के लिए पूछताछ/डब्ल्यू. पी.-जे. एस. एन./डब्ल्यू. पी./वी. 2. मीडिया स्रोत यू. आर. एल. और मीडिया विवरण देता है। जब वर्डप्रेस एक-स्केल की गई प्रति उत्पन्न करता है, तो media_details.original_image फ़ील्ड उसी अपलोड निर्देशिका के अंदर बिना सील किए मास्टर का सटीक फ़ाइल नाम संग्रहीत करता है।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "वर्डप्रेस सर्वर बैकअप या माइग्रेशन के दौरान मैं लघुचित्र फसलों को डाउनलोड करने से कैसे बचूं?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "केवल _ डब्ल्यू. पी. _ अटैचमेंट _ मेटाडेटा में ट्रैक की गई पंजीकृत मूल फ़ाइलों को निर्यात करने के लिए डब्ल्यू. पी. _ गेट _ ओरिजिनल _ इमेज _ पाथ () के साथ डब्ल्यू. पी.-सी. एल. आई. का उपयोग करें, या नए होस्ट पर डब्ल्यू. पी. मीडिया रीजेनरेट चलाने से पहले-डब्ल्यू. एक्स. एच.,-स्केल और-रोटेटेड फ़ाइल नामों को बाहर करने के लिए खोज के साथ एक स्थिर बैकअप को फ़िल्टर करें।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "वर्डप्रेस. जे. पी. जी. यू. आर. एल. मेरे ब्राउज़र में वेबपी फ़ाइल के रूप में क्यों सहेजा जाता है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ऑप्टिमाइजेशन प्लगइन एनगिन्क्स या क्लाउडफ्लेयर को एक्सेप्ट रिक्वेस्ट हेडर का निरीक्षण करने और मूल. जे. पी. जी. यू. आर. एल. के तहत वेबपी बाइट्स की सेवा करने के लिए कॉन्फ़िगर करते हैं। आप एक्सेप्टः इमेज/जे. पी. ई. जी., इमेज/पी. एन. जी., */* सी. यू. आर. एल. में भेजकर या imagedownloader.org के साथ एक्सपोर्ट पर परिवर्तित करके सही जे. पी. ई. जी. द्विआधारी प्राप्त कर सकते हैं।"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <meta property="og:locale" content="hi_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/hi/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org लोगो" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/hi/">घर।</a></li>
+        <li><a href="/hi/chrome-extension">क्रोम एक्सटेंशन</a></li>
+        <li><a href="/hi/firefox-extension">फ़ायरफ़ॉक्स एडन</a></li>
+        <li><a href="/hi/pricing">कीमत निर्धारण</a></li>
+        <li><a href="/hi/blog">ब्लॉग</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>HI</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/recover-original-wordpress-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/recover-original-wordpress-images" hreflang="hi" class="active">हिन्दी (HI)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">विस्तार संस्थापित करें</a>
+        <a href="/hi/pricing" class="btn btn-outline-cyan">प्रो प्राप्त करें</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">सी. एम. एस. और पुनर्प्राप्ति imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करें (पूर्ण-रिज़ॉल्यूशन गाइड)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org टीम द्वारा</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>दिसंबर 2026 को अद्यतन किया गया</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 मिनट पढ़ें</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">त्वरित उत्तरः मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      करने के लिए। <strong>मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें</strong>, स्ट्रिप उत्पन्न आकार प्रत्यय जैसे कि <code>-300x200</code>, <code>-1024x683</code>, या <code>-scaled</code> फाइल के विस्तार से पहले <code>/wp-content/uploads/</code>, सी. डी. एन. प्रॉक्सी को खोल दें जैसे <code>i0.wp.com</code>, या पूछताछ <code>/wp-json/wp/v2/media</code> के लिए <code>original_image</code> मेटाडेटा। पूरी दीर्घाओं या प्रवास के लिए, इसके साथ पूर्ण आकार की परिसंपत्तियों को स्कैन और निर्यात करें। <a href="/hi/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">विषय-वस्तु की तालिका</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-wordpress-stores-image-variants" style="color: #06b6d4; text-decoration: none;">1. वर्डप्रेस कैसे छवि व्युत्पन्न उत्पन्न करता है और संग्रहीत करता है</a></li>
+      <li><a href="#strip-wordpress-filename-suffixes" style="color: #06b6d4; text-decoration: none;">2. स्ट्रिप आयाम,-स्केल और सी. डी. एन. प्रत्यय सुरक्षित रूप से</a></li>
+      <li><a href="#query-wp-rest-api-and-sitemaps" style="color: #06b6d4; text-decoration: none;">3. वर्डप्रेस रेस्ट एपीआई और साइटमैप के माध्यम से मास्टर यूआरएल निकालें।</a></li>
+      <li><a href="#recover-wordpress-images-server-side" style="color: #06b6d4; text-decoration: none;">4. बैक-अप, डब्ल्यू. पी.-सी. एल. आई. और पोस्टमेटा से मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें।</a></li>
+      <li><a href="#bulk-recovery-and-verification-workflow" style="color: #06b6d4; text-decoration: none;">5. थोक सत्यापन, उपकरण और विधि की तुलना</a></li>
+      <li><a href="#troubleshooting-missing-originals" style="color: #06b6d4; text-decoration: none;">6. समस्या निवारण गुम मूल, 404 और वेबपी पुनर्लेखन</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. अक्सर पूछे जाने वाले प्रश्न</a></li>
+    </ul>
+  </div>
+
+  <section id="how-wordpress-stores-image-variants" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. वर्डप्रेस कैसे छवि व्युत्पन्न उत्पन्न करता है और संग्रहीत करता है</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      जब आप वर्डप्रेस मीडिया लाइब्रेरी में एक उच्च-रिज़ॉल्यूशन वाली तस्वीर अपलोड करते हैं, तो सी. एम. एस. शायद ही कभी पोस्ट सामग्री के अंदर उस सटीक द्विआधारी को प्रदान करता है। इसके बजाय, यह कई आकार बदलने वाले व्युत्पन्न को वर्डप्रेस मीडिया लाइब्रेरी में लिखते हैं। <code>/wp-content/uploads/YYYY/MM/</code> और प्रतिक्रियाशील सम्मिलित करता है <code>srcset</code> छोटी फसलों की ओर इशारा करते हुए मार्कअप। सीखना कि कैसे <strong>मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें</strong> वर्डप्रेस अंतर्ग्रहण और संपादन के दौरान बनाए गए प्रत्येक फ़ाइल नाम सम्मेलन को समझने के साथ शुरू होता है।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      मानक स्थापना पर, एक एकल अपलोड का नाम दिया जाता है <code>product-shot.jpg</code> (उदाहरण के लिए, 4000 × 3000 पिक्सेल) डिस्क पर कई अलग-अलग फाइलों का उत्पादन करता हैः
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>मुख्य मध्यवर्ती आकारः</strong> वर्डप्रेस उत्पन्न करता है <code>thumbnail</code> (<code>-150x150</code>), <code>medium</code> (<code>-300x225</code>), <code>medium_large</code> (<code>-768x576</code>), और <code>large</code> (<code>-1024x768</code>), प्लस <code>1536x1536</code> और <code>2048x2048</code> प्रतिक्रियाशील आकार।</li>
+      <li><strong>थीम और वू-कॉमर्स फसलेंः</strong> थीम अपन इच्छानुसार आकार पंजीकृत करैत अछि। <code>add_image_size()</code>, जैसे प्रत्यय जोड़ना <code>-600x600</code> या <code>-1200x630</code>.</li>
+      <li><strong>वर्डप्रेस 5.3 + <code>-scaled</code> सीमाः</strong> 2560पीएक्स से अधिक छवियों का आकार घटाया जाता है <code>product-shot-scaled.jpg</code> सार्वजनिक "पूर्ण" यू. आर. एल. के रूप में, जबकि <code>product-shot.jpg</code> डिस्क पर असंबद्ध रहता है।</li>
+      <li><strong>संपादक और रोटेशन टोकनः</strong> मीडिया लाइब्रेरी संपादन एक युग का टैग जोड़ता है जैसे <code>-e1733619204112</code>; EXIF अभिविन्यास सुधार एक बनाते हैं <code>-rotated</code> फाइल.</li>
+      <li><strong>टक्कर काउंटरः</strong> फाइल नामों की प्रतिकृति संलग्न करें <code>-1</code> आयाम प्रत्यय से पहले (<code>product-shot-1-300x225.jpg</code>), बनाना <code>product-shot-1.jpg</code> आधार फ़ाइल।</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      यदि किसी ब्लॉग फोटो पर राइट-क्लिक करने से एक नरम 768 पी. एक्स. फ़ाइल बच जाती है, तो समीक्षा करें। <a href="/hi/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">डाउनलोड की गई छवियाँ धुंधली क्यों दिखती हैं</a> और हमारी व्यापक मार्गदर्शिका <a href="/hi/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">लघुचित्रों के बजाय पूर्ण आकार की छवियाँ ढूंढें</a> नीचे वर्डप्रेस-विशिष्ट निष्कर्षण में गोता लगाने से पहले।
+    </p>
+  </section>
+
+  <section id="strip-wordpress-filename-suffixes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. स्ट्रिप आयाम,-स्केल और सी. डी. एन. प्रत्यय सुरक्षित रूप से</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      लगभग 80 प्रतिशत सार्वजनिक वर्डप्रेस साइटों पर, अनक्रॉप्ड मास्टर प्रस्तुत लघुचित्र के समान ही निर्देशिका में बैठता है। यू. आर. एल. परिवर्तन को उलटने से आप बिना प्रशासक पहुंच के सीधे अपने ब्राउज़र या टर्मिनल में मूल वर्डप्रेस छवियों को पुनर्प्राप्त कर सकते हैं।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">पुनर्लेखन-WxH,-स्केल, और-घुमाया गया फ़ाइल नाम</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      DevTools: turning में यू. आर. एल. का निरीक्षण करें। <code>studio-desk-1024x683.jpg</code> में <code>studio-desk.jpg</code> या हटाना <code>-scaled</code> से <code>studio-desk-scaled.jpg</code> अक्सर 2560 पी. एक्स. की सीमा से वापस 5000 पी. एक्स. + अपलोड में अक्षुण्ण ए. एक्स. आई. एफ. डेटा के साथ कूद जाता है।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      दो किनारे वाले मामलों को देखें-कभी भी स्ट्रिप टक्कर काउंटर की तरह न करें <code>-1</code>, और ध्यान दें कि केवल हटाना <code>-768x512</code> से <code>photo-e1733619204112-768x512.jpg</code> स्ट्रिपिंग करते हुए संपादित मास्टर को उपज देता है <code>-e1733619204112-768x512</code> पूर्व-संपादन अपलोड को लक्षित करता है।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">जेटपैक फोटॉन, क्लाउडफ्लेयर और ऑप्टिमाइज़र सी. डी. एन. को खोल रहे हैं</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      प्रदर्शन प्लगइन वर्डप्रेस अपलोड पथ को किनारे के प्रॉक्सी यू. आर. एल. के अंदर लपेटते हैं। आयाम प्रत्यय को हटाने से पहले इन परतों को हटा देंः
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>जेटपैक साइट त्वरक (<code>i0.wp.com</code> - <code>i3.wp.com</code>):</strong> हटा दें <code>https://i0.wp.com/</code> उपसर्ग और स्ट्रिप क्वैरी पैरामीटर जैसे <code>?fit=1200%2C800&amp;ssl=1</code> या <code>?resize=600%2C400</code> मूल एच. टी. टी. पी. एस. यू. आर. एल. का पुनर्निर्माण करना।</li>
+        <li><strong>क्लाउडफ्लेयर छवि आकार बदलनाः</strong> हटा दें। <code>/cdn-cgi/image/width=800,format=auto,quality=80/</code> तुरंत पहले का पथ खंड <code>wp-content/uploads/...</code>.</li>
+        <li><strong>लघु पिक्सेल अनुकूली छवियाँ (<code>cdn.shortpixel.ai</code>):</strong> पैरामीटर ब्लॉक के बाद मूल यू. आर. एल. निकालें (उदाहरण के लिए, इसके बाद) <code>/spai/w_800+q_glossy+ret_img+to_webp/</code>).</li>
+        <li><strong>ई. डब्ल्यू. डब्ल्यू. डब्ल्यू./वेब. पी. एक्सप्रेस दोहरा विस्तारः</strong> यदि कोई यू. आर. एल. समाप्त होता है <code>photo-768x512.jpg.webp</code> या <code>photo-768x512.png.webp</code>, दोनों को पीछे छोड़ दें <code>.webp</code> और <code>-768x512</code> परीक्षण के लिए प्रत्यय <code>photo.jpg</code>.</li>
+      </ul>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      सक्रिय पृष्ठ पर सभी वर्डप्रेस अपलोड यू. आर. एल. को निकालने और स्वचालित रूप से स्वच्छ उम्मीदवार मूल यू. आर. एल. उत्पन्न करने के लिए क्रोम या फ़ायरफ़ॉक्स देवटूल कंसोल में इस केवल-पढ़ने वाले अंश को चलाएँः
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>const candidates = new Set();
+const normalizeWpUrl = (raw) =&gt; {
+  try {
+    let clean = raw.replace(/^https?://i[0-3].wp.com//i, 'https://');
+    clean = clean.replace(//cdn-cgi/image/[^/]+//i, '/');
+    clean = clean.replace(/^https?://cdn.shortpixel.ai/spai/[^/]+//i, '');
+    const u = new URL(clean, location.href);
+    u.search = '';
+    u.pathname = u.pathname
+      .replace(/(.(?:jpe?g|png|gif)).webp$/i, '$1')
+      .replace(/(?:-d+xd+|-scaled|-rotated|-ed{10,14})+(?=.[a-z0-9]+$)/gi, '');
+    return u.href;
+  } catch { return null; }
+};
+document.querySelectorAll('img, source, a[href*="/wp-content/uploads/"]').forEach(el =&gt; {
+  const vals = [el.src, el.href, el.dataset?.src, el.dataset?.large_image, el.srcset];
+  vals.filter(Boolean).flatMap(v =&gt; v.split(',').map(s =&gt; s.trim().split(/s+/)[0])).forEach(url =&gt; {
+    if (url.includes('/wp-content/uploads/')) {
+      const orig = normalizeWpUrl(url);
+      if (orig) candidates.add(orig);
+    }
+  });
+});
+console.table([...candidates]);</code></pre>
+  </section>
+
+  <section id="query-wp-rest-api-and-sitemaps" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. वर्डप्रेस रेस्ट एपीआई और साइटमैप के माध्यम से मास्टर यूआरएल निकालें।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      फ्रंट-एंड टेम्पलेट अक्सर बेकार फ़ाइल नामों को छुपाते हैं या आलसी स्लाइडर्स के माध्यम से छवियों को लोड करते हैं। एच. टी. एम. एल. पोस्ट को पोस्ट द्वारा स्क्रैप करने के बजाय, वर्डप्रेस के अंतर्निहित जे. एस. ओ. एन. एंडप्वाइंट और एक्स. एम. एल. साइटमैप से सीधे सी. एम. एस. कैटलॉग से पूर्ण-रिज़ॉल्यूशन मीडिया की गणना करने के लिए पूछताछ करें।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">स्रोत _ यू. आर. एल. और मूल _ छवि के लिए पूछताछ/डब्ल्यू. पी.-जे. एस. एन./डब्ल्यू. पी./वी. 2/मीडिया</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      अधिकांश सार्वजनिक वर्डप्रेस संस्थापनाएँ यहाँ आरईएसटी एपीआई को उजागर करती हैं। <code>/wp-json/wp/v2/media</code>. जे. एस. ओ. एन. सरणी में प्रत्येक वस्तु में शामिल हैं <code>source_url</code> (आमतौर पर पूर्ण या <code>-scaled</code> यू. आर. एल.) प्लस ए <code>media_details</code> ऑब्जेक्ट। जब वर्डप्रेस 5.3 + ने एक बनाया <code>-scaled</code> संस्करण, <code>media_details.original_image</code> उसी अपलोड फ़ोल्डर के अंदर सटीक बिना मुहर वाली फ़ाइल का नाम रिकॉर्ड करता है।
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -s "https://example.com/wp-json/wp/v2/media?per_page=100&amp;page=1"   | jq -r '.[] | .source_url as $src | if .media_details.original_image then ($src | sub("[^/]+$"; .media_details.original_image)) else $src end'</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      जाँच करें <code>X-WP-TotalPages</code> बड़े पुस्तकालयों को पेजिनेट करने के लिए हेडर, या के साथ फ़िल्टर करें <code>?parent=POST_ID</code> एक लेख के माध्यम के लिए। यदि आर. ई. एस. टी. अभिगम एच. टी. टी. पी. 401 या 403 देता है, तो इसके बजाय एक्स. एम. एल. अंतिम बिंदुओं का उपयोग करें।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">एक्स. एम. एल. साइटमैप, संलग्नक पृष्ठ और आर. एस. एस. फ़ीड की जाँच करना</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>वर्डप्रेस कोर और एस. ई. ओ. साइटमैपः</strong> निरीक्षण करें। <code>/wp-sitemap.xml</code> या <code>/sitemap_index.xml</code> (योआस्ट एस. ई. ओ. और रैंक मैथ). पोस्ट साइटमैप में अक्सर शामिल होते हैं <code>&lt;image:loc&gt;</code> अनक्रॉप की गई विशेष छवियों की ओर इशारा करते हुए टैग, जबकि <code>attachment-sitemap.xml</code> स्वतंत्र मीडिया पृष्ठों को सूचीबद्ध करता है।</li>
+      <li><strong>संलग्नक पर्मालिंकः</strong> दौरा कर रहे हैं। <code>https://example.com/?attachment_id=1234</code> अक्सर एक अनक्रॉप्ड प्रस्तुत करता है <code>&lt;a href&gt;</code> लिंक या <code>og:image</code> मेटा टैग सीधे मास्टर फ़ाइल की ओर इशारा करता है।</li>
+      <li><strong>आर. एस. एस. और एटम फ़ीडः</strong> जोड़ें। <code>/feed/</code> किसी भी पोस्ट या श्रेणी के यू. आर. एल. में; सिंडिकेशन फ़ीड अक्सर पूर्ण आकार की फ़ाइलों को एम्बेड करते हैं। <code>&lt;media:content&gt;</code> या <code>&lt;enclosure&gt;</code> टैग तब भी लगाए जाते हैं जब वेब थीम उन्हें आक्रामक रूप से पेश करती है।</li>
+    </ul>
+  </section>
+
+  <section id="recover-wordpress-images-server-side" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. बैक-अप, डब्ल्यू. पी.-सी. एल. आई. और पोस्टमेटा से मूल वर्डप्रेस छवियों को पुनर्प्राप्त करें।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      जब आप बचाव या स्थानांतरण के दौरान सर्वर को नियंत्रित करते हैं, तो यू. आर. एल. का अनुमान लगाने के बजाय मास्टर सर्वर-साइड निकालें। <a href="/hi/blog/website-image-inventory" style="color: #38bdf8;">वेबसाइट छवि सूची गाइड</a> और <a href="/hi/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">वेबसाइट माइग्रेशन इमेज क्यू. ए. चेकलिस्ट</a> प्रक्षेपण से पहले।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">डब्ल्यू. पी.-सी. एल. आई. के माध्यम से _ डब्ल्यू. पी. _ अटैचमेंट _ मेटाडेटा और मूल का निर्यात करना</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      वर्डप्रेस हर अपलोड को अंदर से ट्रैक करता है। <code>wp_postmeta</code> दो कुंजी का उपयोग करनाः <code>_wp_attached_file</code> (प्राथमिक के लिए सापेक्ष पथ या <code>-scaled</code> फाइल) और <code>_wp_attachment_metadata</code> (एक क्रमबद्ध पी. एच. पी. सरणी जिसमें <code>file</code>, <code>original_image</code>, और सभी पंजीकृत <code>sizes</code>). एस. एस. एच. और डब्ल्यू. पी.-सी. एल. आई. पहुंच के साथ, आप मध्यवर्ती फसलों की नकल करने के बजाय सही मूल रास्तों को साफ-सुथरे तरीके से सूचीबद्ध कर सकते हैंः
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Print true original file path for every image attachment via WP-CLI
+wp eval '
+$ids = get_posts(["post_type" =&gt; "attachment", "post_mime_type" =&gt; "image", "posts_per_page" =&gt; -1, "fields" =&gt; "ids"]);
+foreach ($ids as $id) {
+  $meta = wp_get_attachment_metadata($id);
+  $orig = function_exists("wp_get_original_image_path") ? wp_get_original_image_path($id) : get_attached_file($id);
+  if ($orig &amp;&amp; file_exists($orig)) echo $orig . PHP_EOL;
+}
+' &gt; original-images.txt</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      यदि आपके पास केवल एक स्थिर बैकअप के लिए कच्चे कवच की पहुंच है <code>wp-content/uploads/</code> पी. एच. पी. या माय. एस. क्यू. एल. के बिना, आप अभी भी संग्रहित करने से पहले उत्पन्न लघुचित्रों और स्केल किए गए प्रतिकृतियों को बाहर कर सकते हैं। <code>find</code> और <code>rsync</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>find wp-content/uploads -type f -regextype posix-extended   -iregex '.*.(jpe?g|png|gif|webp|avif)$'   ! -iregex '.*-([0-9]+x[0-9]+|scaled|rotated|e[0-9]{10,14}).(jpe?g|png|gif|webp|avif)$'   &gt; filtered-originals.txt</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ऑप्टिमाइज़र बैकअप निर्देशिकाएँ और वेब अभिलेखागार की जाँच कर रहा है</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      लॉसी ऑप्टिमाइज़र अक्सर पूर्व-संपीड़ित फ़ाइलों को अंदर रखते हैं। <code>ShortpixelBackups/</code>, <code>ew-backup/</code>, <code>backup-originals/</code>, या अपड्राफ्टप्लस <code>uploads.zip</code> अभिलेखागार. यदि मूल को वर्षों पहले साफ़ किया गया था, तो वेबैक मशीन सीडीएक्स एपीआई (<code>web.archive.org/cdx/search/cdx?url=example.com/wp-content/uploads/*&amp;output=json</code>) संग्रहीत असंकलित प्रतियों के लिए।
+    </p>
+  </section>
+
+  <section id="bulk-recovery-and-verification-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. थोक सत्यापन, उपकरण और विधि की तुलना</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      उम्मीदवार यू. आर. एल. एकत्र करने के बाद, स्थानीय फ़ोल्डरों को अधिलेखित करने या नए सी. एम. एस. में आयात करने से पहले प्रत्येक फ़ाइल को सत्यापित करें। एच. टी. टी. पी. भेजें <code>HEAD</code> पुष्टि करने के लिए अनुरोध <code>HTTP 200</code> स्थिति, एक <code>image/*</code> <code>Content-Type</code>, और एक कड़ाई से बड़ा <code>Content-Length</code> थंबनेल की तुलना मेंः
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk-scaled.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      बिना स्क्रिप्ट के कई पृष्ठों पर मूल वर्डप्रेस छवियों को पुनर्प्राप्त करने के लिए, किसी भी सार्वजनिक यू. आर. एल. को स्क्रिप्ट में चिपकाएं। <a href="/hi/image-downloader" style="color: #38bdf8;">छवि डाउनलोडर उपकरण</a> पर <a href="/hi/" style="color: #38bdf8;">imagedownloader.org</a> और न्यूनतम पिक्सेल चौड़ाई से फ़िल्टर करें। प्रमाणित साइटों या वूकॉमर्स कैटलॉग के लिए, हमारा उपयोग करें <a href="/hi/chrome-extension" style="color: #38bdf8;">क्रोम एक्सटेंशन</a> या <a href="/hi/firefox-extension" style="color: #38bdf8;">फ़ायरफ़ॉक्स एडन</a> डी. ओ. एम./को हल करने के लिए<code>srcset</code> यू. आर. एल. और ज़िप का निर्यात (उच्च बैच सीमाएँ) <a href="/hi/pricing" style="color: #38bdf8;">प्रो मूल्य निर्धारण</a>).
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">ठीक करने की विधि</th>
+            <th style="padding: 13px 16px;">पहुँच आवश्यक है</th>
+            <th style="padding: 13px 16px;">बायपास <code>-scaled</code></th>
+            <th style="padding: 13px 16px;">बेस्ट यूज़ केस</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">प्रत्यय और सी. डी. एन. स्ट्रिपिंग</td>
+            <td style="padding: 12px 16px;">केवल सार्वजनिक यू. आर. एल.</td>
+            <td style="padding: 12px 16px;">हाँ (यदि मूल बरकरार है)</td>
+            <td style="padding: 12px 16px;">व्यक्तिगत ब्लॉग पोस्ट और जेटपैक साइटें</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">डब्ल्यू. पी. आर. ई. एस. टी. ए. पी. आई. (<code>/wp/v2/media</code>)</td>
+            <td style="padding: 12px 16px;">सार्वजनिक जे. एस. ओ. एन. समापन बिंदु</td>
+            <td style="padding: 12px 16px;">हाँ (<code>original_image</code>)</td>
+            <td style="padding: 12px 16px;">साइट-व्यापी मीडिया ऑडिट और स्क्रिप्ट</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">डब्ल्यू. पी.-सी. एल. आई. और पोस्टमेटा</td>
+            <td style="padding: 12px 16px;">एस. एस. एच./डी. बी. प्रशासक</td>
+            <td style="padding: 12px 16px;">100% आधिकारिक</td>
+            <td style="padding: 12px 16px;">प्रवास, सफाई और पूर्ण समर्थन</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ऑप्टिमाइज़र बैक-अप फ़ोल्डर</td>
+            <td style="padding: 12px 16px;">एस. एफ. टी. पी./सर्वर डिस्क</td>
+            <td style="padding: 12px 16px;">प्री-लॉसी मास्टर को पुनर्स्थापित करता है</td>
+            <td style="padding: 12px 16px;">अति-संपीड़ित लघु पिक्सेल/साइटों की कल्पना करें</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org विस्तार</td>
+            <td style="padding: 12px 16px;">ब्राउज़र सत्र</td>
+            <td style="padding: 12px 16px;">सबसे बड़ा डी. ओ. एम./यू. आर. एल. हल करता है</td>
+            <td style="padding: 12px 16px;">प्रमाणित दीर्घाएँ और थोक ज़िप</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-missing-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. समस्या निवारण गुम मूल, 404 और वेबपी पुनर्लेखन</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      यहाँ तक कि सटीक रेजेक्स नियमों के साथ, सर्वर विन्यास और सफाई प्लगइन पुनर्प्राप्ति में हस्तक्षेप कर सकते हैं। इन चार विफलता मोड के लिए देखें।
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">प्रो टिपः कब <code>-scaled</code> एकमात्र जीवित फ़ाइल है</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        इमसैनिटी, शॉर्टपिक्सेल या कस्टम जैसे प्लगइन <code>big_image_size_threshold</code> फ़िल्टर डिस्क स्थान को बचाने के लिए बिना सील किए हुए मास्टर को अधिलेखित या शुद्ध कर सकते हैं। यदि अलग किया जा रहा है <code>-scaled</code> वापसी <code>HTTP 404</code>, वापस गिर जाते हैं <code>-scaled</code> (2560पीएक्स) या <code>-2048x...</code> परिसंपत्ति को त्यागने के बजाय संस्करण, और सत्यापित करें कि यह एक सॉफ्ट-404 एच. टी. एम. एल. पुनर्निर्देशित वापसी स्थिति नहीं है <code>200</code>.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong><code>.jpg</code> यू. आर. एल. वेबपी बाइट्स डाउनलोड करता हैः</strong> एनजीएनएक्स या अपाचे पुनर्लेखन नियम ब्राउज़र का निरीक्षण करते हैं। <code>Accept: image/avif,image/webp,*/*</code> हेडर और चुपचाप एक वेबपी पेलोड को प्रतिस्थापित करें। मूल जे. पी. ई. जी. या पी. एन. जी. को सी. यू. आर. एल. में इसके साथ मजबूर करें <code>-H "Accept: image/jpeg,image/png,*/*"</code>.</li>
+      <li><strong>एच. टी. टी. पी. 403 हॉटलिंक सुरक्षाः</strong> प्रबंधित वर्डप्रेस मेजबान एक मिलान की कमी वाले प्रत्यक्ष अनुरोधों को अवरुद्ध करते हैं <code>Referer</code> हेडर. पास करें <code>-e "https://target-site.com/"</code> सी. यू. आर. एल. में या अपने सक्रिय ब्राउज़र सत्र के अंदर डाउनलोड करें।</li>
+      <li><strong>ऑफलोडेड एस3 या आर2 मीडिया बाल्टियाँः</strong> डब्ल्यू. पी. ऑफलोड मीडिया जैसे प्लगइन फ़ाइलों को स्थानांतरित करते हैं। <code>/wp-content/uploads/</code> क्लाउडफ्रंट, अमेज़न एस3, या क्लाउडफ्लेयर आर2 पर भी ऐसा ही करें। <code>-WxH</code> और <code>-scaled</code> बाल्टी पथ पर नियमों को हटाना, जब तक कि क्लाउडफ्रंट क्वेरी स्ट्रिंग्स पर हस्ताक्षर न किए जाएं (<code>?Signature=</code>) संपादनों को अवरुद्ध करें।</li>
+      <li><strong>कस्टम अपलोड पथः</strong> सुरक्षा-कठोर वर्डप्रेस साइटों का नाम बदला गया <code>wp-content/uploads</code> करने के लिए <code>/media/</code> या <code>/assets/</code> के माध्यम से <code>UPLOADS</code> स्थिरांक; रिश्तेदार का निरीक्षण करें <code>YYYY/MM/filename</code> फ़ोल्डर के नाम पर सख्ती से भरोसा करने के बजाय पैटर्न।</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. अक्सर पूछे जाने वाले प्रश्न</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>मैं लघुचित्र यू. आर. एल. से मूल वर्डप्रेस छवियों को कैसे पुनर्प्राप्त करूं?</summary>
+        <p>फ़ाइल विस्तार के तुरंत पहले पीछे के आयाम प्रत्यय जैसे-300x200 या-1024x683 को अंदर/डब्ल्यू. पी.-सामग्री/अपलोड/से हटा दें। यदि परिणामी फ़ाइल नाम अभी भी-स्केल में समाप्त होता है, तो मूल सर्वर से पूर्ण अप्रकाशित अपलोड का अनुरोध करने के लिए-स्केल को भी हटा दें।</p>
+      </details>
+
+      <details>
+        <summary>हटाने-स्केल कभी-कभी 404 नहीं मिली त्रुटि क्यों देता है?</summary>
+        <p>जबकि वर्डप्रेस 5.3 + अनसेल्ड मास्टर को डिफ़ॉल्ट रूप से-स्केल्ड डेरिवेटिव के साथ रखता है, डिस्क-सेविंग प्लगइन जैसे इमसैनिटी या होस्ट क्लीनअप स्क्रिप्ट अक्सर मूल अपलोड को हटा देते हैं। उस स्थिति में,-स्केल्ड 2560पीएक्स फ़ाइल तब तक होस्ट की गई उच्चतम रिज़ॉल्यूशन होती है जब तक कि सर्वर पर एक ऑप्टिमाइज़र बैकअप मौजूद न हो।</p>
+      </details>
+
+      <details>
+        <summary>जब जेटपैक या क्लाउडफ्लेयर यू. आर. एल. को संशोधित करता है तो मुझे मूल वर्डप्रेस छवियाँ कैसे मिल सकती हैं?</summary>
+        <p>स्ट्रिप प्रॉक्सी उपसर्ग जैसे https://i0.wp.com/ और जेटपैक के लिए क्वेरी पैरामीटर जैसे "आकार बदलें = या" फिट करें = ", या क्लाउडफ्लेयर छवि आकार बदलने के लिए/cdn-cgi/छवि /.../खंड हटाएं। एक बार जब आपके पास साफ/डब्ल्यूपी-सामग्री/अपलोड/यूआरएल हो, तो किसी भी-डब्ल्यूएक्सएच या-स्केल किए गए प्रत्यय को हटा दें।</p>
+      </details>
+
+      <details>
+        <summary>क्या वर्डप्रेस आर. ई. एस. टी. ए. पी. आई. अप्रकाशित मूल फ़ाइल नाम को प्रकट कर सकता है?</summary>
+        <p>हां। सार्वजनिक संलग्नक के लिए पूछताछ/डब्ल्यू. पी.-जे. एस. एन./डब्ल्यू. पी./वी. 2. मीडिया स्रोत यू. आर. एल. और मीडिया विवरण देता है। जब वर्डप्रेस एक-स्केल की गई प्रति उत्पन्न करता है, तो media_details.original_image फ़ील्ड उसी अपलोड निर्देशिका के अंदर बिना सील किए मास्टर का सटीक फ़ाइल नाम संग्रहीत करता है।</p>
+      </details>
+
+      <details>
+        <summary>वर्डप्रेस सर्वर बैकअप या माइग्रेशन के दौरान मैं लघुचित्र फसलों को डाउनलोड करने से कैसे बचूं?</summary>
+        <p>केवल _ डब्ल्यू. पी. _ अटैचमेंट _ मेटाडेटा में ट्रैक की गई पंजीकृत मूल फ़ाइलों को निर्यात करने के लिए डब्ल्यू. पी. _ गेट _ ओरिजिनल _ इमेज _ पाथ () के साथ डब्ल्यू. पी.-सी. एल. आई. का उपयोग करें, या नए होस्ट पर डब्ल्यू. पी. मीडिया रीजेनरेट चलाने से पहले-डब्ल्यू. एक्स. एच.,-स्केल और-रोटेटेड फ़ाइल नामों को बाहर करने के लिए खोज के साथ एक स्थिर बैकअप को फ़िल्टर करें।</p>
+      </details>
+
+      <details>
+        <summary>वर्डप्रेस. जे. पी. जी. यू. आर. एल. मेरे ब्राउज़र में वेबपी फ़ाइल के रूप में क्यों सहेजा जाता है?</summary>
+        <p>ऑप्टिमाइजेशन प्लगइन एनगिन्क्स या क्लाउडफ्लेयर को एक्सेप्ट रिक्वेस्ट हेडर का निरीक्षण करने और मूल. जे. पी. जी. यू. आर. एल. के तहत वेबपी बाइट्स की सेवा करने के लिए कॉन्फ़िगर करते हैं। आप एक्सेप्टः इमेज/जे. पी. ई. जी., इमेज/पी. एन. जी., */* सी. यू. आर. एल. में भेजकर या imagedownloader.org के साथ एक्सपोर्ट पर परिवर्तित करके सही जे. पी. ई. जी. द्विआधारी प्राप्त कर सकते हैं।</p>
+      </details>
+
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">सैकड़ों यू. आर. एल. से थोक में डाउनलोड करने की आवश्यकता है?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">पूर्ण-रिज़ॉल्यूशन फ़ोटो निकालें, अक्षम करने के लिए राइट-क्लिक को बायपास करें, और सेकंड में हजारों छवियों को साफ ज़िप फ़ाइलों के रूप में डाउनलोड करें।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/hi/" class="btn btn-primary" style="padding: 12px 28px;">निःशुल्क ऑनलाइन उपकरण का उपयोग करें</a>
+          <a href="/hi/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">क्रोम एक्सटेंशन संस्थापित करें</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/hi/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org लोगो" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org एक मुफ्त छवि डाउनलोडर है-डिजाइनरों, डेवलपर्स और शोधकर्ताओं के लिए किसी भी वेबसाइट से छवियों को थोक में डाउनलोड करने के लिए एक वेब उपकरण और ब्राउज़र विस्तार। कन्वर्टरवर्ड टू पी. डी. एफ. लैब्स द्वारा बनाया गया।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="गूगल प्ले पर छवि डाउनलोडर डाउनलोड करें">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="इसे गूगल प्ले पर प्राप्त करें।" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">विस्तार</div>
+          <ul>
+            <li><a href="/hi/chrome-extension">क्रोम एक्सटेंशन</a></li>
+            <li><a href="/hi/firefox-extension">फ़ायरफ़ॉक्स एडन</a></li>
+            <li><a href="/hi/edge-extension">किनारे का विस्तार</a></li>
+            <li><a href="/hi/brave-extension">साहसी विस्तार</a></li>
+            <li><a href="/hi/opera-extension">ओपेरा एक्सटेंशन</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">कानूनी</div>
+          <ul>
+            <li><a href="/hi/privacy-policy">गोपनीयता नीति</a></li>
+            <li><a href="/hi/terms-of-service">सेवा की शर्तें</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">समर्थन</div>
+          <ul>
+            <li><a href="/hi/about">हमारे बारे में</a></li>
+            <li><a href="/hi/contact">संपर्क समर्थन</a></li>
+            <li><a href="/hi/pricing">प्रो मूल्य निर्धारण</a></li>
+            <li><a href="/install">विस्तार संस्थापित किया गया</a></li>
+            <li><a href="/uninstall">एक्सटेंशन अनइंस्टॉल किया गया</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. सभी अधिकार सुरक्षित हैं।</p>
+        <p>गोपनीयता को ध्यान में रखते हुए बनाया गया है। कोई ट्रैकर नहीं।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
