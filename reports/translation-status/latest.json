@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:04:26.842Z",
+  "generatedAt": "2026-12-16T18:57:25.451Z",
   "sourceRoutesTotal": 86,
   "indexableSourcePages": 83,
   "excludedNoindexPages": [
@@ -8,9 +8,9 @@
     "/uninstall"
   ],
   "cacheStats": {
-    "total": 7829,
+    "total": 9495,
     "approved": 0,
-    "needsReview": 7829,
+    "needsReview": 9495,
     "draft": 0,
     "failed": 0
   },
@@ -214,19 +214,71 @@
     {
       "code": "bn",
       "name": "Bengali",
-      "enabled": false,
+      "enabled": true,
       "source": false,
       "totalSourcePages": 83,
-      "publishedCount": 0,
-      "pendingReviewCount": 0,
-      "failedCount": 0,
-      "awaitingQuotaCount": 0,
+      "publishedCount": 23,
+      "pendingReviewCount": 23,
+      "failedCount": 1,
+      "awaitingQuotaCount": 1,
       "pages": {
-        "published": [],
-        "pendingReview": [],
+        "published": [
+          "/about",
+          "/blog/best-free-image-downloader-tools",
+          "/blog/best-image-downloader-chrome-extensions",
+          "/blog/best-image-downloader-tools-2026",
+          "/blog/bulk-download-images-ecommerce",
+          "/blog/download-all-images-from-pinterest-board",
+          "/blog/download-all-images-from-webpage",
+          "/blog/download-images-from-infinite-scroll-galleries",
+          "/blog/download-images-from-protected-websites",
+          "/blog/download-instagram-profile-picture-full-size",
+          "/brave-extension",
+          "/bulk-image-downloader",
+          "/chrome-extension",
+          "/contact",
+          "/edge-extension",
+          "/firefox-extension",
+          "/image-downloader-online",
+          "/image-downloader",
+          "/",
+          "/mobile-app",
+          "/opera-extension",
+          "/pricing",
+          "/privacy-policy"
+        ],
+        "pendingReview": [
+          "/about",
+          "/blog/best-free-image-downloader-tools",
+          "/blog/best-image-downloader-chrome-extensions",
+          "/blog/best-image-downloader-tools-2026",
+          "/blog/bulk-download-images-ecommerce",
+          "/blog/download-all-images-from-pinterest-board",
+          "/blog/download-all-images-from-webpage",
+          "/blog/download-images-from-infinite-scroll-galleries",
+          "/blog/download-images-from-protected-websites",
+          "/blog/download-instagram-profile-picture-full-size",
+          "/brave-extension",
+          "/bulk-image-downloader",
+          "/chrome-extension",
+          "/contact",
+          "/edge-extension",
+          "/firefox-extension",
+          "/image-downloader-online",
+          "/image-downloader",
+          "/",
+          "/mobile-app",
+          "/opera-extension",
+          "/pricing",
+          "/privacy-policy"
+        ],
         "draft": [],
-        "failed": [],
-        "awaitingQuota": []
+        "failed": [
+          "/terms-of-service"
+        ],
+        "awaitingQuota": [
+          "/blog/export-image-urls-and-alt-text-for-accessibility"
+        ]
       }
     },
     {

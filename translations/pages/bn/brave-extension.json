@@ -1,0 +1,1329 @@
+{
+  "routePath": "/brave-extension",
+  "sourceFile": "brave-extension.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "bn",
+  "sourceHash": "40bc80320d135ee777c97521c211bfd83c8afbbe55741e4ea090cff1a9a43295",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-16",
+  "createdAt": "2026-12-16T18:42:35.537Z",
+  "updatedAt": "2026-12-16T18:57:24.656Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "বিনামূল্যে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "প্রো লাইফটাইম",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[0].name": {
+      "id": "jsonld:2.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "বাড়ি।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[1].name": {
+      "id": "jsonld:2.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Brave Extension",
+      "translatedText": "সাহসী সম্প্রসারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "বিষয়বস্তুর দিকে সরে যান",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org লোগো",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "বাড়ি।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "ছবি ডাউনলোডার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "এক্সটেনশন ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ক্রোম এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ফায়ারফক্স এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "প্রান্ত সম্প্রসারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "সাহসী সম্প্রসারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "অপেরা এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "মোবাইল অ্যাপ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "দাম নির্ধারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ব্লগ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "সম্পর্কে",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "দাম নির্ধারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ব্লগ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "সম্পর্কে",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "প্রো পান",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "The Best Image Downloader for ",
+      "translatedText": "এর জন্য সেরা ছবি ডাউনলোডার ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Brave",
+      "translatedText": "Brave",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Upgrade to Pro ($9.99)",
+      "translatedText": "প্রো-তে আপগ্রেড করুন ($9.99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "Extension Features",
+      "translatedText": "সম্প্রসারণমূলক বৈশিষ্ট্য",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "Get started for free or unlock the full power of ImageMaster Pro.",
+      "translatedText": "বিনামূল্যে শুরু করুন অথবা ইমেজমাস্টার প্রো-এর সম্পূর্ণ শক্তি আনলক করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "বিনামূল্যে সংস্করণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " One-click bulk download from active tab",
+      "translatedText": " সক্রিয় ট্যাব থেকে এক-ক্লিক করে প্রচুর পরিমাণে ডাউনলোড করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " Scan up to 50 images per page",
+      "translatedText": " প্রতি পৃষ্ঠায় 50টি পর্যন্ত ছবি স্ক্যান করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": " Filter by size dimensions (width/height)",
+      "translatedText": " মাপ অনুযায়ী ফিল্টার করুন (প্রস্থ/উচ্চতা)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " Filter by file formats (PNG, JPG, SVG, GIF)",
+      "translatedText": " ফাইল বিন্যাস অনুযায়ী ফিল্টার করুন (পি. এন. জি, জে. পি. জি, এস. ভি. জি, জি. আই. এফ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": " Responsive visual image gallery preview",
+      "translatedText": " প্রতিক্রিয়াশীল ভিজ্যুয়াল ইমেজ গ্যালারি প্রাকদর্শন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " Drag-and-drop format converter (WebP to JPG/PNG)",
+      "translatedText": " ড্র্যাগ-এন্ড-ড্রপ ফরম্যাট কনভার্টার (ওয়েবপি থেকে জেপিজি/পিএনজি)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "Install Free Extension",
+      "translatedText": "বিনামূল্যে এক্সটেনশন ইনস্টল করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "সুপারিশ করা হয়েছে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "প্রো আপগ্রেড",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "ফ্রি +-এ সবকিছু",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Unlimited scans & downloads",
+      "translatedText": "সীমাহীন স্ক্যান এবং ডাউনলোড",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " (no caps)",
+      "translatedText": " (কোনও ক্যাপ নেই)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "এইচ. ডি. চিত্র সমাধানকারীঃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Amazon, Twitter/X, Instagram, Pinterest, Shopify, AliExpress",
+      "translatedText": " অ্যামাজন, টুইটার/এক্স, ইনস্টাগ্রাম, পিন্টারেস্ট, শপিফাই, আলিএক্সপ্রেস",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Download all as ZIP archive",
+      "translatedText": "সমস্ত জিপ আর্কাইভ হিসেবে ডাউনলোড করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "স্বয়ংক্রিয়ভাবে স্ক্রোল করুনঃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " Trigger auto-scrolling to capture lazy-loaded assets",
+      "translatedText": " অলস-বোঝাই সম্পদ ধরতে স্বয়ংক্রিয়-স্ক্রলিং ট্রিগার করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Bulk format converter",
+      "translatedText": "বাল্ক ফরম্যাট রূপান্তরকারী",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": " (PNG, JPG, WEBP)",
+      "translatedText": " (পি. এন. জি, জে. পি. জি, ডব্লিউ. ই. বি. পি)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " Priority updates and support",
+      "translatedText": " অগ্রাধিকার আপডেট এবং সমর্থন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime — $9.99",
+      "translatedText": "প্রো লাইফটাইম পান-9,99 মার্কিন ডলার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Open the Chrome Web Store",
+      "translatedText": "ক্রোম ওয়েব স্টোর খুলুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "ImageMaster",
+      "translatedText": "ImageMaster",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " in the address bar).",
+      "translatedText": " ঠিকানা বারে)।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Downloads",
+      "translatedText": "ডাউনলোড",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "\"Ask where to save each file before downloading\"",
+      "translatedText": "\"ডাউনলোড করার আগে জিজ্ঞাসা করুন প্রতিটি ফাইল কোথায় সংরক্ষণ করতে হবে\"",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "Toggle this option ",
+      "translatedText": "এই বিকল্পটি পরিবর্তন করুন ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "OFF",
+      "translatedText": "বন্ধ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org লোগো",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "ডিজাইনার, ডেভেলপার এবং গবেষকদের জন্য বিনামূল্যে বাল্ক ইমেজ ডাউনলোডিং ওয়েব টুল এবং ব্রাউজার এক্সটেনশন। কনভার্টারওয়ার্ড টু পিডিএফ ল্যাবস দ্বারা তৈরি।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "গুগল প্লে-তে ছবি ডাউনলোডার ডাউনলোড করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "গুগল প্লে-তে পাবেন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ক্রোম এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ফায়ারফক্স অ্যাডন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "প্রান্ত সম্প্রসারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "সাহসী সম্প্রসারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "অপেরা এক্সটেনশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "আইনি",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "গোপনীয়তা নীতি",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "পরিষেবার শর্তাবলী",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "সমর্থন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "আমাদের সম্পর্কে",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "যোগাযোগ সমর্থন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "প্রো মূল্য নির্ধারণ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "এক্সটেনশন ইনস্টল করা হয়েছে",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "এক্সটেনশন আনইনস্টল করা হয়েছে",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org। সমস্ত অধিকার সংরক্ষিত।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "গোপনীয়তার কথা মাথায় রেখে তৈরি করা হয়েছে। কোনও ট্র্যাকার নেই।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader for Brave Browser | imagedownloader.org",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ছবি ডাউনলোডার। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Image downloader extension for Brave browser. Bulk download images from any webpage. Filter by dimensions and export as ZIP. Free and Pro versions.",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ইমেজ ডাউনলোডার এক্সটেনশন। যে কোনও ওয়েবপেজ থেকে প্রচুর পরিমাণে ছবি ডাউনলোড করুন। মাত্রা অনুসারে ফিল্টার করুন এবং জিপ হিসাবে রপ্তানি করুন। বিনামূল্যে এবং প্রো সংস্করণ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Brave Browser",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ছবি ডাউনলোডার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader brave extension, bulk image downloader brave, ImageMaster brave, download images brave extension, brave image scraper",
+      "translatedText": "ইমেজ ডাউনলোডার সাহসী এক্সটেনশন, বাল্ক ইমেজ ডাউনলোডার সাহসী, ইমেজমাস্টার সাহসী, ডাউনলোড ইমেজ সাহসী এক্সটেনশন, সাহসী ইমেজ স্ক্র্যাপার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Brave Browser",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ছবি ডাউনলোডার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Install ImageMaster — the best bulk image downloader for Brave Browser.",
+      "translatedText": "ইমেজমাস্টার ইনস্টল করুন-সাহসী ব্রাউজারের জন্য সেরা বাল্ক ইমেজ ডাউনলোডার।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader for Brave Browser",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ছবি ডাউনলোডার",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Install ImageMaster — the best bulk image downloader for Brave Browser. Download all images from any tab in one click. Filter by size and type.",
+      "translatedText": "ইমেজমাস্টার ইনস্টল করুন-সাহসী ব্রাউজারের জন্য সেরা বাল্ক ইমেজ ডাউনলোডার। এক ক্লিকে যে কোনও ট্যাব থেকে সমস্ত ছবি ডাউনলোড করুন। আকার এবং টাইপ অনুযায়ী ফিল্টার করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].name": {
+      "id": "jsonld:1.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader free for Brave Browser?",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ইমেজ ডাউনলোডার কি বিনামূল্যে পাওয়া যায়?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Download any image from any website with our free Brave extension. Save single or bulk images in one click. Fully compatible with Brave shields.",
+      "translatedText": "আমাদের বিনামূল্যে ব্রেভ এক্সটেনশন সহ যে কোনও ওয়েবসাইট থেকে যে কোনও ছবি ডাউনলোড করুন। এক ক্লিকে একক বা বাল্ক ছবি সংরক্ষণ করুন। ব্রেভ শিল্ডের সাথে সম্পূর্ণ সামঞ্জস্যপূর্ণ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].name": {
+      "id": "jsonld:1.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Does the extension work with Brave Shields turned on?",
+      "translatedText": "এক্সটেনশন কি ব্রেভ শিল্ডের সাথে কাজ করে?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, ImageDownloader is completely free to install and use on Brave Browser. There is no premium tier, no subscription, and no account required. Simply install it from the Chrome Web Store and start downloading images immediately.",
+      "translatedText": "হ্যাঁ, ইমেজডাউনলোডার ব্রেভ ব্রাউজারে ইনস্টল এবং ব্যবহার করার জন্য সম্পূর্ণ বিনামূল্যে। কোনও প্রিমিয়াম স্তর নেই, কোনও সাবস্ক্রিপশন নেই এবং কোনও অ্যাকাউন্টের প্রয়োজন নেই। কেবল ক্রোম ওয়েব স্টোর থেকে এটি ইনস্টল করুন এবং অবিলম্বে ছবি ডাউনলোড করা শুরু করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].name": {
+      "id": "jsonld:1.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "How do I install ImageDownloader on Brave Browser?",
+      "translatedText": "আমি কিভাবে ব্রেভ ব্রাউজারে ইমেজ ডাউনলোডার ইনস্টল করব?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader is fully compatible with Brave's aggressive ad-blocking shields. Since the extension parses loaded elements on your side, it works perfectly alongside Brave's security filters.",
+      "translatedText": "হ্যাঁ। ইমেজডাউনলোডার ব্রেভের আগ্রাসী বিজ্ঞাপন-ব্লকিং শিল্ডের সাথে সম্পূর্ণরূপে সামঞ্জস্যপূর্ণ। যেহেতু এক্সটেনশনটি আপনার পাশে লোড করা উপাদানগুলিকে পার্স করে, এটি ব্রেভের নিরাপত্তা ফিল্টারগুলির পাশাপাশি নিখুঁতভাবে কাজ করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].name": {
+      "id": "jsonld:1.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader safe to use on Brave?",
+      "translatedText": "ইমেজডাউনলোডার কি ব্রেভে ব্যবহার করা নিরাপদ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Visit the Chrome Web Store, search for ImageDownloader, and click Add to Chrome (or Add to Brave). The extension installs in under 60 seconds and appears in your browser toolbar immediately.",
+      "translatedText": "ক্রোম ওয়েব স্টোরে যান, ইমেজডাউনলোডার অনুসন্ধান করুন এবং অ্যাড টু ক্রোম (অথবা অ্যাড টু ব্রেভ) এ ক্লিক করুন। এক্সটেনশনটি 60 সেকেন্ডের মধ্যে ইনস্টল হয়ে যায় এবং অবিলম্বে আপনার ব্রাউজার টুলবারে প্রদর্শিত হয়।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "\n          Brave Browser Shields Compatible\n        ",
+      "translatedText": "\n          সাহসী ব্রাউজার শিল্ড সামঞ্জস্যপূর্ণ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Following Brave's strict privacy standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.",
+      "translatedText": "হ্যাঁ। ব্রেভের কঠোর গোপনীয়তার মান অনুসরণ করে, সমস্ত ইমেজ স্ক্র্যাপিং এবং প্যাকেজিং ফাংশন সম্পূর্ণরূপে আপনার স্থানীয় ব্রাউজার স্যান্ডবক্সে চলে। কোনও টেলিমেট্রি, তৃতীয় পক্ষের বিশ্লেষণ বা ট্র্যাকিং স্ক্রিপ্ট এক্সটেনশনে এম্বেড করা নেই।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "\n            Add to Brave (Free via Web Store)\n          ",
+      "translatedText": "\n            অ্যাড টু ব্রেভ (ওয়েব স্টোরের মাধ্যমে বিনামূল্যে)\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Browse, inspect, and bulk download every image on any active tab. Filter by width, height, and format, or convert files instantly. Complete privacy with Brave shields compatibility.",
+      "translatedText": "যে কোনও সক্রিয় ট্যাবে প্রতিটি ছবি ব্রাউজ করুন, পরিদর্শন করুন এবং প্রচুর পরিমাণে ডাউনলোড করুন। প্রস্থ, উচ্চতা এবং বিন্যাস অনুসারে ফিল্টার করুন বা ফাইলগুলিকে তাত্ক্ষণিকভাবে রূপান্তর করুন। ব্রেভ শিল্ডের সামঞ্জস্যের সাথে সম্পূর্ণ গোপনীয়তা।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "What is ImageMaster Brave?",
+      "translatedText": "ইমেজমাস্টার ব্রেভ কী?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Brave Shields & Privacy Compatibility",
+      "translatedText": "সাহসী শিল্ড এবং গোপনীয়তা সামঞ্জস্যতা",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "ImageMaster is a powerful, lightweight browser extension fully optimized for the Brave web browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through developer panels or copying source paths manually.",
+      "translatedText": "ইমেজমাস্টার একটি শক্তিশালী, হালকা ওজনের ব্রাউজার এক্সটেনশন যা সম্পূর্ণরূপে সাহসী ওয়েব ব্রাউজারের জন্য অনুকূলিত। এটি সমস্ত এমবেডেড, অলস-লোডেড এবং ব্যাকগ্রাউন্ড সিএসএস ইমেজ ফাইলগুলির জন্য সক্রিয় ট্যাবগুলি স্ক্যান করে, সহজ সংগ্রহের জন্য একটি সুন্দর ভিজ্যুয়াল গ্রিডে উপস্থাপন করে। এটি নির্মাতাদের বিকাশকারী প্যানেলের মাধ্যমে খনন বা সোর্স পাথগুলি ম্যানুয়ালি অনুলিপি করা এড়াতে সক্ষম করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Unlike web scraping tools that can trigger tracking blocker protections, ImageMaster processes everything locally on your machine. It respects Brave's ad-blocking shields and never transmits your browsing logs to external trackers, aligning perfectly with Brave's strict user privacy philosophy. By running directly within your client session, the extension allows you to bypass typical scraper blockages, delivering a smooth asset collection experience without security compromise.",
+      "translatedText": "ট্র্যাকিং ব্লকার সুরক্ষাকে ট্রিগার করতে পারে এমন ওয়েব স্ক্র্যাপিং সরঞ্জামগুলির বিপরীতে, ইমেজমাস্টার আপনার মেশিনে স্থানীয়ভাবে সবকিছু প্রক্রিয়া করে। এটি ব্রেভের বিজ্ঞাপন-ব্লকিং শিল্ডগুলিকে সম্মান করে এবং কখনই আপনার ব্রাউজিং লগগুলি বাইরের ট্র্যাকারগুলিতে প্রেরণ করে না, ব্রেভের কঠোর ব্যবহারকারীর গোপনীয়তা দর্শনের সাথে নিখুঁতভাবে সারিবদ্ধ করে। আপনার ক্লায়েন্ট সেশনের মধ্যে সরাসরি চলার মাধ্যমে, এক্সটেনশনটি আপনাকে সাধারণ স্ক্র্যাপার ব্লকগুলি বাইপাস করার অনুমতি দেয়, সুরক্ষা আপস ছাড়াই একটি মসৃণ সম্পদ সংগ্রহের অভিজ্ঞতা প্রদান করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Secure Sandboxed execution",
+      "translatedText": "নিরাপদ স্যান্ডবক্স এক্সিকিউশন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "How to Install & Configure ImageMaster on Brave Browser",
+      "translatedText": "কীভাবে সাহসী ব্রাউজারে ইমেজমাস্টার ইনস্টল ও কনফিগার করা যায়",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Brave's security architecture enforces strict sandbox rules for all active extension scripts. ImageMaster executes entirely in the local tab space without requesting secondary process permissions, ensuring that your computer remains fast, secure, and protected against digital exploits.",
+      "translatedText": "ব্রেভের নিরাপত্তা কাঠামো সমস্ত সক্রিয় এক্সটেনশন স্ক্রিপ্টের জন্য কঠোর স্যান্ডবক্স নিয়ম প্রয়োগ করে। ইমেজমাস্টার সম্পূর্ণরূপে স্থানীয় ট্যাব স্পেসে মাধ্যমিক প্রক্রিয়া অনুমতির অনুরোধ ছাড়াই কার্যকর করে, যাতে আপনার কম্পিউটার দ্রুত, সুরক্ষিত এবং ডিজিটাল শোষণ থেকে সুরক্ষিত থাকে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Get set up and start downloading images in under a minute with our Brave quick-start guide.",
+      "translatedText": "সেট আপ করুন এবং আমাদের ব্রেভ কুইক-স্টার্ট গাইড দিয়ে এক মিনিটেরও কম সময়ের মধ্যে ছবি ডাউনলোড করা শুরু করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Click our direct install link to open the Chrome Web Store page for ",
+      "translatedText": "ক্রোম ওয়েব স্টোর পেজ খুলতে আমাদের ডাইরেক্ট ইনস্টল লিঙ্কে ক্লিক করুন। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": ". Brave natively supports all Chromium-compatible extensions.",
+      "translatedText": "ব্রেভ সমস্ত ক্রোমিয়াম-সামঞ্জস্যপূর্ণ এক্সটেনশনগুলিকে স্থানীয়ভাবে সমর্থন করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Add to Brave",
+      "translatedText": "সাহসী যোগ করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Add to Brave",
+      "translatedText": "সাহসী যোগ করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Click the ",
+      "translatedText": "ক্লিক করুন ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Pin the Extension",
+      "translatedText": "এক্সটেনশন পিন করুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " button in the top right. Review the permissions pop-up and confirm the installation. Brave will configure the files automatically.",
+      "translatedText": " উপরের ডানদিকে বোতাম। অনুমতিগুলি পর্যালোচনা করুন এবং ইনস্টলেশন নিশ্চিত করুন। সাহসী স্বয়ংক্রিয়ভাবে ফাইলগুলি কনফিগার করবে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Brave Shields & Tracker Protection",
+      "translatedText": "সাহসী ঢাল এবং ট্র্যাকার সুরক্ষা",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Click the puzzle extensions icon in Brave's top bar (next to the Shields icon), find ImageMaster, and click the pin icon for quick one-tap access.",
+      "translatedText": "ব্রেভের শীর্ষ বারে (শিল্ড আইকনের পাশে) ধাঁধা এক্সটেনশন আইকনে ক্লিক করুন, ইমেজমাস্টার খুঁজুন এবং দ্রুত এক-ট্যাপ অ্যাক্সেসের জন্য পিন আইকনে ক্লিক করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "\n          The Brave Browser is celebrated for its built-in security features, specifically **Brave Shields**. Shields actively block cross-site tracking scripts, scripts, and invasive ads. Sometimes, standard remote URL scrapers run into security limits when attempting to read website DOM lists due to Brave's script restrictions.\n        ",
+      "translatedText": "\n          ব্রেভ ব্রাউজারটি তার অন্তর্নির্মিত নিরাপত্তা বৈশিষ্ট্যগুলির জন্য উদযাপিত হয়, বিশেষত * * ব্রেভ শিল্ড * *। শিল্ডগুলি সক্রিয়ভাবে ক্রস-সাইট ট্র্যাকিং স্ক্রিপ্ট, স্ক্রিপ্ট এবং আক্রমণাত্মক বিজ্ঞাপনগুলিকে ব্লক করে। কখনও কখনও, ব্রেভের স্ক্রিপ্ট সীমাবদ্ধতার কারণে ওয়েবসাইটের ডিওএম তালিকা পড়ার চেষ্টা করার সময় স্ট্যান্ডার্ড রিমোট ইউআরএল স্ক্র্যাপারগুলি নিরাপত্তা সীমার মধ্যে চলে যায়।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Pro Tip: Prevent Save Dialog Popups on Brave",
+      "translatedText": "প্রো টিপঃ ব্রেভ-এ ডায়ালগ পপআপ সংরক্ষণ করা থেকে বিরত থাকুন",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "\n          Because the ImageMaster extension runs client-side directly within your active tab, it operates behind Brave Shields. This means it inherits your active logins, ignores Shields blocks, and scans webpage assets directly from the page layout. Toggling Brave Shields off is rarely required, ensuring a completely safe, tracker-free bulk downloading experience.\n        ",
+      "translatedText": "\n          যেহেতু ইমেজমাস্টার এক্সটেনশন সরাসরি আপনার সক্রিয় ট্যাবের মধ্যে ক্লায়েন্ট-সাইড চালায়, এটি ব্রেভ শিল্ডের পিছনে কাজ করে। এর অর্থ এটি আপনার সক্রিয় লগইনগুলি উত্তরাধিকার সূত্রে পায়, শিল্ড ব্লকগুলি উপেক্ষা করে এবং ওয়েবপৃষ্ঠার সম্পদগুলি সরাসরি পৃষ্ঠা বিন্যাস থেকে স্ক্যান করে। ব্রেভ শিল্ডগুলি টগল করার খুব কমই প্রয়োজন হয়, যা সম্পূর্ণ নিরাপদ, ট্র্যাকার-মুক্ত বাল্ক ডাউনলোডের অভিজ্ঞতা নিশ্চিত করে।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Open your Brave settings page (type ",
+      "translatedText": "আপনার সাহসী সেটিংস পাতাটি খুলুন (টাইপ করুন) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Scroll down and select the ",
+      "translatedText": "নিচে স্ক্রোল করুন এবং নির্বাচন করুন ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": " section in the left navigation.",
+      "translatedText": " বাম দিকের নেভিগেশনের অংশ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "\n          By default, Brave may open a file explorer window to ask you where to save every individual image downloaded. To prevent this and allow automated one-click saving, you must toggle a setting in your Brave settings:\n        ",
+      "translatedText": "\n          ডিফল্টরূপে, ব্রেভ একটি ফাইল এক্সপ্লোরার উইন্ডো খুলতে পারে যেখানে আপনাকে জিজ্ঞাসা করতে হবে যে ডাউনলোড করা প্রতিটি পৃথক চিত্র কোথায় সংরক্ষণ করতে হবে। এটি প্রতিরোধ করতে এবং স্বয়ংক্রিয় এক-ক্লিক সংরক্ষণের অনুমতি দিতে, আপনাকে আপনার ব্রেভ সেটিংসে একটি সেটিং টগল করতে হবেঃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Locate the option labeled ",
+      "translatedText": "লেবেলযুক্ত বিকল্পটি খুঁজে বের করুন ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Optimized Workflows for Brave Users",
+      "translatedText": "সাহসী ব্যবহারকারীদের জন্য অপ্টিমাইজড ওয়ার্কফ্লো",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n          Once turned off, Brave will automatically export all selected images straight to your default downloads directory in one swift operation.\n        ",
+      "translatedText": "\n          একবার বন্ধ হয়ে গেলে, ব্রেভ স্বয়ংক্রিয়ভাবে একটি দ্রুত অপারেশনে সমস্ত নির্বাচিত ছবি সরাসরি আপনার ডিফল্ট ডাউনলোড ডিরেক্টরিতে রপ্তানি করবে।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Scraping Assets for Web3 and NFT Projects",
+      "translatedText": "ওয়েব3 এবং এন. এফ. টি প্রকল্পের জন্য সম্পদের স্ক্র্যাপিং",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "\n          Brave has quickly become the browser of choice for privacy-conscious developers, digital designers, and Web3 enthusiasts. The ImageMaster extension integrates with Brave's specialized features to support advanced workflows:\n        ",
+      "translatedText": "\n          ব্রেভ দ্রুত গোপনীয়তা-সচেতন ডেভেলপার, ডিজিটাল ডিজাইনার এবং ওয়েব3 উৎসাহীদের পছন্দের ব্রাউজার হয়ে উঠেছে। ইমেজমাস্টার এক্সটেনশনটি উন্নত কর্মপ্রবাহকে সমর্থন করার জন্য ব্রেভের বিশেষ বৈশিষ্ট্যগুলির সাথে একীভূত হয়েছেঃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Shield-Compliant Web Auditing",
+      "translatedText": "শিল্ড-কমপ্লায়েন্ট ওয়েব অডিটিং",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "\n              For builders and designers in the blockchain and crypto spaces who need to compile galleries of NFT art assets or layout resources from decentralized applications (dApps), security is paramount. Online scrapers can expose active wallet addresses or session tokens. Because ImageMaster runs entirely offline inside your browser sandbox, you can bulk download creative assets safely without compromising your cryptographic keys.\n            ",
+      "translatedText": "\n              ব্লকচেইন এবং ক্রিপ্টোকারেন্সি জায়গার নির্মাতারা এবং ডিজাইনারদের জন্য যাদের বিকেন্দ্রীভূত অ্যাপ্লিকেশনগুলি (ডিএপিএস) থেকে এনএফটি শিল্প সম্পদ বা বিন্যাস সংস্থানগুলির গ্যালারী সংকলন করতে হয়, তাদের জন্য নিরাপত্তা সর্বাধিক। অনলাইন স্ক্র্যাপারগুলি সক্রিয় মানিব্যাগের ঠিকানা বা সেশন টোকেনগুলি প্রকাশ করতে পারে। যেহেতু ইমেজমাস্টার আপনার ব্রাউজার স্যান্ডবক্সের ভিতরে সম্পূর্ণ অফলাইনে চলে, তাই আপনি আপনার ক্রিপ্টোগ্রাফিক কীগুলির সাথে আপস না করে সৃজনশীল সম্পদগুলি নিরাপদে ডাউনলোড করতে পারেন।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "\n              When conducting design audits or competitor reviews, you want to see websites as regular users see them. Brave Shields can block traditional scraping scripts from running on the page. ImageMaster reads the static document object model parsed by Brave's Blink engine, enabling you to extract product variants, background graphics, and media assets without triggering shield blocking warnings.\n            ",
+      "translatedText": "\n              ডিজাইন অডিট বা প্রতিযোগী পর্যালোচনা পরিচালনা করার সময়, আপনি ওয়েবসাইটগুলি দেখতে চান যেমন নিয়মিত ব্যবহারকারীরা তাদের দেখেন। ব্রেভ শিল্ডগুলি পাতায় প্রচলিত স্ক্র্যাপিং স্ক্রিপ্টগুলি চলতে বাধা দিতে পারে। ইমেজমাস্টার ব্রেভের ব্লিংক ইঞ্জিন দ্বারা পার্স করা স্ট্যাটিক ডকুমেন্ট অবজেক্ট মডেলটি পড়ে, যা আপনাকে শিল্ড ব্লকিং সতর্কতা ট্রিগার না করে পণ্যের রূপ, ব্যাকগ্রাউন্ড গ্রাফিক্স এবং মিডিয়া সম্পদগুলি বের করতে সক্ষম করে।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Brave Extension FAQ",
+      "translatedText": "সাহসী এক্সটেনশন এফ. এ. কিউ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader free for Brave Browser?",
+      "translatedText": "সাহসী ব্রাউজারের জন্য ইমেজ ডাউনলোডার কি বিনামূল্যে পাওয়া যায়?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Answers to common privacy and setup questions.",
+      "translatedText": "সাধারণ গোপনীয়তা এবং সেটআপ প্রশ্নের উত্তর।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "Does the extension work with Brave Shields turned on?",
+      "translatedText": "এক্সটেনশন কি ব্রেভ শিল্ডের সাথে কাজ করে?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "Yes, the standard version of ImageMaster is completely free to install and use on Brave Browser. There are no subscriptions, daily scan limits, or hidden fees. Simply install it from the Chrome Web Store and start downloading images immediately.",
+      "translatedText": "হ্যাঁ, ইমেজমাস্টারের স্ট্যান্ডার্ড সংস্করণটি ব্রেভ ব্রাউজারে ইনস্টল এবং ব্যবহার করার জন্য সম্পূর্ণ বিনামূল্যে। কোনও সাবস্ক্রিপশন, দৈনিক স্ক্যান সীমা বা লুকানো ফি নেই। কেবল ক্রোম ওয়েব স্টোর থেকে এটি ইনস্টল করুন এবং অবিলম্বে ছবি ডাউনলোড করা শুরু করুন।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "How do I install ImageDownloader on Brave Browser?",
+      "translatedText": "আমি কিভাবে ব্রেভ ব্রাউজারে ইমেজ ডাউনলোডার ইনস্টল করব?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Yes. ImageMaster is fully compatible with Brave's aggressive ad-blocking shields. Since the extension parses loaded elements on your side, it works perfectly alongside Brave's security filters.",
+      "translatedText": "হ্যাঁ। ইমেজমাস্টার ব্রেভের আগ্রাসী বিজ্ঞাপন-ব্লকিং শিল্ডের সাথে সম্পূর্ণরূপে সামঞ্জস্যপূর্ণ। যেহেতু এক্সটেনশনটি আপনার পাশে লোড করা উপাদানগুলিকে পার্স করে, এটি ব্রেভের নিরাপত্তা ফিল্টারগুলির পাশাপাশি নিখুঁতভাবে কাজ করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader safe to use on Brave?",
+      "translatedText": "ইমেজডাউনলোডার কি ব্রেভে ব্যবহার করা নিরাপদ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Yes. Following Brave's strict privacy standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.",
+      "translatedText": "হ্যাঁ। ব্রেভের কঠোর গোপনীয়তার মান অনুসরণ করে, সমস্ত ইমেজ স্ক্র্যাপিং এবং প্যাকেজিং ফাংশন সম্পূর্ণরূপে আপনার স্থানীয় ব্রাউজার স্যান্ডবক্সে চলে। কোনও টেলিমেট্রি, তৃতীয় পক্ষের বিশ্লেষণ বা ট্র্যাকিং স্ক্রিপ্ট এক্সটেনশনে এম্বেড করা নেই।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "Does the extension support Brave Private Windows with Tor?",
+      "translatedText": "এক্সটেনশনটি কি টর সহ ব্রেভ প্রাইভেট উইন্ডোজ সমর্থন করে?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Yes, but you must enable it in the extension settings. Open ",
+      "translatedText": "হ্যাঁ, তবে আপনাকে এক্সটেনশন সেটিংসে এটি সক্রিয় করতে হবে। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Visit the Chrome Web Store, search for \"ImageMaster,\" and click \"Add to Chrome\" (or \"Add to Brave\"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.",
+      "translatedText": "ক্রোম ওয়েব স্টোরে যান, \"ইমেজমাস্টার\" অনুসন্ধান করুন এবং \"ক্রোমে যোগ করুন\" (অথবা \"সাহসীতে যোগ করুন\") ক্লিক করুন। এক্সটেনশনটি 60 সেকেন্ডের মধ্যে ইনস্টল হয়ে যায় এবং অবিলম্বে আপনার ব্রাউজার টুলবারে প্রদর্শিত হয়।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Can I download images in bulk as a ZIP file on Brave?",
+      "translatedText": "আমি কি ব্রেভ-এ জিপ ফাইল হিসাবে ছবিগুলি প্রচুর পরিমাণে ডাউনলোড করতে পারি?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": ", locate ImageMaster, click \"Details,\" and toggle the \"Allow in Private\" switch to ON. Note that downloads in Tor windows operate under strict isolation guidelines.",
+      "translatedText": "ইমেজমাস্টারকে সনাক্ত করুন, \"বিস্তারিত\" ক্লিক করুন এবং \"ব্যক্তিগতভাবে অনুমতি দিন\" সুইচটি চালু করুন। মনে রাখবেন যে টর উইন্ডোতে ডাউনলোডগুলি কঠোর বিচ্ছিন্নতা নির্দেশিকাগুলির অধীনে কাজ করে।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Yes. Pro version users can export all selected visual assets packaged into a compressed ZIP folder. This prevents your downloads folder from being cluttered with hundreds of individual files.",
+      "translatedText": "হ্যাঁ। প্রো সংস্করণ ব্যবহারকারীরা একটি সংকুচিত জিপ ফোল্ডারে প্যাকেজ করা সমস্ত নির্বাচিত ভিজ্যুয়াল সম্পদ রপ্তানি করতে পারেন। এটি আপনার ডাউনলোড ফোল্ডারকে শত শত পৃথক ফাইলের সাথে বিশৃঙ্খল হতে বাধা দেয়।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Does the Brave extension support IPFS (InterPlanetary File System) media assets?",
+      "translatedText": "ব্রেভ এক্সটেনশন কি আই. পি. এফ. এস (ইন্টারপ্ল্যানেটারি ফাইল সিস্টেম) মিডিয়া সম্পদকে সমর্থন করে?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Yes, absolutely. Brave Browser features native IPFS support for decentralized web browsing. If you navigate to an IPFS gateway URL (e.g. `ipfs://` protocol paths) or view content nodes directly in Brave, ImageMaster can scan the rendered pages and extract any decentralized graphics, artwork, or photos just as it would on standard HTTP sites.",
+      "translatedText": "হ্যাঁ, একেবারেই। বিকেন্দ্রীভূত ওয়েব ব্রাউজিংয়ের জন্য ব্রেভ ব্রাউজারের নেটিভ আই. পি. এফ. এস সমর্থন রয়েছে। আপনি যদি আই. পি. এফ. এস গেটওয়ে ইউ. আর. এল-এ যান (যেমন'আই. পি. এফ. এসঃ//'প্রটোকল পাথ) অথবা সরাসরি ব্রেভ-এ কন্টেন্ট নোডগুলি দেখেন, ইমেজমাস্টার রেন্ডার করা পৃষ্ঠাগুলি স্ক্যান করতে পারেন এবং যে কোনও বিকেন্দ্রীভূত গ্রাফিক্স, শিল্পকর্ম বা ছবি বের করতে পারেন ঠিক যেমন স্ট্যান্ডার্ড এইচ. টি. টি. পি সাইটগুলিতে হয়।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}

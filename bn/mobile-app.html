@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Bengali (bn) | status: needs_review | humanReviewed: false -->
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ইমেজ সার্চ ইমেজ ডাউনলোডার-অ্যান্ড্রয়েড অ্যাপ ডাউনলোড করুন</title>
+  <meta name="description" content="অ্যান্ড্রয়েডের জন্য বিনামূল্যে ইমেজ সার্চ ইমেজ ডাউনলোডার মোবাইল অ্যাপ ডাউনলোড করুন। যে কোনও ওয়েবসাইটের ইউআরএল পেস্ট করুন, আকার, বিন্যাস অনুসারে ফিল্টার করুন এবং সরাসরি আপনার ফোনে ছবিগুলি প্রচুর পরিমাণে ডাউনলোড করুন।" />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://imagedownloader.org/bn/mobile-app" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+  
+  <style>
+    /* Standalone Landing Page Overrides */
+    .app-hero {
+      padding: 120px 0 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .app-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.15;
+    }
+    
+    .app-hero-desc {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 35px auto;
+    }
+    
+    .badge-container {
+      display: inline-block;
+      transition: var(--transition);
+    }
+    
+    .badge-container:hover {
+      transform: translateY(-4px);
+      filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.4));
+    }
+    
+    /* Phone Showcase Mockups */
+    .showcase-wrapper {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      overflow-x: auto;
+      padding: 30px 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent-indigo) var(--bg-secondary);
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+      border-radius: 10px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-thumb {
+      background: var(--accent-indigo);
+      border-radius: 10px;
+    }
+    
+    .phone-mockup {
+      flex: 0 0 280px;
+      height: 560px;
+      background: #000;
+      border: 12px solid #2d3748;
+      border-radius: 36px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.15);
+      overflow: hidden;
+      scroll-snap-align: center;
+      transition: var(--transition);
+    }
+    
+    .phone-mockup:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6), 0 0 40px rgba(6, 182, 212, 0.25);
+    }
+    
+    /* Speaker Notch */
+    .phone-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 110px;
+      height: 18px;
+      background: #2d3748;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      z-index: 10;
+    }
+    
+    .phone-mockup img {
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      display: block;
+    }
+    
+    /* App Features Grid */
+    .features-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 50px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .feature-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 35px;
+      transition: var(--transition);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-indigo);
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .feature-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.1);
+      color: var(--accent-indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    
+    .feature-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+    
+    /* Guide section */
+    .guide-section {
+      padding: 80px 0;
+    }
+    
+    .steps-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .step-item {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    
+    .step-num {
+      flex: 0 0 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-cyan) 100%);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    }
+    
+    .step-content h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    
+    .step-content p {
+      color: var(--text-secondary);
+    }
+    
+    /* FAQ Section */
+    .faq-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+    }
+    
+    .faq-grid {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 25px;
+    }
+    
+    .faq-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--accent-cyan);
+    }
+    
+    .faq-item p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Minimal Header/Footer to stay standalone (as requested) */
+    .standalone-header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-color);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+    }
+    
+    .standalone-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .standalone-footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      background: var(--bg-primary);
+    }
+    
+    .standalone-footer p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    
+    .standalone-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    
+    .standalone-footer-links a {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+    
+    .standalone-footer-links a:hover {
+      color: var(--accent-cyan);
+    }
+  </style>
+
+  <!-- Structured SEO Data for MobileApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "ছবি ডাউনলোডার",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.imagedownloader",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "320"
+    }
+  }
+  </script>
+  <meta property="og:locale" content="bn_BD" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/mobile-app" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/mobile-app" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/mobile-app" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/mobile-app" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <a class="skip-link" href="#main">বিষয়বস্তুর দিকে সরে যান</a>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- STANDALONE HEADER -->
+  <header class="standalone-header">
+    <div class="container">
+      <a href="/bn/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org লোগো" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" class="btn btn-outline-cyan">অ্যাপ ডাউনলোড করুন</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="app-hero">
+      <div class="container">
+        <div class="hero-tag" style="margin-bottom: 25px;">
+          বিনামূল্যে অ্যান্ড্রয়েড অ্যাপ্লিকেশন
+        </div>
+        <h1 style="display: inline-flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;">
+          <img src="/images/app-logo.webp" alt="ছবি ডাউনলোডার অ্যাপের লোগো" width="64" height="64" style="border-radius: 16px; box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25); border: 1.5px solid rgba(255,255,255,0.08);" />
+          <span>ছবি ডাউনলোডার</span>
+        </h1>
+        <p class="app-hero-desc">যে কোনও ওয়েবপেজ থেকে ছবি বের করুন, দেখুন, ফিল্টার করুন এবং ডাউনলোড করুন। এক ট্যাপের মধ্যে জিপ ফাইলে প্যাকেজ করুন। গতি, কর্মক্ষমতা এবং সরলতার জন্য নির্মিত। আপনি গবেষণা পরিচালনা করুন, মেজাজ বোর্ড তৈরি করুন বা সম্পদ সংরক্ষণ করুন না কেন, আমাদের মোবাইল অ্যাপ আপনাকে সরাসরি আপনার ফোন থেকে ওয়েব গ্রাফিক্সের উপর সম্পূর্ণ নিয়ন্ত্রণ দেয়।</p>
+        
+        <div class="badge-container">
+          <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" aria-label="গুগল প্লে-তে পাবেন">
+            <img loading="lazy" src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="গুগল প্লে স্টোরে পাবেন" width="185" height="55" style="border-radius: 6px;" />
+          </a>
+        </div>
+
+        <!-- Screenshots device showcase carousel -->
+        <div class="showcase-wrapper">
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot1.webp" alt="ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ স্ক্রিনশট-ওয়েব ইউআরএল এক্সট্রাকশন স্ক্রিন" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot2.webp" alt="ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ স্ক্রিনশট-সাইজ ফিল্টার সহ গ্রিড গ্যালারি তালিকা" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot3.webp" alt="ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ স্ক্রিনশট-ফিল্টার করুন এবং সেটিংস মেনু সাজান" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot4.webp" alt="ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ স্ক্রিনশট-একাধিক ফাইল নির্বাচন করা হচ্ছে" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot5.webp" alt="ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ স্ক্রিনশট-জিপ অগ্রগতির বিজ্ঞপ্তি ডাউনলোড করা হচ্ছে" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEEP DIVE INTRODUCTION -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-top: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px; text-align: center;">
+        <h2>অ্যান্ড্রয়েডের জন্য চূড়ান্ত সম্পদ স্ক্র্যাপিং ইউটিলিটি</h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          একটি মোবাইল ডিভাইসে ছবি সংরক্ষণ করা ঐতিহাসিকভাবে একটি ক্লান্তিকর কাজ। অ্যান্ড্রয়েড ক্রোম বা ফায়ারফক্সের মতো স্ট্যান্ডার্ড ব্রাউজারে, একটি ছবি ডাউনলোড করার জন্য দীর্ঘ সময় ধরে টিপতে হয়, একটি প্রসঙ্গ মেনু লোড হওয়ার জন্য অপেক্ষা করতে হয়, "ছবি ডাউনলোড করুন" ট্যাপ করতে হয় এবং তারপরে পৃষ্ঠায় প্রতিটি পৃথক ফাইলের জন্য প্রক্রিয়াটি পুনরাবৃত্তি করতে হয়। এই অ্যাড-হক পদ্ধতিটি ধীর, ফাইলগুলিকে সাধারণভাবে নাম দেয় এবং আপনার গ্যালারিকে বিশৃঙ্খল করে তোলে।
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          দ্য. <strong>ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপ</strong> এই ওয়ার্কফ্লোকে নতুন করে সংজ্ঞায়িত করে। অন্তর্নিহিত পৃষ্ঠার উৎসকে রিয়েল-টাইমে পার্স করার মাধ্যমে, আমাদের ইউটিলিটি স্বয়ংক্রিয়ভাবে সমস্ত এমবেডেড গ্রাফিক্স, স্টাইলশিট ব্যাকগ্রাউন্ড, এসভিজি আইকন এবং ইনলাইন লেআউটগুলি সনাক্ত করে। একবার বের করার পরে, আপনি ভিজ্যুয়াল সম্পদগুলি ফিল্টার করতে পারেন, সেগুলি উচ্চ রেজোলিউশনে প্রাকদর্শন করতে পারেন এবং সেগুলিকে একটি পরিষ্কার জিপ ফাইলে প্যাকেজ করতে পারেন। এটি ডিজিটাল শিল্পী, ওয়েব ডেভেলপার, স্টক ডিজাইনার এবং চলার সময় কাজ করা কন্টেন্ট ম্যানেজারদের জন্য নিখুঁত সহচর সরঞ্জাম।
+        </p>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title">ছবিগুলি প্রচুর পরিমাণে সংরক্ষণ করার জন্য আপনার যা কিছু প্রয়োজন</h2>
+        <div class="features-grid">
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <h3>সরাসরি ইউ. আর. এল এক্সট্রাকশন</h3>
+            <p>যে কোনও ইউআরএল সরাসরি ইনপুট বারে পেস্ট করুন। আমাদের স্ক্র্যাপিং ইঞ্জিন পৃষ্ঠার কাঠামো নিয়ে আসে এবং কয়েক সেকেন্ডের মধ্যে সমস্ত উপলব্ধ সম্পদের একটি প্রাকদর্শন গ্যালারি প্রদর্শন করে।</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+            </div>
+            <h3>স্মার্ট সাইজ ও টাইপ ফিল্টার</h3>
+            <p>আইকন ব্লক করতে এবং স্পেসার পিক্সেল ট্র্যাক করতে উচ্চতা এবং প্রস্থের সীমা নির্ধারণ করুন। পি. এন. জি, জে. পি. জি, জে. পি. ই. জি, ডব্লিউ. ই. বি. পি এবং এস. ভি. জি ফরম্যাট সহ ফাইল এক্সটেনশন দ্বারা সম্পদ ফিল্টার করুন।</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                <rect x="1" y="3" width="22" height="5"></rect>
+                <line x1="10" y1="12" x2="14" y2="12"></line>
+              </svg>
+            </div>
+            <h3>স্বয়ংক্রিয় জিপ এবং ডাউনলোড</h3>
+            <p>আপনার লক্ষ্য চিত্রগুলি নির্বাচন করুন অথবা একটি সংকুচিত জিপ ফাইলে সম্পদ প্যাকেজ করতে "সমস্ত নির্বাচন করুন" ক্লিক করুন। এটি আপনার অ্যান্ড্রয়েড ডাউনলোড ডিরেক্টরিটি সংগঠিত এবং পরিষ্কার রাখে।</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <h3>পিঞ্চ-টু-জুম গ্যালারি</h3>
+            <p>আমাদের পূর্ণ পর্দার ভিউয়ার খুলতে তালিকার যে কোনও ছবির থাম্বনেইলে ট্যাপ করুন। মাপ পরীক্ষা করুন, মেটাডেটা পরীক্ষা করুন এবং সংরক্ষণ করার আগে পিক্সেলের গুণমান যাচাই করতে জুম ইন করুন।</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                <polyline points="16 6 12 2 8 6"></polyline>
+                <line x1="12" y1="2" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h3>ব্রাউজার শেয়ার ইন্টিগ্রেশন</h3>
+            <p>ইউআরএল ম্যানুয়ালি কপি পেস্ট করার প্রয়োজন নেই। ক্রোম, ব্রেভ বা ফায়ারফক্সের "শেয়ার" বোতামে ক্লিক করুন এবং অবিলম্বে স্ক্র্যাপ করতে "ইমেজ ডাউনলোডার" নির্বাচন করুন।</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>100% ক্লায়েন্ট-সাইড প্রসেসিং</h3>
+            <p>আমরা আপনার ব্যান্ডউইথ এবং নিরাপত্তাকে সম্মান করি। সমস্ত স্ক্র্যাপিং এবং রূপান্তর অ্যাপ্লিকেশন রানটাইমের মধ্যে স্থানীয়ভাবে চলে। আপনার ডাউনলোডগুলির কোনও লগ সংরক্ষণ করা হয় না।</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASE DOMAIN SPECIFICS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">জনপ্রিয় ওয়েব ডোমেনের জন্য স্ক্র্যাপিং অপ্টিমাইজেশন</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          বিভিন্ন ওয়েবসাইট ভিজ্যুয়াল কন্টেন্ট সরবরাহ করার জন্য বিভিন্ন পদ্ধতি ব্যবহার করে। কিছু ঐতিহ্যবাহী ইমেজ ট্যাগের মধ্যে ছবি লোড করে, অন্যরা সেগুলিকে ব্যাকগ্রাউন্ড স্টাইল, শ্যাডো ডিওএম কনফিগারেশনে এম্বেড করে বা জে. এস. ও. এন পেলোড হিসাবে গতিশীলভাবে লোড করে। আমাদের অ্যাপে ওয়েবের সবচেয়ে জনপ্রিয় ভিজ্যুয়াল প্ল্যাটফর্মের জন্য অনুকূলিত অন্তর্নির্মিত ফিল্টার রয়েছেঃ
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">1. পিন্টারেস্ট বোর্ড ও পিন স্ক্র্যাপার</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              পিন্টারেস্ট ডিজাইনারদের জন্য একটি শীর্ষস্থানীয় কেন্দ্র, তবে ফোনে বোর্ড থেকে ছবি সংরক্ষণ করা কুখ্যাতভাবে ধীর। আমাদের অ্যাপের সাহায্যে আপনি যে কোনও পাবলিক পিন্টারেস্ট বোর্ড বা ব্যবহারকারীর প্রোফাইলের ইউআরএল অনুলিপি করতে পারেন, এটি পেস্ট করতে পারেন এবং একবারে কয়েক ডজন উচ্চ-মানের পিন চিত্র বের করতে পারেন। অ্যাপের স্ক্র্যাপার পিন্টারেস্টের থাম্বনেইল লিঙ্কগুলিকে তাদের মাস্টার এইচডি উত্স ইউআরএলগুলিতে সমাধান করে, আপনাকে সংকুচিত থাম্বনেইলগুলি বাইপাস করতে এবং সর্বোচ্চ মানের ফাইলগুলি সরাসরি আপনার অ্যান্ড্রয়েড ডিভাইসে সংরক্ষণ করতে দেয়।
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">2. ই-কমার্স পণ্যের তালিকা (অ্যামাজন, শপিফাই, আলিএক্সপ্রেস)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              ই-কমার্স ডেভেলপার এবং পণ্য ডিজাইনারদের প্রায়শই প্রতিযোগিতামূলক অডিট বা মকআপ ডিজাইনের জন্য ভিজ্যুয়াল সম্পদ সংরক্ষণ করতে হয়। আপনি যখন শপিফাই স্টোর, ওউকমার্স প্ল্যাটফর্ম বা অ্যামাজন থেকে পণ্য তালিকার পৃষ্ঠাগুলি স্ক্র্যাপ করেন, তখন অ্যাপটি পণ্য ক্যারোসেল স্ক্যান করে এবং সমস্ত বৈকল্পিক চিত্র বের করে। ডাইমেনশন স্লাইডার ব্যবহার করে, আপনি ছোট কার্ট আইকন, পেমেন্ট ব্যাজ এবং সুরক্ষা লগগুলি ফিল্টার করতে পারেন, কেবল পরিষ্কার, উচ্চ-রেজোলিউশন পণ্যের ছবি রেখে।
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">3. ফটোগ্রাফি ও শিল্প পোর্টফোলিও (বর্ধিতকরণ, ড্রিবল, আনস্প্ল্যাশ)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              অফলাইন মেজাজ বোর্ড তৈরি করা শিল্পীদের জন্য বা রেফারেন্স চিত্র সংগ্রহকারী শিক্ষার্থীদের জন্য, বেহান্স এবং ড্রিবল সমৃদ্ধ সম্পদ। যেহেতু এই প্ল্যাটফর্মগুলি পয়েন্টার-ইভেন্ট ওভারলে ব্যবহার করে ফাইলগুলিকে রক্ষা করে (সাধারণ ডান-ক্লিক সংরক্ষণকে অবরুদ্ধ করে), তাই আমাদের অ্যাপটি অন্তর্নিহিত উৎস উপাদানগুলি পড়ে এই ভিজ্যুয়াল ওভারলেগুলিকে বাইপাস করে। আপনি সম্পূর্ণ সৃজনশীল গ্যালারীগুলি স্ক্র্যাপ করতে পারেন এবং স্ক্রিন দখল না করে সঠিক ফাইলের মাত্রা সংরক্ষণ করতে পারেন যা ভিজ্যুয়াল গুণমানকে হ্রাস করে।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE APP VS DESKTOP EXTENSION COMPARISON -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">মোবাইল অ্যাপ বনাম ডেস্কটপ এক্সটেনশন</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
+          আপনার স্ক্র্যাপিং প্রয়োজনীয়তার উপর নির্ভর করে, আপনি আমাদের ব্রাউজার এক্সটেনশন বা আমাদের স্থানীয় মোবাইল অ্যাপ্লিকেশন ব্যবহার করতে পছন্দ করতে পারেন। আপনার সম্পদ সংগ্রহের কর্মপ্রবাহকে অনুকূল করতে সহায়তা করার জন্য তারা কীভাবে তুলনা করে তার একটি বিস্তারিত বিবরণ নীচে দেওয়া হলঃ
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-indigo); margin-bottom: 10px;">ইমেজমাস্টার মোবাইল অ্যাপ</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>চলার পথে পোর্টেবল সম্পদ সংগ্রহ</li>
+              <li>আপনার মোবাইল মেমরিতে জিপ আর্কাইভ সংকলন করে</li>
+              <li>সিস্টেম-ওয়াইড "শেয়ার" বোতাম ব্রাউজার ইন্টিগ্রেশন</li>
+              <li>শূন্য সক্রিয় স্ক্যান সীমা সহ চিরকালের জন্য বিনামূল্যে</li>
+              <li>সক্রিয় সেশন কুকিগুলির প্রয়োজন পৃষ্ঠাগুলি স্ক্র্যাপ করতে পারে না</li>
+            </ul>
+          </div>
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-cyan); margin-bottom: 10px;">ডেস্কটপ এক্সটেনশন স্যুট</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>সক্রিয় কুকি-প্রত্যয়িত পোর্টাল পৃষ্ঠাগুলি স্ক্র্যাপ করে</li>
+              <li>ডেস্কটপ কীবোর্ড শর্টকাটগুলির সাথে সংহত করে</li>
+              <li>ডাউনলোড করার সময় ওয়েবপি গ্রাফিক্সকে পি. এন. জি/জে. পি. জি-তে রূপান্তরিত করে</li>
+              <li>স্বয়ংক্রিয় স্বয়ংক্রিয় স্ক্রোলিং বিকল্পগুলিকে সমর্থন করে</li>
+              <li>কাস্টম রেগুলার এক্সপ্রেশন (রেজেক্স) নামকরণ কী</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED USER MANUAL -->
+    <section class="guide-section" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <h2 class="section-title">ধাপে ধাপে মোবাইল স্ক্র্যাপিং ওয়াকথ্রু</h2>
+        <div class="steps-container">
+          
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>ইউ. আর. এল শেয়ার বা পেস্ট করুন</h3>
+              <p>ক্রোম বা ফায়ারফক্সে কোনও ওয়েবসাইট ব্রাউজ করার সময়, মেনুতে (তিনটি বিন্দু) ট্যাপ করুন এবং "শেয়ার" ক্লিক করুন। অ্যাপের তালিকা থেকে "ইমেজ ডাউনলোডার" নির্বাচন করুন। বিকল্পভাবে, ওয়েবসাইট লিঙ্কটি অনুলিপি করুন, ইমেজ ডাউনলোডার অ্যাপটি চালু করুন এবং ঠিকানা বারে ইউআরএল পেস্ট করুন।</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>ফিল্টার কনফিগার করুন এবং বিস্তারিত দেখুন</h3>
+              <p>একবার পৃষ্ঠা লোড হয়ে গেলে, অ্যাপটি সমস্ত চিত্র উপাদান প্রদর্শন করে। ন্যূনতম মাত্রা নির্ধারণ করতে রেজোলিউশন স্লাইডার ব্যবহার করুন (উদাহরণস্বরূপ, আইকনগুলি ফিল্টার করার জন্য 200পিএক্স-এর নিচে চিত্রগুলি উপেক্ষা করুন)। আপনার প্রকল্পের প্রয়োজনীয়তার উপর ভিত্তি করে পিএনজি, জেপিজি বা ডব্লিউইবিপি বাক্সগুলি পরীক্ষা করে ফাইল এক্সটেনশনগুলি নির্বাচন করুন।</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>ব্যাচ রপ্তানি এবং সঞ্চয়</h3>
+              <p>আপনি যে ছবিগুলি রাখতে চান তার পাশে নির্বাচিত বাক্সগুলিতে টিক দিন, অথবা "সমস্ত নির্বাচন করুন"-এ টিপুন। আপনি সম্পদগুলি সরাসরি আপনার গ্যালারি ফোল্ডারে সংরক্ষণ করতে চান কিনা বা সেগুলি জিপ আর্কাইভে সংকলন করতে চান কিনা তা নির্বাচন করুন। নিষ্কাশন শুরু করতে "নির্বাচিত ডাউনলোড করুন" বোতামে টিপুন।</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED FILTER PARAMETERS -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">উন্নত আকার এবং প্রতিক্রিয়াশীল স্ক্র্যাপ</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          প্রতিক্রিয়াশীল ওয়েব ডিজাইন অনুশীলনের অর্থ হল লক্ষ্যযুক্ত ওয়েবসাইটগুলি ব্যবহারকারীর পর্দার প্রস্থের উপর নির্ভর করে বিভিন্ন আকারের চিত্র পরিবেশন করে। এটি এইচটিএমএল5 ব্যবহার করে করা হয়। <code>srcset</code> বৈশিষ্ট্য। একটি সাধারণ মোবাইল ব্রাউজার যখন একটি পৃষ্ঠা লোড করে, তখন এটি তথ্য সংরক্ষণের জন্য শুধুমাত্র ক্ষুদ্রতম বিন্যাসের আকার নিয়ে আসে।
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          আমাদের <strong>ছবি ডাউনলোডার অ্যান্ড্রয়েড অ্যাপ</strong> ভিন্নভাবে কাজ করে। আপনার পর্দায় প্রদর্শিত দৃশ্যমান উপাদানটি ডাউনলোড করার পরিবর্তে, আমাদের স্ক্র্যাপার পুরোটা বিশ্লেষণ করে। <code>srcset</code> অ্যারে। এটি ওয়েব সার্ভার দ্বারা ঘোষিত সর্বাধিক রেজোলিউশন সংস্করণ (প্রায়শই হাই-ডেফিনিশন 1080পি, 2কে, বা 4কে ভ্যারিয়েন্ট) চিহ্নিত করে এবং মোবাইল ডিফল্টকে ওভাররাইড করে। এটি নিশ্চিত করে যে আপনি উপলব্ধ সর্বোচ্চ রেজোলিউশন সম্পদ ডাউনলোড করছেন, ডেস্কটপ উপস্থাপনা এবং প্রিন্ট মিডিয়া উত্পাদনের জন্য উপযুক্ত।
+        </p>
+      </div>
+    </section>
+
+    <!-- TROUBLESHOOTING GUIDE -->
+    <section style="padding: 80px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 class="section-title">মোবাইল ডাউনলোডের সমস্যা সমাধান করা হচ্ছে</h2>
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">অনুমতি অস্বীকার করা ত্রুটি</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">ছবি সংরক্ষণ করার সময় যদি আপনি লেখার ত্রুটির সম্মুখীন হন, তাহলে আপনার অ্যান্ড্রয়েড সিস্টেম সেটিংসে অ্যাপ্লিকেশন অনুমতিগুলি পরীক্ষা করুন। নিশ্চিত করুন যে অ্যাপ্লিকেশনটির "ফাইলস অ্যান্ড মিডিয়া" বা "স্টোরেজ"-এ লেখার অনুমতি রয়েছে। অ্যান্ড্রয়েড 13 এবং তার উপরে, আপনাকে অবশ্যই মিডিয়া ফাইলগুলি বিশেষভাবে সংরক্ষণ করার অনুমতি দিতে হবে।</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">অলস-লোড করা ছবি দেখা যাচ্ছে না</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">কিছু আধুনিক ওয়েবসাইট পৃষ্ঠাটি স্ক্রোল করার সময় শুধুমাত্র ছবি লোড করে। আপনি যদি একটি দীর্ঘ গ্যালারি পৃষ্ঠা স্ক্র্যাপ করেন এবং শুধুমাত্র কয়েকটি থাম্বনেইল দেখেন, তাহলে অ্যাপের ব্রাউজার স্যান্ডবক্সের ভিতরে ওয়েবসাইটটি খোলার চেষ্টা করুন এবং এক্সট্রাকশন কমান্ড চালানোর আগে ছবি লোড করার জন্য নীচে স্ক্রোল করুন।</p>
+          </div>
+           <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">সামাজিক খাবারে স্ক্র্যাপার ব্যর্থতা</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">সামাজিক নেটওয়ার্কগুলি (যেমন ইনস্টাগ্রাম বা ব্যক্তিগত ফেসবুক গ্রুপ) লগইন স্ক্রিনের পিছনে তাদের গ্রাফিক্স রক্ষা করে। যেহেতু আমাদের মোবাইল অ্যাপটি একটি পরিষ্কার স্ক্র্যাপার স্যান্ডবক্সে কাজ করে, তাই এটি অ্যাকাউন্ট কুকিগুলির প্রয়োজন এমন সম্পদ পড়তে পারে না। এই ক্ষেত্রে, আমরা আমাদের ডেস্কটপ ক্রোম এক্সটেনশন ব্যবহার করার পরামর্শ দিই যেখানে আপনি লগ ইন করেছেন।</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">স্লো সেলুলার ডেটা নেটওয়ার্কে টাইমআউট</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">3জি বা 4জি এলটিই সংযোগের মাধ্যমে মিডিয়া-ভারী ব্লগ বা ফটো ডেটাবেসগুলি স্ক্র্যাপ করার সময়, অনুরোধের সময় শেষ হয়ে যেতে পারে। ব্যান্ডউইথকে অনুকূল করতে, অ্যাপের সেটিংসে'থাম্বনেইলগুলি বাদ দিন'চেকবক্সটি সক্ষম করুন। এটি অ্যাপটিকে একযোগে কয়েক ডজন প্রাকদর্শন সংযোগ শুরু করতে বাধা দেয়, যার ফলে অনেক দ্রুত স্ক্র্যাপার প্রক্রিয়া হয়।</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">ফাইল ওভাররাইটিং এবং স্বয়ংক্রিয় নামকরণ বিন্যাস</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">ডিফল্টরূপে, যদি একই নামের একটি ছবি বিদ্যমান থাকে, অ্যান্ড্রয়েড একটি সংখ্যা উপসর্গ যোগ করবে (যেমন চিত্র (1). জে. পি. জি)। আপনি অ্যাপ সেটিংস প্যানেলে এই আচরণটি কাস্টমাইজ করতে পারেন। বিদ্যমান ফাইলগুলি স্বয়ংক্রিয়ভাবে ওভাররাইট করতে বেছে নিন, অথবা একটি কাস্টম নাম ট্যাগ উপসর্গ (যেমন ProjectMoodBoard_001.png) সেট করুন অর্ডার করা সেটগুলিতে গ্রুপ ডাউনলোড করতে।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী</h2>
+        <div class="faq-grid">
+          
+          <div class="faq-item">
+            <h3>ইমেজ সার্চ ইমেজ ডাউনলোডার অ্যাপটি কি বিনামূল্যে পাওয়া যায়?</h3>
+            <p>হ্যাঁ, অ্যাপ্লিকেশনটি ডাউনলোড এবং ব্যবহারের জন্য বিনামূল্যে। কোনও সদস্যপদ, দৈনিক স্ক্যান সীমা বা লুকানো ফি নেই। আমরা আমাদের গামরোড ডেস্কটপ এক্সটেনশন ক্রয়ের মাধ্যমে উন্নয়ন ব্যয়কে সমর্থন করি।</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>এই অ্যাপ্লিকেশনটি কি ইনস্টল করা নিরাপদ?</h3>
+            <p>অ্যাপ্লিকেশনটি অফিসিয়াল গুগল প্লে স্টোরের মাধ্যমে বিতরণ করা হয় এবং এটি পরিষ্কার, নিরাপদ এবং ম্যালওয়্যার বা ভাইরাস থেকে মুক্ত তা নিশ্চিত করার জন্য গুগল প্লে সুরক্ষা স্ক্রিনিংয়ের মধ্য দিয়ে যায়।</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>কোন ছবির বিন্যাসগুলি সমর্থিত?</h3>
+            <p>আমাদের মোবাইল অ্যাপটি সমস্ত সাধারণ ইমেজ এক্সটেনশনগুলি বের করে এবং সংরক্ষণ করে। এর মধ্যে রয়েছে পি. এন. জি, জে. পি. জি, জে. পি. ই. জি এবং জি. আই. এফ-এর মতো স্ট্যান্ডার্ড রাস্টার ফরম্যাট, ডব্লিউ. ই. বি. পি-র মতো আধুনিক ওয়েব কম্প্রেশন ফরম্যাট এবং এস. ভি. জি-র মতো ভেক্টর গ্রাফিক্স। আইকন (আই. সি. ও) এবং বিটম্যাপ (বি. এম. পি)-ও সম্পূর্ণরূপে সমর্থিত।</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>আমার ডাউনলোড করা ছবিগুলি অ্যান্ড্রয়েডে কোথায় সংরক্ষণ করা আছে?</h3>
+            <p>ডিফল্টরূপে, ফাইলগুলি "ডাউনলোড/ইমেজ ডাউনলোডার" ডিরেক্টরির অধীনে আপনার ডিভাইসের প্রাথমিক স্টোরেজে সংরক্ষণ করা হয়। জিপ আর্কাইভগুলি "ডাউনলোড" ফোল্ডারে সংরক্ষণ করা হবে, যা আপনি যে কোনও স্ট্যান্ডার্ড অ্যান্ড্রয়েড ফাইল ম্যানেজার ব্যবহার করে সহজেই অ্যাক্সেস করতে পারেন।</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>অ্যাপ্লিকেশনটির কোনও আই. ও. এস সংস্করণ আছে কি?</h3>
+            <p>ফাইল ডাউনলোড এবং ব্রাউজার এক্সটেনশন ভাগ করে নেওয়ার ক্ষেত্রে অ্যাপল আই. ও. এস প্ল্যাটফর্ম স্যান্ডবক্স সীমাবদ্ধতার কারণে, আমরা অ্যাপল অ্যাপ স্টোরে একটি স্থানীয় আই. ও. এস অ্যাপ বিতরণ করি না। তবে, আই. ও. এস ব্যবহারকারীরা সরাসরি সাফারি বা ক্রোম থেকে আমাদের অনলাইন স্ক্র্যাপার ওয়েব ইন্টারফেস ব্যবহার করতে পারেন।</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STANDALONE FOOTER -->
+  <footer class="standalone-footer">
+    <div class="container">
+      <p>© 2026 imagedownloader.org. সমস্ত অধিকার সংরক্ষিত। কনভার্টারওয়ার্ডটু. পি. ডি. এফ ল্যাবস দ্বারা নির্মিত।</p>
+      <div class="standalone-footer-links">
+        <a href="/bn/">বাড়ি।</a>
+        <a href="/bn/privacy-policy">গোপনীয়তা নীতি</a>
+        <a href="/terms-of-service">পরিষেবার শর্তাবলী</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

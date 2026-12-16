@@ -1,15 +1,15 @@
 # Translation Status Report
 
-- **Generated:** 2026-12-16T18:04:26.842Z
+- **Generated:** 2026-12-16T18:57:25.451Z
 - **Indexable English Pages:** 83
 - **Excluded (noindex/404):** /404, /install, /uninstall
-- **Cache Entries:** 7829 (needs review: 7829, approved: 0)
+- **Cache Entries:** 9495 (needs review: 9495, approved: 0)
 
 | Code | Language | Enabled | Published | Pending Review | Failed | Awaiting Quota |
 |---|---|---|---|---|---|---|
 | en | English (Source) | Yes | 83 | 0 | 0 | 0 |
 | hi | Hindi | Yes | 83 | 83 | 0 | 0 |
-| bn | Bengali | No | 0 | 0 | 0 | 0 |
+| bn | Bengali | Yes | 23 | 23 | 1 | 1 |
 | ta | Tamil | No | 0 | 0 | 0 | 0 |
 | te | Telugu | No | 0 | 0 | 0 | 0 |
 | ml | Malayalam | No | 0 | 0 | 0 | 0 |
