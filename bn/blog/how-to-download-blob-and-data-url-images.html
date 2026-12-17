@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Bengali (bn) | status: needs_review | humanReviewed: false -->
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করা যায় (ডেভ টুলস, জেএস এবং এক্সটেনশন গাইড)। imagedownloader.org</title>
+  <meta name="description" content="ডেভ টুলস, জাভাস্ক্রিপ্ট, প্লেরাইট অথবা এক্সটেনশন ব্যবহার করে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করতে শিখুন। বেস64 এবং ব্লবঃ অ্যাসেটস এক্সট্র্যাক্ট করুন আমাদের টুলটি দ্রুত চেষ্টা করুন।" />
+  <meta name="keywords" content="কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করতে হয়, ব্লব ইমেজ ডাউনলোড করতে হয়, ডেটা ইউআরএল ইমেজ সেভ করতে হয়, বেস64 ইমেজ এক্সট্র্যাক্ট করতে হয়, ব্লব ইউআরএল ইমেজ ডাউনলোডার, ক্যানভাস ব্লব এক্সট্র্যাক্শন" />
+  <link rel="canonical" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করা যায় (ডেভ টুলস, জে. এস এবং এক্সটেনশন গাইড)" />
+  <meta property="og:description" content="ডেভ টুলস, জাভাস্ক্রিপ্ট, প্লেরাইট অথবা এক্সটেনশন ব্যবহার করে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করতে শিখুন। বেস64 এবং ব্লবঃ অ্যাসেটস এক্সট্র্যাক্ট করুন আমাদের টুলটি দ্রুত চেষ্টা করুন।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করা যায় (ডেভ টুলস, জে. এস এবং এক্সটেনশন গাইড)" />
+  <meta name="twitter:description" content="ডেভ টুলস, জাভাস্ক্রিপ্ট, প্লেরাইট অথবা এক্সটেনশন ব্যবহার করে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করতে শিখুন। বেস64 এবং ব্লবঃ অ্যাসেটস এক্সট্র্যাক্ট করুন আমাদের টুলটি দ্রুত চেষ্টা করুন।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "বাড়ি।",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ব্লগ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করবেন",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করা যায় (ডেভ টুলস, জে. এস এবং এক্সটেনশন গাইড)",
+    "description": "ডেভ টুলস, জাভাস্ক্রিপ্ট, প্লেরাইট অথবা এক্সটেনশন ব্যবহার করে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করতে শিখুন। বেস64 এবং ব্লবঃ অ্যাসেটস এক্সট্র্যাক্ট করুন আমাদের টুলটি দ্রুত চেষ্টা করুন।",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/bn/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করবেন",
+    "description": "ডেভ টুলস, জাভাস্ক্রিপ্ট, প্লেরাইট অথবা এক্সটেনশন ব্যবহার করে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করতে শিখুন। বেস64 এবং ব্লবঃ অ্যাসেটস এক্সট্র্যাক্ট করুন আমাদের টুলটি দ্রুত চেষ্টা করুন।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ইমেজ সোর্স স্কিম পরীক্ষা করুন",
+        "text": "ব্রাউজার ডিউটুলগুলি খুলুন এবং লক্ষ্য চিত্র এস. আর. সি বা সি. এস. এস পটভূমি একটি ইন-মেমরি ব্লবঃ পয়েন্টার বা একটি ইনলাইন ডেটাঃ ইমেজ/* পেলোড ব্যবহার করে কিনা তা পরীক্ষা করুন।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "নেটওয়ার্ক ট্যাবে আপস্ট্রিম পে-লোড ক্যাপচার করুন",
+        "text": "ডেভটুলস নেটওয়ার্ক ট্যাবে প্রিজার্ভ লগ সক্রিয় করুন, পেজটি পুনরায় লোড করুন এবং ব্লব তৈরির আগে সোর্স বাইটগুলি সনাক্ত করতে আইএমজি বা ফেচ/এক্সএইচআর প্রতিক্রিয়াগুলি পরিদর্শন করুন।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "একটি ইন-পেজ এক্সট্রাকশন স্ক্রিপ্ট বা এক্সটেনশন চালান",
+        "text": "সক্রিয় ব্লব আনুনঃ ইউআরএল বা ডিকোড ডেটাঃ ডিভটুলস কনসোল বা imagedownloader.org ব্রাউজার এক্সটেনশন ব্যবহার করে একই মূল প্রেক্ষাপটে স্ট্রিং।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "প্রত্যাহার করা ব্লবগুলির জন্য হুক ক্রিয়েট অবজেক্টইউআরএল",
+        "text": "যদি সাইটটি ব্লব ইউআরএলগুলি রেন্ডার করার পরপরই প্রত্যাহার করে, গ্যালারিটি লোড করার আগে URL.createObjectURL মোড়ান যাতে অন্তর্নিহিত ব্লবটি অ্যাক্সেসযোগ্য থাকে।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "সঠিক এম. আই. এম. ই এক্সটেনশন সহ ডিকোডেড সম্পদ সংরক্ষণ করুন",
+        "text": "প্রতিটি ব্লব মাইম প্রকারকে তার মিলযুক্ত এক্সটেনশনে (. পিএনজি,. জেপিজি,. ওয়েবপি,. এসভিজি,. এভিআইএফ) ম্যাপ করুন এবং পৃথকভাবে ডাউনলোড করুন বা একক জিপ ফাইল হিসাবে প্যাকেজ করুন।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "কেন আমি কার্ল বা নতুন ব্রাউজার ট্যাব ব্যবহার করে একটি ব্লবঃ ইমেজ ইউআরএল ডাউনলোড করতে পারি না?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "একটি ব্লবঃ ইউআরএল হল একটি অরিজিন-স্কোপড পয়েন্টার যা URL.createObjectURL () দ্বারা তৈরি করা হয়েছে যা সক্রিয় ট্যাবের মেমরিতে বাইনারি ডেটা উল্লেখ করে। সেই সঠিক ব্রাউজার সেশন এবং উত্সের বাইরে, পয়েন্টারটি কিছুই সমাধান করে না।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "একটি ব্লবঃ ইউআরএল এবং একটি ডেটাঃ ইউআরএল চিত্রের মধ্যে পার্থক্য কী?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "একটি তথ্যঃ ইউ. আর. এল সরাসরি এইচ. টি. এম. এল বা সি. এস. এস-এর (সাধারণত বেস64 বা ইউ. টি. এফ-8 এস. ভি. জি টেক্সট) ভিতরে চিত্রের পেলোড এম্বেড করে। একটি ব্লবঃ ইউ. আর. এল হল একটি সংক্ষিপ্ত নির্দেশক যা বর্তমান নথির মালিকানাধীন একটি ইন-মেমোরি ব্লব বা ফাইল অবজেক্টকে নির্দেশ করে।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "আমি কিভাবে নেট ঠিক করবঃঃ একটি ব্লব আনার সময় ERR _ FILE _ NOT _ FOUND: URL?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "এই ত্রুটির অর্থ হল রেন্ডারিংয়ের পরে URL.revokeObjectURL () নামক পৃষ্ঠাটি। ছবি লোড করার আগে ডিভটুলস নেটওয়ার্ক ট্যাবে মূল প্রতিক্রিয়াটি ক্যাপচার করুন, অথবা URL.createObjectURL হুক করুন।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ব্রাউজার এক্সটেনশনগুলি কি প্রচুর পরিমাণে ব্লব এবং ডেটা ইউআরএল চিত্র ডাউনলোড করতে পারে?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "হ্যাঁ। বিষয়বস্তু স্ক্রিপ্টগুলি সক্রিয় ট্যাবের উৎসের ভিতরে চলে, যা এক্সটেনশনগুলিকে তথ্য পড়তে দেয়ঃ ইউআরআই, সক্রিয় ব্লবঃ ইউআরএলগুলিকে বাফারগুলিতে নিয়ে আসে এবং নিষ্কাশিত ফাইলগুলিকে জিপ সংরক্ষণাগারে প্যাকেজ করে।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "কেন canvas.toBlob () কিছু ওয়েবসাইটে নিরাপত্তাজনিত ত্রুটি সৃষ্টি করে?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "সি. ও. আর. এস হেডার ছাড়া একটি ক্রস-অরিজিন চিত্র অঙ্কন এইচ. টি. এম. এল5 ক্যানভাসকে কলঙ্কিত করে। একই-অরিজিন নীতি ব্লব () এবং টুডাটা ইউ. আর. এল () পিক্সেল রিড ব্লক করে, তাই পরিবর্তে নেটওয়ার্ক ট্যাব থেকে মূল সম্পদটি বের করুন।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "স্ট্যান্ডার্ড ইমেজ ফাইলের তুলনায় বেস64 ডেটা ইউআরএল চিত্রগুলি কি ক্ষতিহীন?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "হ্যাঁ। বেস64 একটি বাইনারি-টু-টেক্সট এনকোডিং স্কিম, লসি কম্প্রেশন নয়। একটি বেস64 ডেটা ডিকোডিংঃ ইমেজ/পিএনজি বা ডেটাঃ ইমেজ/ওয়েবপি স্ট্রিং সঠিক মূল বাইটগুলি পুনরুদ্ধার করে।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="bn_BD" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/bn/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org লোগো" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/bn/">বাড়ি।</a></li>
+        <li><a href="/bn/chrome-extension">ক্রোম এক্সটেনশন</a></li>
+        <li><a href="/bn/firefox-extension">ফায়ারফক্স অ্যাডন</a></li>
+        <li><a href="/bn/pricing">দাম নির্ধারণ</a></li>
+        <li><a href="/blog">ব্লগ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>BN</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn" class="active">বাংলা (BN)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">এক্সটেনশন ইনস্টল করুন</a>
+        <a href="/bn/pricing" class="btn btn-outline-cyan">প্রো পান</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">প্রযুক্তিগত এক্সট্রাকশন imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করবেনঃ সম্পূর্ণ প্রযুক্তিগত নির্দেশিকা</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>দ্বারা imagedownloader.org দল</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>আপডেট করা হয়েছে ডিসেম্বর 2026</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 মিনিট পড়া</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">দ্রুত উত্তরঃ কিভাবে ব্লব এবং ডেটা ইউআরএল ইমেজ ডাউনলোড করা যায়</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      সমাধান করতে <strong>কিভাবে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করা যায়</strong>এগুলি সক্রিয় ট্যাবের উৎপত্তির ভিতরে বের করুন, ইউ. আর. এলটি বাইরের কোনও আনয়নকারীর কাছে পাঠানোর পরিবর্তে। ডেভ টুলস খুলুন (<code>F12</code>) পরিদর্শন করতে <code>data:</code> নেটওয়ার্কে এলিমেন্ট বা আপস্ট্রিম বাইটে পে-লোড, চালান <code>fetch(blobUrl)</code> কনসোলে, অথবা ব্যবহার করুন <a href="/bn/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ক্রোম এক্সটেনশন</a> বেস64 ডিকোড করতে এবং লাইভ ক্যাপচার করতে <code>blob:</code> প্রচুর পরিমাণে সম্পদ।
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">বিষয়বস্তুর তালিকা</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. ব্লব এবং ডেটা ইউ. আর. এল ছবি কেন সাধারণ ডাউনলোডারকে ভেঙে দেয়?</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. পদ্ধতি 1: ব্রাউজার ডিভটুল দিয়ে ব্লব এবং ডেটা ইউ. আর. এল বের করা।</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. পদ্ধতি 2: বাল্ক এক্সট্রাকশনের জন্য ইন-পেজ জাভাস্ক্রিপ্ট কনসোল স্ক্রিপ্ট</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. পদ্ধতি 3: ব্রাউজার এক্সটেনশনের সাহায্যে স্বয়ংক্রিয় এক্সট্রাকশন</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. পদ্ধতি 4: Node.js, পাইথন এবং প্লেরাইট অটোমেশন</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. তুলনাঃ সঠিক এক্সট্রাকশন ওয়ার্কফ্লো নির্বাচন করা।</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. বাতিল করা ব্লব, কলঙ্কিত ক্যানভাস এবং ব্যাচের সীমা সমস্যা সমাধান করা।</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ব্লব এবং ডেটা ইউ. আর. এল ছবি কেন সাধারণ ডাউনলোডারকে ভেঙে দেয়?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      এআই জেনারেটর, ক্লাউড ফটো এডিটর এবং প্রতিক্রিয়া গ্যালারী সহ আধুনিক ওয়েব অ্যাপ্লিকেশনগুলি প্রায়শই রেন্ডার করে। <code>src="blob:https://example.com/9f8c2a1b-..."</code> অথবা <code>src="data:image/webp;base64,UklGR..."</code> স্ট্যাটিক এইচ. টি. টি. পি. এস লিঙ্কের পরিবর্তে। বোঝা <strong>কিভাবে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করা যায়</strong> কেন তা জেনে শুরু করুন <code>curl</code> এবং সার্ভার-সাইড স্ক্র্যাপার উভয় স্কিমেই ব্যর্থ হয়।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      আ. <code>blob:</code> ইউ. আর. এল (ডব্লিউ3সি ফাইল এপিআই) নেটওয়ার্কের শেষ বিন্দু নয়। এনক্রিপ্ট করা বাইট আনার পর অথবা একটি এক্সপোর্ট করার পর। <code>&lt;canvas&gt;</code>, জাভাস্ক্রিপ্ট কল <code>URL.createObjectURL(blob)</code> একটি অরিজিন-বাউন্ড মেমোরি পয়েন্টার তৈরি করতে। ট্যাব বন্ধ করা বা কল করা <code>URL.revokeObjectURL()</code> এটি ধ্বংস করে দেয়, তাই সেই ব্রাউজার সেশনের বাইরের বাহ্যিক সরঞ্জামগুলি প্রোটোকল ত্রুটি গ্রহণ করে।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      আ. <code>data:</code> ইউ. আর. এল (আর. এফ. সি 2397) এর মাধ্যমে পুরো পে-লোডকে ইনলাইনে এম্বেড করে। <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>বড় বেস64 স্ট্রিং শত শত কিলোবাইট বিস্তৃত হতে পারে, যার ফলে সরল স্ক্র্যাপারগুলি ইউআরএলগুলি কেটে ফেলতে পারে বা ইউটিএফ-8 ইনলাইন এসভিজি এড়িয়ে যেতে পারে। বৃহত্তর অ্যান্টি-স্ক্র্যাপিং প্রতিরক্ষার জন্য, আমাদের গাইডটি দেখুন <a href="/bn/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">সুরক্ষিত ওয়েবসাইট থেকে ছবি ডাউনলোড করা হচ্ছে</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. পদ্ধতি 1: ব্রাউজার ডিভটুল দিয়ে ব্লব এবং ডেটা ইউ. আর. এল বের করা।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      যখন আপনার শুধুমাত্র কয়েকটি নির্দিষ্ট সম্পদের প্রয়োজন হয় এবং শূন্য তৃতীয় পক্ষের সরঞ্জাম চান, তখন ক্রোমিয়াম ডেভ টুলস বা ফায়ারফক্স ডেভেলপার টুলস সরাসরি কাঁচা মেমরি এবং নেটওয়ার্ক পেলোড পরিদর্শন করতে পারে।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">একটি ব্লব ইউ. আর. এল-এর পিছনে উৎস পেলোড ক্যাপচার করা হচ্ছে</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      কারণ প্রতিটি <code>blob:</code> ছবি অবশ্যই কোথাও থেকে উদ্ভূত হতে হবে-একটি এপিআই প্রতিক্রিয়া, একটি ওয়েবসকেট ফ্রেম, বা ক্লায়েন্ট-সাইড রেন্ডারিং-ডিভটুলস নেটওয়ার্ক প্যানেল সাধারণত আপস্ট্রিম বাইনারি স্ট্রিমটি কোনও বস্তুর ইউআরএল হওয়ার আগে ধরে নেয়ঃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>প্রেস করুন <strong>এফ12</strong> (উইন্ডোজ/লিনাক্স) অথবা <strong>সিএমডি + অপশন + আই</strong> (ম্যাকোস) ডেভ টুলস খুলতে, তারপর নির্বাচন করুন <strong>নেটওয়ার্ক</strong> ট্যাব।</li>
+      <li>পরীক্ষা করুন <strong>লগ সংরক্ষণ করুন</strong> এবং ক্যাশে সাময়িকভাবে নিষ্ক্রিয় করুন যাতে ব্রাউজার পুনরায় লোড করার সময় নতুন পেলোডের অনুরোধ করে।</li>
+      <li>পৃষ্ঠাটি পুনরায় লোড করুন বা গ্যালারি অ্যাকশনটি ট্রিগার করুন (যেমন উচ্চ-রেজোলিউশনের পূর্বরূপে জুম করা)।</li>
+      <li>দ্বারা ফিল্টার করুন <strong>ই. এম. জি।</strong> প্রথমে; যদি কোনও ব্লব একত্রিত করার আগে সাইটটি এনক্রিপ্ট করা বা বাইনারি অংশগুলি ডাউনলোড করে, তবে ফিল্টারটি পরিবর্তন করুন <strong>আনা/এক্স. এইচ. আর</strong> অথবা <strong>সবগুলোই</strong> এবং এর দ্বারা সাজানো <strong>আকার.</strong>.</li>
+      <li>একটি বড় এন্ট্রিতে ক্লিক করুন, খুলুন <strong>প্রাকদর্শন</strong> অথবা <strong>প্রতিক্রিয়া</strong> এটি আপনার ছবি কিনা তা যাচাই করার জন্য ট্যাব, তারপর অনুরোধটিতে ডান ক্লিক করুন এবং নির্বাচন করুন <strong>নতুন ট্যাবে খুলুন</strong> অথবা <strong>সমস্ত কিছু হার হিসাবে সংরক্ষণ করুন</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">এলিমেন্টস প্যানেল থেকে ইনলাইন ডেটা ইউআরএল চিত্র সংরক্ষণ করা হচ্ছে</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      এর জন্য <code>data:image/*</code> এইচ. টি. এম. এল ট্যাগ বা সি. এস. এস-এ এম্বেড করা সম্পদ <code>background-image</code> নিয়ম, খুলুন <strong>উপাদানসমূহ</strong> (অথবা <strong>ইন্সপেক্টর</strong>) ট্যাব করুন এবং ভিজ্যুয়াল ইমেজে ক্লিক করতে এলিমেন্ট পিকার ব্যবহার করুন। <code>data:...</code> বৈশিষ্ট্যের মান, নির্বাচন করুন <strong>নতুন ট্যাবে খুলুন</strong>, এবং প্রেস করুন <strong>সি. টি. আর. এল + এস</strong> (অথবা <strong>সিএমডি + এস</strong>) ডিকোডেড ফাইলটিকে তার যথাযথ এক্সটেনশন দিয়ে সংরক্ষণ করতে।
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. পদ্ধতি 2: বাল্ক এক্সট্রাকশনের জন্য ইন-পেজ জাভাস্ক্রিপ্ট কনসোল স্ক্রিপ্ট</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      কয়েক ডজন গ্যালারিতে ম্যানুয়াল সঞ্চয় দ্রুত ভেঙে যায় <code>blob:</code> থাম্বনেইল অথবা বেস64 প্রিভিউ। ডেভ টুলস-এ একটি ছোট স্ক্রিপ্ট চালানো হচ্ছে। <strong>কনসোল</strong> সক্রিয় অবজেক্ট ইউআরএল সমাধান করার জন্য জাভাস্ক্রিপ্টকে সম্পূর্ণ অনুমতি প্রদান করে এবং বেস64 স্ট্রিংকে বাইনারিতে ডিকোড করে, পৃষ্ঠার একই-মূল প্রেক্ষাপটে কার্যকর করে। <code>Blob</code> ডাউনলোড করুন।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ব্লব, ডেটা ইউআরএল এবং ক্যানভাস চিত্রের জন্য ইউনিফাইড কনসোল স্ক্রিপ্ট</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      নিম্নলিখিত ES6 স্নিপেট স্ক্যানগুলি দৃশ্যমান <code>&lt;img&gt;</code> উপাদান এবং সিএসএস <code>background-image</code> উভয়ের জন্য মান <code>blob:</code> এবং <code>data:</code> স্কিমগুলি, সনাক্ত করা এম. আই. এম. ই প্রকারটিকে একটি সঠিক ফাইল এক্সটেনশনে ম্যাপ করে এবং সারিগুলি ডাউনলোডগুলি স্তম্ভিত করে যাতে ব্রাউজারটি একযোগে সংরক্ষণ না করেঃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ব্লব প্রত্যাহারের আগে হুকিং URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      গোপনীয়তা-কেন্দ্রিক দর্শকরা মাঝে মাঝে ফোন করে <code>URL.revokeObjectURL(url)</code> তৎক্ষণাৎ ভিতরে <code>img.onload</code> হ্যান্ডলার। যখন এমনটা হয়, তখন দৌড়াও। <code>fetch(blobUrl)</code> পরে ব্যর্থ হয় <code>ERR_FILE_NOT_FOUND</code>এই লাইটওয়েট হুকটি কনসোলে (অথবা একটি ইউজারস্ক্রিপ্ট) পেস্ট করে আপনি তৈরি করার সময় ব্লবগুলিকে আটকাতে পারেন। <em>এর আগে</em> গ্যালারিতে স্ক্রোলিং বা ক্লিক করাঃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">প্রো টিপঃ হুক করার পরে ক্যাপচার করা ব্লবগুলি রপ্তানি করা হচ্ছে</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        কারণ <code>window.__capturedBlobs</code> অন্তর্নিহিত একটি সরাসরি রেফারেন্স রাখে <code>Blob</code> স্মৃতিতে থাকা বস্তু, ইউ. আর. এল স্ট্রিং প্রত্যাহার করলে চিত্রের বাইটগুলি আর নষ্ট হয় না। একবার ব্রাউজিং শেষ করলে, পুনরাবৃত্তি করুন <code>window.__capturedBlobs</code> এবং প্রতিটি পাস করুন <code>item.blob</code> নতুন করে <code>URL.createObjectURL(item.blob)</code> পরিষ্কারভাবে সংরক্ষণ করার জন্য কল করুন।
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. পদ্ধতি 3: ব্রাউজার এক্সটেনশনের সাহায্যে স্বয়ংক্রিয় এক্সট্রাকশন</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ডেভটুলসে স্ক্রিপ্টগুলি আটকানো স্ব-এক্সএসএস সতর্কবার্তাকে ট্রিগার করে এবং বহু-পৃষ্ঠার কাজকে ধীর করে দেয়। ডেডিকেটেড এক্সটেনশনগুলি সমাধান করে <strong>কিভাবে ব্লব এবং ডেটা ইউআরএল ছবি ডাউনলোড করা যায়</strong> সক্রিয় ট্যাবে একটি বিচ্ছিন্ন বিষয়বস্তু স্ক্রিপ্ট চালিয়ে মাইম ম্যাপিং, ডাইমেনশন ফিল্টার এবং জিপ প্যাকেজিং স্বয়ংক্রিয়ভাবে পরিচালনা করে।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      এর সঙ্গে <a href="/bn/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ক্রোম এক্সটেনশন</a> অথবা <a href="/bn/firefox-extension" style="color: #38bdf8; text-decoration: underline;">ফায়ারফক্স অ্যাড-অন</a>, আপনি 1x1 বাদ দিতে পারেন <code>data:image/gif</code> ট্র্যাকার এবং জিপ হিসাবে সরাসরি সম্পদ রপ্তানি করুন। সাধারণ পাবলিক ইউআরএল-এর জন্য, আমাদের ব্যবহার করে দেখুন। <a href="/bn/" style="color: #38bdf8; text-decoration: underline;">বিনামূল্যে অনলাইন এক্সট্র্যাক্টর</a> অথবা <a href="/bn/image-downloader" style="color: #38bdf8; text-decoration: underline;">ছবি ডাউনলোডার টুলকিট</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ডাইনামিক ফিডে, এক্সটেনশন স্ক্যানগুলি আমাদের গাইডের সাথে একত্রিত করুন <a href="/bn/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">অসীম স্ক্রোল গ্যালারী থেকে ছবি ডাউনলোড করা হচ্ছে</a>, অথবা দেখুন <a href="/bn/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org প্রো প্ল্যান</a> উচ্চ-ভলিউম ব্যাচ অটোমেশনের জন্য।
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. পদ্ধতি 4: Node.js, পাইথন এবং প্লেরাইট অটোমেশন</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      আর্কাইভাল পাইপলাইন বা কিউএ ভিজ্যুয়াল-রিগ্রেশন স্ক্র্যাপার তৈরির প্রকৌশলীদের প্রায়শই ম্যানুয়াল ক্লিকের পরিবর্তে পুনরাবৃত্তিযোগ্য কমান্ড-লাইন ওয়ার্কফ্লো প্রয়োজন হয়। পৃষ্ঠাটি ইনলাইন ব্যবহার করে কিনা তার উপর নির্ভর করে <code>data:</code> ইউ. আর. আই বা রানটাইম <code>blob:</code> ইউ. আর. এল, আপনার টুলিং পছন্দ গুরুত্বপূর্ণ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js-এ বেস64 এবং এসভিজি ডেটা ইউআরএল ডিকোডিং করা হচ্ছে।</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      যদি আপনার এইচ. টি. এম. এল স্ক্র্যাপার ইতিমধ্যেই কাঁচা বের করা থাকে <code>data:</code> স্ট্রিং, আপনার কোনও ব্রাউজারের প্রয়োজন নেই। মাইম টাইপ এবং এনকোডিং ফ্ল্যাগকে পেলোড থেকে আলাদা করার জন্য হেডারটি পার্স করুন, তারপর বেস64 বাইট বা শতাংশ-এনকোডেড ইউটিএফ-8 এসভিজি মার্কআপ ডিকোড করুনঃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">প্লে-রাইটের সাহায্যে লাইভ ব্লব ইউআরএল ক্যাপচার করা হচ্ছে</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      কারণ <code>blob:</code> ইউআরএল শুধুমাত্র একটি জাভাস্ক্রিপ্ট রানটাইমের মধ্যে বিদ্যমান, প্লেরাইটের মতো হেডলেস সরঞ্জামগুলিকে অবশ্যই ব্রাউজারের প্রেক্ষাপটে একটি রূপান্তর ফাংশন মূল্যায়ন করতে হবে এবং ফলাফলের বাইটগুলিকে Node.js (বা পাইথন)-এ ক্রমিক করতে হবেঃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ছবির পাশাপাশি ফন্ট, স্টাইলশিট এবং মিডিয়া জুড়ে বিস্তৃত সম্পদ সংগ্রহের কর্মপ্রবাহের জন্য, আমাদের প্রযুক্তিগত ওয়াকথ্রু দেখুন <a href="/bn/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">ওয়েবসাইট থেকে সম্পদ ডাউনলোড করার উপায়</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. তুলনাঃ সঠিক এক্সট্রাকশন ওয়ার্কফ্লো নির্বাচন করা।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      বিভিন্ন পৃষ্ঠায় বিভিন্ন নিষ্কাশন স্তরের প্রয়োজন হয়। আপনার দৃশ্যপটকে দ্রুততম নির্ভরযোগ্য পদ্ধতির সঙ্গে মেলাতে নীচের ম্যাট্রিক্সটি ব্যবহার করুনঃ
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">পদ্ধতি</th>
+            <th style="padding: 14px 16px;">হ্যান্ডলগুলি <code>blob:</code></th>
+            <th style="padding: 14px 16px;">হ্যান্ডলগুলি <code>data:</code></th>
+            <th style="padding: 14px 16px;">প্রত্যাহার করা ব্লব ফিক্স</th>
+            <th style="padding: 14px 16px;">এর জন্য সেরা</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ডেভ টুলস নেটওয়ার্ক/উপাদান</td>
+            <td style="padding: 12px 16px;">আপস্ট্রিম প্রতিক্রিয়ার মাধ্যমে</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (ম্যানুয়াল)</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (যদি লগ করা থাকে)</td>
+            <td style="padding: 12px 16px;">1 থেকে 5টি সুরক্ষিত বা গতিশীল ফাইল</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ডিভটুলস কনসোল জে. এস</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (সক্রিয় ইউআরএল)</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (ব্যাচ)</td>
+            <td style="padding: 12px 16px;">সঙ্গে। <code>createObjectURL</code> হুক</td>
+            <td style="padding: 12px 16px;">ডেভেলপারদের শূন্য ইনস্টল প্রয়োজন</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ব্রাউজার এক্সটেনশন</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (ইন-ট্যাব প্রেক্ষাপটে)</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (ফিল্টার করা)</td>
+            <td style="padding: 12px 16px;">আংশিক (ক্যানভাস/নেটওয়ার্ক)</td>
+            <td style="padding: 12px 16px;">বাল্ক জিপ ডাউনলোড এবং ফিল্টারিং</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">নাট্যকার/পুতুল</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">হ্যাঁ।</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (<code>addInitScript</code> হুক)</td>
+            <td style="padding: 12px 16px;">স্বয়ংক্রিয় পাইপলাইন ও সিআই</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">সি. ইউ. আর. এল/প্লেইন এইচ. টি. টি. পি স্ক্র্যাপার</td>
+            <td style="padding: 12px 16px;">না।</td>
+            <td style="padding: 12px 16px;">হ্যাঁ (এইচটিএমএল পার্স)</td>
+            <td style="padding: 12px 16px;">না।</td>
+            <td style="padding: 12px 16px;">শুধুমাত্র স্ট্যাটিক এইচটিএমএল বেস64 সম্পদ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. বাতিল করা ব্লব, কলঙ্কিত ক্যানভাস এবং ব্যাচের সীমা সমস্যা সমাধান করা।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ব্লব এবং বেস64 নিষ্কাশনের সময় চারটি সাধারণ ব্যর্থতা মোড কীভাবে সমাধান করা যায় তা এখানে দেওয়া হলঃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> উপর <code>fetch(blobUrl)</code>:</strong> সাইটের নাম <code>URL.revokeObjectURL()</code> রেন্ডার করার পর। ইনজেকশন দিন <code>createObjectURL</code> ডেভটুলস বা প্লেরাইটের মাধ্যমে সংযোগ স্থাপন করুন <code>page.addInitScript()</code> অন্তর্নিহিত ধরে রাখার জন্য লোড করার আগে <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> সি. ও. আর. এস হেডার ছাড়া ক্রস-অরিজিন ছবি কলঙ্কিত <code>&lt;canvas&gt;</code> এবং ব্লক করুন <code>toBlob()</code>পরিবর্তে নেটওয়ার্ক ট্যাব বা একটি এক্সটেনশন থেকে আপস্ট্রিম প্রতিক্রিয়াটি টানুন।</li>
+      <li><strong>10টি ফাইলের পর ক্রোম ডাউনলোড ব্লক করেঃ</strong> এর মধ্যে 250 মিলিমিটার বিলম্ব যোগ করুন। <code>a.click()</code> সঞ্চয় করার আগে একটি একক জিপ-এ ব্লবগুলিকে ট্রিগার বা বান্ডিল করে।</li>
+      <li><strong>দুর্নীতিগ্রস্ত। <code>data:image/svg+xml</code> স্ট্রিংঃ</strong> অপরিশোধিত ইউ. টি. এফ-8 এস. ভি. জি <code>#</code> রঙগুলি ব্যর্থ হয় যদি না এর মাধ্যমে ডিকোড করা হয় <code>decodeURIComponent()</code> কখন <code>;base64,</code> অনুপস্থিত।</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">দায়িত্বশীল এক্সট্রাকশন নোট</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        সংগৃহীত সম্পদ পুনরায় বিতরণ করার আগে কপিরাইট, লাইসেন্সিং এবং সাইটের শর্তাবলী যাচাই করুন। আপনার নিজের মিডিয়া, কিউএ অডিট এবং লাইসেন্সযুক্ত ভিজ্যুয়ালগুলির জন্য এই ওয়ার্কফ্লোগুলি ব্যবহার করুন।
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>কেন আমি কার্ল বা নতুন ব্রাউজার ট্যাব ব্যবহার করে একটি ব্লবঃ ইমেজ ইউআরএল ডাউনলোড করতে পারি না?</summary>
+        <p>একটি ব্লবঃ ইউআরএল হল একটি অরিজিন-স্কোপড পয়েন্টার যা URL.createObjectURL () দ্বারা তৈরি করা হয়েছে যা সক্রিয় ট্যাবের মেমরিতে বাইনারি ডেটা উল্লেখ করে। সেই সঠিক ব্রাউজার সেশন এবং উত্সের বাইরে, পয়েন্টারটি কিছুই সমাধান করে না।</p>
+      </details>
+      <details>
+        <summary>একটি ব্লবঃ ইউআরএল এবং একটি ডেটাঃ ইউআরএল চিত্রের মধ্যে পার্থক্য কী?</summary>
+        <p>একটি তথ্যঃ ইউ. আর. এল সরাসরি এইচ. টি. এম. এল বা সি. এস. এস-এর (সাধারণত বেস64 বা ইউ. টি. এফ-8 এস. ভি. জি টেক্সট) ভিতরে চিত্রের পেলোড এম্বেড করে। একটি ব্লবঃ ইউ. আর. এল হল একটি সংক্ষিপ্ত নির্দেশক যা বর্তমান নথির মালিকানাধীন একটি ইন-মেমোরি ব্লব বা ফাইল অবজেক্টকে নির্দেশ করে।</p>
+      </details>
+      <details>
+        <summary>আমি কিভাবে নেট ঠিক করবঃঃ একটি ব্লব আনার সময় ERR _ FILE _ NOT _ FOUND: URL?</summary>
+        <p>এই ত্রুটির অর্থ হল রেন্ডারিংয়ের পরে URL.revokeObjectURL () নামক পৃষ্ঠাটি। ছবি লোড করার আগে ডিভটুলস নেটওয়ার্ক ট্যাবে মূল প্রতিক্রিয়াটি ক্যাপচার করুন, অথবা URL.createObjectURL হুক করুন।</p>
+      </details>
+      <details>
+        <summary>ব্রাউজার এক্সটেনশনগুলি কি প্রচুর পরিমাণে ব্লব এবং ডেটা ইউআরএল চিত্র ডাউনলোড করতে পারে?</summary>
+        <p>হ্যাঁ। বিষয়বস্তু স্ক্রিপ্টগুলি সক্রিয় ট্যাবের উৎসের ভিতরে চলে, যা এক্সটেনশনগুলিকে তথ্য পড়তে দেয়ঃ ইউআরআই, সক্রিয় ব্লবঃ ইউআরএলগুলিকে বাফারগুলিতে নিয়ে আসে এবং নিষ্কাশিত ফাইলগুলিকে জিপ সংরক্ষণাগারে প্যাকেজ করে।</p>
+      </details>
+      <details>
+        <summary>কেন canvas.toBlob () কিছু ওয়েবসাইটে নিরাপত্তাজনিত ত্রুটি সৃষ্টি করে?</summary>
+        <p>সি. ও. আর. এস হেডার ছাড়া একটি ক্রস-অরিজিন চিত্র অঙ্কন এইচ. টি. এম. এল5 ক্যানভাসকে কলঙ্কিত করে। একই-অরিজিন নীতি ব্লব () এবং টুডাটা ইউ. আর. এল () পিক্সেল রিড ব্লক করে, তাই পরিবর্তে নেটওয়ার্ক ট্যাব থেকে মূল সম্পদটি বের করুন।</p>
+      </details>
+      <details>
+        <summary>স্ট্যান্ডার্ড ইমেজ ফাইলের তুলনায় বেস64 ডেটা ইউআরএল চিত্রগুলি কি ক্ষতিহীন?</summary>
+        <p>হ্যাঁ। বেস64 একটি বাইনারি-টু-টেক্সট এনকোডিং স্কিম, লসি কম্প্রেশন নয়। একটি বেস64 ডেটা ডিকোডিংঃ ইমেজ/পিএনজি বা ডেটাঃ ইমেজ/ওয়েবপি স্ট্রিং সঠিক মূল বাইটগুলি পুনরুদ্ধার করে।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">শত শত ইউ. আর. এল থেকে প্রচুর পরিমাণে ডাউনলোড করতে হবে?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">পূর্ণ-রেজোলিউশনের ছবি বের করুন, রাইট-ক্লিক করে নিষ্ক্রিয় করুন এবং কয়েক সেকেন্ডের মধ্যে হাজার হাজার ছবি পরিষ্কার জিপ ফাইল হিসাবে ডাউনলোড করুন।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/bn/" class="btn btn-primary" style="padding: 12px 28px;">বিনামূল্যে অনলাইন টুল ব্যবহার করুন</a>
+          <a href="/bn/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ক্রোম এক্সটেনশন ইনস্টল করুন</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/bn/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org লোগো" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org একটি বিনামূল্যের ইমেজ ডাউনলোডার-ডিজাইনার, ডেভেলপার এবং গবেষকদের জন্য যে কোনও ওয়েবসাইট থেকে ছবি প্রচুর পরিমাণে ডাউনলোড করার জন্য একটি ওয়েব টুল এবং ব্রাউজার এক্সটেনশন। কনভার্টারওয়ার্ডটু. পি. ডি. এফ ল্যাবস দ্বারা তৈরি।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="গুগল প্লে-তে ছবি ডাউনলোডার ডাউনলোড করুন">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="গুগল প্লে-তে পাবেন" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">এক্সটেনশন</div>
+          <ul>
+            <li><a href="/bn/chrome-extension">ক্রোম এক্সটেনশন</a></li>
+            <li><a href="/bn/firefox-extension">ফায়ারফক্স অ্যাডন</a></li>
+            <li><a href="/bn/edge-extension">প্রান্ত সম্প্রসারণ</a></li>
+            <li><a href="/bn/brave-extension">সাহসী সম্প্রসারণ</a></li>
+            <li><a href="/bn/opera-extension">অপেরা এক্সটেনশন</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">আইনি</div>
+          <ul>
+            <li><a href="/bn/privacy-policy">গোপনীয়তা নীতি</a></li>
+            <li><a href="/terms-of-service">পরিষেবার শর্তাবলী</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">সমর্থন</div>
+          <ul>
+            <li><a href="/bn/about">আমাদের সম্পর্কে</a></li>
+            <li><a href="/bn/contact">যোগাযোগ সমর্থন</a></li>
+            <li><a href="/bn/pricing">প্রো মূল্য নির্ধারণ</a></li>
+            <li><a href="/install">এক্সটেনশন ইনস্টল করা হয়েছে</a></li>
+            <li><a href="/uninstall">এক্সটেনশন আনইনস্টল করা হয়েছে</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org। সমস্ত অধিকার সংরক্ষিত।</p>
+        <p>গোপনীয়তার কথা মাথায় রেখে তৈরি করা হয়েছে। কোনও ট্র্যাকার নেই।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
