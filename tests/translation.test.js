@@ -30,7 +30,12 @@ import {
   validateSitemapXml,
   validateSourceCanonicals
 } from '../lib/translation/sitemap.js';
-import { generateStatusReport, translateLanguageBatch } from '../lib/translation/translator-service.js';
+import {
+  generateStatusReport,
+  loadMissingTranslations,
+  translateLanguageBatch
+} from '../lib/translation/translator-service.js';
+import { runAutoTranslation } from '../scripts/translation/auto-run.js';
 
 test('UTF-8 segmenter enforces byte cap on multibyte Hindi and emoji text', () => {
   // Hindi Devanagari characters are 3 bytes each in UTF-8
@@ -598,6 +603,136 @@ test('Provider preflight, env diagnostics, skip-up-to-date limit, and fast auth-
       /401|Authentication/i
     );
     assert.equal(authCalls, 1, 'Auth error must abort on first failed segment');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Failed page is skipped, tracked in missing list, next page & next language proceed, and next run retries only missing', async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-recovery-test-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'translations'), { recursive: true });
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'glossary.json'), path.join(tmpDir, 'translations', 'glossary.json'));
+
+    // Configure English -> French (enabled) -> German (disabled for auto-enable) -> Arabic (enabled)
+    fs.writeFileSync(
+      path.join(tmpDir, 'translations', 'languages.json'),
+      JSON.stringify(
+        {
+          en: { order: 0, code: 'en', name: 'English', nativeName: 'English', hreflang: 'en', myMemoryCode: 'en', ogLocale: 'en_US', dir: 'ltr', urlPrefix: '', source: true, enabled: true },
+          fr: { order: 1, code: 'fr', name: 'French', nativeName: 'Français', hreflang: 'fr', myMemoryCode: 'fr', ogLocale: 'fr_FR', dir: 'ltr', urlPrefix: '/fr', source: false, enabled: true },
+          de: { order: 2, code: 'de', name: 'German', nativeName: 'Deutsch', hreflang: 'de', myMemoryCode: 'de', ogLocale: 'de_DE', dir: 'ltr', urlPrefix: '/de', source: false, enabled: false },
+          ar: { order: 3, code: 'ar', name: 'Arabic', nativeName: 'العربية', hreflang: 'ar', myMemoryCode: 'ar', ogLocale: 'ar_AR', dir: 'rtl', urlPrefix: '/ar', source: false, enabled: true }
+        },
+        null,
+        2
+      ) + '\n'
+    );
+
+    fs.writeFileSync(
+      path.join(tmpDir, 'about.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>About Page</title><meta name="description" content="About description" /><link rel="canonical" href="https://imagedownloader.org/about" /></head><body><h1>About Us</h1><p>FAIL_ME_PAGE_ONE</p></body></html>'
+    );
+    fs.writeFileSync(
+      path.join(tmpDir, 'contact.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Contact Page</title><meta name="description" content="Contact description" /><link rel="canonical" href="https://imagedownloader.org/contact" /></head><body><h1>Contact Us</h1><p>Reach out anytime</p></body></html>'
+    );
+
+    let failAboutInFrench = true;
+    const callsByLangAndText = [];
+
+    const mockProvider = {
+      name: 'mock',
+      version: 'mock-v1',
+      dailyCharLimit: 50000,
+      async translateSegment(text, _src, targetLang) {
+        callsByLangAndText.push({ targetLang, text });
+        if (targetLang === 'fr' && failAboutInFrench && text.includes('FAIL_ME_PAGE_ONE')) {
+          return { ok: false, failed: true, error: 'Simulated French failure on about', charsUsed: 0 };
+        }
+        return { ok: true, translatedText: `[${targetLang}] ${text}`, match: 1, charsUsed: text.length };
+      }
+    };
+
+    // RUN 1:
+    // - /about fails in French (fr)
+    // - /contact still succeeds & publishes in French
+    // - autoEnableNext unlocks German (de) despite /about failing in French, and translates both German pages
+    // - Arabic (ar) also continues processing both pages
+    const run1 = await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: true, dryRun: false, skipPreflight: true },
+      providerOverride: mockProvider
+    });
+
+    assert.ok(fs.existsSync(path.join(tmpDir, 'fr', 'contact.html')), 'Next French page must still be translated and published');
+    assert.ok(!fs.existsSync(path.join(tmpDir, 'fr', 'about.html')), 'Failed French page must not be published');
+    assert.ok(fs.existsSync(path.join(tmpDir, 'de', 'about.html')), 'Workflow must unlock & proceed to German');
+    assert.ok(fs.existsSync(path.join(tmpDir, 'de', 'contact.html')), 'German second page must be translated');
+    assert.ok(fs.existsSync(path.join(tmpDir, 'ar', 'about.html')), 'Other enabled languages (Arabic) must continue processing');
+    assert.ok(fs.existsSync(path.join(tmpDir, 'ar', 'contact.html')), 'Other enabled languages (Arabic) must finish');
+
+    const missingAfterRun1 = loadMissingTranslations(tmpDir);
+    const frMissing = missingAfterRun1.items['fr:/about'];
+    assert.ok(frMissing, 'Failed French page must be recorded in missing-translations.json');
+    assert.equal(frMissing.routePath, '/about');
+    assert.equal(frMissing.languageCode, 'fr');
+    assert.equal(frMissing.status, 'failed');
+    assert.ok(frMissing.failedSection, 'Failed section ID should be captured');
+    assert.ok(frMissing.errorReason.includes('Simulated French failure'), 'Error reason should be recorded');
+    assert.ok(frMissing.lastAttempt, 'Last attempt timestamp should be recorded');
+    assert.equal(Object.keys(missingAfterRun1.items).length, 1, 'Only the failed French page should remain in missing list');
+    assert.equal(run1.missingItems.length, 1);
+
+    // RUN 2:
+    // - Fix the French failure condition
+    // - Track API calls during Run 2: previously completed translations (/contact in fr, all of de & ar, and already-succeeded segments of fr:/about) must NOT be repeated
+    failAboutInFrench = false;
+    const callsBeforeRun2 = callsByLangAndText.length;
+
+    const run2 = await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: true, dryRun: false, skipPreflight: true },
+      providerOverride: mockProvider
+    });
+
+    const run2Calls = callsByLangAndText.slice(callsBeforeRun2);
+    assert.equal(run2Calls.length, 1, 'Only the 1 previously failed segment in fr:/about should be translated on retry');
+    assert.equal(run2Calls[0].targetLang, 'fr');
+    assert.ok(run2Calls[0].text.includes('FAIL_ME_PAGE_ONE'));
+
+    assert.ok(fs.existsSync(path.join(tmpDir, 'fr', 'about.html')), 'Recovered French page must now be published');
+    const missingAfterRun2 = loadMissingTranslations(tmpDir);
+    assert.equal(Object.keys(missingAfterRun2.items).length, 0, 'Missing list must clear once page succeeds');
+    assert.equal(run2.missingItems.length, 0);
+
+    // RUN 3: 5+ consecutive non-auth failures or quota limit must not crash workflow; remaining pages/quota behave cleanly
+    fs.writeFileSync(
+      path.join(tmpDir, 'pricing.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Pricing</title><meta name="description" content="Pricing desc" /><link rel="canonical" href="https://imagedownloader.org/pricing" /></head><body><h1>Pricing</h1><p>P1</p><p>P2</p><p>P3</p><p>P4</p><p>P5</p></body></html>'
+    );
+    const consecutiveFailProvider = {
+      name: 'mock',
+      version: 'mock-v1',
+      dailyCharLimit: 50000,
+      async translateSegment(text, _src, targetLang) {
+        if (targetLang === 'fr') {
+          return { ok: false, failed: true, error: 'HTTP 500 temporary page error', charsUsed: 0 };
+        }
+        return { ok: true, translatedText: `[${targetLang}] ${text}`, match: 1, charsUsed: text.length };
+      }
+    };
+    const run3 = await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: true, dryRun: false, skipPreflight: true },
+      providerOverride: consecutiveFailProvider
+    });
+    assert.ok(fs.existsSync(path.join(tmpDir, 'de', 'pricing.html')), 'German /pricing must still be translated when French /pricing fails consecutively');
+    assert.ok(fs.existsSync(path.join(tmpDir, 'ar', 'pricing.html')), 'Arabic /pricing must still be translated');
+    assert.equal(run3.missingItems.length, 1);
+    assert.equal(run3.missingItems[0].routePath, '/pricing');
+    assert.equal(run3.missingItems[0].languageCode, 'fr');
+    assert.equal(run3.missingItems[0].status, 'failed');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

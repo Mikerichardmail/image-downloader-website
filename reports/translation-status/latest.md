@@ -1,6 +1,6 @@
 # Translation Status Report
 
-- **Generated:** 2026-12-18T06:08:00.205Z
+- **Generated:** 2026-12-19T17:35:43.867Z
 - **Indexable English Pages:** 83
 - **Excluded (noindex/404):** /404, /install, /uninstall
 - **Cache Entries:** 15269 (needs review: 15269, approved: 0)
@@ -24,3 +24,9 @@
 | my | Burmese | No | 0 | 0 | 0 | 0 |
 | km | Khmer | No | 0 | 0 | 0 | 0 |
 | fr | French | No | 0 | 0 | 0 | 0 |
+
+## Missing / Unfinished Translations (1 total; 0 pending)
+
+| Page | Language | Status | Section | Error | Last Attempt |
+|---|---|---|---|---|---|
+| /terms-of-service | Bengali (bn) | failed | text:66 | Missing protected tokens: admin@imagedownloader.org | 2026-12-18T05:43:32.653Z |

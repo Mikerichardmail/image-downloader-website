@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { pathToFileURL } from 'url';
 import { describeTranslationEnv } from '../../lib/translation/env.js';
 import { LanguageRegistry } from '../../lib/translation/language-registry.js';
 import { discoverSourceRoutes, loadLanguagePageRecords } from '../../lib/translation/route-inventory.js';
@@ -7,6 +8,8 @@ import {
   createTranslatorContext,
   dryRunLanguage,
   generateStatusReport,
+  loadMissingTranslations,
+  syncMissingTranslationsState,
   translateLanguageBatch
 } from '../../lib/translation/translator-service.js';
 
@@ -59,7 +62,7 @@ function parseArgs(argv) {
   return args;
 }
 
-function isLanguageComplete(rootDir, langCode, indexableRoutes) {
+export function isLanguageComplete(rootDir, langCode, indexableRoutes) {
   const records = loadLanguagePageRecords(rootDir, langCode);
   return indexableRoutes.every((route) => {
     const rec = records.get(route.routePath);
@@ -67,10 +70,25 @@ function isLanguageComplete(rootDir, langCode, indexableRoutes) {
   });
 }
 
-function enableNextLanguageIfReady(rootDir, registry, indexableRoutes) {
+/**
+ * A language is ready to advance rollout once every route has either been published
+ * or attempted and recorded as failed (so failed pages never block subsequent languages).
+ * Only untranslated, draft, or awaiting_quota routes still hold back advancing.
+ */
+export function isLanguageReadyToAdvance(rootDir, langCode, indexableRoutes) {
+  const records = loadLanguagePageRecords(rootDir, langCode);
+  return indexableRoutes.every((route) => {
+    const rec = records.get(route.routePath);
+    if (!rec) return false;
+    if (rec.status === 'failed') return true;
+    return rec.published === true && rec.status !== 'awaiting_quota' && rec.status !== 'draft';
+  });
+}
+
+export function enableNextLanguageIfReady(rootDir, registry, indexableRoutes) {
   const enabledTargets = registry.getEnabledTargets();
-  const allComplete = enabledTargets.every((l) => isLanguageComplete(rootDir, l.code, indexableRoutes));
-  if (!allComplete) return null;
+  const allReady = enabledTargets.every((l) => isLanguageReadyToAdvance(rootDir, l.code, indexableRoutes));
+  if (!allReady) return null;
 
   const nextLang = registry.getAll().find((l) => !l.source && !l.enabled);
   if (!nextLang) return null;
@@ -83,10 +101,20 @@ function enableNextLanguageIfReady(rootDir, registry, indexableRoutes) {
   return nextLang.code;
 }
 
-async function main() {
+export async function runAutoTranslation({
+  rootDir = process.cwd(),
+  args = {
+    lang: null,
+    concurrency: 1,
+    limit: Infinity,
+    timeBudgetMs: Infinity,
+    autoEnableNext: process.env.AUTO_ENABLE_NEXT_LANGUAGE === 'true',
+    dryRun: false,
+    skipPreflight: false
+  },
+  providerOverride = null
+} = {}) {
   const startedAt = Date.now();
-  const rootDir = process.cwd();
-  const args = parseArgs(process.argv.slice(2));
   const envDiag = describeTranslationEnv(rootDir);
   const envCfg = envDiag.config;
   let registry = LanguageRegistry.load(rootDir);
@@ -94,28 +122,30 @@ async function main() {
 
   console.log('=== Translation Environment & Provider Diagnostics ===');
   console.log(`Requested provider : ${envDiag.requestedProvider}`);
-  console.log(`Active provider    : ${envDiag.activeProvider}`);
+  console.log(`Active provider    : ${providerOverride?.name || envDiag.activeProvider}`);
   console.log(`Secrets status     : ${Object.entries(envDiag.secrets).map(([k, v]) => `${k}=${v}`).join(', ')}`);
-  if (envCfg.activeProvider === 'cloudflare') {
+  if (!providerOverride && envCfg.activeProvider === 'cloudflare') {
     console.log(`Cloudflare models  : indic=${envCfg.cloudflare.indicModel}, m2m=${envCfg.cloudflare.m2mModel}, dailyCharBudget=${envCfg.cloudflare.dailyCharBudget}`);
   }
-  console.log(`Run options        : concurrency=${args.concurrency}, limit=${Number.isFinite(args.limit) ? args.limit : 'none'}, timeBudgetMins=${Number.isFinite(args.timeBudgetMs) ? args.timeBudgetMs / 60000 : 'none'}, dryRun=${args.dryRun}`);
+  console.log(`Run options        : concurrency=${args.concurrency}, limit=${Number.isFinite(args.limit) ? args.limit : 'none'}, timeBudgetMins=${Number.isFinite(args.timeBudgetMs) ? args.timeBudgetMs / 60000 : 'none'}, autoEnableNext=${Boolean(args.autoEnableNext)}, dryRun=${args.dryRun}`);
 
-  for (const w of envDiag.warnings) {
-    ghaWarning(w);
-  }
+  if (!providerOverride) {
+    for (const w of envDiag.warnings) {
+      ghaWarning(w);
+    }
 
-  if (envCfg.requestedProvider === 'cloudflare' && (!envCfg.cloudflare.accountId || !envCfg.cloudflare.apiToken)) {
-    const msg = 'TRANSLATION_PROVIDER=cloudflare requires valid CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN.';
-    ghaError(msg);
-    appendStepSummary(['## Translation Failed', `- **Error:** ${msg}`]);
-    process.exit(1);
-  }
-  if (envCfg.requestedProvider === 'libretranslate' && !envCfg.libreTranslate.url) {
-    const msg = 'TRANSLATION_PROVIDER=libretranslate requires LIBRETRANSLATE_URL.';
-    ghaError(msg);
-    appendStepSummary(['## Translation Failed', `- **Error:** ${msg}`]);
-    process.exit(1);
+    if (envCfg.requestedProvider === 'cloudflare' && (!envCfg.cloudflare.accountId || !envCfg.cloudflare.apiToken)) {
+      const msg = 'TRANSLATION_PROVIDER=cloudflare requires valid CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN.';
+      ghaError(msg);
+      appendStepSummary(['## Translation Failed', `- **Error:** ${msg}`]);
+      process.exit(1);
+    }
+    if (envCfg.requestedProvider === 'libretranslate' && !envCfg.libreTranslate.url) {
+      const msg = 'TRANSLATION_PROVIDER=libretranslate requires LIBRETRANSLATE_URL.';
+      ghaError(msg);
+      appendStepSummary(['## Translation Failed', `- **Error:** ${msg}`]);
+      process.exit(1);
+    }
   }
 
   if (args.autoEnableNext && !args.lang && !args.dryRun) {
@@ -158,7 +188,7 @@ async function main() {
 
   const incompleteLangs = targetLangs.filter((l) => !isLanguageComplete(rootDir, l.code, indexableRoutes));
 
-  if (!args.skipPreflight && (incompleteLangs.length > 0 || args.dryRun)) {
+  if (!args.skipPreflight && !providerOverride && (incompleteLangs.length > 0 || args.dryRun)) {
     const probeLang = incompleteLangs[0] || targetLangs[0];
     const probeCtx = createTranslatorContext(rootDir);
     const sourceLang = probeCtx.registry.getSource();
@@ -179,7 +209,7 @@ async function main() {
           `- **Provider:** \`${envDiag.activeProvider}\``,
           `- **Status:** Skipped — provider daily quota already exhausted (\`${pf.error}\`)`
         ]);
-        return;
+        return { quotaExhausted: true, summaryRows: [] };
       }
       const hint = pf.provider === 'cloudflare' && pf.isAuthError
         ? ' Verify CLOUDFLARE_ACCOUNT_ID and ensure CLOUDFLARE_API_TOKEN has "Workers AI: Read" + "Workers AI: Edit" permissions.'
@@ -203,9 +233,7 @@ async function main() {
 
   const summaryRows = [];
   const warningNotes = [];
-  let totalAttempted = 0;
-  let totalSucceeded = 0;
-  let totalFailedPages = 0;
+  const batchOutputs = [];
   let anyQuotaExhausted = false;
 
   const logger = {
@@ -217,7 +245,8 @@ async function main() {
     error: (m) => ghaError(m)
   };
 
-  for (const lang of targetLangs) {
+  for (let i = 0; i < targetLangs.length; i++) {
+    const lang = targetLangs[i];
     if (isLanguageComplete(rootDir, lang.code, indexableRoutes)) {
       console.log(`[${lang.code}] ${lang.name}: already 100% published (${indexableRoutes.length}/${indexableRoutes.length}).`);
       summaryRows.push(`- **${lang.name} (${lang.code})**: already complete (${indexableRoutes.length}/${indexableRoutes.length})`);
@@ -237,16 +266,29 @@ async function main() {
     }
 
     console.log(`\n=== Running automated incremental batch for ${lang.name} (${lang.code}) ===`);
-    const out = await translateLanguageBatch(rootDir, {
-      targetLangCode: lang.code,
-      concurrency: args.concurrency,
-      limit: args.limit,
-      timeBudgetMs: args.timeBudgetMs,
-      startedAt,
-      publish: true,
-      logger
-    });
+    let out;
+    try {
+      out = await translateLanguageBatch(rootDir, {
+        targetLangCode: lang.code,
+        concurrency: args.concurrency,
+        limit: args.limit,
+        timeBudgetMs: args.timeBudgetMs,
+        startedAt,
+        publish: true,
+        providerOverride,
+        logger
+      });
+    } catch (err) {
+      if (err?.isAuthError) {
+        throw err;
+      }
+      const errMsg = `[${lang.code}] Unexpected batch error (${err.message}); skipping remaining work for ${lang.name} and continuing to next language.`;
+      logger.warn(errMsg);
+      summaryRows.push(`- **${lang.name} (${lang.code})**: error (${err.message}) — skipped cleanly to continue next language`);
+      continue;
+    }
 
+    batchOutputs.push({ lang: lang.code, ...out });
     const newlyPublished = out.publishSummary?.newlyPublishedResults?.length || 0;
     const totalPublished = out.publishSummary?.publishedResults?.length || 0;
     const rejected = out.publishSummary?.rejectedResults?.length || 0;
@@ -254,16 +296,13 @@ async function main() {
     const succeededPages = out.results.filter((r) => r.failedCount === 0 && !r.quotaStopped);
     const quotaHit = Boolean(out.quotaState?.quotaExhausted);
 
-    totalAttempted += out.results.length;
-    totalSucceeded += succeededPages.length;
-    totalFailedPages += failedPages.length;
     if (quotaHit) anyQuotaExhausted = true;
 
     if (failedPages.length > 0) {
       const sample = failedPages[0];
       const errDetail = sample.failedErrors?.[0]?.error || 'segment validation/translation error';
       ghaWarning(
-        `[${lang.code}] ${failedPages.length} page(s) failed (e.g. ${sample.routePath}: ${errDetail})`
+        `[${lang.code}] ${failedPages.length} page(s) failed and were recorded in translations/missing-translations.json (e.g. ${sample.routePath}: ${errDetail}). Moving on without blocking other pages/languages.`
       );
     }
 
@@ -279,9 +318,25 @@ async function main() {
       ghaNotice('Run time budget reached. Completed pages were published and will be committed before the runner times out.');
       break;
     }
+
+    if (args.autoEnableNext && !args.lang) {
+      const remainingLater = targetLangs.slice(i + 1).some((l) => !isLanguageReadyToAdvance(rootDir, l.code, indexableRoutes));
+      if (!remainingLater) {
+        const unlocked = enableNextLanguageIfReady(rootDir, registry, indexableRoutes);
+        if (unlocked) {
+          registry = LanguageRegistry.load(rootDir);
+          const nextObj = registry.get(unlocked);
+          if (nextObj) targetLangs.push(nextObj);
+        }
+      }
+    }
   }
 
+  syncMissingTranslationsState(rootDir, registry, indexableRoutes);
   const report = generateStatusReport(rootDir);
+  const missingData = loadMissingTranslations(rootDir);
+  const missingItems = Object.values(missingData.items || {});
+
   console.log('\n=== Translation Status Summary ===');
   for (const l of report.languages) {
     if (!l.source && (l.enabled || l.publishedCount > 0)) {
@@ -290,12 +345,13 @@ async function main() {
       );
     }
   }
+  console.log(`Missing / unfinished translations tracked: ${missingItems.length}`);
 
   const latestMdPath = path.join(rootDir, 'reports', 'translation-status', 'latest.md');
   const latestMd = fs.existsSync(latestMdPath) ? fs.readFileSync(latestMdPath, 'utf8') : '';
   appendStepSummary([
     '## Automated Translation Run Summary',
-    `- **Provider:** \`${envDiag.activeProvider}\``,
+    `- **Provider:** \`${providerOverride?.name || envDiag.activeProvider}\``,
     `- **Elapsed:** ${((Date.now() - startedAt) / 1000).toFixed(1)}s`,
     ...summaryRows,
     ...(warningNotes.length > 0 ? ['', '### Warnings', ...warningNotes.slice(0, 20).map((w) => `- ${w}`)] : []),
@@ -303,18 +359,19 @@ async function main() {
     latestMd
   ]);
 
-  if (totalAttempted > 0 && totalSucceeded === 0 && totalFailedPages > 0 && !anyQuotaExhausted) {
-    ghaError(`All ${totalAttempted} attempted page(s) failed translation with 0 successes. See logs/warnings above.`);
-    process.exit(1);
-  }
+  return { report, batchOutputs, missingItems, quotaExhausted: anyQuotaExhausted, summaryRows };
 }
 
-main().catch((err) => {
-  ghaError(`Auto-translation failed: ${err.message}`);
-  console.error(err);
-  appendStepSummary([
-    '## Automated Translation Run Failed',
-    `- **Error:** ${err.message}`
-  ]);
-  process.exit(1);
-});
+const isMainModule = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+if (isMainModule) {
+  const args = parseArgs(process.argv.slice(2));
+  runAutoTranslation({ args }).catch((err) => {
+    ghaError(`Auto-translation failed: ${err.message}`);
+    console.error(err);
+    appendStepSummary([
+      '## Automated Translation Run Failed',
+      `- **Error:** ${err.message}`
+    ]);
+    process.exit(1);
+  });
+}
