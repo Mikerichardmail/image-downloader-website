@@ -1,16 +1,16 @@
 # Translation Status Report
 
-- **Generated:** 2026-12-19T17:35:43.867Z
+- **Generated:** 2026-12-19T18:18:38.175Z
 - **Indexable English Pages:** 83
 - **Excluded (noindex/404):** /404, /install, /uninstall
-- **Cache Entries:** 15269 (needs review: 15269, approved: 0)
+- **Cache Entries:** 17789 (needs review: 17789, approved: 0)
 
 | Code | Language | Enabled | Published | Pending Review | Failed | Awaiting Quota |
 |---|---|---|---|---|---|---|
 | en | English (Source) | Yes | 83 | 0 | 0 | 0 |
 | hi | Hindi | Yes | 83 | 83 | 0 | 0 |
 | bn | Bengali | Yes | 82 | 82 | 1 | 0 |
-| ta | Tamil | No | 0 | 0 | 0 | 0 |
+| ta | Tamil | Yes | 28 | 28 | 1 | 0 |
 | te | Telugu | No | 0 | 0 | 0 | 0 |
 | ml | Malayalam | No | 0 | 0 | 0 | 0 |
 | gu | Gujarati | No | 0 | 0 | 0 | 0 |
@@ -25,8 +25,9 @@
 | km | Khmer | No | 0 | 0 | 0 | 0 |
 | fr | French | No | 0 | 0 | 0 | 0 |
 
-## Missing / Unfinished Translations (1 total; 0 pending)
+## Missing / Unfinished Translations (56 total; 54 pending)
 
 | Page | Language | Status | Section | Error | Last Attempt |
 |---|---|---|---|---|---|
-| /terms-of-service | Bengali (bn) | failed | text:66 | Missing protected tokens: admin@imagedownloader.org | 2026-12-18T05:43:32.653Z |
+| /terms-of-service | Bengali (bn) | failed | text:66 | Missing protected tokens: admin@imagedownloader.org | 2026-12-19T17:53:01.536Z |
+| /pricing | Tamil (ta) | failed | text:47 | Missing protected tokens: admin@imagedownloader.org | 2026-12-19T18:00:15.983Z |

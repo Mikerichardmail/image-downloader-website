@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Tamil (ta) | status: needs_review | humanReviewed: false -->
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி (முழு வழிகாட்டி) | imagedownloader.org</title>
+  <meta name="description" content="சோம்பேறி ஏற்றப்பட்ட அல்லது மெய்நிகராக்கப்பட்ட கோப்புகளைத் தவறவிடாமல் எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி என்பதை அறிக. ஒவ்வொரு புகைப்படத்தையும் பிடிக்க எங்கள் நீட்டிப்பு அல்லது ஸ்கிரிப்ட்களைப் பயன்படுத்தவும்." />
+  <meta name="keywords" content="எல்லையற்ற சுருள் காட்சியகங்கள், எல்லையற்ற சுருள் பட பதிவிறக்குபவர், சோம்பேறி ஏற்றப்பட்ட படங்களை பிரித்தெடுப்பது, மெய்நிகராக்கப்பட்ட கேலரி ஸ்கிராப்பர், மொத்தமாக பதிவிறக்கம் செய்யப்பட்ட எல்லையற்ற சுருள் படங்கள் ஆகியவற்றிலிருந்து படங்களைப் பதிவிறக்கவும்." />
+  <link rel="canonical" href="https://imagedownloader.org/ta/blog/download-images-from-infinite-scroll-galleries" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி (முழு வழிகாட்டி)" />
+  <meta property="og:description" content="சோம்பேறி ஏற்றப்பட்ட அல்லது மெய்நிகராக்கப்பட்ட கோப்புகளைத் தவறவிடாமல் எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி என்பதை அறிக. ஒவ்வொரு புகைப்படத்தையும் பிடிக்க எங்கள் நீட்டிப்பு அல்லது ஸ்கிரிப்ட்களைப் பயன்படுத்தவும்." />
+  <meta property="og:image" content="https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ta/blog/download-images-from-infinite-scroll-galleries" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி (முழு வழிகாட்டி)" />
+  <meta name="twitter:description" content="சோம்பேறி ஏற்றப்பட்ட அல்லது மெய்நிகராக்கப்பட்ட கோப்புகளைத் தவறவிடாமல் எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி என்பதை அறிக. ஒவ்வொரு புகைப்படத்தையும் பிடிக்க எங்கள் நீட்டிப்பு அல்லது ஸ்கிரிப்ட்களைப் பயன்படுத்தவும்." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "வீடு.",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "வலைப்பதிவு",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "எல்லையற்ற சுருள் காட்சியகத்திலிருந்து படங்களைப் பதிவிறக்கவும்",
+        "item": "https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி (முழு வழிகாட்டி)",
+    "description": "சோம்பேறி ஏற்றப்பட்ட அல்லது மெய்நிகராக்கப்பட்ட கோப்புகளைத் தவறவிடாமல் எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி என்பதை அறிக. ஒவ்வொரு புகைப்படத்தையும் பிடிக்க எங்கள் நீட்டிப்பு அல்லது ஸ்கிரிப்ட்களைப் பயன்படுத்தவும்.",
+    "image": "https://imagedownloader.org/og/download-images-from-infinite-scroll-galleries.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ta/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி",
+    "description": "சோம்பேறி ஏற்றப்பட்ட அல்லது மெய்நிகராக்கப்பட்ட கோப்புகளைத் தவறவிடாமல் எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி என்பதை அறிக. ஒவ்வொரு புகைப்படத்தையும் பிடிக்க எங்கள் நீட்டிப்பு அல்லது ஸ்கிரிப்ட்களைப் பயன்படுத்தவும்.",
+    "totalTime": "PT8M",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "கேலரி ஏற்றுதல் முறையை அடையாளம் காணவும்",
+        "text": "எல்லையற்ற சுருள் கேலரி முனைகளை நிரந்தரமாக இணைக்கிறதா அல்லது ஆஃப்-ஸ்கிரீன் உருப்படிகளை அன்மவுண்ட் செய்ய டிஓஎம் மெய்நிகராக்கத்தை பயன்படுத்துகிறதா என்பதை உலாவி டெவ்டூல்களில் சரிபார்க்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "சுருளின் போது சொத்துக்களை அதிகரிக்கப் பிடிக்கவும்",
+        "text": "தானியங்கி-ஸ்க்ரோலிங் உலாவி நீட்டிப்பு அல்லது ஒரு முடேஷன் அப்சர்வர் கன்சோல் ஸ்கிரிப்டைப் பயன்படுத்தவும், இது எஸ்ஆர்சி, மிகப்பெரிய எஸ்ஆர்சிசெட் மற்றும் பின்னணி-பட URL களை ஒரு குறைக்கப்பட்ட தொகுப்பில் பதிவு செய்கிறது."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "முழு தெளிவுத்திறன் கொண்ட URLகளைத் தீர்க்கவும் மற்றும் சத்தத்தைத் வடிகட்டவும்",
+        "text": "இயற்கை அகலத்தை சரிபார்த்து, அதிக அகலமுள்ள srcset அல்லது மூல CDN URL ஐத் தேர்ந்தெடுப்பதன் மூலம் குறைந்த தரமான பட இடப்பெயர்ச்சிகள், கண்காணிப்பு பிக்சல்கள் மற்றும் UI ஐகான்களைத் தவிர்க்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "நீட்டிப்பு ஜிப் அல்லது தொகுதி சிஎல்ஐ பதிவிறக்கி வழியாக ஏற்றுமதி செய்யுங்கள்",
+        "text": "சேகரிக்கப்பட்ட URLகளை ஒரு ZIP காப்பகத்தில் நீட்டிப்புடன் தொகுக்கவும் அல்லது ஏற்றுமதி செய்யப்பட்ட URL பட்டியலை ria2c இல் விகித வரம்பு இயக்கப்பட்ட நிலையில் குழாய் செய்யவும்."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "நிலையான எக்ஸ்ட்ராக்டர்கள் ஏன் எல்லையற்ற சுருள் கேலரியிலிருந்து முதல் 20 முதல் 50 படங்களை மட்டுமே எடுத்துக்கொள்கின்றன?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "பெரும்பாலான சர்வர்-சைட் எக்ஸ்ட்ராக்டர்கள் ஆரம்ப எச். டி. எம். எல் ஆவணத்தை மட்டுமே பெறுகின்றன. எல்லையற்ற சுருள் கேலரிகள் முதல் தொகுதியை ஏற்றும் போது வழங்குகின்றன, மேலும் நீங்கள் உருட்டும்போது ஃபெட்ச் அல்லது கிராஃப்குஎல் கோரிக்கைகள் வழியாக பின்னர் தொகுதிகளைப் பெறுகின்றன, எனவே பார்வையிடப்படாத உருப்படிகள் ஆரம்ப மார்க்அப்பில் ஒருபோதும் இருக்காது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "திரைக்கு வெளியே உள்ள கூறுகளை அகற்றும் மெய்நிகராக்கப்பட்ட கேலரியிலிருந்து படங்களை எவ்வாறு பதிவிறக்குவது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "மெய்நிகராக்கப்பட்ட கட்டங்கள் மேலே உள்ள டிஓஎம் முனைகளை நீங்கள் மேலே உருட்டி நினைவகத்தை சேமிக்கும். ஒவ்வொரு கோப்பையும் ஒரு உலாவி நீட்டிப்பைப் பயன்படுத்தி அதிகரிக்கும் பிடிப்பு அல்லது ஒரு டெவ்டூல்ஸ் மியூட்டேஷன் அப்சர்வர் ஸ்கிரிப்டைப் பயன்படுத்தி பிடிக்கவும், இது தானாக உருளும் போது ஒவ்வொரு URL ஐ ஒரு தொகுப்பில் சேமிக்கிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "இணைய அடிப்படையிலான பட பதிவிறக்கியா அல்லது உலாவி நீட்டிப்பானது எல்லையற்ற சுருள் பக்கங்களுக்கு சிறந்ததா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஒரு உலாவி நீட்டிப்பு எல்லையற்ற உருட்டல் மற்றும் உள்நுழைவு ஊட்டங்களுக்கு சிறந்தது, ஏனெனில் நீங்கள் உருட்டும்போது அது உங்கள் செயலில் உள்ள தாவலுக்குள் இயங்குகிறது. ஒரு வலை URL எக்ஸ்ட்ராக்டர் நிலையான பக்கங்களுக்கு சிறப்பாக செயல்படுகிறது, இது முதல் எச். டி. எம். எல் பதிலில் அனைத்து படக் குறிச்சொற்களையும் உள்ளடக்கியது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "தானாக உருளும் போது மங்கலான பிளேஸ்ஹோல்டர்கள் மற்றும் டிராக்கிங் பிக்சல்களைப் பதிவிறக்குவதைத் தவிர்ப்பது எப்படி?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "தரவைத் தவிர்க்கவும்ஃ படம்/எஸ். வி. ஜி + எக்ஸ். எம். எல் மற்றும் இன்லைன் பேஸ் 64 முன்னோட்டங்கள், ஒவ்வொரு படமும் டிகோட் செய்ய காத்திருங்கள், எனவே இயற்கையான அகலம் முழு கோப்பையும் பிரதிபலிக்கிறது, மேலும் பொதுவான ஐகான் பாதைகளை வடிகட்டும்போது குறைந்தபட்ச பிக்சல் அகலத்தை (400 பிஎக்ஸ் போன்றவை) செயல்படுத்துகிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "எண்ணற்ற சுருள் ஊட்டங்களிலிருந்து வியூபோர்ட் சிறுபடங்களுக்கு பதிலாக அசல் முழு தெளிவுத்திறன் கொண்ட படங்களை நான் பதிவிறக்கம் செய்ய முடியுமா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஆம். srcக்கு பதிலாக அகலமான கேண்டிடேட்டைத் தேர்ந்தெடுப்பதற்கு srcset ஐப் பகுப்பாய்வு செய்யுங்கள், மூல CDN விசைகளுக்கான Fetch/XHR JSAN பேலோடுகளைச் சரிபார்க்கவும் அல்லது ஒரு ZIP ஐ ஏற்றுமதி செய்வதற்கு முன்பு உங்கள் நீட்டிப்பில் HD தெளிவுத்திறனை மீண்டும் எழுதவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "கேலரி முடிவடைவதற்கு முன்பு ஒரு தானியங்கி சுருள் ஸ்கிரிப்ட் புதிய படங்களை ஏற்றுவதை நிறுத்தினால் நான் என்ன செய்ய வேண்டும்?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "சாளரத்திற்குப் பதிலாக உள் கொள்கலனுக்குள் ஸ்க்ரோலிங் நிகழ்கிறதா என்பதைச் சரிபார்க்கவும், நெட்வொர்க் கோரிக்கைகள் தீர்க்க ஸ்க்ரோல் படிகளுக்கு இடையிலான தாமதத்தை அதிகரிக்கவும், மேலும் பக்கவாட்டை இணைக்கும் எந்த லோட் மோர் பொத்தானையும் கிளிக் செய்யவும்."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ta_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/download-images-from-infinite-scroll-galleries" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/download-images-from-infinite-scroll-galleries" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/download-images-from-infinite-scroll-galleries" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/download-images-from-infinite-scroll-galleries" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ta/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ta/">வீடு.</a></li>
+        <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+        <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+        <li><a href="/pricing">விலை நிர்ணயம்</a></li>
+        <li><a href="/blog">வலைப்பதிவு</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/download-images-from-infinite-scroll-galleries" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/download-images-from-infinite-scroll-galleries" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/download-images-from-infinite-scroll-galleries" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/download-images-from-infinite-scroll-galleries" hreflang="ta" class="active">தமிழ் (TA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">நீட்டிப்பை நிறுவவும்</a>
+        <a href="/pricing" class="btn btn-outline-cyan">புரோவைப் பெறுங்கள்</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">வலை பிரித்தெடுத்தல் வழிகாட்டி imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி (முழுமையான வழிகாட்டி)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>மூலம் imagedownloader.org குழு</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>புதுப்பிக்கப்பட்டது டிசம்பர் 2026</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 நிமிடங்கள் வாசிப்பு</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">விரைவான பதில்ஃ எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவது எப்படி</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.6;">
+      நம்பகத்தன்மைக்கு <strong>எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்கவும்</strong>, நீங்கள் ஒரு நிலையான பக்கத்தைப் பெறுவதை நம்ப முடியாது-நீங்கள் சொத்துக்களைப் பிடிக்க வேண்டும் <em>அதே நேரத்தில்</em> ஃபீட் பக்கங்கள். ஒரு டெஸ்க்டாப் உலாவியில் கேலரியைத் திறந்து, ஒரு இன்க்ரிமெண்டலை இயக்கவும் <a href="/ta/chrome-extension" style="color: #38bdf8; text-decoration: underline;">உலாவி நீட்டிப்பு</a> அல்லது ஒரு DevTools <code>MutationObserver</code> டிகோட் செய்யப்பட்ட ஒவ்வொரு பதிவையும் பதிவு செய்யும் ஸ்க்ரோல் ஸ்கிரிப்ட் <code>srcset</code> ஒரு விலக்கப்பட்ட பட்டியலில் URL ஐ உள்ளிடவும், சிறிய சின்னங்கள் மற்றும் மங்கலான இடப்பெயர்களை வடிகட்டவும், முழு தெளிவுத்திறன் கொண்ட தொகுப்பை ஜிப் அல்லது URL வெளிப்பாடாக ஏற்றுமதி செய்யவும்.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">உள்ளடக்க அட்டவணை</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-infinite-scroll-breaks-downloaders" style="color: #06b6d4; text-decoration: none;">1. ஏன் எல்லையற்ற சுருள் கேலரிகள் நிலையான பதிவிறக்கிகளை உடைக்கின்றன?</a></li>
+      <li><a href="#extension-workflow" style="color: #06b6d4; text-decoration: none;">2. முறை 1: உலாவி நீட்டிப்பு வழியாக தானியங்கி சுருள் மற்றும் பிடிப்பு</a></li>
+      <li><a href="#devtools-console-script" style="color: #06b6d4; text-decoration: none;">3. முறை 2: மெய்நிகராக்கப்பட்ட கிரிட்களை டெவ்டூல்ஸ் சுருள் ஸ்கிரிப்ட் மூலம் பிடிப்பது.</a></li>
+      <li><a href="#network-har-api-extraction" style="color: #06b6d4; text-decoration: none;">4. முறை 3: நெட்வொர்க் டேப், ஹார் எக்ஸ்போர்ட் மற்றும் கர்சர்-பேஜினேஷன் ரீப்ளே</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">5. எல்லையற்ற சுருள் பிரித்தெடுத்தல் பணிப்பாய்வுகளை ஒப்பிடுதல்</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. மெய்நிகராக்கம், எல். க்யூ. ஐ. பி பிளாப்கள் மற்றும் விகித வரம்புகளை சரிசெய்தல்</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</a></li>
+    </ul>
+  </div>
+
+  <section id="why-infinite-scroll-breaks-downloaders" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ஏன் எல்லையற்ற சுருள் கேலரிகள் நிலையான பதிவிறக்கிகளை உடைக்கின்றன?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      முயற்சி செய்கிறார். <strong>எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்கவும்</strong> ஒரு நிலையான சேமிப்பு-பக்க கட்டளை அல்லது நிலையான ஸ்கிராப்பருடன் அரிதாகவே வேலை செய்கிறதுஃ ஒரு 1,200-பட மனநிலைப்பலகை பெரும்பாலும் 24 சிறுபடங்களை மட்டுமே தருகிறது. நவீன போர்ட்ஃபோலியோக்கள் மற்றும் லுக் புக்குகள் அவற்றின் பட்டியலை ஒரே எச். டி. எம். எல் பதிலில் அனுப்புவதில்லை; அதற்கு பதிலாக, மூன்று முன்-முனை வடிவங்கள் அப்பாவித்தனமான பிரித்தெடுத்தலைத் தடுக்கின்றனஃ
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">கர்சர் அடிப்படையிலான ஏபிஐ பக்கவாட்டு மற்றும் குறுக்குவெட்டு பார்வையாளர்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      எல்லையற்ற ஊட்டங்கள் பார்வையிடலின் அடிப்பகுதிக்கு அருகில் ஒரு கண்ணுக்குத் தெரியாத கண்காணிப்பாளரை வைக்கிறது. <code>IntersectionObserver</code> அதைக் கண்டறிந்து, பயன்பாடு ஒரு பின்னணியை இயக்குகிறது <code>fetch()</code> அல்லது ஒரு கர்சர் டோக்கனுடன் கிராஃப்குஎல் கோரிக்கை (எ. கா., <code>after=cursor_abc123</code>). நம்மைப் போன்ற ஒரு சேவையக பக்க URL கருவி <a href="/ta/image-downloader" style="color: #38bdf8; text-decoration: underline;">ஆன்லைன் பட பதிவிறக்குபவர்</a> ஆரம்ப எச். டி. எம். எல்-ஐ உடனடியாக ஆய்வு செய்கிறது, ஆனால் உள்நுழைந்த அமர்வுக்குள் சுருள் நிகழ்வுகளைத் தூண்ட முடியாது.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">சோம்பேறி ஏற்றப்பட்ட பிளேஸ்ஹோல்டர்கள் மற்றும் பதிலளிக்கக்கூடிய Srcset மாறுதல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஆஃப்-ஸ்கிரீன் கார்டுகள் பெரும்பாலும் தொடங்குகின்றன <code>loading="lazy"</code>, அ. <code>data-src</code> பண்புக்கூறு, அல்லது ஒரு 20 பிஎக்ஸ் அடிப்படை 64 மங்கலான முன்னோட்டம். பதிலளிக்கக்கூடிய கட்டங்கள் ஒரு பயிர் செய்யப்பட்ட சிறுபடத்தையும் இதற்கு ஒதுக்குகின்றன <code>src</code> முழு எஜமானர்களை உள்ளே மறைக்கும் போது <code>srcset</code>எப்படி செய்வது என்பது குறித்த எங்கள் வழிகாட்டியில் மூலங்களை எவ்வாறு தீர்ப்பது என்பதை அறிக. <a href="/ta/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8; text-decoration: underline;">சிறுபடங்களுக்கு பதிலாக முழு அளவிலான படங்களைக் கண்டறியவும்</a>.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 24px; margin-bottom: 10px;">டிஓஎம் மெய்நிகராக்கம் (சாளரம்) முந்தைய படங்களை அளவிடுகிறது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ரியாக்ட் மெய்நிகராக்கப்பட்ட மற்றும் டான்ஸ்டாக் மெய்நிகராக்கப்பட்ட போன்ற நூலகங்கள் டிஓஎம்மில் 30-60 புலப்படும் அட்டைகளை மட்டுமே வைத்திருக்கின்றன. நீங்கள் உருப்படியை #400 க்கு உருட்டியதும், உருப்படிகள் #1-#340 ஏற்றப்பட்டு ஸ்பேசர் பிரிவுகளால் மாற்றப்படுகின்றன, எனவே கீழே உள்ள ஒரு ஸ்கேன் இறுதி வியூபோர்ட்டை மட்டுமே பிடிக்கிறது.
+    </p>
+  </section>
+
+  <section id="extension-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. முறை 1: உலாவி நீட்டிப்பு வழியாக தானியங்கி சுருள் மற்றும் பிடிப்பு</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உங்கள் நேரடி உலாவி தாவலுக்குள் ஒரு நீட்டிப்பை இயக்குவது எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குவதற்கான விரைவான குறியீடு இல்லாத வழியாகும். இது உங்கள் உள்நுழைவு குக்கீகளைப் பெறுகிறது, வலது கிளிக் பிளாக்கர்களைப் புறக்கணிக்கிறது மற்றும் ஊட்டத்தை விரிவுபடுத்தும்போது சொத்துக்களை தொடர்ந்து குறியிடுகிறதுஃ
+    </p>
+
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li style="margin-bottom: 10px;"><strong>கேலரி தாவலைத் திறக்கவும்ஃ</strong> எங்கள் நிறுவலை நிறுவவும் <a href="/ta/chrome-extension" style="color: #38bdf8; text-decoration: underline;">குரோம் நீட்டிப்பு</a> (எட்ஜ் மற்றும் பிரேவ் இல் வேலை செய்கிறது) அல்லது <a href="/ta/firefox-extension" style="color: #38bdf8; text-decoration: underline;">பயர்பாக்ஸ் சேர்க்கை</a>, பின்னர் கேலரியில் ஏற்றப்பட்டு உள்நுழையவும்.</li>
+      <li style="margin-bottom: 10px;"><strong>ஆழமான ஸ்கேன் செயல்படுத்துஃ</strong> உருட்டுவதற்கு முன் நீட்டிப்பைத் திறந்து டைனமிக் ஸ்கேனிங்கை மாற்றவும், எனவே CSS <code>background-image</code> ஓடுகள், <code>&lt;picture&gt;</code> ஆதாரங்கள், மற்றும் புதிதாக பொருத்தப்பட்ட முனைகள் கைப்பற்றப்படுகின்றன.</li>
+      <li style="margin-bottom: 10px;"><strong>உங்கள் சுருளை வேகப்படுத்துங்கள்ஃ</strong> சீராக உருட்டவும், ஒரு திரைக்கு சுருக்கமாக இடைநிறுத்தப்படுவதால் சோம்பேறி ஏற்றப்பட்ட அட்டைகள் பிளேஸ்ஹோல்டரை மாற்றுகின்றன <code>data:</code> மெய்நிகராக்கத்திற்கு முன் முழு சி. டி. என். யூ. ஆர். எல். களுக்கான யூ. ஆர். ஐ. க்கள் அவற்றை மறுசுழற்சி செய்கின்றன.</li>
+      <li style="margin-bottom: 10px;"><strong>ஒலியை வடிகட்டுதல்ஃ</strong> குறைந்தபட்ச அகலத்தை அமைக்கவும் (<code>400px</code>–<code>800px</code>) அவதாரங்கள் மற்றும் பேட்ஜ்களைக் கைவிட. எங்கள் வழிகாட்டியைப் பார்க்கவும் <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8; text-decoration: underline;">சின்னங்கள் மற்றும் கண்காணிப்பு பிக்சல்களை வடிகட்டுகிறது</a> சரியான விதிகள்.</li>
+      <li style="margin-bottom: 10px;"><strong>ஜிப் ஆக ஏற்றுமதி செய்யுங்கள்ஃ</strong> சரிபார்க்கப்பட்ட சொத்துக்களைத் தேர்ந்தெடுத்து, அனைத்தையும் பதிவிறக்கு என்பதைக் கிளிக் செய்க. பல்லாயிரம்-பட ஜிப் ஏற்றுமதிகளுக்கு, எங்கள் தொகுப்பு வரம்புகளை ஒப்பிடவும் <a href="/pricing" style="color: #38bdf8; text-decoration: underline;">சார்பு விலைப்புள்ளி பக்கம்</a>.</li>
+    </ol>
+
+    <div style="background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 10px; padding: 20px; margin-bottom: 20px;">
+      <strong style="color: #a5b4fc; display: block; margin-bottom: 6px;">உதவிக்குறிப்புஃ உங்கள் சுருள் வேகத்தைக் கவனியுங்கள்</strong>
+      <p style="color: #d1d5db; font-size: 14.5px; line-height: 1.65; margin: 0;">
+        நேராக குதித்தல் <code>document.body.scrollHeight</code> பெரும்பாலும் பார்வையாளர் வரம்புகளைத் தவிர்க்கிறது. 70 சதவீதம் வியூபோர்ட் படிகளில் ஸ்க்ரோலிங் செய்வது ஒவ்வொரு சோம்பேறி-ஏற்றுபவருக்கும் டிகோட் செய்ய நேரத்தை வழங்குகிறது.
+      </p>
+    </div>
+  </section>
+
+  <section id="devtools-console-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. முறை 2: மெய்நிகராக்கப்பட்ட கிரிட்களை டெவ்டூல்ஸ் சுருள் ஸ்கிரிப்ட் மூலம் பிடிப்பது.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஒரு தளம் ஆக்ரோஷமான டிஓஎம் மெய்நிகராக்கத்தை பயன்படுத்தும் போது-புதியவை கீழே ஏற்றப்படும்போது பக்கத்தின் மேற்புறத்திலிருந்து முனைகளை நீக்குதல்-ஒரு பிந்தைய சுருள் டிஓஎம் ஸ்கேன் கூட கேலரியில் 80 சதவீதத்தை தவறவிடுகிறது. <code>MutationObserver</code> குரோம் அல்லது பயர்பாக்ஸ் டெவ்டூல்கள் கன்சோலுக்குள் ஒரு குறிப்பிட்ட ஸ்வீப்புடன் இணைக்கப்பட்டுள்ளது <em>அதற்கு முன்</em> தானாக உருட்டுதல், கண்டுபிடிக்கப்பட்ட ஒவ்வொரு முழு தெளிவுத்திறன் URL ஐயும் ஒரு ஜாவாஸ்கிரிப்டில் சேமித்தல் <code>Map</code> இயல்பாக்கப்பட்ட சொத்து பாதையால் முக்கியமானது.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">படிப்படியான படிஃ அதிகரிக்கும் தானியங்கி சுருள் சேகரிப்பாளர் ஸ்கிரிப்ட்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      தேவ்டூல்களைத் திறக்கவும் (<code>F12</code> அல்லது <code>Cmd+Opt+I</code>), அதற்கு மாறவும் <strong>கன்சோல்</strong> தாவல், மற்றும் கீழே உள்ள ஸ்கிரிப்டை இயக்கவும். அது பகுப்பாய்வு செய்கிறது <code>srcset</code> அகல விளக்கிகள் மிகப் பெரிய படத் தொகுதியைத் தேர்ந்தெடுப்பதற்கும், சிஎஸ்எஸ் பின்னணியை சரிபார்ப்பதற்கும், வேகத்தில் ஸ்க்ரோலிங் செய்வதற்கும், பக்க உயரம் தொடர்ச்சியாக ஐந்து காசோலைகளுக்கு வளர்வதை நிறுத்தும்போது தானாகவே நிறுத்தப்படும், மேலும் விலக்கப்பட்ட URL பட்டியலை உங்கள் கிளிப்போர்டில் நகலெடுக்கும் (குரோமியம் டெவ்டூல்களில் வழியாக) <code>copy()</code>).
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>(async () =&gt; {
+  const collected = new Map();
+  const minWidth = 400; // Raise to 800+ for high-res photography
+
+  const pickLargestFromSrcset = (srcset) =&gt; {
+    if (!srcset) return null;
+    return srcset
+      .split(',')
+      .map((entry) =&gt; {
+        const [url, desc] = entry.trim().split(/\s+/);
+        const weight = desc &amp;&amp; desc.endsWith('w') ? parseInt(desc, 10)
+          : desc &amp;&amp; desc.endsWith('x') ? parseFloat(desc) * 1000 : 0;
+        return { url, weight };
+      })
+      .filter((item) =&gt; item.url &amp;&amp; !item.url.startsWith('data:'))
+      .sort((a, b) =&gt; b.weight - a.weight)[0]?.url || null;
+  };
+
+  const scanRoot = (root = document) =&gt; {
+    root.querySelectorAll('img').forEach((img) =&gt; {
+      if (!img.complete || img.naturalWidth &lt; minWidth) return;
+      const best =
+        pickLargestFromSrcset(img.srcset) ||
+        img.dataset.src ||
+        img.currentSrc ||
+        img.src;
+      if (best &amp;&amp; best.startsWith('http')) {
+        const key = best.split('?')[0];
+        if (!collected.has(key)) collected.set(key, best);
+      }
+    });
+
+    root.querySelectorAll('[style*="background-image"]').forEach((el) =&gt; {
+      const bg = getComputedStyle(el).backgroundImage;
+      const match = bg &amp;&amp; bg.match(/url\(["']?(https?:[^"')]+)["']?\)/);
+      if (match &amp;&amp; el.clientWidth &gt;= minWidth) {
+        const key = match[1].split('?')[0];
+        if (!collected.has(key)) collected.set(key, match[1]);
+      }
+    });
+  };
+
+  const observer = new MutationObserver(() =&gt; scanRoot(document));
+  observer.observe(document.body, { childList: true, subtree: true, attributes: true });
+
+  let unchangedRounds = 0;
+  let lastHeight = 0;
+  while (unchangedRounds &lt; 5) {
+    scanRoot(document);
+    window.scrollBy({ top: Math.floor(window.innerHeight * 0.75), behavior: 'instant' });
+    await new Promise((r) =&gt; setTimeout(r, 900));
+
+    const currentHeight = document.documentElement.scrollHeight;
+    if (currentHeight === lastHeight &amp;&amp; window.innerHeight + window.scrollY &gt;= currentHeight - 10) {
+      unchangedRounds += 1;
+    } else {
+      unchangedRounds = 0;
+      lastHeight = currentHeight;
+    }
+  }
+
+  observer.disconnect();
+  scanRoot(document);
+  const urls = Array.from(collected.values());
+  console.log(`Captured ${urls.length} unique high-res image URLs:`, urls);
+  if (typeof copy === 'function') {
+    copy(urls.join('\n'));
+    console.log('Copied URL list to clipboard.');
+  }
+})();</code></pre>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">அடிப்படை பாதை மூலம் விசைப்படுத்துவது ஏன் நகல் மாறுபாடுகளைத் தவிர்க்கிறது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பல சி. டி. என். க்கள் வியூபோர்ட் சார்ந்த வினவல் டோக்கன்களை இணைக்கின்றன <code>?w=640&amp;q=75</code> ஆரம்பத்தில் உருட்டப்படும்போது, பின்னர் மாற்றவும் <code>?w=1600&amp;q=85</code> ஒருமுறை தெரியும். ஒரு கேலரி கையொப்பமிடப்பட்ட முன்மொழியப்பட்ட URL-களைப் பயன்படுத்தினாலும், விலக்கலுக்கான வினவல் சரங்களை அகற்றுவது நிலையான பாதை அடிப்படையிலான சொத்துக்களுக்கு நன்றாக வேலை செய்கிறது என்பதை நினைவில் கொள்க (<code>?X-Amz-Signature=...</code>) அல்லது அடையாளக் கேள்விகள் (<code>?id=4829</code>), வரைபட விசையை இவ்வாறு மாற்றவும் <code>best</code> நேரடியாக வேறுபட்ட புகைப்படங்கள் ஒன்றாக உடைக்கப்படுவதில்லை.
+    </p>
+  </section>
+
+  <section id="network-har-api-extraction" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. முறை 3: நெட்வொர்க் டேப், ஹார் எக்ஸ்போர்ட் மற்றும் கர்சர்-பேஜினேஷன் ரீப்ளே</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      டிஓஎம் ஸ்கிராப்பிங் எப்போதும் தூய்மையான பாதை அல்ல. ஒரு கேலரி ஒரு கேமராவிற்குள் படங்களை வழங்கும்போது <code>&lt;canvas&gt;</code> உறுப்பு, உறுப்பு பண்புக்கூறுகளை மழுங்கடிக்கிறது, அல்லது 100 சுருள் சுழற்சிகளுக்குப் பிறகு நிறுத்துகிறது, நெட்வொர்க் போக்குவரத்து அடுக்கை ஆய்வு செய்வது UI க்கு மூல JSAN தரவை வெளிப்படுத்துகிறது.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">ஒவ்வொரு மூலச் சொத்தின் URL ஐப் பிரித்தெடுக்க ஒரு HAR காப்பகத்தை ஏற்றுமதி செய்தல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      டெவ்டூல்களில், திறக்கவும் <strong>நெட்வொர்க்</strong> தாவல், சரிபார்க்கவும் <strong>பதிவைப் பாதுகாக்கவும்</strong>, மூலம் வடிகட்டவும் <strong>இம்.</strong> அல்லது <strong>Fetch/XHR</strong>, மற்றும் கேலரி வழியாக உருட்டவும். ஏற்றப்பட்டவுடன், எந்த உள்ளீட்டையும் வலது கிளிக் செய்து தேர்ந்தெடுக்கவும் <strong>உள்ளடக்கத்துடன் அனைத்தையும் HAR ஆக சேமிக்கவும்</strong>ஒரு எச். ஏ. ஆர் கோப்பு என்பது ஒரு எளிய ஜே. எஸ். ஓ. என் ஆகும், இது கோரப்பட்ட ஒவ்வொரு பட URL மற்றும் ஏபிஐ மறுமொழி அமைப்பைக் கொண்டுள்ளது. ஒவ்வொரு தனித்துவமான பட URL ஐ ஒரு குறுகிய Node.js ஸ்கிரிப்ட்டுடன் நொடிகளில் உள்ளூரில் பிரித்தெடுக்கலாம்ஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>// extract-har.mjs — run with: node extract-har.mjs gallery.har &gt; urls.txt
+import fs from 'fs';
+
+const har = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const urls = new Set();
+
+for (const entry of har.log.entries) {
+  const mime = entry.response?.content?.mimeType || '';
+  const url = entry.request?.url || '';
+  if (mime.startsWith('image/') &amp;&amp; !mime.includes('svg')) {
+    const size = entry.response?.content?.size || 0;
+    if (size &gt; 25000) urls.add(url); // Skip files under 25 KB (icons/beacons)
+  }
+}
+
+console.log([...urls].join('\n'));</code></pre>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">ஏரியா2சி மூலம் பிரித்தெடுக்கப்பட்ட வெளிப்பாட்டைப் பதிவிறக்கும் தொகுதி</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஒருமுறை நீங்கள் <code>urls.txt</code> DevTools கன்சோல் ஸ்கிரிப்ட் அல்லது HAR பார்ஸரிலிருந்து, உங்கள் தாவலை முடக்கும் 500 ஒரே நேரத்தில் உலாவி பதிவிறக்கங்களைத் தூண்டுவதைத் தவிர்க்கவும். போன்ற நெகிழ்திறன் கொண்ட CLI பதிவிறக்கியைப் பயன்படுத்தவும் <code>aria2c</code> கண்ணியமான ஒற்றுமை வரம்புகளுடன், தானியங்கி முயற்சிகள் மற்றும் ஆதரவை மீண்டும் தொடங்குதல்ஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 18px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin-bottom: 20px;"><code>aria2c -i urls.txt -d ./gallery-downloads -j 4 -x 2 --auto-file-renaming=true --retry-wait=3 --max-tries=5</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      சி. டி. என் மூலம் ஹாட்லிங்கிங் சரிபார்க்கப்பட்டால் <code>Referer</code> தலைப்பு, பாஸ் <code>--header="Referer: https://example.com/"</code> எனவே ஒவ்வொரு சொத்து கோரிக்கையும் முறையான கேலரி பக்க சுமையை பிரதிபலிக்கிறது.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. எல்லையற்ற சுருள் பிரித்தெடுத்தல் பணிப்பாய்வுகளை ஒப்பிடுதல்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      சரியான முறையைத் தேர்ந்தெடுப்பது கேலரிக்கு அங்கீகாரம் தேவைப்படுகிறதா, ஆஃப்-ஸ்கிரீன் டிஓஎம் கார்டுகளை அன்மவுண்ட் செய்கிறதா அல்லது ஏபிஐ பதில்களுக்குள் உயர் தெளிவுத்திறன் கொண்ட URL களை மறைக்கிறதா என்பதைப் பொறுத்தது. வேகமான நம்பகமான பணிப்பாய்வைத் தேர்ந்தெடுக்க கீழே உள்ள ஒப்பீட்டு மேட்ரிக்ஸைப் பயன்படுத்தவும்ஃ
+    </p>
+
+    <div class="table-wrapper" style="margin: 24px 0; overflow-x: auto; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; background: rgba(15, 23, 42, 0.7);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+        <thead>
+          <tr style="background: rgba(6, 182, 212, 0.12); color: #fff;">
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">முறை.</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">மெய்நிகராக்கப்பட்ட டிஓஎம் கையாளுகிறது</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">உள்நுழைவு அமர்வை பயன்படுத்துகிறது</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">முழு-ரெஸ் எஸ்ஆர்சிசெட்டைப் பிடிக்கிறது</th>
+            <th style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);">சிறந்தது</th>
+          </tr>
+        </thead>
+        <tbody style="color: #d1d5db;">
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong><a href="/ta/" style="color: #38bdf8; text-decoration: none;">imagedownloader.org வலை கருவி</a></strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">இல்லை (ஆரம்ப எச். டி. எம். எல் மட்டும்)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">பொது URLகள் மட்டுமே</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம்.</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">நிலையான காட்சியகங்கள் மற்றும் விரைவான சோதனைகள்</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong><a href="/ta/chrome-extension" style="color: #38bdf8; text-decoration: none;">உலாவி நீட்டிப்பு (குரோம்/பயர்பாக்ஸ்)</a></strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம் (சுருள் ஸ்கேன் மூலம்)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம்.</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம் (எச். டி. ரிசல்வர் + வடிப்பான்கள்)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">காட்சி வடிகட்டுதல் &amp; 1-சொடுக்கும் ஜிப்</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);"><strong>DevTools பிறழ்வு பார்வையாளர் ஸ்கிரிப்ட்</strong></td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம் (நிகழ்நேர அமைவு)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம்.</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">ஆம் (தனிப்பயன் பாகுபாடு)</td>
+            <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">விண்டோ ரியாக்ட்/வியூ ஊட்டங்கள்</td>
+          </tr>
+          <tr>
+            <td style="padding: 14px 16px;"><strong>நெட்வொர்க் HAR + aria2c</strong></td>
+            <td style="padding: 14px 16px;">ஆம் (பிணைய அடுக்கு)</td>
+            <td style="padding: 14px 16px;">ஆம்.</td>
+            <td style="padding: 14px 16px;">மூல மாற்றப்பட்ட பைட்டுகள்</td>
+            <td style="padding: 14px 16px;">பெரிய 1,000 + உருப்படி காப்பகங்கள்</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. மெய்நிகராக்கம், எல். க்யூ. ஐ. பி பிளாப்கள் மற்றும் விகித வரம்புகளை சரிசெய்தல்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      தயாரிப்பு காட்சியகங்கள் நுட்பமான தனித்துவங்களை அறிமுகப்படுத்துகின்றன. எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்கும்போது மிகவும் பொதுவான பிளாக்கர்களை கீழே சரிசெய்யவும்ஃ
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">ஜன்னலுக்கு பதிலாக உள் சுருள் கொள்கலன்கள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பயன்பாட்டு-சுருக்கமான தளவமைப்புகளில், <code>window.scrollY</code> அங்கேயே இருங்கள் <code>0</code> ஏனெனில் ஸ்க்ரோலிங் ஒரு நெஸ்டட் கொள்கலனுக்குள் நிகழ்கிறது <code>overflow-y: auto</code>உறுப்பு எங்கு உள்ளது என்பதைக் கண்டறியவும். <code>el.scrollHeight &gt; el.clientHeight</code> மற்றும் மாற்றவும் <code>window.scrollBy(...)</code> உடன் <code>container.scrollBy(...)</code>.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">ப்ளாப் யுஆர்எல், தரவு யுஆர்ஐ மற்றும் காலாவதியாகும் முன்மொழியப்பட்ட இணைப்புகள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      சில காட்சியகங்கள் தற்காலிகமானவை. <code>blob:https://...</code> செயலில் உள்ள தாவலுக்குள் மட்டுமே தீர்க்கும் கைப்பிடிகள், அல்லது குறுகிய கால கையொப்பங்களுடன் எஸ் 3 இணைப்புகள் (<code>Expires=...</code>) அது HTTP ஐத் திருப்பித் தருகிறது <code>403</code> பின்னர் எங்கள் வழிகாட்டியைப் பார்க்கவும் <a href="/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8; text-decoration: underline;">ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது</a>, அல்லது ஓடவும் <code>aria2c</code> பிரித்தெடுத்த உடனேயே.
+    </p>
+
+    <h3 style="color: #38bdf8; font-size: 19px; margin-top: 22px; margin-bottom: 10px;">எச். டி. டி. பி 429 த்ரோட்ட்லிங் மற்றும் நிறுத்தப்பட்ட சுமை-அதிக வாயில்கள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பல தளங்கள் 3 முதல் 5 தொகுதிகளுக்குப் பிறகு தானாக ஏற்றுவதை இடைநிறுத்துகின்றன. <em>மேலும் காட்டு</em> பொத்தான், அல்லது திரும்பவும் <code>429 Too Many Requests</code> மிக வேகமாக வாக்களிக்கப்பட்டால். ஸ்க்ரோல் இடைநிறுத்தங்களை வைத்திருங்கள் <code>800ms</code>–<code>1500ms</code>, கேப் சி. எல். ஐ நூல்கள் <code>-j 4</code>, மற்றும் உங்கள் வளையத்திற்குள் ஏதேனும் காணக்கூடிய சுமை-அதிக பொத்தானைக் கிளிக் செய்க.
+    </p>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>நிலையான எக்ஸ்ட்ராக்டர்கள் ஏன் எல்லையற்ற சுருள் கேலரியிலிருந்து முதல் 20 முதல் 50 படங்களை மட்டுமே எடுத்துக்கொள்கின்றன?</summary>
+        <p>பெரும்பாலான சர்வர்-சைட் எக்ஸ்ட்ராக்டர்கள் ஆரம்ப எச். டி. எம். எல் ஆவணத்தை மட்டுமே பெறுகின்றன. எல்லையற்ற சுருள் கேலரிகள் முதல் தொகுதியை ஏற்றும் போது வழங்குகின்றன, மேலும் நீங்கள் உருட்டும்போது ஃபெட்ச் அல்லது கிராஃப்குஎல் கோரிக்கைகள் வழியாக பின்னர் தொகுதிகளைப் பெறுகின்றன, எனவே பார்வையிடப்படாத உருப்படிகள் ஆரம்ப மார்க்அப்பில் ஒருபோதும் இருக்காது.</p>
+      </details>
+      <details>
+        <summary>திரைக்கு வெளியே உள்ள கூறுகளை அகற்றும் மெய்நிகராக்கப்பட்ட கேலரியிலிருந்து படங்களை எவ்வாறு பதிவிறக்குவது?</summary>
+        <p>மெய்நிகராக்கப்பட்ட கட்டங்கள் மேலே உள்ள டிஓஎம் முனைகளை நீங்கள் மேலே உருட்டி நினைவகத்தை சேமிக்கும். ஒவ்வொரு கோப்பையும் ஒரு உலாவி நீட்டிப்பைப் பயன்படுத்தி அதிகரிக்கும் பிடிப்பு அல்லது ஒரு டெவ்டூல்ஸ் மியூட்டேஷன் அப்சர்வர் ஸ்கிரிப்டைப் பயன்படுத்தி பிடிக்கவும், இது தானாக உருளும் போது ஒவ்வொரு URL ஐ ஒரு தொகுப்பில் சேமிக்கிறது.</p>
+      </details>
+      <details>
+        <summary>இணைய அடிப்படையிலான பட பதிவிறக்கியா அல்லது உலாவி நீட்டிப்பானது எல்லையற்ற சுருள் பக்கங்களுக்கு சிறந்ததா?</summary>
+        <p>ஒரு உலாவி நீட்டிப்பு எல்லையற்ற உருட்டல் மற்றும் உள்நுழைவு ஊட்டங்களுக்கு சிறந்தது, ஏனெனில் நீங்கள் உருட்டும்போது அது உங்கள் செயலில் உள்ள தாவலுக்குள் இயங்குகிறது. ஒரு வலை URL எக்ஸ்ட்ராக்டர் நிலையான பக்கங்களுக்கு சிறப்பாக செயல்படுகிறது, இது முதல் எச். டி. எம். எல் பதிலில் அனைத்து படக் குறிச்சொற்களையும் உள்ளடக்கியது.</p>
+      </details>
+      <details>
+        <summary>தானாக உருளும் போது மங்கலான பிளேஸ்ஹோல்டர்கள் மற்றும் டிராக்கிங் பிக்சல்களைப் பதிவிறக்குவதைத் தவிர்ப்பது எப்படி?</summary>
+        <p>தரவைத் தவிர்க்கவும்ஃ படம்/எஸ். வி. ஜி + எக்ஸ். எம். எல் மற்றும் இன்லைன் பேஸ் 64 முன்னோட்டங்கள், ஒவ்வொரு படமும் டிகோட் செய்ய காத்திருங்கள், எனவே இயற்கையான அகலம் முழு கோப்பையும் பிரதிபலிக்கிறது, மேலும் பொதுவான ஐகான் பாதைகளை வடிகட்டும்போது குறைந்தபட்ச பிக்சல் அகலத்தை (400 பிஎக்ஸ் போன்றவை) செயல்படுத்துகிறது.</p>
+      </details>
+      <details>
+        <summary>எண்ணற்ற சுருள் ஊட்டங்களிலிருந்து வியூபோர்ட் சிறுபடங்களுக்கு பதிலாக அசல் முழு தெளிவுத்திறன் கொண்ட படங்களை நான் பதிவிறக்கம் செய்ய முடியுமா?</summary>
+        <p>ஆம். srcக்கு பதிலாக அகலமான கேண்டிடேட்டைத் தேர்ந்தெடுப்பதற்கு srcset ஐப் பகுப்பாய்வு செய்யுங்கள், மூல CDN விசைகளுக்கான Fetch/XHR JSAN பேலோடுகளைச் சரிபார்க்கவும் அல்லது ஒரு ZIP ஐ ஏற்றுமதி செய்வதற்கு முன்பு உங்கள் நீட்டிப்பில் HD தெளிவுத்திறனை மீண்டும் எழுதவும்.</p>
+      </details>
+      <details>
+        <summary>கேலரி முடிவடைவதற்கு முன்பு ஒரு தானியங்கி சுருள் ஸ்கிரிப்ட் புதிய படங்களை ஏற்றுவதை நிறுத்தினால் நான் என்ன செய்ய வேண்டும்?</summary>
+        <p>சாளரத்திற்குப் பதிலாக உள் கொள்கலனுக்குள் ஸ்க்ரோலிங் நிகழ்கிறதா என்பதைச் சரிபார்க்கவும், நெட்வொர்க் கோரிக்கைகள் தீர்க்க ஸ்க்ரோல் படிகளுக்கு இடையிலான தாமதத்தை அதிகரிக்கவும், மேலும் பக்கவாட்டை இணைக்கும் எந்த லோட் மோர் பொத்தானையும் கிளிக் செய்யவும்.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">நூற்றுக்கணக்கான URL களிலிருந்து மொத்தமாக பதிவிறக்கம் செய்ய வேண்டுமா?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">முழு தெளிவுத்திறன் கொண்ட புகைப்படங்களை பிரித்தெடுக்கவும், வலது கிளிக் செயலிழக்கச் செய்யவும், ஆயிரக்கணக்கான படங்களை சுத்தமான ஜிப் கோப்புகளாக சில நொடிகளில் பதிவிறக்கவும்.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ta/" class="btn btn-primary" style="padding: 12px 28px;">இலவச ஆன்லைன் கருவியைப் பயன்படுத்துங்கள்</a>
+          <a href="/ta/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">குரோம் நீட்டிப்பை நிறுவவும்</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ta/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ஒரு இலவச பட பதிவிறக்குபவர்-வடிவமைப்பாளர்கள், உருவாக்குநர்கள் மற்றும் ஆராய்ச்சியாளர்களுக்கு எந்த வலைத்தளத்திலிருந்தும் படங்களை மொத்தமாக பதிவிறக்கம் செய்ய ஒரு வலை கருவி மற்றும் உலாவி நீட்டிப்பு. கன்வெர்ட்டர்வோர்டு டூபிடிஎஃப் ஆய்வகங்களால் உருவாக்கப்பட்டது.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="கூகிள் பிளேயில் பட பதிவிறக்கியைப் பதிவிறக்கவும்">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">விரிவாக்கங்கள்</div>
+          <ul>
+            <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+            <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+            <li><a href="/ta/edge-extension">விளிம்பு நீட்டிப்பு</a></li>
+            <li><a href="/ta/brave-extension">துணிச்சலான நீட்டிப்பு</a></li>
+            <li><a href="/ta/opera-extension">ஓபரா நீட்டிப்பு</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">சட்டபூர்வமான</div>
+          <ul>
+            <li><a href="/ta/privacy-policy">தனியுரிமைக் கொள்கை</a></li>
+            <li><a href="/ta/terms-of-service">சேவை விதிமுறைகள்</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ஆதரவு</div>
+          <ul>
+            <li><a href="/ta/about">எங்களைப் பற்றி</a></li>
+            <li><a href="/ta/contact">தொடர்பு ஆதரவு</a></li>
+            <li><a href="/pricing">புரோ விலை நிர்ணயம்</a></li>
+            <li><a href="/install">நீட்டிப்பு நிறுவப்பட்டது</a></li>
+            <li><a href="/uninstall">நீட்டிப்பு நிறுவப்படவில்லை</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.</p>
+        <p>தனியுரிமையை மனதில் கொண்டு கட்டப்பட்டது. கண்காணிப்பாளர்கள் இல்லை.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

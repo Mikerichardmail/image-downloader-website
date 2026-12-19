@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Tamil (ta) | status: needs_review | humanReviewed: false -->
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>படத் தேடல் பட பதிவிறக்கி-அண்ட்ராய்டு பயன்பாட்டைப் பதிவிறக்கவும்</title>
+  <meta name="description" content="ஆண்ட்ராய்டுக்கான இலவச படத் தேடல் பட பதிவிறக்க மொபைல் பயன்பாட்டைப் பதிவிறக்கவும். எந்த வலைத்தளத்தின் URL ஐயும் ஒட்டவும், பிரித்தெடுக்கவும், அளவு, வடிவம் மற்றும் மொத்த பதிவிறக்க படங்களை நேரடியாக உங்கள் தொலைபேசியில் வடிகட்டவும்." />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://imagedownloader.org/ta/mobile-app" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+  
+  <style>
+    /* Standalone Landing Page Overrides */
+    .app-hero {
+      padding: 120px 0 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .app-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.15;
+    }
+    
+    .app-hero-desc {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 35px auto;
+    }
+    
+    .badge-container {
+      display: inline-block;
+      transition: var(--transition);
+    }
+    
+    .badge-container:hover {
+      transform: translateY(-4px);
+      filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.4));
+    }
+    
+    /* Phone Showcase Mockups */
+    .showcase-wrapper {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      overflow-x: auto;
+      padding: 30px 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent-indigo) var(--bg-secondary);
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+      border-radius: 10px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-thumb {
+      background: var(--accent-indigo);
+      border-radius: 10px;
+    }
+    
+    .phone-mockup {
+      flex: 0 0 280px;
+      height: 560px;
+      background: #000;
+      border: 12px solid #2d3748;
+      border-radius: 36px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.15);
+      overflow: hidden;
+      scroll-snap-align: center;
+      transition: var(--transition);
+    }
+    
+    .phone-mockup:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6), 0 0 40px rgba(6, 182, 212, 0.25);
+    }
+    
+    /* Speaker Notch */
+    .phone-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 110px;
+      height: 18px;
+      background: #2d3748;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      z-index: 10;
+    }
+    
+    .phone-mockup img {
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      display: block;
+    }
+    
+    /* App Features Grid */
+    .features-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 50px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .feature-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 35px;
+      transition: var(--transition);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-indigo);
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .feature-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.1);
+      color: var(--accent-indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    
+    .feature-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+    
+    /* Guide section */
+    .guide-section {
+      padding: 80px 0;
+    }
+    
+    .steps-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .step-item {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    
+    .step-num {
+      flex: 0 0 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-cyan) 100%);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    }
+    
+    .step-content h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    
+    .step-content p {
+      color: var(--text-secondary);
+    }
+    
+    /* FAQ Section */
+    .faq-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+    }
+    
+    .faq-grid {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 25px;
+    }
+    
+    .faq-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--accent-cyan);
+    }
+    
+    .faq-item p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Minimal Header/Footer to stay standalone (as requested) */
+    .standalone-header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-color);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+    }
+    
+    .standalone-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .standalone-footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      background: var(--bg-primary);
+    }
+    
+    .standalone-footer p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    
+    .standalone-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    
+    .standalone-footer-links a {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+    
+    .standalone-footer-links a:hover {
+      color: var(--accent-cyan);
+    }
+  </style>
+
+  <!-- Structured SEO Data for MobileApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "படம் பதிவிறக்குபவர்",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.imagedownloader",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "320"
+    }
+  }
+  </script>
+  <meta property="og:locale" content="ta_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/mobile-app" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/mobile-app" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/mobile-app" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/mobile-app" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/mobile-app" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <a class="skip-link" href="#main">உள்ளடக்கத்திற்குச் செல்லுங்கள்</a>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- STANDALONE HEADER -->
+  <header class="standalone-header">
+    <div class="container">
+      <a href="/ta/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" class="btn btn-outline-cyan">பயன்பாட்டைப் பதிவிறக்கவும்</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="app-hero">
+      <div class="container">
+        <div class="hero-tag" style="margin-bottom: 25px;">
+          இலவச ஆண்ட்ராய்டு பயன்பாடு
+        </div>
+        <h1 style="display: inline-flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;">
+          <img src="/images/app-logo.webp" alt="பட பதிவிறக்க பயன்பாட்டு சின்னம்" width="64" height="64" style="border-radius: 16px; box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25); border: 1.5px solid rgba(255,255,255,0.08);" />
+          <span>படம் பதிவிறக்குபவர்</span>
+        </h1>
+        <p class="app-hero-desc">எந்தவொரு வலைப்பக்கத்திலிருந்தும் படங்களை பிரித்தெடுக்கவும், பார்க்கவும், வடிகட்டவும், பதிவிறக்கவும். ஒரே தட்டுதலில் ஒரு ஜிப் கோப்பில் தொகுக்கப்பட்டுள்ளது. வேகம், செயல்திறன் மற்றும் எளிமைக்காக கட்டப்பட்டுள்ளது. நீங்கள் ஆராய்ச்சி நடத்துகிறீர்களோ, மனநிலை பலகைகளை உருவாக்குகிறீர்களோ அல்லது சொத்துக்களை காப்பகப்படுத்துகிறீர்களோ, எங்கள் மொபைல் பயன்பாடு உங்கள் தொலைபேசியிலிருந்து நேரடியாக வலை கிராபிக்ஸ் மீது முழுமையான கட்டுப்பாட்டை வழங்குகிறது.</p>
+        
+        <div class="badge-container">
+          <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" aria-label="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்">
+            <img loading="lazy" src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்" width="185" height="55" style="border-radius: 6px;" />
+          </a>
+        </div>
+
+        <!-- Screenshots device showcase carousel -->
+        <div class="showcase-wrapper">
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot1.webp" alt="படத் தேடல் பட பதிவிறக்க பயன்பாட்டு திரைப்பிடிப்பு-வலை URL பிரித்தெடுத்தல் திரை" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot2.webp" alt="படத் தேடல் பட டவுன்லோடர் ஆப் ஸ்கிரீன் ஷாட்-அளவு வடிப்பான்களுடன் கிரிட் கேலரி பட்டியல்" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot3.webp" alt="படத் தேடல் பட பதிவிறக்க பயன்பாட்டு திரைப்பிடிப்பு-வடிகட்டி அமைப்புகளை வரிசைப்படுத்து" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot4.webp" alt="படத் தேடல் பட பதிவிறக்க பயன்பாட்டு திரைப்பிடிப்பு-பல கோப்புகளைத் தேர்ந்தெடுப்பது" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot5.webp" alt="படத் தேடல் பட பதிவிறக்க பயன்பாட்டு திரைப்பிடிப்பு-ஜிப் முன்னேற்ற அறிவிப்பைப் பதிவிறக்குதல்" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEEP DIVE INTRODUCTION -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-top: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px; text-align: center;">
+        <h2>அண்ட்ராய்டுக்கான அல்டிமேட் அசெட் ஸ்கிராப்பிங் யூட்டிலிட்டி</h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          மொபைல் சாதனத்தில் படங்களைச் சேமிப்பது வரலாற்று ரீதியாக ஒரு கடினமான வேலையாக இருந்து வருகிறது. ஆண்ட்ராய்டு குரோம் அல்லது பயர்பாக்ஸ் போன்ற நிலையான உலாவிகளில், ஒரு புகைப்படத்தைப் பதிவிறக்குவதற்கு நீண்ட நேரம் அழுத்த வேண்டும், ஒரு சூழல் மெனு ஏற்றப்படும் வரை காத்திருக்க வேண்டும், "படத்தைப் பதிவிறக்கவும்" என்பதைத் தட்டவும், பின்னர் பக்கத்தில் உள்ள ஒவ்வொரு தனிப்பட்ட கோப்புக்கும் செயல்முறையை மீண்டும் செய்யவும். இந்த தற்காலிக முறை மெதுவாக உள்ளது, கோப்புகளை பொதுவாக பெயரிடுகிறது, மேலும் உங்கள் கேலரியை குழப்புகிறது.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          தி. <strong>படத் தேடல் படப் பதிவிறக்க பயன்பாடு</strong> இந்த பணிப்பாய்வை மறுவரையறை செய்கிறது. அடிப்படை பக்க மூலத்தை நிகழ்நேரத்தில் பகுப்பாய்வு செய்வதன் மூலம், எங்கள் பயன்பாடு அனைத்து உட்பொதிக்கப்பட்ட கிராபிக்ஸ், ஸ்டைல்ஷீட் பின்னணிகள், எஸ். வி. ஜி ஐகான்கள் மற்றும் இன்லைன் தளவமைப்புகளை தானாகவே அடையாளம் காட்டுகிறது. பிரித்தெடுக்கப்பட்டவுடன், நீங்கள் காட்சி சொத்துக்களை வடிகட்டலாம், அவற்றை உயர் தெளிவுத்திறனில் முன்னோட்டமிடலாம் மற்றும் அவற்றை ஒரு சுத்தமான ஜிப் கோப்பில் தொகுக்கலாம். இது டிஜிட்டல் கலைஞர்கள், வலை உருவாக்குநர்கள், பங்கு வடிவமைப்பாளர்கள் மற்றும் நகர்வில் பணிபுரியும் உள்ளடக்க மேலாளர்களுக்கு சரியான துணை கருவியாகும்.
+        </p>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title">புகைப்படங்களை மொத்தமாக சேமிக்க உங்களுக்குத் தேவையான அனைத்தும்</h2>
+        <div class="features-grid">
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <h3>நேரடி URL பிரித்தெடுத்தல்</h3>
+            <p>உள்ளீட்டு பட்டியில் நேரடியாக எந்த URL ஐயும் ஒட்டவும். நமது ஸ்கிராப்பிங் இயந்திரம் பக்க கட்டமைப்பைப் பெறுகிறது மற்றும் நொடிகளில் கிடைக்கக்கூடிய அனைத்து சொத்துக்களின் முன்னோட்ட கேலரியைக் காட்டுகிறது.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+            </div>
+            <h3>புத்திசாலித்தனமான அளவு மற்றும் வகை வடிகட்டிகள்</h3>
+            <p>சின்னங்களைத் தடுப்பதற்கும் ஸ்பேசர் பிக்சல்களைக் கண்காணிப்பதற்கும் உயரம் மற்றும் அகல வரம்புகளை அமைக்கவும். கோப்பு நீட்டிப்பு மூலம் சொத்துக்களை வடிகட்டவும் இதில் பி. என். ஜி, ஜே. பி. ஜி, ஜே. பி. இ. ஜி, டபிள்யூ. இ. பி. பி மற்றும் எஸ். வி. ஜி வடிவங்கள் அடங்கும்.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                <rect x="1" y="3" width="22" height="5"></rect>
+                <line x1="10" y1="12" x2="14" y2="12"></line>
+              </svg>
+            </div>
+            <h3>தானியங்கி ஜிப் &amp; பதிவிறக்கம்</h3>
+            <p>உங்கள் இலக்கு படங்களைத் தேர்ந்தெடுக்கவும் அல்லது சொத்துகளை சுருக்கப்பட்ட ஜிப் கோப்பில் தொகுக்க "அனைத்தையும் தேர்ந்தெடுக்கவும்" என்பதைக் கிளிக் செய்யவும். இது உங்கள் ஆண்ட்ராய்டு பதிவிறக்கக் கோப்பகத்தை ஒழுங்கமைத்து சுத்தமாக வைத்திருக்கும்.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <h3>பிஞ்ச்-டு-ஜூம் கேலரி</h3>
+            <p>எங்கள் முழு திரை பார்வையாளரைத் திறக்க பட்டியலில் உள்ள எந்தப் படத்தின் சிறுபடத்தையும் தட்டவும். அளவீடுகளைச் சரிபார்க்கவும், மெட்டாடேட்டாவைச் சரிபார்க்கவும், சேமிப்பதற்கு முன்பு பிக்சல் தரத்தை சரிபார்க்க பெரிதாக்கவும்.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                <polyline points="16 6 12 2 8 6"></polyline>
+                <line x1="12" y1="2" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h3>உலாவி பகிர்வு ஒருங்கிணைப்பு</h3>
+            <p>URLகளை கைமுறையாக நகலெடுத்து ஒட்ட வேண்டிய அவசியமில்லை. குரோம், பிரேவ் அல்லது ஃபயர்பாக்ஸில் உள்ள "பகிர்" பொத்தானை அழுத்தி, உடனடியாக ஸ்கிராப் செய்ய "பட பதிவிறக்கியை" தேர்ந்தெடுக்கவும்.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>100% கிளையன்ட்-சைட் செயலாக்கம்</h3>
+            <p>உங்கள் அலைவரிசை மற்றும் பாதுகாப்பை நாங்கள் மதிக்கிறோம். அனைத்து ஸ்கிராப்பிங் மற்றும் மாற்றங்களும் பயன்பாட்டு இயக்க நேரத்திற்குள் உள்ளூரில் இயங்குகின்றன. உங்கள் பதிவிறக்கங்களின் பதிவுகள் எதுவும் சேமிக்கப்படவில்லை.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASE DOMAIN SPECIFICS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">பிரபலமான வலை களங்களுக்கான ஸ்கிராப்பிங் உகப்பாக்கம்</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          வெவ்வேறு வலைத்தளங்கள் காட்சி உள்ளடக்கத்தை வழங்க வெவ்வேறு வழிமுறைகளைப் பயன்படுத்துகின்றன. சில பாரம்பரிய படக் குறிச்சொற்களுக்குள் படங்களை ஏற்றுகின்றன, மற்றவை பின்னணி பாணிகள், நிழல் டிஓஎம் உள்ளமைவுகள் அல்லது ஜேஎஸ்ஓஎன் பேலோடுகளாக மாறும் வகையில் ஏற்றுகின்றன. எங்கள் பயன்பாட்டில் வலையின் மிகவும் பிரபலமான காட்சி தளங்களுக்கு உகந்த உள்ளமைக்கப்பட்ட வடிப்பான்கள் உள்ளனஃ
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">1. Pinterest பலகைகள் மற்றும் ஊசிகள் ஸ்கிராப்பர்</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              வடிவமைப்பாளர்களுக்கு Pinterest ஒரு முன்னணி மையமாகும், ஆனால் ஒரு தொலைபேசியில் பலகைகளிலிருந்து படங்களைச் சேமிப்பது மிகவும் மெதுவாக உள்ளது. எங்கள் பயன்பாட்டின் மூலம், நீங்கள் எந்தவொரு பொது Pinterest பலகை அல்லது பயனர் சுயவிவரத்தின் URL ஐ நகலெடுக்கலாம், அதை ஒட்டலாம் மற்றும் டஜன் கணக்கான உயர்தர பின் படங்களை ஒரே நேரத்தில் பிரித்தெடுக்கலாம். பயன்பாட்டின் ஸ்கிராப்பர் Pinterest இன் சிறுபட இணைப்புகளை அவற்றின் மாஸ்டர் எச். டி மூல URL களுக்குத் தீர்க்கிறது, இது சுருக்கப்பட்ட சிறுபடங்களைத் தவிர்த்து, மிக உயர்ந்த தரமான கோப்புகளை உங்கள் ஆண்ட்ராய்டு சாதனத்தில் நேரடியாகச் சேமிக்க உங்களை அனுமதிக்கிறது.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">2. மின்னணு வணிகப் பொருட்கள் பட்டியல் (அமேசான், ஷாப்பிஃபை, அலிஎக்ஸ்பிரஸ்)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              ஈ-காமர்ஸ் டெவலப்பர்கள் மற்றும் தயாரிப்பு வடிவமைப்பாளர்கள் அடிக்கடி போட்டி தணிக்கைகள் அல்லது மோக்அப் வடிவமைப்புகளுக்காக காட்சி சொத்துக்களை சேமிக்க வேண்டும். நீங்கள் Shopify கடைகள், WooComவடார்ஸ் தளங்கள் அல்லது அமேசான் ஆகியவற்றிலிருந்து தயாரிப்பு பட்டியல் பக்கங்களை ஸ்கிராப் செய்யும்போது, பயன்பாடு தயாரிப்பு கொணர்வி ஸ்கேன் செய்து அனைத்து மாறுபட்ட படங்களையும் பிரித்தெடுக்கிறது. பரிமாண ஸ்லைடரைப் பயன்படுத்துவதன் மூலம், நீங்கள் சிறிய கார்ட் சின்னங்கள், கட்டண பேட்ஜ்கள் மற்றும் பாதுகாப்பு பதிவுகளை வடிகட்டலாம், சுத்தமான, உயர் தெளிவுத்திறன் கொண்ட தயாரிப்பு புகைப்படங்களை மட்டுமே விட்டுச்செல்லலாம்.
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">3. புகைப்படம் எடுத்தல் மற்றும் கலைத் துறைகள் (பெஹன்ஸ், டிரிபில், அன்ஸ்ப்லாஷ்)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              ஆஃப்லைன் மனநிலை பலகைகளை உருவாக்கும் கலைஞர்களுக்கோ அல்லது குறிப்பு படங்களை சேகரிக்கும் மாணவர்களுக்கோ, பெஹான்ஸ் மற்றும் டிரிபில் ஆகியவை வளமான ஆதாரங்கள். இந்த தளங்கள் சுட்டிக்காட்டி-நிகழ்வு மேலடுக்குகளைப் பயன்படுத்தி கோப்புகளைப் பாதுகாப்பதால் (சாதாரண வலது கிளிக் சேமிப்பைத் தடுக்கிறது), எங்கள் பயன்பாடு அடிப்படை மூல கூறுகளைப் படிப்பதன் மூலம் இந்த காட்சி மேலடுக்குகளைத் தவிர்க்கிறது. நீங்கள் முழு படைப்பு காட்சியகங்களையும் துடைக்கலாம் மற்றும் காட்சி தரத்தைக் குறைக்கும் திரை பிடிப்புகளை எடுக்காமல் சரியான கோப்பு பரிமாணங்களைப் பாதுகாக்கலாம்.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE APP VS DESKTOP EXTENSION COMPARISON -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">மொபைல் பயன்பாடு எதிராக டெஸ்க்டாப் நீட்டிப்புகள்</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
+          உங்கள் ஸ்கிராப்பிங் தேவைகளைப் பொறுத்து, எங்கள் உலாவி நீட்டிப்புகள் அல்லது எங்கள் சொந்த மொபைல் பயன்பாட்டைப் பயன்படுத்த நீங்கள் விரும்பலாம். உங்கள் சொத்து சேகரிப்பு பணிப்பாய்வை மேம்படுத்துவதற்கு அவை எவ்வாறு ஒப்பிடுகின்றன என்பதற்கான விரிவான முறிவு கீழே உள்ளதுஃ
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-indigo); margin-bottom: 10px;">இமேஜ்மாஸ்டர் மொபைல் செயலி</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>பயணத்தின்போது கையடக்கக்கூடிய சொத்துக்கள் சேகரிப்பு</li>
+              <li>உங்கள் மொபைல் நினைவகத்தில் ஜிப் காப்பகங்களை தொகுக்கிறது</li>
+              <li>சிஸ்டம்-வைட் "ஷேர்" பொத்தான் உலாவி ஒருங்கிணைப்பு</li>
+              <li>பூஜ்ஜிய செயலில் உள்ள ஸ்கேன் வரம்புகளுடன் எப்போதும் இலவசம்</li>
+              <li>செயலில் அமர்வு குக்கீகள் தேவைப்படும் பக்கங்களைத் துடைக்க முடியாது</li>
+            </ul>
+          </div>
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-cyan); margin-bottom: 10px;">மேசை விரிவாக்கங்கள் தொகுப்பு</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>செயலில் உள்ள குக்கீ-அங்கீகரிக்கப்பட்ட போர்ட்டல் பக்கங்களை ஸ்கிராப் செய்கிறது</li>
+              <li>டெஸ்க்டாப் விசைப்பலகை குறுக்குவழிகளுடன் ஒருங்கிணைக்கிறது</li>
+              <li>பதிவிறக்கும் போது வெப் பி கிராபிக்ஸ் பி. என். ஜி/ஜே. பி. ஜி ஆக மாற்றுகிறது</li>
+              <li>தானியங்கி தானியங்கி ஸ்க்ரோலிங் விருப்பங்களை ஆதரிக்கிறது</li>
+              <li>தனிப்பயன் வழக்கமான வெளிப்பாடு (ரெஜெக்ஸ்) பெயரிடும் விசைகள்</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED USER MANUAL -->
+    <section class="guide-section" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <h2 class="section-title">படிப்படியான மொபைல் ஸ்கிராப்பிங் வாக் த்ரூ</h2>
+        <div class="steps-container">
+          
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>URL ஐப் பகிரவும் அல்லது ஒட்டவும்</h3>
+              <p>குரோம் அல்லது பயர்பாக்ஸில் ஒரு வலைத்தளத்தை உலாவும்போது, மெனுவைத் தட்டவும் (மூன்று புள்ளிகள்) மற்றும் "பகிர்" என்பதைக் கிளிக் செய்யவும். பயன்பாட்டு பட்டியலிலிருந்து "பட பதிவிறக்கியை" தேர்ந்தெடுக்கவும். மாற்றாக, வலைத்தள இணைப்பை நகலெடுத்து, பட பதிவிறக்க பயன்பாட்டைத் தொடங்கி, முகவரிப் பட்டியில் URL ஐ ஒட்டவும்.</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>வடிகட்டிகளை அமைக்கவும் மற்றும் விவரங்களைக் காணவும்</h3>
+              <p>பக்கம் ஏற்றப்பட்டவுடன், பயன்பாடு அனைத்து பட கூறுகளையும் காட்டுகிறது. குறைந்தபட்ச பரிமாணங்களை அமைக்க தெளிவுத்திறன் ஸ்லைடரைப் பயன்படுத்தவும் (எ. கா., சின்னங்களை வடிகட்ட 200 பிஎக்ஸ் கீழ் உள்ள படங்களை புறக்கணிக்கவும்). உங்கள் திட்டத் தேவைகளின் அடிப்படையில் பிஎன்ஜி, ஜேபிஜி அல்லது டபிள்யூபிபி பெட்டிகளைச் சரிபார்த்து கோப்பு நீட்டிப்புகளைத் தேர்ந்தெடுக்கவும்.</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>தொகுப்பு ஏற்றுமதி மற்றும் சேமிப்பு</h3>
+              <p>நீங்கள் வைத்திருக்க விரும்பும் படங்களுக்கு அடுத்துள்ள தேர்ந்தெடுக்கப்பட்ட பெட்டிகளை டிக் செய்யுங்கள், அல்லது "அனைத்தையும் தேர்ந்தெடுக்கவும்" என்பதைத் தட்டவும். சொத்துக்களை நேரடியாக உங்கள் கேலரி கோப்புறையில் சேமிக்க விரும்புகிறீர்களா அல்லது அவற்றை ஜிப் காப்பகத்தில் தொகுக்க விரும்புகிறீர்களா என்பதைத் தேர்ந்தெடுக்கவும். பிரித்தெடுக்கத் தொடங்க "தேர்ந்தெடுக்கப்பட்ட பதிவிறக்கு" பொத்தானைத் தட்டவும்.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED FILTER PARAMETERS -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">மேம்பட்ட அளவு மற்றும் பதிலளிக்கக்கூடிய ஸ்கிராப்புகள்</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          பதிலளிக்கக்கூடிய வலை வடிவமைப்பு நடைமுறைகள் என்பது இலக்கு வலைத்தளங்கள் பயனரின் திரை அகலத்தைப் பொறுத்து வெவ்வேறு பட அளவுகளுக்கு சேவை செய்கின்றன. இது எச். டி. எம். எல் 5 ஐப் பயன்படுத்தி செய்யப்படுகிறது. <code>srcset</code> பண்புக்கூறு. ஒரு வழக்கமான மொபைல் உலாவி ஒரு பக்கத்தை ஏற்றும்போது, தரவைப் பாதுகாக்க அது மிகச்சிறிய தளவமைப்பு அளவை மட்டுமே பெறுகிறது.
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          நமது <strong>பட பதிவிறக்க ஆண்ட்ராய்டு பயன்பாடு</strong> வித்தியாசமாக வேலை செய்கிறது. உங்கள் திரையில் காட்டப்படும் காட்சி கூறுகளை வெறுமனே பதிவிறக்குவதற்குப் பதிலாக, எங்கள் ஸ்கிராப்பர் முழுவதையும் பகுப்பாய்வு செய்கிறது <code>srcset</code> வரிசை. இது வலை சேவையகத்தால் அறிவிக்கப்பட்ட அதிகபட்ச தெளிவுத்திறன் பதிப்பை (பெரும்பாலும் உயர் வரையறை 1080p, 2K, அல்லது 4K மாறுபாடுகள்) அடையாளம் கண்டு, மொபைல் இயல்புநிலையை மாற்றியமைக்கிறது. இது டெஸ்க்டாப் விளக்கக்காட்சிகள் மற்றும் அச்சு ஊடக உற்பத்திக்கு ஏற்ற, கிடைக்கக்கூடிய மிக உயர்ந்த தெளிவுத்திறன் சொத்துக்களை நீங்கள் பதிவிறக்குகிறீர்கள் என்பதற்கு உத்தரவாதம் அளிக்கிறது.
+        </p>
+      </div>
+    </section>
+
+    <!-- TROUBLESHOOTING GUIDE -->
+    <section style="padding: 80px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 class="section-title">மொபைல் பதிவிறக்க சிக்கல்களை சரிசெய்வது</h2>
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">அனுமதி மறுக்கப்பட்ட பிழைகள்</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">படங்களை சேமிக்கும் போது எழுதுவதில் பிழைகள் ஏற்பட்டால், உங்கள் ஆண்ட்ராய்டு கணினி அமைப்புகளில் பயன்பாட்டு அனுமதிகளைச் சரிபார்க்கவும். "கோப்புகள் மற்றும் மீடியா" அல்லது "சேமிப்பகம்" என்று எழுத பயன்பாட்டிற்கு அனுமதி இருப்பதை உறுதிப்படுத்திக் கொள்ளுங்கள். ஆண்ட்ராய்டு 13 மற்றும் அதற்கு மேல், ஊடகக் கோப்புகளைச் சேமிக்க நீங்கள் குறிப்பாக அனுமதி வழங்க வேண்டும்.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">சோம்பேறி ஏற்றப்பட்ட படங்கள் காட்டப்படவில்லை</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">சில நவீன வலைத்தளங்கள் நீங்கள் பக்கத்தை கீழே உருட்டும்போது மட்டுமே படங்களை ஏற்றுகின்றன. நீங்கள் ஒரு நீண்ட கேலரி பக்கத்தைத் துடைத்து, ஒரு சில சிறுபடங்களை மட்டுமே பார்த்தால், பயன்பாட்டின் உலாவி சாண்ட்பாக்ஸிற்குள் வலைத்தளத்தைத் திறந்து, பிரித்தெடுத்தல் கட்டளையை இயக்கும் முன் பட ஏற்றுதலைத் தூண்டுவதற்கு கீழே உருட்ட முயற்சிக்கவும்.</p>
+          </div>
+           <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">சமூக ஊட்டங்களில் ஸ்கிராப்பர் தோல்விகள்</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">சமூக வலைப்பின்னல்கள் (இன்ஸ்டாகிராம் அல்லது தனியார் பேஸ்புக் குழுக்கள் போன்றவை) உள்நுழைவுத் திரைகளுக்குப் பின்னால் தங்கள் கிராஃபிக்ஸைப் பாதுகாக்கின்றன. எங்கள் மொபைல் பயன்பாடு ஒரு சுத்தமான ஸ்கிராப்பர் சாண்ட்பாக்ஸில் இயங்குவதால், கணக்கு குக்கீகள் தேவைப்படும் சொத்துக்களைப் படிக்க முடியாது. இந்த சந்தர்ப்பங்களில், நீங்கள் உள்நுழைந்திருக்கும் இடத்தில் எங்கள் டெஸ்க்டாப் குரோம் நீட்டிப்பைப் பயன்படுத்த பரிந்துரைக்கிறோம்.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">மெதுவான செல்லுலார் தரவு நெட்வொர்க்குகளில் டைம்அவுட்கள்</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">3ஜி அல்லது 4ஜி எல்டிஇ இணைப்புகள் மூலம் ஊடக-கனமான வலைப்பதிவுகள் அல்லது புகைப்படத் தரவுத்தளங்களை ஸ்கிராப் செய்யும் போது, கோரிக்கையின் நேரம் முடியும். அலைவரிசையை மேம்படுத்த, பயன்பாட்டின் அமைப்புகளில்'சிறுபடங்களைத் தவிர்க்கவும்'என்ற செக்பாக்ஸை இயக்கவும். இது பயன்பாட்டை ஒரே நேரத்தில் டஜன் கணக்கான முன்னோட்ட இணைப்புகளைத் தொடங்குவதைத் தடுக்கிறது, இதன் விளைவாக மிக விரைவான ஸ்கிராப்பர் செயல்முறை ஏற்படுகிறது.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">கோப்பு மேல் எழுதுதல் மற்றும் தானாக பெயரிடும் வடிவங்கள்</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">முன்னிருப்பாக, அதே பெயரில் ஒரு படம் இருந்தால், ஆண்ட்ராய்டு ஒரு எண் முன்னொட்டு சேர்க்கும் (எ. கா. படம் (1). ஜே. பி. ஜி). நீங்கள் பயன்பாட்டு அமைப்புகள் பலகத்தில் இந்த நடத்தையைத் தனிப்பயனாக்கலாம். ஏற்கனவே உள்ள கோப்புகளை தானாகவே மேல் எழுதத் தேர்ந்தெடுக்கவும், அல்லது வரிசைப்படுத்தப்பட்ட தொகுப்புகளில் குழு பதிவிறக்கங்களுக்கு தனிப்பயன் பெயர் குறிச்சொல் முன்னொட்டு (எ. கா. ProjectMoodBoard_001.png) அமைக்கவும்.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+        <div class="faq-grid">
+          
+          <div class="faq-item">
+            <h3>படத் தேடல் பட பதிவிறக்க பயன்பாடு இலவசமா?</h3>
+            <p>ஆம், பயன்பாடு 100% பதிவிறக்கம் செய்து பயன்படுத்த இலவசம். சந்தாக்கள், தினசரி ஸ்கேன் வரம்புகள் அல்லது மறைக்கப்பட்ட கட்டணங்கள் எதுவும் இல்லை. எங்கள் கம்ரோட் டெஸ்க்டாப் நீட்டிப்பு கொள்முதல் மூலம் மேம்பாட்டு செலவுகளை நாங்கள் ஆதரிக்கிறோம்.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>இந்த பயன்பாட்டை நிறுவுவது பாதுகாப்பானதா?</h3>
+            <p>முற்றிலும். பயன்பாடு அதிகாரப்பூர்வ கூகிள் பிளே ஸ்டோர் வழியாக விநியோகிக்கப்படுகிறது மற்றும் இது சுத்தமான, பாதுகாப்பான மற்றும் தீம்பொருள் அல்லது வைரஸ்கள் இல்லாதது என்பதை உறுதிப்படுத்த கூகிள் பிளே பாதுகாப்பு திரையிடலுக்கு உட்படுத்தப்படுகிறது.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>என்ன பட வடிவங்கள் ஆதரிக்கப்படுகின்றன?</h3>
+            <p>எங்கள் மொபைல் பயன்பாடு அனைத்து பொதுவான பட நீட்டிப்புகளையும் பிரித்தெடுக்கிறது மற்றும் சேமிக்கிறது. இதில் பி. என். ஜி, ஜே. பி. ஜி, ஜே. பி. இ. ஜி மற்றும் ஜி. ஐ. எஃப் போன்ற நிலையான ராஸ்டர் வடிவங்கள், டபிள்யூ. இ. பி. பி போன்ற நவீன வலை சுருக்க வடிவங்கள் மற்றும் எஸ். வி. ஜி போன்ற திசையன் கிராபிக்ஸ் ஆகியவை அடங்கும். ஐகான்கள் (ஐ. சி. ஓ) மற்றும் பிட்மேப்கள் (பி. எம். பி) முழுமையாக ஆதரிக்கப்படுகின்றன.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>நான் பதிவிறக்கம் செய்த படங்கள் ஆண்ட்ராய்டில் எங்கே சேமிக்கப்படுகின்றன?</h3>
+            <p>இயல்பாக, கோப்புகள் உங்கள் சாதனத்தின் முதன்மை சேமிப்பகத்தில் "பதிவிறக்கங்கள்/பட பதிவிறக்கி" கோப்பகத்தின் கீழ் சேமிக்கப்படும். ஜிப் காப்பகங்கள் "பதிவிறக்கங்கள்" கோப்புறையில் சேமிக்கப்படும், நீங்கள் எந்த நிலையான ஆண்ட்ராய்டு கோப்புகள் மேலாளரைப் பயன்படுத்தி எளிதாக அணுகலாம்.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>பயன்பாட்டின் ஐஓஎஸ் பதிப்பு உள்ளதா?</h3>
+            <p>கோப்பு பதிவிறக்கங்கள் மற்றும் உலாவி நீட்டிப்புகள் பகிர்வு தொடர்பான ஆப்பிள் ஐஓஎஸ் இயங்குதள சாண்ட்பாக்ஸ் கட்டுப்பாடுகள் காரணமாக, ஆப்பிள் ஆப் ஸ்டோரில் ஒரு சொந்த ஐஓஎஸ் பயன்பாட்டை நாங்கள் விநியோகிக்கவில்லை. இருப்பினும், ஐஓஎஸ் பயனர்கள் எங்கள் ஆன்லைன் ஸ்கிராப்பர் வலை இடைமுகத்தை நேரடியாக சஃபாரி அல்லது குரோமிலிருந்து பயன்படுத்தலாம்.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STANDALONE FOOTER -->
+  <footer class="standalone-footer">
+    <div class="container">
+      <p>© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன. கன்வெர்ட்டர் வேர்ட் டூ பிடிஎஃப் ஆய்வகங்களால் கட்டப்பட்டது.</p>
+      <div class="standalone-footer-links">
+        <a href="/ta/">வீடு.</a>
+        <a href="/ta/privacy-policy">தனியுரிமைக் கொள்கை</a>
+        <a href="/ta/terms-of-service">சேவை விதிமுறைகள்</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
