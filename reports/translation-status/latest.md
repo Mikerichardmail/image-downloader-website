@@ -1,6 +1,6 @@
 # Translation Status Report
 
-- **Generated:** 2026-12-20T05:38:01.584Z
+- **Generated:** 2026-12-20T12:43:06.718Z
 - **Indexable English Pages:** 83
 - **Excluded (noindex/404):** /404, /install, /uninstall
 - **Cache Entries:** 21858 (needs review: 21858, approved: 0)
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|
 | en | English (Source) | Yes | 83 | 0 | 0 | 0 |
 | hi | Hindi | Yes | 83 | 83 | 0 | 0 |
-| bn | Bengali | Yes | 82 | 82 | 1 | 0 |
+| bn | Bengali | Yes | 82 | 82 | 0 | 1 |
 | ta | Tamil | Yes | 74 | 74 | 2 | 1 |
 | te | Telugu | No | 0 | 0 | 0 | 0 |
 | ml | Malayalam | No | 0 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@
 
 | Page | Language | Status | Section | Error | Last Attempt |
 |---|---|---|---|---|---|
-| /terms-of-service | Bengali (bn) | failed | text:66 | Missing protected tokens: admin@imagedownloader.org | 2026-12-20T05:28:43.976Z |
+| /terms-of-service | Bengali (bn) | awaiting_quota | - | Daily character limit / safety reserve reached | 2026-12-20T12:43:05.185Z |
 | /pricing | Tamil (ta) | failed | text:47 | Missing protected tokens: admin@imagedownloader.org | 2026-12-20T05:28:52.694Z |
 | /blog/recover-original-wordpress-images | Tamil (ta) | failed | jsonld:3.mainEntity[2].acceptedAnswer.text | Missing protected tokens: https://i0.wp.com/ | 2026-12-20T05:36:43.692Z |
 | /blog/responsive-images-srcset-picture | Tamil (ta) | awaiting_quota | - | Daily character limit / safety reserve reached | 2026-12-20T05:37:59.695Z |

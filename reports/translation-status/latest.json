@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:38:01.584Z",
+  "generatedAt": "2026-12-20T12:43:06.718Z",
   "sourceRoutesTotal": 86,
   "indexableSourcePages": 83,
   "excludedNoindexPages": [
@@ -220,8 +220,8 @@
       "totalSourcePages": 83,
       "publishedCount": 82,
       "pendingReviewCount": 82,
-      "failedCount": 1,
-      "awaitingQuotaCount": 0,
+      "failedCount": 0,
+      "awaitingQuotaCount": 1,
       "pages": {
         "published": [
           "/about",
@@ -392,10 +392,10 @@
           "/privacy-policy"
         ],
         "draft": [],
-        "failed": [
+        "failed": [],
+        "awaitingQuota": [
           "/terms-of-service"
-        ],
-        "awaitingQuota": []
+        ]
       }
     },
     {

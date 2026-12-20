@@ -1,6 +1,6 @@
 {
   "lang": "bn",
-  "status": "in_progress",
+  "status": "awaiting_quota",
   "completedRoutes": [
     "/",
     "/chrome-extension",
@@ -85,9 +85,11 @@
     "/blog/what-is-an-image-downloader",
     "/blog/why-downloaded-images-look-blurry"
   ],
-  "awaitingQuotaRoutes": [],
+  "awaitingQuotaRoutes": [
+    "/terms-of-service"
+  ],
   "failedRoutes": [
     "/terms-of-service"
   ],
-  "updatedAt": "2026-12-20T05:28:43.977Z"
+  "updatedAt": "2026-12-20T12:43:05.185Z"
 }
