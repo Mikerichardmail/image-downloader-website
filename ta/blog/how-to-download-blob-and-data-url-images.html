@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Tamil (ta) | status: needs_review | humanReviewed: false -->
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது (DevTools, JS &amp; நீட்டிப்பு வழிகாட்டி) | imagedownloader.org</title>
+  <meta name="description" content="டெவ்டூல்கள், ஜாவாஸ்கிரிப்ட், பிளேரைட் அல்லது நீட்டிப்புகளைப் பயன்படுத்தி ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது என்பதை அறிக. எங்கள் கருவியை வேகமாக முயற்சிக்க அடிப்படை 64 மற்றும் ப்ளாப்ஃ சொத்துக்களை பிரித்தெடுக்கவும்." />
+  <meta name="keywords" content="ப்ளாப் மற்றும் தரவு யுஆர்எல் படங்களை எவ்வாறு பதிவிறக்குவது, ப்ளாப் படத்தைப் பதிவிறக்குவது, தரவு யுஆர்எல் படத்தைச் சேமிப்பது, பேஸ் 64 படத்தைப் பிரித்தெடுப்பது, ப்ளாப் யுஆர்எல் படப் பதிவிறக்கி, கேன்வாஸ் ப்ளாப் பிரித்தெடுத்தல்" />
+  <link rel="canonical" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது (DevTools, JS &amp; நீட்டிப்பு வழிகாட்டி)" />
+  <meta property="og:description" content="டெவ்டூல்கள், ஜாவாஸ்கிரிப்ட், பிளேரைட் அல்லது நீட்டிப்புகளைப் பயன்படுத்தி ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது என்பதை அறிக. எங்கள் கருவியை வேகமாக முயற்சிக்க அடிப்படை 64 மற்றும் ப்ளாப்ஃ சொத்துக்களை பிரித்தெடுக்கவும்." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது (DevTools, JS &amp; நீட்டிப்பு வழிகாட்டி)" />
+  <meta name="twitter:description" content="டெவ்டூல்கள், ஜாவாஸ்கிரிப்ட், பிளேரைட் அல்லது நீட்டிப்புகளைப் பயன்படுத்தி ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது என்பதை அறிக. எங்கள் கருவியை வேகமாக முயற்சிக்க அடிப்படை 64 மற்றும் ப்ளாப்ஃ சொத்துக்களை பிரித்தெடுக்கவும்." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "வீடு.",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "வலைப்பதிவு",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது (DevTools, JS & நீட்டிப்பு வழிகாட்டி)",
+    "description": "டெவ்டூல்கள், ஜாவாஸ்கிரிப்ட், பிளேரைட் அல்லது நீட்டிப்புகளைப் பயன்படுத்தி ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது என்பதை அறிக. எங்கள் கருவியை வேகமாக முயற்சிக்க அடிப்படை 64 மற்றும் ப்ளாப்ஃ சொத்துக்களை பிரித்தெடுக்கவும்.",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ta/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது",
+    "description": "டெவ்டூல்கள், ஜாவாஸ்கிரிப்ட், பிளேரைட் அல்லது நீட்டிப்புகளைப் பயன்படுத்தி ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது என்பதை அறிக. எங்கள் கருவியை வேகமாக முயற்சிக்க அடிப்படை 64 மற்றும் ப்ளாப்ஃ சொத்துக்களை பிரித்தெடுக்கவும்.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "பட மூலத் திட்டத்தை ஆய்வு செய்யுங்கள்",
+        "text": "உலாவி டெவ்டூல்களைத் திறந்து, இலக்கு படம் src அல்லது CSS பின்னணி நினைவகத்தில் உள்ள ப்லோப்ஃ சுட்டிக்காட்டி அல்லது இன்லைன் தரவுஃ படம்/* பேலோடைப் பயன்படுத்துகிறதா என்று சரிபார்க்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "நெட்வொர்க் டேப்பில் மேல்நோக்கிய கட்டணச் சுமைகளைப் பிடிக்கவும்",
+        "text": "DevTools நெட்வொர்க் தாவலில் பாதுகாக்கப்பட்ட உள்நுழைவை இயக்கவும், பக்கத்தை மீண்டும் ஏற்றவும், ப்ளோப் உருவாக்கத்திற்கு முன் மூல பைட்டுகளைக் கண்டறிய IMG அல்லது Fetch/XHR பதில்களை ஆய்வு செய்யவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "பக்கத்திற்குள் பிரித்தெடுக்கும் ஸ்கிரிப்ட் அல்லது நீட்டிப்பை இயக்கவும்",
+        "text": "செயலில் உள்ள ப்லோப்பைப் பெறுங்கள்ஃ URL கள் அல்லது டிகோட் தரவுஃ டெவ்டூல்ஸ் கன்சோல் அல்லது imagedownloader.org உலாவி நீட்டிப்பைப் பயன்படுத்தி அதே தோற்ற சூழலுக்குள் சரங்கள்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "திரும்பப் பெறப்பட்ட பிளாப்களுக்கான ஹூக் உருவாக்கம்ஒபஜெக்டூர்ல்",
+        "text": "ரெண்டரி செய்த உடனேயே தளம் ப்ளாப் URLகளை ரத்துசெய்தால், கேலரியை ஏற்றுவதற்கு முன்பு URL.createObjectURL ஐ மடித்து விடுங்கள், இதனால் அடிப்படை ப்ளாப் அணுகக்கூடியதாக இருக்கும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "டிகோட் செய்யப்பட்ட சொத்துக்களை சரியான மைம் நீட்டிப்புகளுடன் சேமிக்கவும்",
+        "text": "ஒவ்வொரு ப்ளாப் மைம் வகையையும் அதன் பொருந்தக்கூடிய நீட்டிப்புக்கு (. png,. ஜே. பி. ஜி,. வெப்,. எஸ். வி. ஜி,. ஏவிஃப்) வரைபடமாக்கி, தனித்தனியாக பதிவிறக்கவும் அல்லது தொகுப்பை ஒற்றை ஜிப் கோப்பாக பதிவிறக்கவும்."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "கர்ல் அல்லது புதிய உலாவி தாவலைப் பயன்படுத்தி நான் ஏன் ஒரு ப்ளாப்ஃ பட URL ஐப் பதிவிறக்க முடியாது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஒரு ப்ளாப்ஃ URL என்பது URL.createObjectURL () ஆல் உருவாக்கப்பட்ட ஒரு தோற்றம்-பரவலான சுட்டிக்காட்டி ஆகும், இது செயலில் உள்ள தாவலின் நினைவகத்தில் பைனரி தரவைக் குறிக்கிறது. அந்த துல்லியமான உலாவி அமர்வு மற்றும் தோற்றத்திற்கு வெளியே, சுட்டிக்காட்டி எதுவும் இல்லை என்று தீர்க்கிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ப்ளாப்ஃ யுஆர்எல் மற்றும் டேட்டாஃ யுஆர்எல் படத்திற்கு என்ன வித்தியாசம்?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "தரவுத்தொகுப்புஃ URL படச் சுமையை நேரடியாக எச். டி. எம். எல் அல்லது சி. எஸ். எஸ். க்குள் உட்பொதிக்கிறது (பொதுவாக பேஸ்64 அல்லது யு. டி. எஃப்-8 எஸ். வி. ஜி உரை). ப்லோப்ஃ யு. ஆர். எல் என்பது தற்போதைய ஆவணத்திற்குச் சொந்தமான நினைவகத்தில் உள்ள ப்லோப் அல்லது கோப்பு பொருளைக் குறிக்கும் ஒரு குறுகிய சுட்டியாகும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "வலையை எவ்வாறு சரிசெய்வதுஃஃ ஒரு ப்ளாப்ஃ URL ஐப் பெறும்போது ERR _ FILE _ NOT _ FOUND?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "அந்தப் பிழை, ரெண்டரிங் செய்த பிறகு URL.revokeObjectURL () என்று அழைக்கப்படும் பக்கத்தைக் குறிக்கிறது. டெவ்டூல்ஸ் நெட்வொர்க் தாவலில் அசல் பதிலைப் பிடிக்கவும் அல்லது பட சுமையைத் தூண்டுவதற்கு முன்பு URL.createObjectURL ஐ இணைக்கவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "உலாவி நீட்டிப்புகள் ப்ளாப் மற்றும் தரவு URL படங்களை மொத்தமாக பதிவிறக்க முடியுமா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஆம். உள்ளடக்க ஸ்கிரிப்ட்கள் செயலில் உள்ள தாவலின் தோற்றத்திற்குள் இயங்குகின்றன, நீட்டிப்புகள் தரவைப் படிக்க அனுமதிக்கின்றனஃ யுஆர்ஐக்கள், செயலில் உள்ள ப்லோப்ஃ URL களை இடையகங்களில் பெறவும், பிரித்தெடுக்கப்பட்ட கோப்புகளை ஜிப் காப்பகத்தில் தொகுக்கவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "சில வலைத்தளங்களில் canvas.toBlob () ஏன் ஒரு பாதுகாப்பு பிழையை ஏற்படுத்துகிறது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "சிஓஆர்எஸ் தலைப்புகள் இல்லாமல் ஒரு குறுக்கு-தோற்றப் படத்தை வரைவதால் எச். டி. எம். எல் 5 கேன்வாஸ் களங்கமடைகிறது. அதே-தோற்றக் கொள்கை பிளாக் ப்ளோப் () மற்றும் டூடேடர்ல் () பிக்சல் ரீட்கள், எனவே அதற்கு பதிலாக நெட்வொர்க் தாவலில் இருந்து அசல் சொத்தை பிரித்தெடுக்கவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "நிலையான படக் கோப்புகளுடன் ஒப்பிடும்போது பேஸ்64 தரவு URL படங்கள் இழப்பற்றவையா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஆம். பேஸ்64 என்பது ஒரு பைனரி-டு-டெக்ஸ்ட் குறியாக்க திட்டமாகும், இது இழப்பு சுருக்கமல்ல. ஒரு பேஸ்64 தரவை டிகோடிங் செய்வதுஃ படம்/பி. என். ஜி அல்லது தரவுஃ படம்/வெப் சரம் சரியான அசல் பைட்டுகளை மீட்டெடுக்கிறது."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ta_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ta/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ta/">வீடு.</a></li>
+        <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+        <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+        <li><a href="/pricing">விலை நிர்ணயம்</a></li>
+        <li><a href="/blog">வலைப்பதிவு</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta" class="active">தமிழ் (TA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">நீட்டிப்பை நிறுவவும்</a>
+        <a href="/pricing" class="btn btn-outline-cyan">புரோவைப் பெறுங்கள்</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">தொழில்நுட்ப பிரித்தெடுத்தல் • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவதுஃ முழுமையான தொழில்நுட்ப வழிகாட்டி</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>மூலம் imagedownloader.org குழு</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>புதுப்பிக்கப்பட்டது டிசம்பர் 2026</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 நிமிடங்கள் வாசிப்பு</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">விரைவான பதில்ஃ ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      தீர்க்க <strong>ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது</strong>, URL ஐ வெளிப்புறப் பெட்சருக்கு அனுப்புவதற்குப் பதிலாக செயலில் உள்ள தாவலின் தோற்றத்திற்குள் அவற்றைப் பிரித்தெடுக்கவும். DevTools ஐத் திறக்கவும் (<code>F12</code>) ஆய்வு செய்ய <code>data:</code> நெட்வொர்க்கில் உள்ள எலிமென்ட்ஸ் அல்லது அப்ஸ்ட்ரீம் பைட்டுகளில் பேலோடுகள், இயக்கப்படுகின்றன <code>fetch(blobUrl)</code> கன்சோலில், அல்லது பயன்படுத்தவும் <a href="/ta/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org குரோம் நீட்டிப்பு</a> பேஸ்64 ஐ டிகோட் செய்து நேரலையில் பிடிக்க <code>blob:</code> மொத்தத்தில் சொத்துக்கள்.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">உள்ளடக்க அட்டவணை</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. ப்ளாப் மற்றும் தரவு URL படங்கள் ஏன் நிலையான பதிவிறக்கிகளை உடைக்கின்றன?</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. முறை 1: உலாவி டெவ்டூல்கள் மூலம் ப்ளாப் மற்றும் தரவு URLகளை பிரித்தெடுப்பது</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. முறை 2: மொத்த பிரித்தெடுத்தலுக்கான பக்கத்திலுள்ள ஜாவாஸ்கிரிப்ட் கன்சோல் ஸ்கிரிப்ட்கள்</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. முறை 3: உலாவி நீட்டிப்புகளுடன் தானியங்கி பிரித்தெடுத்தல்</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. முறை 4: Node.js, பைதான் மற்றும் பிளேரைட் ஆட்டோமேஷன்</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. ஒப்பீடுஃ சரியான பிரித்தெடுத்தல் பணிப்பாய்வைத் தேர்ந்தெடுப்பது.</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. திரும்பப் பெறப்பட்ட பிளாப்கள், கறைபடிந்த கேன்வாஸ்கள் மற்றும் தொகுதி வரம்புகளை சரிசெய்தல்</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. அடிக்கடி கேட்கப்படும் கேள்விகள்</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ப்ளாப் மற்றும் தரவு URL படங்கள் ஏன் நிலையான பதிவிறக்கிகளை உடைக்கின்றன?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      AI ஜெனரேட்டர்கள், கிளவுட் போட்டோ எடிட்டர்கள் மற்றும் ரியாக்ட் கேலரிகள் உள்ளிட்ட நவீன வலை பயன்பாடுகள் அடிக்கடி வழங்கப்படுகின்றன. <code>src="blob:https://example.com/9f8c2a1b-..."</code> அல்லது <code>src="data:image/webp;base64,UklGR..."</code> நிலையான HTTPS இணைப்புகளுக்கு பதிலாக. புரிதல் <strong>ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது</strong> ஏன் என்று தெரிந்துகொள்வதன் மூலம் தொடங்குகிறது <code>curl</code> மற்றும் சர்வர்-சைட் ஸ்கிராப்பர்கள் இரண்டு திட்டங்களிலும் தோல்வியடைகின்றன.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      அ. <code>blob:</code> URL (W3C கோப்பு API) ஒரு பிணைய இறுதிப்புள்ளி அல்ல. மறைகுறியாக்கப்பட்ட பைட்டுகளைப் பெற்ற பிறகு அல்லது ஒரு பைட்டை ஏற்றுமதி செய்த பிறகு <code>&lt;canvas&gt;</code>, ஜாவாஸ்கிரிப்ட் அழைப்புகள் <code>URL.createObjectURL(blob)</code> தோற்றம் சார்ந்த நினைவக சுட்டியை உருவாக்க. தாவலை மூடுவது அல்லது அழைப்பது <code>URL.revokeObjectURL()</code> அதை அழிக்கிறது, எனவே அந்த உலாவி அமர்வுக்கு வெளியே உள்ள வெளிப்புற கருவிகள் நெறிமுறை பிழைகளைப் பெறுகின்றன.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      அ. <code>data:</code> யுஆர்எல் (ஆர்எஃப்சி 2397) மூலம் முழு பேலோடையும் இன்லைனில் உட்பொதிக்கிறது <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>பெரிய பேஸ்64 சரங்கள் நூற்றுக்கணக்கான கிலோபைட்டுகளை பரப்பலாம், இதனால் அப்பாவியான ஸ்கிராப்பர்கள் URLகளை துண்டிக்கவோ அல்லது UTF-8 இன்லைன் SVGகளைத் தவிர்க்கவோ காரணமாகின்றன. பரந்த ஸ்கிராப்பிங் எதிர்ப்பு பாதுகாப்புகளுக்கு, எங்கள் வழிகாட்டியைப் பார்க்கவும் <a href="/ta/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">பாதுகாக்கப்பட்ட வலைத்தளங்களிலிருந்து படங்களைப் பதிவிறக்குதல்</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. முறை 1: உலாவி டெவ்டூல்கள் மூலம் ப்ளாப் மற்றும் தரவு URLகளை பிரித்தெடுப்பது</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உங்களுக்கு ஒரு சில குறிப்பிட்ட சொத்துக்கள் மட்டுமே தேவைப்படும்போது மற்றும் பூஜ்ஜிய மூன்றாம் தரப்பு கருவிகள் தேவைப்படும்போது, குரோமியம் டெவ்டூல்கள் அல்லது ஃபயர்பாக்ஸ் டெவலப்பர் கருவிகள் மூல நினைவகம் மற்றும் நெட்வொர்க் பேலோடுகளை நேரடியாக ஆய்வு செய்யலாம்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ப்லோப் URLக்கு பின்னால் உள்ள மூல பேலோடைப் பிடிக்கிறது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஏனெனில் ஒவ்வொரு <code>blob:</code> படம் எங்காவது தோன்றியிருக்க வேண்டும்-ஒரு ஏபிஐ பதில், ஒரு வெப்சாக்கெட் சட்டகம் அல்லது கிளையன்ட்-சைட் ரெண்டரிங்-டெவ்டூல்ஸ் நெட்வொர்க் பேனல் வழக்கமாக மேல்நோக்கிய பைனரி ஸ்ட்ரீமை ஒரு பொருள் URL ஆக மாறுவதற்கு முன்பு பிடிக்கிறதுஃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>அச்சிடு <strong>F12</strong> (விண்டோஸ்/லினக்ஸ்) அல்லது <strong>சிஎம்டி + ஆப்ஷன் + ஐ</strong> (macOS) டெவ்டூல்களைத் திறக்க, பின்னர் தேர்ந்தெடுக்கவும் <strong>நெட்வொர்க்</strong> தாவல்.</li>
+      <li>சரிபார்க்கவும் <strong>பதிவைப் பாதுகாக்கவும்</strong> தற்காலிகமாக தற்காலிக சேமிப்பை முடக்குங்கள், எனவே உலாவி மீண்டும் ஏற்றும்போது புதிய பேலோடுகளைக் கோருகிறது.</li>
+      <li>பக்கத்தை மீண்டும் ஏற்றவும் அல்லது கேலரி செயலைத் தூண்டவும் (உயர் தெளிவுத்திறன் முன்னோட்டத்தில் பெரிதாக்குவது போன்றவை).</li>
+      <li>இதன் மூலம் வடிகட்டவும் <strong>இம்.</strong> முதலில்; பிளாப்பைச் சேர்ப்பதற்கு முன்பு தளம் மறைகுறியாக்கப்பட்ட அல்லது பைனரி துண்டுகளைப் பதிவிறக்கினால், வடிப்பானை அதற்கு மாற்றவும் <strong>Fetch/XHR</strong> அல்லது <strong>அனைத்தும்</strong> அதன் மூலம் வரிசைப்படுத்தவும் <strong>அளவு.</strong>.</li>
+      <li>ஒரு பெரிய உள்ளீட்டைக் கிளிக் செய்து, அதைத் திறக்கவும் <strong>முன்னோட்டம்</strong> அல்லது <strong>பதில்</strong> இது உங்கள் படம் என்பதை சரிபார்க்க தாவல், பின்னர் கோரிக்கையை வலது கிளிக் செய்து தேர்வு செய்யவும் <strong>புதிய தாவலில் திறக்கவும்</strong> அல்லது <strong>அனைத்தையும் HAR ஆக சேமிக்கவும்</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">கூறுகள் குழுவிலிருந்து உள் வரிசை தரவு URL படங்களை சேமிக்கிறது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      இதற்காக <code>data:image/*</code> எச். டி. எம். எல் குறிச்சொற்கள் அல்லது சி. எஸ். எஸ்ஸில் உட்பொதிக்கப்பட்ட சொத்துக்கள் <code>background-image</code> விதிகள், திறக்கவும் <strong>கூறுகள்</strong> (அல்லது <strong>இன்ஸ்பெக்டர்</strong>) தாவல் மற்றும் காட்சி படத்தைக் கிளிக் செய்ய உறுப்பு பிக்கரைப் பயன்படுத்தவும். வலது கிளிக் செய்க <code>data:...</code> பண்புக்கூறு மதிப்பு, தேர்ந்தெடுக்கவும் <strong>புதிய தாவலில் திறக்கவும்</strong>, மற்றும் அழுத்தவும் <strong>சி. டி. ஆர். எல் + எஸ்</strong> (அல்லது <strong>சிஎம்டி + எஸ்</strong>) டிகோட் செய்யப்பட்ட கோப்பை அதன் சரியான நீட்டிப்புடன் சேமிக்க.
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. முறை 2: மொத்த பிரித்தெடுத்தலுக்கான பக்கத்திலுள்ள ஜாவாஸ்கிரிப்ட் கன்சோல் ஸ்கிரிப்ட்கள்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      டஜன் கணக்கான சேமிப்புகளைக் கொண்ட காட்சியகங்களில் கையேடு சேமிப்பு விரைவாக உடைகிறது <code>blob:</code> சிறுபடங்கள் அல்லது பேஸ்64 முன்னோட்டங்கள். டெவ்டூல்களில் ஒரு குறும்படத்தை இயக்குகிறது <strong>கன்சோல்</strong> செயலில் உள்ள பொருள் URL களைத் தீர்க்கவும், பேஸ்64 சரங்களை பைனரியில் டிகோட் செய்யவும் ஜாவாஸ்கிரிப்ட் முழு அனுமதியை வழங்குவதன் மூலம், பக்கத்தின் அதே-தோற்ற சூழலுக்குள் செயல்படுத்தப்படுகிறது <code>Blob</code> பதிவிறக்கங்கள்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ப்ளாப், தரவு URL மற்றும் கேன்வாஸ் படங்களுக்கான ஒருங்கிணைந்த கன்சோல் ஸ்கிரிப்ட்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பின்வரும் ES6 துண்டு ஸ்கேன் காணக்கூடியது <code>&lt;img&gt;</code> கூறுகள் மற்றும் CSS <code>background-image</code> இருவருக்கும் மதிப்புகள் <code>blob:</code> மற்றும் <code>data:</code> திட்டங்கள், கண்டறியப்பட்ட மைம் வகையை துல்லியமான கோப்பு நீட்டிப்புக்கு வரைபடமாக்குகிறது, மேலும் வரிசைகளில் பதிவிறக்கங்கள் தடுமாறுகின்றன, இதனால் உலாவி ஒரே நேரத்தில் சேமிக்காதுஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">பிளாப் ரத்து செய்வதற்கு முன் URL.createObjectURL இணைத்தல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      தனியுரிமையை மையமாகக் கொண்ட பார்வையாளர்கள் சில நேரங்களில் அழைக்கிறார்கள் <code>URL.revokeObjectURL(url)</code> உடனே உள்ளே <code>img.onload</code> கையாளுபவர். அது நிகழும்போது, ஓடுதல் <code>fetch(blobUrl)</code> பின்னர் தோல்வியடைகிறது <code>ERR_FILE_NOT_FOUND</code>இந்த இலகுரக ஹூக்கை கன்சோலில் (அல்லது ஒரு பயனர் ஸ்கிரிப்ட்) ஒட்டுவதன் மூலம் நீங்கள் உருவாக்கும் நேரத்தில் ப்ளாப்களை இடைமறிக்கலாம். <em>அதற்கு முன்</em> கேலரி வழியாக ஸ்க்ரோலிங் அல்லது கிளிக் செய்கஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">புரோ உதவிக்குறிப்புஃ ஹூக்கிங் செய்த பிறகு கைப்பற்றப்பட்ட பிளாப்களை ஏற்றுமதி செய்தல்</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        ஏனெனில் <code>window.__capturedBlobs</code> அடிப்படை பற்றிய நேரடி குறிப்பை வைத்திருக்கிறது <code>Blob</code> நினைவகத்தில் உள்ள பொருள், URL சரத்தை திரும்பப் பெறுவது இனி பட பைட்டுகளை அழிக்காது. நீங்கள் உலாவுவதை முடித்தவுடன், மீண்டும் செய்யவும் <code>window.__capturedBlobs</code> ஒவ்வொன்றையும் கடந்து செல்லுங்கள் <code>item.blob</code> ஒரு புதிய <code>URL.createObjectURL(item.blob)</code> அதை சுத்தமாக சேமிக்க அழைக்கவும்.
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. முறை 3: உலாவி நீட்டிப்புகளுடன் தானியங்கி பிரித்தெடுத்தல்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      டெவ்டூல்களில் ஸ்கிரிப்ட்களை ஒட்டுவது சுய-எக்ஸ்எஸ்எஸ் எச்சரிக்கைகளைத் தூண்டுகிறது மற்றும் பல பக்க வேலைகளை மெதுவாக்குகிறது. அர்ப்பணிக்கப்பட்ட நீட்டிப்புகள் தீர்க்கின்றன <strong>ப்ளாப் மற்றும் தரவு URL படங்களை எவ்வாறு பதிவிறக்குவது</strong> மைம் மேப்பிங், பரிமாண வடிப்பான்கள் மற்றும் ஜிப் பேக்கேஜிங் ஆகியவற்றை தானாக கையாள செயலில் உள்ள தாவலில் தனிமைப்படுத்தப்பட்ட உள்ளடக்க ஸ்கிரிப்டை இயக்குவதன் மூலம்.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உடன் <a href="/ta/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org குரோம் நீட்டிப்பு</a> அல்லது <a href="/ta/firefox-extension" style="color: #38bdf8; text-decoration: underline;">பயர்பாக்ஸ் கூடுதல் இணைப்பு</a>, நீங்கள் 1x1 ஐ விலக்கலாம் <code>data:image/gif</code> கண்காணிப்பான்கள் மற்றும் நேரடி சொத்துக்களை ஒரு ஜிப் ஆக ஏற்றுமதி செய்யுங்கள். நிலையான பொது URL களுக்கு, எங்கள் வலைத்தளத்தை முயற்சிக்கவும் <a href="/ta/" style="color: #38bdf8; text-decoration: underline;">இலவச ஆன்லைன் எக்ஸ்ட்ராக்டர்</a> அல்லது <a href="/ta/image-downloader" style="color: #38bdf8; text-decoration: underline;">பட பதிவிறக்க கருவித்தொகுப்பு</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      டைனமிக் ஊட்டங்களில், எக்ஸ்டென்ஷன் ஸ்கேன்களை எங்கள் வழிகாட்டியுடன் இணைக்கவும் <a href="/ta/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">எல்லையற்ற சுருள் காட்சியகங்களிலிருந்து படங்களைப் பதிவிறக்குதல்</a>, அல்லது பார்க்கவும் <a href="/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org புரோ திட்டங்கள்</a> உயர் அளவிலான தொகுதி தானியங்கிமயமாக்கலுக்காக.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. முறை 4: Node.js, பைதான் மற்றும் பிளேரைட் ஆட்டோமேஷன்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      காப்பக குழாய்களை அல்லது க்யூஏ காட்சி-பின்னடைவு ஸ்கிராப்பர்களை உருவாக்கும் பொறியாளர்களுக்கு பெரும்பாலும் கையால் கிளிக் செய்வதற்குப் பதிலாக மீண்டும் மீண்டும் செய்யக்கூடிய கட்டளை-வரி பணிப்பாய்வுகள் தேவைப்படுகின்றன. பக்கம் இன்லைனைப் பயன்படுத்துகிறதா என்பதைப் பொறுத்து <code>data:</code> யுஆர்ஐகள் அல்லது இயக்க நேரம் <code>blob:</code> URLகள், உங்கள் கருவி தேர்வு முக்கியம்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js இல் அடிப்படை 64 மற்றும் SVG தரவு URLகளை டிகோடிங் செய்தல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உங்கள் எச். டி. எம். எல் ஸ்கிராப்பர் ஏற்கனவே பச்சையாக பிரித்தெடுக்கப்பட்டிருந்தால் <code>data:</code> சரங்கள், உங்களுக்கு ஒரு உலாவி தேவையில்லை. எம்ஐஎம்இ வகை மற்றும் குறியீட்டு கொடியை பேலோடிலிருந்து பிரிக்க தலைப்பைப் பகுக்கவும், பின்னர் பேஸ் 64 பைட்டுகள் அல்லது சதவீதம்-குறியிடப்பட்ட யுடிஎஃப்-8 எஸ்விஜி மார்க்அப்பை டிகோட் செய்யவும்ஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">பிளோரைட்டுடன் நேரடி ப்ளாப் URLகளைப் பிடிப்பது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஏனெனில் <code>blob:</code> URLகள் ஒரு ஜாவாஸ்கிரிப்ட் இயக்க நேரத்திற்குள் மட்டுமே உள்ளன, பிளே ரைட் போன்ற தலை இல்லாத கருவிகள் உலாவி சூழலில் ஒரு மாற்று செயல்பாட்டை மதிப்பீடு செய்ய வேண்டும் மற்றும் இதன் விளைவாக வரும் பைட்டுகளை Node.js (அல்லது பைதான்) க்கு வரிசைப்படுத்த வேண்டும்ஃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      எழுத்துருக்கள், பாணித் தாள்கள் மற்றும் படங்களுடன் ஊடகங்களை உள்ளடக்கிய பரந்த சொத்து அறுவடை பணிப்பாய்வுகளுக்கு, எங்கள் தொழில்நுட்ப நடைப்பயணத்தைப் பார்க்கவும் <a href="/ta/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">வலைத்தளங்களிலிருந்து சொத்துக்களை எவ்வாறு பதிவிறக்குவது</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ஒப்பீடுஃ சரியான பிரித்தெடுத்தல் பணிப்பாய்வைத் தேர்ந்தெடுப்பது.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      வெவ்வேறு பக்கங்களுக்கு வெவ்வேறு பிரித்தெடுத்தல் அடுக்குகள் தேவைப்படுகின்றன. உங்கள் காட்சியை வேகமான நம்பகமான முறையுடன் பொருத்த கீழே உள்ள மேட்ரிக்ஸைப் பயன்படுத்தவும்ஃ
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">முறை.</th>
+            <th style="padding: 14px 16px;">கையாளுதல்கள். <code>blob:</code></th>
+            <th style="padding: 14px 16px;">கையாளுதல்கள். <code>data:</code></th>
+            <th style="padding: 14px 16px;">திரும்பப் பெறப்பட்ட பிளாப் பிழைத்திருத்தம்</th>
+            <th style="padding: 14px 16px;">சிறந்தது</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools நெட்வொர்க்/கூறுகள்</td>
+            <td style="padding: 12px 16px;">மேல்நோக்கிய பதில் வழியாக</td>
+            <td style="padding: 12px 16px;">ஆம் (கையேடு)</td>
+            <td style="padding: 12px 16px;">ஆம் (பதிவு செய்யப்பட்டிருந்தால்)</td>
+            <td style="padding: 12px 16px;">1-5 பாதுகாக்கப்பட்ட அல்லது மாறும் கோப்புகள்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools கன்சோல் JS</td>
+            <td style="padding: 12px 16px;">ஆம் (செயலில் உள்ள URL கள்)</td>
+            <td style="padding: 12px 16px;">ஆம் (தொகுதி)</td>
+            <td style="padding: 12px 16px;">உடன் <code>createObjectURL</code> கொக்கி</td>
+            <td style="padding: 12px 16px;">டெவலப்பர்களுக்கு பூஜ்ஜிய நிறுவல்கள் தேவை</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">உலாவி நீட்டிப்பு</td>
+            <td style="padding: 12px 16px;">ஆம் (இன்-டேப் சூழல்)</td>
+            <td style="padding: 12px 16px;">ஆம் (வடிகட்டப்பட்டது)</td>
+            <td style="padding: 12px 16px;">பகுதி (கேன்வாஸ்/நெட்வொர்க்)</td>
+            <td style="padding: 12px 16px;">மொத்த ஜிப் பதிவிறக்கங்கள் மற்றும் வடிகட்டுதல்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">நாடக ஆசிரியர்/பொம்மலாட்டக்காரர்</td>
+            <td style="padding: 12px 16px;">ஆம் (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">ஆம்.</td>
+            <td style="padding: 12px 16px;">ஆம் (<code>addInitScript</code> கொக்கி)</td>
+            <td style="padding: 12px 16px;">தானியங்கி குழாய்கள் மற்றும் சிஐ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/எளிய HTTP ஸ்கிராப்பர்</td>
+            <td style="padding: 12px 16px;">இல்லை.</td>
+            <td style="padding: 12px 16px;">ஆம் (எச். டி. எம். எல். சொற்பொழிவு)</td>
+            <td style="padding: 12px 16px;">இல்லை.</td>
+            <td style="padding: 12px 16px;">நிலையான எச். டி. எம். எல். அடிப்படை 64 சொத்துக்கள் மட்டுமே</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. திரும்பப் பெறப்பட்ட பிளாப்கள், கறைபடிந்த கேன்வாஸ்கள் மற்றும் தொகுதி வரம்புகளை சரிசெய்தல்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ப்ளாப் மற்றும் பேஸ் 64 பிரித்தெடுக்கும் போது நான்கு மிகவும் பொதுவான தோல்வி முறைகளை எவ்வாறு தீர்ப்பது என்பது இங்கேஃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> மீது <code>fetch(blobUrl)</code>:</strong> என்று அழைக்கப்படும் தளம் <code>URL.revokeObjectURL()</code> ரெண்டரிங் செய்த பிறகு. ஊசி போடவும் <code>createObjectURL</code> டெவ்டூல்ஸ் அல்லது பிளே ரைட்ஸ் வழியாக இணைக்கவும் <code>page.addInitScript()</code> அடிப்படையைத் தக்கவைக்க ஏற்றுவதற்கு முன் <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> சிஓஆர்எஸ் தலைப்புகள் இல்லாத குறுக்கு-தோற்ற படங்கள் களங்கப்படுத்தப்படுகின்றன <code>&lt;canvas&gt;</code> மற்றும் தடுக்கவும் <code>toBlob()</code>அதற்கு பதிலாக நெட்வொர்க் தாவல் அல்லது நீட்டிப்பிலிருந்து மேல்நோக்கிய பதிலை இழுக்கவும்.</li>
+      <li><strong>10 கோப்புகளுக்குப் பிறகு பதிவிறக்கங்களை குரோம் தடுக்கிறதுஃ</strong> இடையில் 250 எம்எஸ் தாமதத்தைச் சேர்க்கவும் <code>a.click()</code> சேமிப்பதற்கு முன் ஒரு ZIP இல் ப்ளாப்களைத் தூண்டுகிறது அல்லது தொகுக்கிறது.</li>
+      <li><strong>ஊழல் செய்தவர். <code>data:image/svg+xml</code> சரங்கள்ஃ</strong> குறியிடப்படாத யுடிஎஃப்-8 எஸ்விஜிகள் மூலப்பொருளுடன் <code>#</code> மூலம் டிகோட் செய்யப்படாவிட்டால் வண்ணங்கள் தோல்வியடைகின்றன <code>decodeURIComponent()</code> எப்போது? <code>;base64,</code> இல்லாமற் போகிறது.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">பொறுப்பான பிரித்தெடுத்தல் குறிப்பு</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        பிரித்தெடுக்கப்பட்ட சொத்துக்களை மறுவிநியோகம் செய்வதற்கு முன்பு பதிப்புரிமை, உரிமம் மற்றும் தள விதிமுறைகளை சரிபார்க்கவும். இந்த பணிப்பாய்வுகளை உங்கள் சொந்த ஊடகங்கள், கியூஏ தணிக்கைகள் மற்றும் உரிமம் பெற்ற காட்சிகளுக்கு பயன்படுத்தவும்.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>கர்ல் அல்லது புதிய உலாவி தாவலைப் பயன்படுத்தி நான் ஏன் ஒரு ப்ளாப்ஃ பட URL ஐப் பதிவிறக்க முடியாது?</summary>
+        <p>ஒரு ப்ளாப்ஃ URL என்பது URL.createObjectURL () ஆல் உருவாக்கப்பட்ட ஒரு தோற்றம்-பரவலான சுட்டிக்காட்டி ஆகும், இது செயலில் உள்ள தாவலின் நினைவகத்தில் பைனரி தரவைக் குறிக்கிறது. அந்த துல்லியமான உலாவி அமர்வு மற்றும் தோற்றத்திற்கு வெளியே, சுட்டிக்காட்டி எதுவும் இல்லை என்று தீர்க்கிறது.</p>
+      </details>
+      <details>
+        <summary>ப்ளாப்ஃ யுஆர்எல் மற்றும் டேட்டாஃ யுஆர்எல் படத்திற்கு என்ன வித்தியாசம்?</summary>
+        <p>தரவுத்தொகுப்புஃ URL படச் சுமையை நேரடியாக எச். டி. எம். எல் அல்லது சி. எஸ். எஸ். க்குள் உட்பொதிக்கிறது (பொதுவாக பேஸ்64 அல்லது யு. டி. எஃப்-8 எஸ். வி. ஜி உரை). ப்லோப்ஃ யு. ஆர். எல் என்பது தற்போதைய ஆவணத்திற்குச் சொந்தமான நினைவகத்தில் உள்ள ப்லோப் அல்லது கோப்பு பொருளைக் குறிக்கும் ஒரு குறுகிய சுட்டியாகும்.</p>
+      </details>
+      <details>
+        <summary>வலையை எவ்வாறு சரிசெய்வதுஃஃ ஒரு ப்ளாப்ஃ URL ஐப் பெறும்போது ERR _ FILE _ NOT _ FOUND?</summary>
+        <p>அந்தப் பிழை, ரெண்டரிங் செய்த பிறகு URL.revokeObjectURL () என்று அழைக்கப்படும் பக்கத்தைக் குறிக்கிறது. டெவ்டூல்ஸ் நெட்வொர்க் தாவலில் அசல் பதிலைப் பிடிக்கவும் அல்லது பட சுமையைத் தூண்டுவதற்கு முன்பு URL.createObjectURL ஐ இணைக்கவும்.</p>
+      </details>
+      <details>
+        <summary>உலாவி நீட்டிப்புகள் ப்ளாப் மற்றும் தரவு URL படங்களை மொத்தமாக பதிவிறக்க முடியுமா?</summary>
+        <p>ஆம். உள்ளடக்க ஸ்கிரிப்ட்கள் செயலில் உள்ள தாவலின் தோற்றத்திற்குள் இயங்குகின்றன, நீட்டிப்புகள் தரவைப் படிக்க அனுமதிக்கின்றனஃ யுஆர்ஐக்கள், செயலில் உள்ள ப்லோப்ஃ URL களை இடையகங்களில் பெறவும், பிரித்தெடுக்கப்பட்ட கோப்புகளை ஜிப் காப்பகத்தில் தொகுக்கவும்.</p>
+      </details>
+      <details>
+        <summary>சில வலைத்தளங்களில் canvas.toBlob () ஏன் ஒரு பாதுகாப்பு பிழையை ஏற்படுத்துகிறது?</summary>
+        <p>சிஓஆர்எஸ் தலைப்புகள் இல்லாமல் ஒரு குறுக்கு-தோற்றப் படத்தை வரைவதால் எச். டி. எம். எல் 5 கேன்வாஸ் களங்கமடைகிறது. அதே-தோற்றக் கொள்கை பிளாக் ப்ளோப் () மற்றும் டூடேடர்ல் () பிக்சல் ரீட்கள், எனவே அதற்கு பதிலாக நெட்வொர்க் தாவலில் இருந்து அசல் சொத்தை பிரித்தெடுக்கவும்.</p>
+      </details>
+      <details>
+        <summary>நிலையான படக் கோப்புகளுடன் ஒப்பிடும்போது பேஸ்64 தரவு URL படங்கள் இழப்பற்றவையா?</summary>
+        <p>ஆம். பேஸ்64 என்பது ஒரு பைனரி-டு-டெக்ஸ்ட் குறியாக்க திட்டமாகும், இது இழப்பு சுருக்கமல்ல. ஒரு பேஸ்64 தரவை டிகோடிங் செய்வதுஃ படம்/பி. என். ஜி அல்லது தரவுஃ படம்/வெப் சரம் சரியான அசல் பைட்டுகளை மீட்டெடுக்கிறது.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">நூற்றுக்கணக்கான URL களிலிருந்து மொத்தமாக பதிவிறக்கம் செய்ய வேண்டுமா?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">முழு தெளிவுத்திறன் கொண்ட புகைப்படங்களை பிரித்தெடுக்கவும், வலது கிளிக் செயலிழக்கச் செய்யவும், ஆயிரக்கணக்கான படங்களை சுத்தமான ஜிப் கோப்புகளாக சில நொடிகளில் பதிவிறக்கவும்.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ta/" class="btn btn-primary" style="padding: 12px 28px;">இலவச ஆன்லைன் கருவியைப் பயன்படுத்துங்கள்</a>
+          <a href="/ta/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">குரோம் நீட்டிப்பை நிறுவவும்</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ta/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ஒரு இலவச பட பதிவிறக்குபவர்-வடிவமைப்பாளர்கள், உருவாக்குநர்கள் மற்றும் ஆராய்ச்சியாளர்களுக்கு எந்த வலைத்தளத்திலிருந்தும் படங்களை மொத்தமாக பதிவிறக்கம் செய்ய ஒரு வலை கருவி மற்றும் உலாவி நீட்டிப்பு. கன்வெர்ட்டர்வோர்டு டூபிடிஎஃப் ஆய்வகங்களால் உருவாக்கப்பட்டது.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="கூகிள் பிளேயில் பட பதிவிறக்கியைப் பதிவிறக்கவும்">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">விரிவாக்கங்கள்</div>
+          <ul>
+            <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+            <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+            <li><a href="/ta/edge-extension">விளிம்பு நீட்டிப்பு</a></li>
+            <li><a href="/ta/brave-extension">துணிச்சலான நீட்டிப்பு</a></li>
+            <li><a href="/ta/opera-extension">ஓபரா நீட்டிப்பு</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">சட்டபூர்வமான</div>
+          <ul>
+            <li><a href="/ta/privacy-policy">தனியுரிமைக் கொள்கை</a></li>
+            <li><a href="/ta/terms-of-service">சேவை விதிமுறைகள்</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ஆதரவு</div>
+          <ul>
+            <li><a href="/ta/about">எங்களைப் பற்றி</a></li>
+            <li><a href="/ta/contact">தொடர்பு ஆதரவு</a></li>
+            <li><a href="/pricing">புரோ விலை நிர்ணயம்</a></li>
+            <li><a href="/install">நீட்டிப்பு நிறுவப்பட்டது</a></li>
+            <li><a href="/uninstall">நீட்டிப்பு நிறுவப்படவில்லை</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.</p>
+        <p>தனியுரிமையை மனதில் கொண்டு கட்டப்பட்டது. கண்காணிப்பாளர்கள் இல்லை.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
