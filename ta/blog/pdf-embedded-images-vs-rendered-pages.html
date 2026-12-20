@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Tamil (ta) | status: needs_review | humanReviewed: false -->
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>PDF உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது? | imagedownloader.org</title>
+  <meta name="description" content="இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!" />
+  <meta name="keywords" content="பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள், உட்பொதிக்கப்பட்ட படங்களை பி. டி. எஃப் இலிருந்து பிரித்தெடுக்கவும், பி. டி. எஃப் பக்கங்களை படங்களாக வழங்கவும், பி. டி. எஃப் படங்கள் எதிராக பி. டி. எஃப். டி. பி. பி. எம், பி. டி. எஃப் எக்ஸோபெக்ட் பிரித்தெடுத்தல், பி. டி. எஃப் ராஸ்டரைசேஷன் டிபிஐ" />
+  <link rel="canonical" href="https://imagedownloader.org/ta/blog/pdf-embedded-images-vs-rendered-pages" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?" />
+  <meta property="og:description" content="இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ta/blog/pdf-embedded-images-vs-rendered-pages" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?" />
+  <meta name="twitter:description" content="இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "வீடு.",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "வலைப்பதிவு",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+        "item": "https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?",
+    "description": "இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!",
+    "image": "https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ta/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பதற்கும் பக்கங்களை வழங்குவதற்கும் இடையே தேர்வு செய்வது எப்படி",
+    "description": "இழப்பற்ற உட்பொதிக்கப்பட்ட XObject பிரித்தெடுத்தல் மற்றும் உயர்-DPI PDF பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்வதற்கான தொழில்நுட்ப முடிவு மற்றும் செயல்படுத்தல் பணிப்பாய்வு.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "தணிக்கை PDF படம் XObjects",
+        "text": "சொந்த பிக்சல் பரிமாணங்கள், சுருக்க வடிப்பான்கள், பயனுள்ள பிபிஐ மற்றும் மென்மையான முகமூடி ஆல்பா சேனல்களை ஆய்வு செய்ய உங்கள் பிடிஎஃப் இல் பிடிஃபிமாஜ்களை இயக்கவும்-பட்டியலிடவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "தனித்தனி புகைப்படங்களை இழப்பின்றி பிரித்தெடுக்கவும்",
+        "text": "மறு சுருக்கம் இல்லாமல் சொந்த ராஸ்டர் புகைப்படங்கள் மற்றும் ஸ்கேன்களைப் பிரித்தெடுக்க pdfimages-AL (அல்லது CMYK மற்றும் SMASK சொத்துக்களுக்கு-PNG) ஐ இயக்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "திசையன்-கனமான அல்லது ஓடுகள் கொண்ட பக்கங்களைக் கண்டறியவும்",
+        "text": "பைமூபிடிஎப் page.get_drawings () அல்லது காட்சி ஆய்வைப் பயன்படுத்தி பிடிஃபிமாஜ்கள் பூஜ்ஜிய பொருள்கள் அல்லது மெல்லிய கிடைமட்ட கீற்றுகளைத் தரும் பக்கங்களைச் சரிபார்க்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "கூட்டு பக்கங்களை 300 முதல் 600 டிபிஐ வரை வழங்கவும்",
+        "text": "திசையன் விளக்கப்படங்கள், மேலடுக்கப்பட்ட உரை அழைப்புகள் மற்றும் ஓடுகள் கொண்ட கீற்றுகளை இழப்பற்ற பி. என். ஜி. களாக வரிசைப்படுத்த பி. டி. எஃப். டி. பி. எம்-பி. என். ஜி-ஆர் 300 ஐ (அல்லது அடர்த்தியான திட்டவட்டங்களுக்கு 600) இயக்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "உலாவிகளில் தொகுதி ஏற்றுமதி வலை முன்னோட்டங்கள்",
+        "text": "எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் அல்லது PDF.js வலைக் காட்சியகங்களுக்கு, வழங்கப்பட்ட சொத்துக்களை imagedownloader.org அல்லது அதன் குரோம் மற்றும் பயர்பாக்ஸ் நீட்டிப்புகளுடன் ஜிப் காப்பகங்களாக ஸ்கேன் செய்து பதிவிறக்கவும்."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களுக்கும் வழங்கப்பட்ட பக்கங்களுக்கும் உள்ள முக்கிய வேறுபாடு என்ன?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது மூல ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை பி. டி. எஃப் இலிருந்து அவற்றின் சொந்த தெளிவுத்திறனில் நேரடியாக நகலெடுக்கிறது. ரெண்டரிங் பக்கங்கள் முழு பி. டி. எஃப் உள்ளடக்க ஸ்ட்ரீமை ஒரு ராஸ்டரைசர், தட்டையான உரை, திசையன்கள், கிளிப்பிங் முகமூடிகள் மற்றும் புகைப்படங்கள் மூலம் தேர்ந்தெடுக்கப்பட்ட டிபிஐயில் ஒரு கலப்பு பிட்மேப்பில் இயக்குகின்றன."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "பி. டி. எஃப்-க்குள் உள்ள புகைப்படங்களுக்கு அதிக படத் தரத்தை வழங்கும் முறை எது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது புகைப்படங்களுக்கு உயர் தரத்தை வழங்குகிறது, ஏனெனில் இது சரியான சேமிக்கப்பட்ட பிக்சல் பரிமாணங்களை மீட்டெடுக்கிறது மற்றும் ஜேபிஇஜி தலைமுறை மறு சுருக்கத்தைத் தவிர்க்கிறது. 150 அல்லது 300 டிபிஐயில் முழு பக்க ரெண்டரிங் பெரும்பாலும் சிறிய தளவமைப்பு பெட்டிகளுக்குள் வைக்கப்பட்டுள்ள பெரிய புகைப்படங்களை குறைக்கிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "அட்டவணைகள் மற்றும் வரைபடங்களைக் கொண்ட பக்கங்களில் உள்ள பூஜ்ஜிய கோப்புகளை பி. டி. படங்கள் ஏன் திருப்பித் தருகின்றன?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "பல விளக்கப்படங்கள், ஃப்ளோசார்ட்கள் மற்றும் சிஏடி வரைபடங்கள் ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை விட பிடிஎப் திசையன் பாதைகள் மற்றும் எழுத்துரு கிளைஃப்களைப் பயன்படுத்துகின்றன. ஏனெனில் பிடிஃபிமேஜ்கள் உட்பொதிக்கப்பட்ட ராஸ்டர் ஸ்ட்ரீம்களை மட்டுமே பிரித்தெடுக்கின்றன, எனவே நீங்கள் அந்த பக்கங்களை பிடிஎஃப்டோபிபிஎம் மூலம் வழங்க வேண்டும் அல்லது அவற்றை எஸ்விஜியாக மாற்ற வேண்டும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PDF பக்கங்களை படங்களாக வழங்கும்போது நான் என்ன டிபிஐ பயன்படுத்த வேண்டும்?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "இலகுரக திரை முன்னோட்டங்களுக்கு 150 டிபிஐ, தெளிவான வெளியீட்டு புள்ளிவிவரங்கள், வினாடி வினா வரைபடங்கள் மற்றும் ஓ. சி. ஆர் குழாய்களுக்கு 300 டிபிஐ மற்றும் அடர்த்தியான சிஏடி திட்டவட்டங்கள் அல்லது சிறிய தொழில்நுட்ப லேபிள்களுக்கு மட்டுமே 600 டிபிஐ ஆகியவற்றைப் பயன்படுத்தவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் ஒரு PDF படத்தை 20 மெல்லிய கிடைமட்ட துண்டுகளாக ஏன் பிரித்தது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "சில பி. டி. எஃப் ஏற்றுமதியாளர்கள் மற்றும் ஸ்கேனர் இயக்கிகள் நினைவகத்தை சேமிக்க பெரிய படங்களை கிடைமட்ட பட எக்ஸ்ஓபிஜெக்ட் பட்டைகளில் டைல் செய்கிறார்கள். 300 டிபிஐ இல் பக்கம் அல்லது எல்லை பெட்டியை வழங்குவது அந்த கீற்றுகளை மீண்டும் ஒரு தடையற்ற படமாக ஒருங்கிணைக்கிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "உலாவி நீட்டிப்புகள் குரோமின் PDF பார்வையாளரிடமிருந்து நேரடியாக உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுக்க முடியுமா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "இல்லை. குரோம் மற்றும் எட்ஜ் பி. டி. எஃப்-களை சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் வழங்குகின்றன, இது டிஓஎம் நீட்டிப்புகளை உள் எக்ஸ்ஓபிஜெக்ட்களை ஆய்வு செய்வதிலிருந்து தடுக்கிறது. எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் மற்றும் PDF.js கேலரிகளில் imagedownloader.org அல்லது நமது குரோம் மற்றும் ஃபயர்பாக்ஸ் நீட்டிப்புகளைப் பயன்படுத்தவும் அல்லது பி. டி. எஃப் கோப்புகளை உள்ளூர் அளவில் இயக்க மூல பி. டி. எஃப் கோப்புகளைச் சேமிக்கவும்."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ta_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ta/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ta/">வீடு.</a></li>
+        <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+        <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+        <li><a href="/pricing">விலை நிர்ணயம்</a></li>
+        <li><a href="/ta/blog">வலைப்பதிவு</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/pdf-embedded-images-vs-rendered-pages" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/pdf-embedded-images-vs-rendered-pages" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/pdf-embedded-images-vs-rendered-pages" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/pdf-embedded-images-vs-rendered-pages" hreflang="ta" class="active">தமிழ் (TA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">நீட்டிப்பை நிறுவவும்</a>
+        <a href="/pricing" class="btn btn-outline-cyan">புரோவைப் பெறுங்கள்</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ஆவணப் பிரித்தெடுத்தல் • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>மூலம் imagedownloader.org குழு</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>புதுப்பிக்கப்பட்டது டிசம்பர் 2026</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 நிமிடங்கள் வாசிப்பு</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">விரைவான பதில்ஃ பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      மதிப்பீடு செய்யும் போது <strong>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</strong>, உட்பொதிக்கப்பட்ட சாறு <code>Image XObjects</code> (வழியாக) <code>pdfimages -all</code> அல்லது பைமூபிடிஎப்) உங்களுக்கு தனித்தனி புகைப்படங்கள் அல்லது சொந்த, இழப்பற்ற பிக்சல் தெளிவுத்திறனில் ஸ்கேன் தேவைப்படும் போதெல்லாம். முழு பக்கங்களையும் வழங்கவும் (மூலம் <code>pdftoppm -png -r 300</code>) உங்களுக்கு திசையன் விளக்கப்படங்கள், உரை லேபிள்கள், கிளிப்பிங் முகமூடிகள் அல்லது பல அடுக்கு தளவமைப்புகள் தேவைப்படும்போது ஒரு கலப்பு பிட்மேப்பில் தட்டையாக இருக்கும்.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">உள்ளடக்க அட்டவணை</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#core-architectural-difference" style="color: #06b6d4; text-decoration: none;">1. பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ கட்டிடக்கலை வேறுபாடு</a></li>
+      <li><a href="#resolution-dpi-quality-math" style="color: #06b6d4; text-decoration: none;">2. தீர்மானம், பயனுள்ள பிபிஐ மற்றும் மறு சுருக்க கணிதம்</a></li>
+      <li><a href="#when-to-extract-embedded-images" style="color: #06b6d4; text-decoration: none;">3. உட்பொதிக்கப்பட்ட படங்களை எப்போது பிரித்தெடுக்க வேண்டும் (பாப்பிளர் மற்றும் பைதான் பணிப்பாய்வுகள்)</a></li>
+      <li><a href="#when-to-render-pdf-pages" style="color: #06b6d4; text-decoration: none;">4. பி. டி. எஃப் பக்கங்களை எப்போது படங்களாக வழங்குவது (சி. எல். ஐ மற்றும் உலாவி பணிப்பாய்வு)</a></li>
+      <li><a href="#side-by-side-comparison-table" style="color: #06b6d4; text-decoration: none;">5. உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் மற்றும் பக்க ரெண்டரிங் ஒப்பீட்டு அட்டவணை</a></li>
+      <li><a href="#edge-cases-and-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. விளிம்புப் பகுதிகள்ஃ ஓடுகள் கொண்ட கோடுகள், மென்மையான முகமூடிகள், சிஎம்ஒய்கே மற்றும் கலப்பு உருவங்கள்</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</a></li>
+    </ul>
+  </div>
+
+  <section id="core-architectural-difference" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ கட்டிடக்கலை வேறுபாடு</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஆவண மறு பயன்பாட்டின் போது பெரும்பாலான தர இழப்புகள் ஏற்படுகின்றன, ஏனெனில் குழுக்கள் ஒரு பி. டி. எஃப்-ஐ தட்டையான ஜே. பி. இ. ஜி-களின் அடுக்காக கருதுகின்றன. ஐ. எஸ். ஓ 32000 இன் கீழ், ஒரு பி. டி. எஃப் என்பது உள்ளடக்க நீரோடைகள், எழுத்துருக்கள், திசையன் பாதைகள் மற்றும் பைனரி இணைப்புகளின் பொருள் வரைபடமாகும். <strong>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</strong> ஒவ்வொரு பணிப்பாய்வும் அந்த உள் வரைபடத்தை எவ்வாறு படிக்கிறது என்பதிலிருந்து தொடங்குகிறது.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">உட்பொதிக்கப்பட்ட படங்கள் ஒரு PDF-க்குள் எப்படி வாழ்கின்றன</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      புகைப்படங்கள், ஸ்கேன்கள் மற்றும் பிட்மேப் லோகோக்கள் ஒரு PDF க்குள் வாழ்கின்றன <strong>படம் XObjects</strong> (<code>/Type /XObject</code>, <code>/Subtype /Image</code>) ஒரு பக்கத்தின் வள அகராதியால் குறிப்பிடப்படுகிறது. ஒவ்வொரு பொருளும் அதன் சொந்த பரிமாணங்கள், வண்ண இடம் மற்றும் பக்க அமைப்பில் இருந்து சுயாதீனமாக ஸ்ட்ரீம் வடிப்பானைப் பாதுகாக்கிறதுஃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>/DCTDecode</code>:</strong> நிலையான ஜேபிஇஜி நீரோடைகள் பைட்டுக்கு பைட்டாக நகலெடுக்கப்படுகின்றன <code>.jpg</code> பூஜ்ஜிய மறு குறியாக்கத்துடன் கோப்பு.</li>
+      <li><strong><code>/JPXDecode</code>:</strong> காப்பக இதழ்கள் மற்றும் மருத்துவ இமேஜிங் பி. டி. எஃப் களில் பயன்படுத்தப்படும் ஜே. பி. இ. ஜி 2000 அலைவரிசை நீரோடைகள்.</li>
+      <li><strong><code>/FlateDecode</code>:</strong> இழப்பற்ற ஸ்லிப்-சுருக்கப்பட்ட ஆர்ஜிபி, கிரேஸ்கேல் அல்லது குறியீட்டு இடையகங்கள், மேலும் தனித்தனியாக <code>/SMask</code> ஆல்பா அடுக்குகள்.</li>
+      <li><strong><code>/CCITTFaxDecode</code> &amp; <code>/JBIG2Decode</code>:</strong> ஸ்கேனர்கள் மற்றும் ஓ. சி. ஆர் குழாய்களால் தயாரிக்கப்படும் சுருக்கமான 1-பிட் ஒரே வண்ணமுடைய பிட்மேப்புகள்.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஏனெனில் இடம் ஒரு ஒருங்கிணைப்பு மாற்ற மேட்ரிக்ஸைப் பயன்படுத்துகிறது (<code>cm</code>), ஒரு இமேஜ் எக்ஸோப்ஜெக்ட் பெரும்பாலும் அதன் ஆன்-பேஜ் டிஸ்ப்ளே பாக்ஸை விட அதிக பிக்சல்களை சேமிக்கிறது. படிப்படியான பிரித்தெடுத்தல் கட்டளைகளுக்கு, எங்கள் வழிகாட்டியைப் படியுங்கள் <a href="/ta/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">PDF இல் இருந்து படங்களை எப்படி பிரித்தெடுப்பது</a> கோப்புகள்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">நீங்கள் ஒரு PDF பக்கத்தை வழங்கும்போது என்ன நடக்கும்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பக்க ரெண்டரிங் ஒரு ராஸ்டரைசர் மூலம் முழு உள்ளடக்க ஸ்ட்ரீமை செயல்படுத்துகிறது-பாப்பிளர் ஸ்ப்ளாஷ், முபிடிஎஃப், கோஸ்ட்ஸ்கிரிப்ட் அல்லது குரோம் பிடிஎஃபியம் போன்றவை. இது திசையன் பெசியர் வளைவுகள், எழுத்துரு கிளைஃப்கள், துளி நிழல்கள், கிளிப்பிங் பாதைகள் (<code>W n</code>), மற்றும் ஒரு நிலையான-டிபிஐ பிக்சல் கட்டத்தில் உட்பொதிக்கப்பட்ட புகைப்படங்கள். பொருள் பிரிப்பு மற்றும் சொந்த மூல பரிமாணங்களின் செலவில் நீங்கள் முழுமையான தளவமைப்பு நம்பகத்தன்மையைப் பெறுவீர்கள்.
+    </p>
+  </section>
+
+  <section id="resolution-dpi-quality-math" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. தீர்மானம், பயனுள்ள பிபிஐ மற்றும் மறு சுருக்க கணிதம்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      மிகப்பெரிய நடைமுறை பிளவு <strong>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</strong> பிக்சல் கணிதத்திற்கு வருகிறது. தவறான டிபிஐயைத் தேர்ந்தெடுப்பது விளக்குகிறது <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">பதிவிறக்கம் செய்யப்பட்ட படங்கள் ஏன் மங்கலாகத் தோன்றுகின்றன</a> ஏற்றுமதிக்குப் பிறகு.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">சொந்த பிக்சல் பரிமாணங்கள் எதிராக இலக்கு ராஸ்டரைசேஷன் டிபிஐ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஒரு அட்டவணை ஒரு உட்பொதிக்கிறது என்று வைத்துக்கொள்வோம் <code>2400&times;1800</code> ஒரு உள்ளே புகைப்படம் <code>3.0&times;2.25</code> 8. 5 x 11 அங்குல பக்கத்தில் அங்குல அட்டை-ஒரு பயனுள்ள அடர்த்தி <code>800 PPI</code>ஒவ்வொரு முறையும் முற்றிலும் மாறுபட்ட விளைச்சலை அளிக்கிறதுஃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>உட்பொதிக்கப்பட்ட XObject பிரித்தெடுத்தல்ஃ</strong> துல்லியமாக மீட்டெடுக்கிறது <code>2400&times;1800</code> பூஜ்ஜிய மறு மாதிரியுடன் மாஸ்டர் (4.32 எம்பி).</li>
+      <li><strong>150 டிபிஐ இல் பக்க ரெண்டர்ஃ</strong> ஒரு உருவாக்குகிறது <code>1275&times;1650</code> அந்த 3 அங்குல புகைப்படம் சுருங்கும் பக்கம் <code>450&times;338</code> பிக்சல்கள் (0.15 எம்பி)-அசல் விவரங்களில் 96 சதவீதத்தை இழக்கிறது.</li>
+      <li><strong>300 டிபிஐ இல் பக்க ரெண்டர்ஃ</strong> ஒரு உருவாக்குகிறது <code>2550&times;3300</code> வெட்டப்பட்ட புகைப்படம் அளவிடும் பக்கம் <code>900&times;675</code> பிக்சல்கள் (0.61 எம்பி)-இன்னும் சொந்த சொத்தில் ஏழில் ஒரு பங்கு.</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">தலைமுறை இழப்பு மற்றும் வெளியீட்டு வடிவங்கள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஒரு பிரித்தெடுப்பது <code>/DCTDecode</code> ஸ்ட்ரீம் நகல்கள் அசல் ஜேபிஇஜி தொகுதிகளைத் தொடாமல், இரண்டாவது இழப்பு அளவீட்டு பாஸைத் தவிர்க்கிறது. மாறாக, வழங்கப்பட்ட பக்கங்களை ஜேபிஇஜி எனச் சேமிப்பது மிருதுவான உரை மற்றும் மெல்லிய விளக்கப்பட கிரிட்லைன்களைச் சுற்றி ஒலிக்கும் கலைப்பொருட்களை அறிமுகப்படுத்துகிறது. எப்போதும் வழங்கப்பட்ட பக்கங்களை இழப்பற்ற பிஎன்ஜி அல்லது வெப் பி-சீக்கு ஏற்றுமதி செய்யுங்கள் <a href="/ta/blog/image-file-formats-explained" style="color: #38bdf8;">படக் கோப்பு வடிவங்கள் விளக்கப்பட்டுள்ளன</a> வடிவம் பரிமாற்றங்களுக்கு.
+    </p>
+  </section>
+
+  <section id="when-to-extract-embedded-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. உட்பொதிக்கப்பட்ட படங்களை எப்போது பிரித்தெடுக்க வேண்டும் (பாப்பிளர் மற்றும் பைதான் பணிப்பாய்வுகள்)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உங்கள் இலக்கு ஒரு முழுமையான புகைப்படம், நுண்ணோக்கி தட்டு, தயாரிப்பு ஷாட் அல்லது விளக்கப்படம் ஆகியவற்றை இணைக்கப்பட்ட திசையன் லேபிள்கள் இல்லாமல் இருக்கும்போதெல்லாம் உட்பொதிக்கப்பட்ட நீரோடைகளை பிரித்தெடுக்கவும். <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">பழைய பணித்தாள்களில் இருந்து படங்களை புதிய வினாடி வினா போட்டிக்கு மீண்டும் பயன்படுத்தவும்</a> எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தலை நம்பியிருப்பதால், தெளிவான விளக்கப்படங்கள் தவறான பக்க ஓரங்கள் அல்லது கேள்வி எண்கள் இல்லாமல் டிஜிட்டல் வினாடி வினாக்களில் விழுகின்றன.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">படி 1: பாப்பிளருடன் தணிக்கை உள்ளடக்கங்கள் <code>pdfimages</code></h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ஓடவும். <code>pdfimages -list</code> பிக்சல் பரிமாணங்கள், வண்ண இடம், குறியாக்கம் மற்றும் பயனுள்ளவற்றை முதலில் ஆய்வு செய்யுங்கள் <code>x-ppi</code>/<code>y-ppi</code> பிரித்தெடுப்பதற்கு முன். முனைய அட்டவணையில் உள்ள மூன்று நெடுவரிசைகளுக்கு மிகுந்த கவனம் செலுத்துங்கள்ஃ <code>type</code> பிரதானமாக வேறுபடுத்துகிறது <code>image</code> தோழரிடமிருந்து வரும் நீரோடைகள் <code>smask</code> வெளிப்படைத்தன்மை அடுக்குகள், <code>enc</code> சொத்து நஷ்டமாக உள்ளதா என்பதை வெளிப்படுத்துகிறது <code>jpeg</code> அல்லது இழப்பில்லாதது <code>flate</code>, மற்றும் <code>ratio</code> கொடிகள் பெரிதும் சுருக்கப்பட்ட ஸ்கேன்கள்ஃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Inspect every embedded raster XObject
+pdfimages -list datasheet.pdf
+
+# Copy lossless native streams (JPG, JP2, PNG, JBIG2)
+mkdir -p embedded_out
+pdfimages -all datasheet.pdf embedded_out/asset
+
+# Normalize CMYK or indexed palettes into standard sRGB PNGs
+pdfimages -png datasheet.pdf embedded_out/asset_srgb</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      என்றால் <code>pdfimages -list</code> டஜன் கணக்கான சிறிய 1 × 1 அல்லது 16 × 16 அறிக்கைகள் <code>flate</code> உள்ளீடுகள், அவை உண்மையான புகைப்படங்களை விட UI ஸ்பேசர் நிரப்புகள் அல்லது சாய்வு முகமூடிகள்-பைத்தானில் பரிமாணத்தால் தானாகவே அவற்றை வடிகட்டுகின்றன.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">படி 2: பைத்தானில் ஒரு பக்கத்திற்கு தானியங்கி ட்ரையஜ் (பைமூபிடிஎஃப்)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      கலப்பு அறிக்கைகள் பெரும்பாலும் திசையன் விளக்கப்படங்களுடன் புகைப்படங்களை இணைக்கின்றன. தானியங்கி <strong>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</strong> ஒரு பக்கத்திற்கு பி. ஐ. எம். யு. பி. டி. எஃப் பயன்படுத்தி (<code>fitz</code>):
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+import fitz  # pip install pymupdf
+
+def smart_pdf_extract(pdf_path: str, out_dir: str, render_dpi: int = 300) -&gt; None:
+    out = Path(out_dir)
+    (out / "embedded").mkdir(parents=True, exist_ok=True)
+    (out / "rendered").mkdir(parents=True, exist_ok=True)
+
+    doc = fitz.open(pdf_path)
+    seen_xrefs = set()
+
+    for page_num, page in enumerate(doc, start=1):
+        for img in page.get_images(full=True):
+            xref = img[0]
+            if xref in seen_xrefs:
+                continue
+            seen_xrefs.add(xref)
+            info = doc.extract_image(xref)
+            if info["width"] &gt;= 150 and info["height"] &gt;= 150:
+                (out / "embedded" / f"p{page_num:03d}_{xref}.{info['ext']}").write_bytes(info["image"])
+
+        if len(page.get_drawings()) &gt; 40:
+            pix = page.get_pixmap(dpi=render_dpi, alpha=False)
+            pix.save(out / "rendered" / f"p{page_num:03d}_{render_dpi}dpi.png")
+
+smart_pdf_extract("annual-report.pdf", "./output")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      இந்த ஸ்கிரிப்ட் உயர் தெளிவுத்திறன் கொண்ட புகைப்படங்களை ஏற்றுமதி செய்கிறது <code>embedded/</code> திசையன்-கனமான வரைபட பக்கங்களை ராஸ்டரைஸ் செய்யும் போது <code>rendered/</code> 300 டிபிஐ தானாகவே.
+    </p>
+  </section>
+
+  <section id="when-to-render-pdf-pages" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. பி. டி. எஃப் பக்கங்களை எப்போது படங்களாக வழங்குவது (சி. எல். ஐ மற்றும் உலாவி பணிப்பாய்வு)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பொருள் திசையன் வடிவியல் அல்லது அடுக்கு உரையைப் பொறுத்து இருக்கும் போதெல்லாம் பக்கங்களை வழங்கவும். Matplotlib, R, அல்லது Illustator இலிருந்து ஏற்றுமதி செய்யப்படும் விளக்கப்படங்கள் பூஜ்ஜிய பட XObjects-ஐக் கொண்டுள்ளன.<code>pdfimages</code> அவற்றுக்கு எந்த வெளியீடும் இல்லை. புளூ பிரிண்ட்கள், சிறுகுறிப்பு வரைபடங்கள் மற்றும் ஸ்லைடு டெக் ஆகியவற்றிற்கும் முழு ராஸ்டரைசேஷன் தேவைப்படுகிறது.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">உயர்-டிபிஐ ரெண்டரிங் <code>pdftoppm</code></h3>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Render pages 3 to 5 as 300 DPI PNGs (ideal for charts and OCR)
+pdftoppm -png -r 300 -f 3 -l 5 technical-spec.pdf ./pages/spec
+
+# Render fine CAD schematics at 600 DPI with cropped page box
+pdftoppm -png -r 600 -cropbox -singlefile -f 7 -l 7 blueprint.pdf ./pages/fig7</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      பயன்படுத்தவும். <code>300 DPI</code> மிருதுவான 8-புள்ளி விளக்கப்பட லேபிள்கள் மற்றும் ஓ. சி. ஆர் துல்லியம்; இருப்பு <code>600 DPI</code> அடர்த்தியான சிஏடி வரைபடங்களுக்கு, டிபிஐ இரட்டிப்பாக்குவது நினைவக பயன்பாட்டை நான்கு மடங்காக அதிகரிக்கிறது.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">உலாவி பார்வையாளர்கள், PDF.js கேன்வாஸ்கள் &amp; வலை முன்னோட்டங்கள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      உலாவிகள் குரோமின் சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் சொந்த பி. டி. எஃப்-களை தனிமைப்படுத்துகின்றன, டிஓஎம் நீட்டிப்புகள் உள் எக்ஸ்ஓபிஜெக்ட்களைப் படிப்பதைத் தடுக்கின்றன. இருப்பினும், மொஸில்லாவைப் பயன்படுத்தி வலை இணையதளங்கள் <code>pdf.js</code> அல்லது எச். டி. எம். எல் சிற்றேடு பார்வையாளர்கள் வெளிப்படுத்தியதை அம்பலப்படுத்துகிறார்கள் <code>&lt;canvas&gt;</code> அடுக்குகள், பக்க பி. என். ஜி. க்கள் மற்றும் இன்லைன் எஸ். வி. ஜி. க்கள் நேரடியாக பக்கத்தில் உள்ளன.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      தளங்கள் ஒரு PDF உடன் வலை முன்னோட்டங்களை வெளியிடும்போது, வழங்கப்பட்ட சொத்துக்களை உடனடியாக பிரித்தெடுக்கவும் <a href="/ta/" style="color: #38bdf8;">imagedownloader.org இலவச ஆன்லைன் கருவி</a> அல்லது எங்களைப் பரிசீலனை செய்யுங்கள் <a href="/ta/image-downloader" style="color: #38bdf8;">படத்தைப் பதிவிறக்கும் திறன்கள்</a>அங்கீகரிக்கப்பட்ட இணையதளங்களுக்கு, இதைப் பயன்படுத்தவும் <a href="/ta/chrome-extension" style="color: #38bdf8;">குரோம் நீட்டிப்பு</a> அல்லது <a href="/ta/firefox-extension" style="color: #38bdf8;">பயர்பாக்ஸ் நீட்டிப்பு</a> வழங்கப்பட்ட காட்சியகங்களை ஜிப் காப்பகங்களாகப் பதிவிறக்க, அல்லது எங்கள் தளத்தில் தொகுதி அடுக்குகளைச் சரிபார்க்கவும் <a href="/pricing" style="color: #38bdf8;">சார்பு விலைப்புள்ளி பக்கம்</a>குரோமின் பார்வையாளருக்குள் உள்ள பி. டி. எஃப் பைனரிகளுக்கு, டெவ்டூல்ஸ் நெட்வொர்க் வழியாக கோப்பைச் சேமித்து இயக்கவும். <code>pdfimages</code> அல்லது <code>pdftoppm</code> உள்ளூரில்.
+    </p>
+  </section>
+
+  <section id="side-by-side-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் மற்றும் பக்க ரெண்டரிங் ஒப்பீட்டு அட்டவணை</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஒப்பிடுங்கள். <strong>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்</strong> எட்டு உற்பத்தி அளவுகோல்களில்ஃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">தொழில்நுட்பக் காரணி</th>
+            <th style="padding: 14px 16px;">உட்பொதிக்கப்பட்ட படப் பிரித்தெடுத்தல்</th>
+            <th style="padding: 14px 16px;">தரவரிசைப்படுத்தப்பட்ட பக்க மறுசீரமைப்பு</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">PDF தரவு வாசிப்பு</td>
+            <td style="padding: 12px 16px;">தனிநபர் <code>Image XObject</code> நீரோடைகள் மட்டுமே</td>
+            <td style="padding: 12px 16px;">முழு பக்க உள்ளடக்க ஸ்ட்ரீம் (உரை + திசையன் + ராஸ்டர்)</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">வெளியீட்டு தீர்மானம்</td>
+            <td style="padding: 12px 16px;">சொந்தமாக சேமிக்கப்பட்ட பிக்சல்கள் (100% அசல்)</td>
+            <td style="padding: 12px 16px;">இலக்கு டிபிஐ மூலம் நிர்ணயிக்கப்படுகிறது (150,300,600 டிபிஐ)</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">சுருக்கத் தரம்</td>
+            <td style="padding: 12px 16px;">ஜே. பி. இ. ஜி./ஜே. பி. 2/ஃப்ளேட்டில் பூஜ்ஜிய தலைமுறை இழப்பு</td>
+            <td style="padding: 12px 16px;">மறுசீரமைக்கப்பட்டது; இழப்பற்ற பி. என். ஜி பரிந்துரைக்கப்படுகிறது</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">திசையன் வரைபடங்கள் &amp; சிஏடி</td>
+            <td style="padding: 12px 16px;">முழுவதுமாக நீக்கப்பட்டது (0 கோப்புகளின் வெளியீடு)</td>
+            <td style="padding: 12px 16px;">தேர்ந்தெடுக்கப்பட்ட டி. பி. ஐ. யில் தெளிவாகப் பிடிக்கப்பட்டது</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">உரை முத்திரைகள் மற்றும் அழைப்பிதழ்கள்</td>
+            <td style="padding: 12px 16px;">விலக்கப்பட்ட (வெறும் பின்னணி புகைப்படம் மட்டும்)</td>
+            <td style="padding: 12px 16px;">துல்லியமான அச்சுக்கலை நிலையில் சேர்க்கப்பட்டுள்ளது</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">கிளிபிங் &amp; சுழற்சிகள்</td>
+            <td style="padding: 12px 16px;">புறக்கணிக்கப்பட்டது; வெட்டப்படாத மூலச் சொத்தை வெளியிடுகிறது</td>
+            <td style="padding: 12px 16px;">பார்வையாளரிடம் பார்த்தபடி துல்லியமாகப் பயன்படுத்தப்பட்டது</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ஓடுகள் கொண்ட கோடுகள்</td>
+            <td style="padding: 12px 16px;">ஒரு காட்சியை மெல்லிய கிடைமட்ட பட்டைகளாகப் பிரிக்கிறது</td>
+            <td style="padding: 12px 16px;">அனைத்து கீற்றுகளையும் ஒரு தடையற்ற பிட்மேப்பில் இணைக்கவும்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">முதன்மை சிஎல்ஐ கருவிகள்</td>
+            <td style="padding: 12px 16px;"><code>pdfimages -all</code>, பைமூபிடிஎஃப் <code>extract_image</code></td>
+            <td style="padding: 12px 16px;"><code>pdftoppm -png -r 300</code>, பைமூபிடிஎஃப் <code>get_pixmap</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-and-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. விளிம்புப் பகுதிகள்ஃ ஓடுகள் கொண்ட கோடுகள், மென்மையான முகமூடிகள், சிஎம்ஒய்கே மற்றும் கலப்பு உருவங்கள்</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஸ்கேனர்கள், அச்சுக் கடைகள் மற்றும் விரிதாள் கருவிகளிலிருந்து நிஜ உலக PDF கள் நான்கு பொதுவான விளிம்பு நிகழ்வுகளைத் தூண்டுகின்றனஃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ஓடுகள் கொண்ட கிடைமட்ட படக் கோடுகள்ஃ</strong> மரபு பி. டி. எஃப் எழுத்தாளர்கள் பெரிய புகைப்படங்களை 16 அல்லது 32 ஆக வெட்டுகின்றனர் <code>FlateDecode</code> பட்டைகள். உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் பயன்படுத்த முடியாத துண்டுகளை உருவாக்குகிறது, அதே நேரத்தில் 300-டிபிஐ ரெண்டரிங் அவற்றை தடையின்றி தையல் போடுகிறது.</li>
+      <li><strong>பிரிந்தது. <code>SMask</code> ஆல்பா &amp; தலைகீழ் CMYK:</strong> அச்சிடப்பட்ட பி. டி. எஃப்-கள் வெளிப்படைத்தன்மையை தனித்தனியாக சேமித்து வைக்கின்றன. <code>smask</code> ஸ்ட்ரீம் மற்றும் உட்பொதிக்கவும் <code>DeviceCMYK</code> தலைகீழ் டிகோட் வரிசைகளுடன் கூடிய ஜே. பி. இ. ஜி. கள். கடந்து செல்லுங்கள். <code>pdfimages -png</code>, பைமூபிடிஎஃப் இல் கலப்பு முகமூடிகள், அல்லது கருப்பு பெட்டிகள் மற்றும் எதிர்மறை வண்ணங்களைத் தவிர்க்க பக்கத்தை வழங்கவும்.</li>
+      <li><strong>முன்-குறைக்கப்பட்ட ஏற்றுமதிகள்ஃ</strong> ஒரு எழுத்தாளர் 72 டிபிஐக்கு ஒரு பிடிஎஃப்-ஐ ஏற்றுமதி செய்தால், அது அதிகரிக்கிறது. <code>pdftoppm -r</code> 600 டிபிஐ வரை மங்கலான தொகுதிகளை மட்டுமே அளவிடுகிறது. சரிபார்க்கவும் <code>x-ppi</code> அதில் <code>pdfimages -list</code> முதலில்.</li>
+      <li><strong>கலப்பு புள்ளிவிவரங்கள்ஃ</strong> அறிவியல் தகடுகள் பெரும்பாலும் அடுக்கு திசையன் அளவுகோல் கம்பிகளை ராஸ்டர் மைக்ரோகிராஃப்களின் மீது அடுக்குகின்றன. மூல மாதிரி பகுப்பாய்விற்காக XObject ஐ பிரித்தெடுக்கவும், அல்லது பயிர் செய்யப்பட்ட பகுதியை வெளியீட்டு புள்ளிவிவரங்களுக்கு வழங்கவும்.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">உதவிக்குறிப்புஃ முழு பக்கங்களுக்கு பதிலாக பயிர் வழங்கப்பட்ட பிராந்தியங்கள்</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">பைமூபிடிஎஃப் இல், கடந்து செல்கிறது <code>clip=fitz.Rect(x0, y0, x1, y1)</code> உள்ளுக்குள் <code>page.get_pixmap(dpi=400, clip=rect)</code> சுற்றியுள்ள ஓரங்களில் ரேமை வீணாக்காமல் 400 டிபிஐ இல் இலக்கு விளக்கப்படம் அல்லது கலப்பின உருவத்தை மட்டுமே ராஸ்டரைஸ் செய்கிறது.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களுக்கும் வழங்கப்பட்ட பக்கங்களுக்கும் உள்ள முக்கிய வேறுபாடு என்ன?</summary>
+        <p>உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது மூல ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை பி. டி. எஃப் இலிருந்து அவற்றின் சொந்த தெளிவுத்திறனில் நேரடியாக நகலெடுக்கிறது. ரெண்டரிங் பக்கங்கள் முழு பி. டி. எஃப் உள்ளடக்க ஸ்ட்ரீமை ஒரு ராஸ்டரைசர், தட்டையான உரை, திசையன்கள், கிளிப்பிங் முகமூடிகள் மற்றும் புகைப்படங்கள் மூலம் தேர்ந்தெடுக்கப்பட்ட டிபிஐயில் ஒரு கலப்பு பிட்மேப்பில் இயக்குகின்றன.</p>
+      </details>
+      <details>
+        <summary>பி. டி. எஃப்-க்குள் உள்ள புகைப்படங்களுக்கு அதிக படத் தரத்தை வழங்கும் முறை எது?</summary>
+        <p>உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது புகைப்படங்களுக்கு உயர் தரத்தை வழங்குகிறது, ஏனெனில் இது சரியான சேமிக்கப்பட்ட பிக்சல் பரிமாணங்களை மீட்டெடுக்கிறது மற்றும் ஜேபிஇஜி தலைமுறை மறு சுருக்கத்தைத் தவிர்க்கிறது. 150 அல்லது 300 டிபிஐயில் முழு பக்க ரெண்டரிங் பெரும்பாலும் சிறிய தளவமைப்பு பெட்டிகளுக்குள் வைக்கப்பட்டுள்ள பெரிய புகைப்படங்களை குறைக்கிறது.</p>
+      </details>
+      <details>
+        <summary>அட்டவணைகள் மற்றும் வரைபடங்களைக் கொண்ட பக்கங்களில் உள்ள பூஜ்ஜிய கோப்புகளை பி. டி. படங்கள் ஏன் திருப்பித் தருகின்றன?</summary>
+        <p>பல விளக்கப்படங்கள், ஃப்ளோசார்ட்கள் மற்றும் சிஏடி வரைபடங்கள் ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை விட பிடிஎப் திசையன் பாதைகள் மற்றும் எழுத்துரு கிளைஃப்களைப் பயன்படுத்துகின்றன. ஏனெனில் பிடிஃபிமேஜ்கள் உட்பொதிக்கப்பட்ட ராஸ்டர் ஸ்ட்ரீம்களை மட்டுமே பிரித்தெடுக்கின்றன, எனவே நீங்கள் அந்த பக்கங்களை பிடிஎஃப்டோபிபிஎம் மூலம் வழங்க வேண்டும் அல்லது அவற்றை எஸ்விஜியாக மாற்ற வேண்டும்.</p>
+      </details>
+      <details>
+        <summary>PDF பக்கங்களை படங்களாக வழங்கும்போது நான் என்ன டிபிஐ பயன்படுத்த வேண்டும்?</summary>
+        <p>இலகுரக திரை முன்னோட்டங்களுக்கு 150 டிபிஐ, தெளிவான வெளியீட்டு புள்ளிவிவரங்கள், வினாடி வினா வரைபடங்கள் மற்றும் ஓ. சி. ஆர் குழாய்களுக்கு 300 டிபிஐ மற்றும் அடர்த்தியான சிஏடி திட்டவட்டங்கள் அல்லது சிறிய தொழில்நுட்ப லேபிள்களுக்கு மட்டுமே 600 டிபிஐ ஆகியவற்றைப் பயன்படுத்தவும்.</p>
+      </details>
+      <details>
+        <summary>உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் ஒரு PDF படத்தை 20 மெல்லிய கிடைமட்ட துண்டுகளாக ஏன் பிரித்தது?</summary>
+        <p>சில பி. டி. எஃப் ஏற்றுமதியாளர்கள் மற்றும் ஸ்கேனர் இயக்கிகள் நினைவகத்தை சேமிக்க பெரிய படங்களை கிடைமட்ட பட எக்ஸ்ஓபிஜெக்ட் பட்டைகளில் டைல் செய்கிறார்கள். 300 டிபிஐ இல் பக்கம் அல்லது எல்லை பெட்டியை வழங்குவது அந்த கீற்றுகளை மீண்டும் ஒரு தடையற்ற படமாக ஒருங்கிணைக்கிறது.</p>
+      </details>
+      <details>
+        <summary>உலாவி நீட்டிப்புகள் குரோமின் PDF பார்வையாளரிடமிருந்து நேரடியாக உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுக்க முடியுமா?</summary>
+        <p>இல்லை. குரோம் மற்றும் எட்ஜ் பி. டி. எஃப்-களை சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் வழங்குகின்றன, இது டிஓஎம் நீட்டிப்புகளை உள் எக்ஸ்ஓபிஜெக்ட்களை ஆய்வு செய்வதிலிருந்து தடுக்கிறது. எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் மற்றும் PDF.js கேலரிகளில் imagedownloader.org அல்லது நமது குரோம் மற்றும் ஃபயர்பாக்ஸ் நீட்டிப்புகளைப் பயன்படுத்தவும் அல்லது பி. டி. எஃப் கோப்புகளை உள்ளூர் அளவில் இயக்க மூல பி. டி. எஃப் கோப்புகளைச் சேமிக்கவும்.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">நூற்றுக்கணக்கான URL களிலிருந்து மொத்தமாக பதிவிறக்கம் செய்ய வேண்டுமா?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">முழு தெளிவுத்திறன் கொண்ட புகைப்படங்களை பிரித்தெடுக்கவும், வலது கிளிக் செயலிழக்கச் செய்யவும், ஆயிரக்கணக்கான படங்களை சுத்தமான ஜிப் கோப்புகளாக சில நொடிகளில் பதிவிறக்கவும்.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ta/" class="btn btn-primary" style="padding: 12px 28px;">இலவச ஆன்லைன் கருவியைப் பயன்படுத்துங்கள்</a>
+          <a href="/ta/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">குரோம் நீட்டிப்பை நிறுவவும்</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ta/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ஒரு இலவச பட பதிவிறக்குபவர்-வடிவமைப்பாளர்கள், உருவாக்குநர்கள் மற்றும் ஆராய்ச்சியாளர்களுக்கு எந்த வலைத்தளத்திலிருந்தும் படங்களை மொத்தமாக பதிவிறக்கம் செய்ய ஒரு வலை கருவி மற்றும் உலாவி நீட்டிப்பு. கன்வெர்ட்டர்வோர்டு டூபிடிஎஃப் ஆய்வகங்களால் உருவாக்கப்பட்டது.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="கூகிள் பிளேயில் பட பதிவிறக்கியைப் பதிவிறக்கவும்">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">விரிவாக்கங்கள்</div>
+          <ul>
+            <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+            <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+            <li><a href="/ta/edge-extension">விளிம்பு நீட்டிப்பு</a></li>
+            <li><a href="/ta/brave-extension">துணிச்சலான நீட்டிப்பு</a></li>
+            <li><a href="/ta/opera-extension">ஓபரா நீட்டிப்பு</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">சட்டபூர்வமான</div>
+          <ul>
+            <li><a href="/ta/privacy-policy">தனியுரிமைக் கொள்கை</a></li>
+            <li><a href="/ta/terms-of-service">சேவை விதிமுறைகள்</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ஆதரவு</div>
+          <ul>
+            <li><a href="/ta/about">எங்களைப் பற்றி</a></li>
+            <li><a href="/ta/contact">தொடர்பு ஆதரவு</a></li>
+            <li><a href="/pricing">புரோ விலை நிர்ணயம்</a></li>
+            <li><a href="/install">நீட்டிப்பு நிறுவப்பட்டது</a></li>
+            <li><a href="/uninstall">நீட்டிப்பு நிறுவப்படவில்லை</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.</p>
+        <p>தனியுரிமையை மனதில் கொண்டு கட்டப்பட்டது. கண்காணிப்பாளர்கள் இல்லை.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

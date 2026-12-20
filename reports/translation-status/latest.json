@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:56:46.635Z",
+  "generatedAt": "2026-12-20T05:38:01.584Z",
   "sourceRoutesTotal": 86,
   "indexableSourcePages": 83,
   "excludedNoindexPages": [
@@ -8,13 +8,13 @@
     "/uninstall"
   ],
   "cacheStats": {
-    "total": 20796,
+    "total": 21858,
     "approved": 0,
-    "needsReview": 20796,
+    "needsReview": 21858,
     "draft": 0,
     "failed": 0
   },
-  "missingTranslationsCount": 19,
+  "missingTranslationsCount": 10,
   "languages": [
     {
       "code": "en",
@@ -404,10 +404,10 @@
       "enabled": true,
       "source": false,
       "totalSourcePages": 83,
-      "publishedCount": 65,
-      "pendingReviewCount": 65,
-      "failedCount": 1,
-      "awaitingQuotaCount": 0,
+      "publishedCount": 74,
+      "pendingReviewCount": 74,
+      "failedCount": 2,
+      "awaitingQuotaCount": 1,
       "pages": {
         "published": [
           "/about",
@@ -462,6 +462,15 @@
           "/blog/image-downloader-app-for-pc",
           "/blog/image-downloader-extension-vs-online-tool",
           "/blog/image-downloader-from-url",
+          "/blog/image-downloader-not-working-fix",
+          "/blog/image-file-formats-explained",
+          "/blog/imagedownloader-review-comparison",
+          "/blog/is-it-legal-to-download-images-from-websites",
+          "/blog/jpg-vs-png-vs-webp",
+          "/blog/migrate-product-images-without-quality-loss",
+          "/blog/pdf-embedded-images-vs-rendered-pages",
+          "/blog/photo-downloader-online-free",
+          "/blog",
           "/brave-extension",
           "/bulk-image-downloader",
           "/chrome-extension",
@@ -529,6 +538,15 @@
           "/blog/image-downloader-app-for-pc",
           "/blog/image-downloader-extension-vs-online-tool",
           "/blog/image-downloader-from-url",
+          "/blog/image-downloader-not-working-fix",
+          "/blog/image-file-formats-explained",
+          "/blog/imagedownloader-review-comparison",
+          "/blog/is-it-legal-to-download-images-from-websites",
+          "/blog/jpg-vs-png-vs-webp",
+          "/blog/migrate-product-images-without-quality-loss",
+          "/blog/pdf-embedded-images-vs-rendered-pages",
+          "/blog/photo-downloader-online-free",
+          "/blog",
           "/brave-extension",
           "/bulk-image-downloader",
           "/chrome-extension",
@@ -545,9 +563,12 @@
         ],
         "draft": [],
         "failed": [
+          "/blog/recover-original-wordpress-images",
           "/pricing"
         ],
-        "awaitingQuota": []
+        "awaitingQuota": [
+          "/blog/responsive-images-srcset-picture"
+        ]
       }
     },
     {

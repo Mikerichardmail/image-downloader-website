@@ -1,0 +1,2310 @@
+{
+  "routePath": "/blog/pdf-embedded-images-vs-rendered-pages",
+  "sourceFile": "blog/pdf-embedded-images-vs-rendered-pages.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ta",
+  "sourceHash": "e0bdda4bc0846fd98674471a8324cd44ec2160f9bb90dcf6307935add1c49c81",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-20",
+  "createdAt": "2026-12-20T05:33:47.171Z",
+  "updatedAt": "2026-12-20T05:37:59.781Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "வீடு.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "வலைப்பதிவு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "இழப்பற்ற எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தல் மற்றும் உயர்-டிபிஐ பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்ய பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களையும் வழங்கப்பட்ட பக்கங்களையும் ஒப்பிடுங்கள். இன்று உங்கள் பணிப்பாய்வை உகந்ததாக்குங்கள்!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org லோகோ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "வீடு.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "குரோம் நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "பயர்பாக்ஸ் சேர்க்கை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "விலை நிர்ணயம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "வலைப்பதிவு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "நீட்டிப்பை நிறுவவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "புரோவைப் பெறுங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Document Extraction &bull; imagedownloader.org",
+      "translatedText": "ஆவணப் பிரித்தெடுத்தல் • imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "மூலம் imagedownloader.org குழு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "புதுப்பிக்கப்பட்டது டிசம்பர் 2026",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 நிமிடங்கள் வாசிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "உள்ளடக்க அட்டவணை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. அடிக்கடி கேட்கப்படும் கேள்விகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Image XObjects",
+      "translatedText": "படம் XObjects",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "how to extract images from PDF",
+      "translatedText": "PDF இல் இருந்து படங்களை எப்படி பிரித்தெடுப்பது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " files.\n    ",
+      "translatedText": " கோப்புகள்.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "பதிவிறக்கம் செய்யப்பட்ட படங்கள் ஏன் மங்கலாகத் தோன்றுகின்றன",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "image file formats explained",
+      "translatedText": "படக் கோப்பு வடிவங்கள் விளக்கப்பட்டுள்ளன",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "reuse images from old worksheets for a new quiz",
+      "translatedText": "பழைய பணித்தாள்களில் இருந்து படங்களை புதிய வினாடி வினா போட்டிக்கு மீண்டும் பயன்படுத்தவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "\n      Run ",
+      "translatedText": "\n      ஓடவும். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": ", and ",
+      "translatedText": ", மற்றும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "\n      If ",
+      "translatedText": "\n      என்றால் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "\n      Use ",
+      "translatedText": "\n      பயன்படுத்தவும். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "imagedownloader.org free online tool",
+      "translatedText": "imagedownloader.org இலவச ஆன்லைன் கருவி",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "குரோம் நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " அல்லது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "பயர்பாக்ஸ் நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Pro pricing page",
+      "translatedText": "சார்பு விலைப்புள்ளி பக்கம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " அல்லது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": " locally.\n    ",
+      "translatedText": " உள்ளூரில்.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": " in ",
+      "translatedText": " அதில் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": " first.",
+      "translatedText": " முதலில்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": " into ",
+      "translatedText": " உள்ளுக்குள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. அடிக்கடி கேட்கப்படும் கேள்விகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "நூற்றுக்கணக்கான URL களிலிருந்து மொத்தமாக பதிவிறக்கம் செய்ய வேண்டுமா?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "முழு தெளிவுத்திறன் கொண்ட புகைப்படங்களை பிரித்தெடுக்கவும், வலது கிளிக் செயலிழக்கச் செய்யவும், ஆயிரக்கணக்கான படங்களை சுத்தமான ஜிப் கோப்புகளாக சில நொடிகளில் பதிவிறக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "இலவச ஆன்லைன் கருவியைப் பயன்படுத்துங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "குரோம் நீட்டிப்பை நிறுவவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org லோகோ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ஒரு இலவச பட பதிவிறக்குபவர்-வடிவமைப்பாளர்கள், உருவாக்குநர்கள் மற்றும் ஆராய்ச்சியாளர்களுக்கு எந்த வலைத்தளத்திலிருந்தும் படங்களை மொத்தமாக பதிவிறக்கம் செய்ய ஒரு வலை கருவி மற்றும் உலாவி நீட்டிப்பு. கன்வெர்ட்டர்வோர்டு டூபிடிஎஃப் ஆய்வகங்களால் உருவாக்கப்பட்டது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "கூகிள் பிளேயில் பட பதிவிறக்கியைப் பதிவிறக்கவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "கூகுள் பிளே ஸ்டோரில் கிடைக்கும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "விரிவாக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "குரோம் நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "பயர்பாக்ஸ் சேர்க்கை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "விளிம்பு நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "துணிச்சலான நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ஓபரா நீட்டிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "சட்டபூர்வமான",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "தனியுரிமைக் கொள்கை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "சேவை விதிமுறைகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "ஆதரவு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "எங்களைப் பற்றி",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "தொடர்பு ஆதரவு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "புரோ விலை நிர்ணயம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "நீட்டிப்பு நிறுவப்பட்டது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "நீட்டிப்பு நிறுவப்படவில்லை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "தனியுரிமையை மனதில் கொண்டு கட்டப்பட்டது. கண்காணிப்பாளர்கள் இல்லை.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins? | imagedownloader.org",
+      "translatedText": "PDF உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ எந்த பிரித்தெடுத்தல் முறை வெற்றி பெறுகிறது? | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "PDF Embedded Images vs Rendered Pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Choose Between Extracting PDF Embedded Images and Rendering Pages",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பதற்கும் பக்கங்களை வழங்குவதற்கும் இடையே தேர்வு செய்வது எப்படி",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "pdf embedded images vs rendered pages, extract embedded images from pdf, render pdf pages as images, pdfimages vs pdftoppm, pdf xobject extraction, pdf rasterization dpi",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள், உட்பொதிக்கப்பட்ட படங்களை பி. டி. எஃப் இலிருந்து பிரித்தெடுக்கவும், பி. டி. எஃப் பக்கங்களை படங்களாக வழங்கவும், பி. டி. எஃப் படங்கள் எதிராக பி. டி. எஃப். டி. பி. பி. எம், பி. டி. எஃப் எக்ஸோபெக்ட் பிரித்தெடுத்தல், பி. டி. எஃப் ராஸ்டரைசேஷன் டிபிஐ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Audit PDF Image XObjects",
+      "translatedText": "தணிக்கை PDF படம் XObjects",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Technical decision and execution workflow for choosing between lossless embedded XObject extraction and high-DPI PDF page rasterization.",
+      "translatedText": "இழப்பற்ற உட்பொதிக்கப்பட்ட XObject பிரித்தெடுத்தல் மற்றும் உயர்-DPI PDF பக்க ராஸ்டரைசேஷன் இடையே தேர்வு செய்வதற்கான தொழில்நுட்ப முடிவு மற்றும் செயல்படுத்தல் பணிப்பாய்வு.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Extract Standalone Photos Losslessly",
+      "translatedText": "தனித்தனி புகைப்படங்களை இழப்பின்றி பிரித்தெடுக்கவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -list on your PDF to inspect native pixel dimensions, compression filters, effective PPI, and soft-mask alpha channels.",
+      "translatedText": "சொந்த பிக்சல் பரிமாணங்கள், சுருக்க வடிப்பான்கள், பயனுள்ள பிபிஐ மற்றும் மென்மையான முகமூடி ஆல்பா சேனல்களை ஆய்வு செய்ய உங்கள் பிடிஎஃப் இல் பிடிஃபிமாஜ்களை இயக்கவும்-பட்டியலிடவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -all (or -png for CMYK and SMask assets) to extract native raster photographs and scans without recompression.",
+      "translatedText": "மறு சுருக்கம் இல்லாமல் சொந்த ராஸ்டர் புகைப்படங்கள் மற்றும் ஸ்கேன்களைப் பிரித்தெடுக்க pdfimages-AL (அல்லது CMYK மற்றும் SMASK சொத்துக்களுக்கு-PNG) ஐ இயக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Detect Vector-Heavy or Tiled Pages",
+      "translatedText": "திசையன்-கனமான அல்லது ஓடுகள் கொண்ட பக்கங்களைக் கண்டறியவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Check pages where pdfimages returns zero objects or thin horizontal strips using PyMuPDF page.get_drawings() or visual inspection.",
+      "translatedText": "பைமூபிடிஎப் page.get_drawings () அல்லது காட்சி ஆய்வைப் பயன்படுத்தி பிடிஃபிமாஜ்கள் பூஜ்ஜிய பொருள்கள் அல்லது மெல்லிய கிடைமட்ட கீற்றுகளைத் தரும் பக்கங்களைச் சரிபார்க்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Render Composite Pages at 300 to 600 DPI",
+      "translatedText": "கூட்டு பக்கங்களை 300 முதல் 600 டிபிஐ வரை வழங்கவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Batch Export Web Previews in Browsers",
+      "translatedText": "உலாவிகளில் தொகுதி ஏற்றுமதி வலை முன்னோட்டங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdftoppm -png -r 300 (or 600 for dense schematics) to rasterize vector charts, overlaid text callouts, and tiled strips into lossless PNGs.",
+      "translatedText": "திசையன் விளக்கப்படங்கள், மேலடுக்கப்பட்ட உரை அழைப்புகள் மற்றும் ஓடுகள் கொண்ட கீற்றுகளை இழப்பற்ற பி. என். ஜி. களாக வரிசைப்படுத்த பி. டி. எஃப். டி. பி. எம்-பி. என். ஜி-ஆர் 300 ஐ (அல்லது அடர்த்தியான திட்டவட்டங்களுக்கு 600) இயக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "For HTML document previews or PDF.js web galleries, scan and download rendered assets as ZIP archives with imagedownloader.org or its Chrome and Firefox extensions.",
+      "translatedText": "எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் அல்லது PDF.js வலைக் காட்சியகங்களுக்கு, வழங்கப்பட்ட சொத்துக்களை imagedownloader.org அல்லது அதன் குரோம் மற்றும் பயர்பாக்ஸ் நீட்டிப்புகளுடன் ஜிப் காப்பகங்களாக ஸ்கேன் செய்து பதிவிறக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is the main difference between PDF embedded images vs rendered pages?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களுக்கும் வழங்கப்பட்ட பக்கங்களுக்கும் உள்ள முக்கிய வேறுபாடு என்ன?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Which method gives higher image quality for photographs inside a PDF?",
+      "translatedText": "பி. டி. எஃப்-க்குள் உள்ள புகைப்படங்களுக்கு அதிக படத் தரத்தை வழங்கும் முறை எது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Extracting embedded images delivers higher quality for photographs because it retrieves the exact stored pixel dimensions and avoids JPEG generational recompression. Full-page rendering at 150 or 300 DPI frequently downsamples large photos placed inside small layout boxes.",
+      "translatedText": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது புகைப்படங்களுக்கு உயர் தரத்தை வழங்குகிறது, ஏனெனில் இது சரியான சேமிக்கப்பட்ட பிக்சல் பரிமாணங்களை மீட்டெடுக்கிறது மற்றும் ஜேபிஇஜி தலைமுறை மறு சுருக்கத்தைத் தவிர்க்கிறது. 150 அல்லது 300 டிபிஐயில் முழு பக்க ரெண்டரிங் பெரும்பாலும் சிறிய தளவமைப்பு பெட்டிகளுக்குள் வைக்கப்பட்டுள்ள பெரிய புகைப்படங்களை குறைக்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Extracting embedded images copies raw raster Image XObjects directly from the PDF at their native resolution. Rendering pages runs the entire PDF content stream through a rasterizer, flattening text, vectors, clipping masks, and photos into one composite bitmap at a chosen DPI.",
+      "translatedText": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது மூல ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை பி. டி. எஃப் இலிருந்து அவற்றின் சொந்த தெளிவுத்திறனில் நேரடியாக நகலெடுக்கிறது. ரெண்டரிங் பக்கங்கள் முழு பி. டி. எஃப் உள்ளடக்க ஸ்ட்ரீமை ஒரு ராஸ்டரைசர், தட்டையான உரை, திசையன்கள், கிளிப்பிங் முகமூடிகள் மற்றும் புகைப்படங்கள் மூலம் தேர்ந்தெடுக்கப்பட்ட டிபிஐயில் ஒரு கலப்பு பிட்மேப்பில் இயக்குகின்றன.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Why does pdfimages return zero files on pages with charts and diagrams?",
+      "translatedText": "அட்டவணைகள் மற்றும் வரைபடங்களைக் கொண்ட பக்கங்களில் உள்ள பூஜ்ஜிய கோப்புகளை பி. டி. படங்கள் ஏன் திருப்பித் தருகின்றன?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "What DPI should I use when rendering PDF pages as images?",
+      "translatedText": "PDF பக்கங்களை படங்களாக வழங்கும்போது நான் என்ன டிபிஐ பயன்படுத்த வேண்டும்?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Many charts, flowcharts, and CAD drawings use PDF vector paths and font glyphs rather than raster Image XObjects. Because pdfimages only extracts embedded raster streams, you must render those pages with pdftoppm or convert them to SVG.",
+      "translatedText": "பல விளக்கப்படங்கள், ஃப்ளோசார்ட்கள் மற்றும் சிஏடி வரைபடங்கள் ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை விட பிடிஎப் திசையன் பாதைகள் மற்றும் எழுத்துரு கிளைஃப்களைப் பயன்படுத்துகின்றன. ஏனெனில் பிடிஃபிமேஜ்கள் உட்பொதிக்கப்பட்ட ராஸ்டர் ஸ்ட்ரீம்களை மட்டுமே பிரித்தெடுக்கின்றன, எனவே நீங்கள் அந்த பக்கங்களை பிடிஎஃப்டோபிபிஎம் மூலம் வழங்க வேண்டும் அல்லது அவற்றை எஸ்விஜியாக மாற்ற வேண்டும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Why did embedded extraction split one PDF picture into 20 thin horizontal slices?",
+      "translatedText": "உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் ஒரு PDF படத்தை 20 மெல்லிய கிடைமட்ட துண்டுகளாக ஏன் பிரித்தது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Use 150 DPI for lightweight screen previews, 300 DPI for crisp publication figures, quiz diagrams, and OCR pipelines, and 600 DPI only for dense CAD schematics or tiny technical labels.",
+      "translatedText": "இலகுரக திரை முன்னோட்டங்களுக்கு 150 டிபிஐ, தெளிவான வெளியீட்டு புள்ளிவிவரங்கள், வினாடி வினா வரைபடங்கள் மற்றும் ஓ. சி. ஆர் குழாய்களுக்கு 300 டிபிஐ மற்றும் அடர்த்தியான சிஏடி திட்டவட்டங்கள் அல்லது சிறிய தொழில்நுட்ப லேபிள்களுக்கு மட்டுமே 600 டிபிஐ ஆகியவற்றைப் பயன்படுத்தவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Certain PDF exporters and scanner drivers tile large images into horizontal Image XObject bands to save memory. Rendering the page or bounding box at 300 DPI composites those strips back into one seamless image.",
+      "translatedText": "சில பி. டி. எஃப் ஏற்றுமதியாளர்கள் மற்றும் ஸ்கேனர் இயக்கிகள் நினைவகத்தை சேமிக்க பெரிய படங்களை கிடைமட்ட பட எக்ஸ்ஓபிஜெக்ட் பட்டைகளில் டைல் செய்கிறார்கள். 300 டிபிஐ இல் பக்கம் அல்லது எல்லை பெட்டியை வழங்குவது அந்த கீற்றுகளை மீண்டும் ஒரு தடையற்ற படமாக ஒருங்கிணைக்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "Can browser extensions extract embedded images directly from Chrome's PDF viewer?",
+      "translatedText": "உலாவி நீட்டிப்புகள் குரோமின் PDF பார்வையாளரிடமிருந்து நேரடியாக உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுக்க முடியுமா?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: PDF Embedded Images vs Rendered Pages",
+      "translatedText": "விரைவான பதில்ஃ பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் எதிராக வழங்கப்பட்ட பக்கங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      When evaluating ",
+      "translatedText": "\n      மதிப்பீடு செய்யும் போது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", extract embedded ",
+      "translatedText": ", உட்பொதிக்கப்பட்ட சாறு ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": " (via ",
+      "translatedText": " (வழியாக) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " or PyMuPDF) whenever you need standalone photos or scans at native, lossless pixel resolution. Render full pages (via ",
+      "translatedText": " அல்லது பைமூபிடிஎப்) உங்களுக்கு தனித்தனி புகைப்படங்கள் அல்லது சொந்த, இழப்பற்ற பிக்சல் தெளிவுத்திறனில் ஸ்கேன் தேவைப்படும் போதெல்லாம். முழு பக்கங்களையும் வழங்கவும் (மூலம் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "No. Chrome and Edge render PDFs inside a sandboxed PDFium plugin frame that blocks DOM extensions from inspecting internal XObjects. Use imagedownloader.org or our Chrome and Firefox extensions on HTML document previews and PDF.js galleries, or save raw PDF files to run pdfimages locally.",
+      "translatedText": "இல்லை. குரோம் மற்றும் எட்ஜ் பி. டி. எஃப்-களை சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் வழங்குகின்றன, இது டிஓஎம் நீட்டிப்புகளை உள் எக்ஸ்ஓபிஜெக்ட்களை ஆய்வு செய்வதிலிருந்து தடுக்கிறது. எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் மற்றும் PDF.js கேலரிகளில் imagedownloader.org அல்லது நமது குரோம் மற்றும் ஃபயர்பாக்ஸ் நீட்டிப்புகளைப் பயன்படுத்தவும் அல்லது பி. டி. எஃப் கோப்புகளை உள்ளூர் அளவில் இயக்க மூல பி. டி. எஃப் கோப்புகளைச் சேமிக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": ") when you need vector charts, text labels, clipping masks, or multi-layer layouts flattened into one composite bitmap.\n    ",
+      "translatedText": ") உங்களுக்கு திசையன் விளக்கப்படங்கள், உரை லேபிள்கள், கிளிப்பிங் முகமூடிகள் அல்லது பல அடுக்கு தளவமைப்புகள் தேவைப்படும்போது ஒரு கலப்பு பிட்மேப்பில் தட்டையாக இருக்கும்.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "2. Resolution, Effective PPI, and Recompression Math",
+      "translatedText": "2. தீர்மானம், பயனுள்ள பிபிஐ மற்றும் மறு சுருக்க கணிதம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "1. PDF Embedded Images vs Rendered Pages: The Architectural Difference",
+      "translatedText": "1. பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ கட்டிடக்கலை வேறுபாடு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "3. When to Extract Embedded Images (Poppler &amp; Python Workflows)",
+      "translatedText": "3. உட்பொதிக்கப்பட்ட படங்களை எப்போது பிரித்தெடுக்க வேண்டும் (பாப்பிளர் மற்றும் பைதான் பணிப்பாய்வுகள்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "4. When to Render PDF Pages as Images (CLI &amp; Browser Workflows)",
+      "translatedText": "4. பி. டி. எஃப் பக்கங்களை எப்போது படங்களாக வழங்குவது (சி. எல். ஐ மற்றும் உலாவி பணிப்பாய்வு)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "5. Embedded Extraction vs. Page Rendering Comparison Table",
+      "translatedText": "5. உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் மற்றும் பக்க ரெண்டரிங் ஒப்பீட்டு அட்டவணை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "1. PDF Embedded Images vs Rendered Pages: The Architectural Difference",
+      "translatedText": "1. பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்கள் மற்றும் வழங்கப்பட்ட பக்கங்கள்ஃ கட்டிடக்கலை வேறுபாடு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "6. Edge Cases: Tiled Strips, Soft Masks, CMYK &amp; Hybrid Figures",
+      "translatedText": "6. விளிம்புப் பகுதிகள்ஃ ஓடுகள் கொண்ட கோடுகள், மென்மையான முகமூடிகள், சிஎம்ஒய்கே மற்றும் கலப்பு உருவங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " starts with how each workflow reads that internal graph.\n    ",
+      "translatedText": " ஒவ்வொரு பணிப்பாய்வும் அந்த உள் வரைபடத்தை எவ்வாறு படிக்கிறது என்பதிலிருந்து தொடங்குகிறது.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "How Embedded Images Live Inside a PDF",
+      "translatedText": "உட்பொதிக்கப்பட்ட படங்கள் ஒரு PDF-க்குள் எப்படி வாழ்கின்றன",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "\n      Most quality losses during document reuse happen because teams treat a PDF as a stack of flat JPEGs. Under ISO 32000, a PDF is an object graph of content streams, fonts, vector paths, and binary attachments. Understanding ",
+      "translatedText": "\n      ஆவண மறு பயன்பாட்டின் போது பெரும்பாலான தர இழப்புகள் ஏற்படுகின்றன, ஏனெனில் குழுக்கள் ஒரு பி. டி. எஃப்-ஐ தட்டையான ஜே. பி. இ. ஜி-களின் அடுக்காக கருதுகின்றன. ஐ. எஸ். ஓ 32000 இன் கீழ், ஒரு பி. டி. எஃப் என்பது உள்ளடக்க நீரோடைகள், எழுத்துருக்கள், திசையன் பாதைகள் மற்றும் பைனரி இணைப்புகளின் பொருள் வரைபடமாகும். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "\n      Photos, scans, and bitmap logos live inside a PDF as ",
+      "translatedText": "\n      புகைப்படங்கள், ஸ்கேன்கள் மற்றும் பிட்மேப் லோகோக்கள் ஒரு PDF க்குள் வாழ்கின்றன ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " Standard JPEG streams copied byte-for-byte into a ",
+      "translatedText": " நிலையான ஜேபிஇஜி நீரோடைகள் பைட்டுக்கு பைட்டாக நகலெடுக்கப்படுகின்றன ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": ") referenced by a page's resource dictionary. Each object preserves its native dimensions, color space, and stream filter independent of page layout:\n    ",
+      "translatedText": ") ஒரு பக்கத்தின் வள அகராதியால் குறிப்பிடப்படுகிறது. ஒவ்வொரு பொருளும் அதன் சொந்த பரிமாணங்கள், வண்ண இடம் மற்றும் பக்க அமைப்பில் இருந்து சுயாதீனமாக ஸ்ட்ரீம் வடிப்பானைப் பாதுகாக்கிறதுஃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " file with zero re-encoding.",
+      "translatedText": " பூஜ்ஜிய மறு குறியாக்கத்துடன் கோப்பு.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " Lossless zlib-compressed RGB, grayscale, or indexed buffers, plus separate ",
+      "translatedText": " இழப்பற்ற ஸ்லிப்-சுருக்கப்பட்ட ஆர்ஜிபி, கிரேஸ்கேல் அல்லது குறியீட்டு இடையகங்கள், மேலும் தனித்தனியாக ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " JPEG 2000 wavelet streams used in archival journals and medical imaging PDFs.",
+      "translatedText": " காப்பக இதழ்கள் மற்றும் மருத்துவ இமேஜிங் பி. டி. எஃப் களில் பயன்படுத்தப்படும் ஜே. பி. இ. ஜி 2000 அலைவரிசை நீரோடைகள்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " alpha layers.",
+      "translatedText": " ஆல்பா அடுக்குகள்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "\n      Because placement uses a coordinate transformation matrix (",
+      "translatedText": "\n      ஏனெனில் இடம் ஒரு ஒருங்கிணைப்பு மாற்ற மேட்ரிக்ஸைப் பயன்படுத்துகிறது (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " Compact 1-bit monochrome bitmaps produced by scanners and OCR pipelines.",
+      "translatedText": " ஸ்கேனர்கள் மற்றும் ஓ. சி. ஆர் குழாய்களால் தயாரிக்கப்படும் சுருக்கமான 1-பிட் ஒரே வண்ணமுடைய பிட்மேப்புகள்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "What Happens When You Render a PDF Page",
+      "translatedText": "நீங்கள் ஒரு PDF பக்கத்தை வழங்கும்போது என்ன நடக்கும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "), an Image XObject often stores far more pixels than its on-page display box. For step-by-step extraction commands, read our guide on ",
+      "translatedText": "), ஒரு இமேஜ் எக்ஸோப்ஜெக்ட் பெரும்பாலும் அதன் ஆன்-பேஜ் டிஸ்ப்ளே பாக்ஸை விட அதிக பிக்சல்களை சேமிக்கிறது. படிப்படியான பிரித்தெடுத்தல் கட்டளைகளுக்கு, எங்கள் வழிகாட்டியைப் படியுங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "\n      Page rendering executes the full content stream through a rasterizer—such as Poppler Splash, MuPDF, Ghostscript, or Chrome PDFium. It draws vector Bezier curves, font glyphs, drop shadows, clipping paths (",
+      "translatedText": "\n      பக்க ரெண்டரிங் ஒரு ராஸ்டரைசர் மூலம் முழு உள்ளடக்க ஸ்ட்ரீமை செயல்படுத்துகிறது-பாப்பிளர் ஸ்ப்ளாஷ், முபிடிஎஃப், கோஸ்ட்ஸ்கிரிப்ட் அல்லது குரோம் பிடிஎஃபியம் போன்றவை. இது திசையன் பெசியர் வளைவுகள், எழுத்துரு கிளைஃப்கள், துளி நிழல்கள், கிளிப்பிங் பாதைகள் (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "2. Resolution, Effective PPI, and Recompression Math",
+      "translatedText": "2. தீர்மானம், பயனுள்ள பிபிஐ மற்றும் மறு சுருக்க கணிதம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "), and embedded photos onto one fixed-DPI pixel grid. You gain complete layout fidelity at the expense of object separation and native source dimensions.\n    ",
+      "translatedText": "), மற்றும் ஒரு நிலையான-டிபிஐ பிக்சல் கட்டத்தில் உட்பொதிக்கப்பட்ட புகைப்படங்கள். பொருள் பிரிப்பு மற்றும் சொந்த மூல பரிமாணங்களின் செலவில் நீங்கள் முழுமையான தளவமைப்பு நம்பகத்தன்மையைப் பெறுவீர்கள்.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "\n      The biggest practical divide in ",
+      "translatedText": "\n      மிகப்பெரிய நடைமுறை பிளவு ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " after export.\n    ",
+      "translatedText": " ஏற்றுமதிக்குப் பிறகு.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " comes down to pixel math. Picking the wrong DPI explains ",
+      "translatedText": " பிக்சல் கணிதத்திற்கு வருகிறது. தவறான டிபிஐயைத் தேர்ந்தெடுப்பது விளக்குகிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Native Pixel Dimensions vs. Target Rasterization DPI",
+      "translatedText": "சொந்த பிக்சல் பரிமாணங்கள் எதிராக இலக்கு ராஸ்டரைசேஷன் டிபிஐ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "\n      Suppose a catalog embeds a ",
+      "translatedText": "\n      ஒரு அட்டவணை ஒரு உட்பொதிக்கிறது என்று வைத்துக்கொள்வோம் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " photo inside a ",
+      "translatedText": " ஒரு உள்ளே புகைப்படம் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " inch card on an 8.5&times;11-inch page—an effective density of ",
+      "translatedText": " 8. 5 x 11 அங்குல பக்கத்தில் அங்குல அட்டை-ஒரு பயனுள்ள அடர்த்தி ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": ". Each method yields sharply different output:\n    ",
+      "translatedText": "ஒவ்வொரு முறையும் முற்றிலும் மாறுபட்ட விளைச்சலை அளிக்கிறதுஃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Embedded XObject Extraction:",
+      "translatedText": "உட்பொதிக்கப்பட்ட XObject பிரித்தெடுத்தல்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " Recovers the exact ",
+      "translatedText": " துல்லியமாக மீட்டெடுக்கிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " master (4.32 MP) with zero resampling.",
+      "translatedText": " பூஜ்ஜிய மறு மாதிரியுடன் மாஸ்டர் (4.32 எம்பி).",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Page Render at 150 DPI:",
+      "translatedText": "150 டிபிஐ இல் பக்க ரெண்டர்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " Generates a ",
+      "translatedText": " ஒரு உருவாக்குகிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " page where that 3-inch photo shrinks to ",
+      "translatedText": " அந்த 3 அங்குல புகைப்படம் சுருங்கும் பக்கம் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": " pixels (0.15 MP)—losing 96% of original detail.",
+      "translatedText": " பிக்சல்கள் (0.15 எம்பி)-அசல் விவரங்களில் 96 சதவீதத்தை இழக்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " Generates a ",
+      "translatedText": " ஒரு உருவாக்குகிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Page Render at 300 DPI:",
+      "translatedText": "300 டிபிஐ இல் பக்க ரெண்டர்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": " page where the cropped photo measures ",
+      "translatedText": " வெட்டப்பட்ட புகைப்படம் அளவிடும் பக்கம் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Generational Loss and Output Formats",
+      "translatedText": "தலைமுறை இழப்பு மற்றும் வெளியீட்டு வடிவங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " pixels (0.61 MP)—still one-seventh of the native asset.",
+      "translatedText": " பிக்சல்கள் (0.61 எம்பி)-இன்னும் சொந்த சொத்தில் ஏழில் ஒரு பங்கு.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "\n      Extracting a ",
+      "translatedText": "\n      ஒரு பிரித்தெடுப்பது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": " for format tradeoffs.\n    ",
+      "translatedText": " வடிவம் பரிமாற்றங்களுக்கு.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "3. When to Extract Embedded Images (Poppler &amp; Python Workflows)",
+      "translatedText": "3. உட்பொதிக்கப்பட்ட படங்களை எப்போது பிரித்தெடுக்க வேண்டும் (பாப்பிளர் மற்றும் பைதான் பணிப்பாய்வுகள்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "\n      Extract embedded streams whenever your target is a standalone photograph, microscopy plate, product shot, or illustration without overlaid vector labels. Teachers who ",
+      "translatedText": "\n      உங்கள் இலக்கு ஒரு முழுமையான புகைப்படம், நுண்ணோக்கி தட்டு, தயாரிப்பு ஷாட் அல்லது விளக்கப்படம் ஆகியவற்றை இணைக்கப்பட்ட திசையன் லேபிள்கள் இல்லாமல் இருக்கும்போதெல்லாம் உட்பொதிக்கப்பட்ட நீரோடைகளை பிரித்தெடுக்கவும். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " rely on XObject extraction so clean illustrations drop into digital quizzes without stray page margins or question numbers.\n    ",
+      "translatedText": " எக்ஸ்ஓபிஜெக்ட் பிரித்தெடுத்தலை நம்பியிருப்பதால், தெளிவான விளக்கப்படங்கள் தவறான பக்க ஓரங்கள் அல்லது கேள்வி எண்கள் இல்லாமல் டிஜிட்டல் வினாடி வினாக்களில் விழுகின்றன.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": " stream copies original JPEG blocks untouched, avoiding a second lossy quantization pass. Conversely, saving rendered pages as JPEG introduces ringing artifacts around crisp text and thin chart gridlines. Always export rendered pages to lossless PNG or WebP—see ",
+      "translatedText": " ஸ்ட்ரீம் நகல்கள் அசல் ஜேபிஇஜி தொகுதிகளைத் தொடாமல், இரண்டாவது இழப்பு அளவீட்டு பாஸைத் தவிர்க்கிறது. மாறாக, வழங்கப்பட்ட பக்கங்களை ஜேபிஇஜி எனச் சேமிப்பது மிருதுவான உரை மற்றும் மெல்லிய விளக்கப்பட கிரிட்லைன்களைச் சுற்றி ஒலிக்கும் கலைப்பொருட்களை அறிமுகப்படுத்துகிறது. எப்போதும் வழங்கப்பட்ட பக்கங்களை இழப்பற்ற பிஎன்ஜி அல்லது வெப் பி-சீக்கு ஏற்றுமதி செய்யுங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Step 1: Audit Contents with Poppler ",
+      "translatedText": "படி 1: பாப்பிளருடன் தணிக்கை உள்ளடக்கங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " first to inspect pixel dimensions, color space, encoding, and effective ",
+      "translatedText": " பிக்சல் பரிமாணங்கள், வண்ண இடம், குறியாக்கம் மற்றும் பயனுள்ளவற்றை முதலில் ஆய்வு செய்யுங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " distinguishes main ",
+      "translatedText": " பிரதானமாக வேறுபடுத்துகிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " before extracting. Pay close attention to three columns in the terminal table: ",
+      "translatedText": " பிரித்தெடுப்பதற்கு முன். முனைய அட்டவணையில் உள்ள மூன்று நெடுவரிசைகளுக்கு மிகுந்த கவனம் செலுத்துங்கள்ஃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " streams from companion ",
+      "translatedText": " தோழரிடமிருந்து வரும் நீரோடைகள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " transparency layers, ",
+      "translatedText": " வெளிப்படைத்தன்மை அடுக்குகள், ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " or lossless ",
+      "translatedText": " அல்லது இழப்பில்லாதது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " reveals whether the asset is lossy ",
+      "translatedText": " சொத்து நஷ்டமாக உள்ளதா என்பதை வெளிப்படுத்துகிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " flags heavily compressed scans:\n    ",
+      "translatedText": " கொடிகள் பெரிதும் சுருக்கப்பட்ட ஸ்கேன்கள்ஃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " reports dozens of tiny 1&times;1 or 16&times;16 ",
+      "translatedText": " டஜன் கணக்கான சிறிய 1 × 1 அல்லது 16 × 16 அறிக்கைகள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Step 2: Automated Per-Page Triage in Python (PyMuPDF)",
+      "translatedText": "படி 2: பைத்தானில் ஒரு பக்கத்திற்கு தானியங்கி ட்ரையஜ் (பைமூபிடிஎஃப்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " entries, those are UI spacer fills or gradient masks rather than real photos—filter them out automatically by dimension in Python.\n    ",
+      "translatedText": " உள்ளீடுகள், அவை உண்மையான புகைப்படங்களை விட UI ஸ்பேசர் நிரப்புகள் அல்லது சாய்வு முகமூடிகள்-பைத்தானில் பரிமாணத்தால் தானாகவே அவற்றை வடிகட்டுகின்றன.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "\n      Mixed reports often combine photos with vector charts. Automate ",
+      "translatedText": "\n      கலப்பு அறிக்கைகள் பெரும்பாலும் திசையன் விளக்கப்படங்களுடன் புகைப்படங்களை இணைக்கின்றன. தானியங்கி ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "\n      This script exports high-resolution photos into ",
+      "translatedText": "\n      இந்த ஸ்கிரிப்ட் உயர் தெளிவுத்திறன் கொண்ட புகைப்படங்களை ஏற்றுமதி செய்கிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " per page using PyMuPDF (",
+      "translatedText": " ஒரு பக்கத்திற்கு பி. ஐ. எம். யு. பி. டி. எஃப் பயன்படுத்தி (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " at 300 DPI automatically.\n    ",
+      "translatedText": " 300 டிபிஐ தானாகவே.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "4. When to Render PDF Pages as Images (CLI &amp; Browser Workflows)",
+      "translatedText": "4. பி. டி. எஃப் பக்கங்களை எப்போது படங்களாக வழங்குவது (சி. எல். ஐ மற்றும் உலாவி பணிப்பாய்வு)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " while rasterizing vector-heavy diagram pages into ",
+      "translatedText": " திசையன்-கனமான வரைபட பக்கங்களை ராஸ்டரைஸ் செய்யும் போது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " outputs nothing for them. Blueprints, annotated diagrams, and slide decks likewise require full rasterization.\n    ",
+      "translatedText": " அவற்றுக்கு எந்த வெளியீடும் இல்லை. புளூ பிரிண்ட்கள், சிறுகுறிப்பு வரைபடங்கள் மற்றும் ஸ்லைடு டெக் ஆகியவற்றிற்கும் முழு ராஸ்டரைசேஷன் தேவைப்படுகிறது.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "High-DPI Rendering with ",
+      "translatedText": "உயர்-டிபிஐ ரெண்டரிங் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "\n      Render pages whenever meaning depends on vector geometry or layered text. Charts exported from Matplotlib, R, or Illustrator contain zero Image XObjects—",
+      "translatedText": "\n      பொருள் திசையன் வடிவியல் அல்லது அடுக்கு உரையைப் பொறுத்து இருக்கும் போதெல்லாம் பக்கங்களை வழங்கவும். Matplotlib, R, அல்லது Illustator இலிருந்து ஏற்றுமதி செய்யப்படும் விளக்கப்படங்கள் பூஜ்ஜிய பட XObjects-ஐக் கொண்டுள்ளன.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " for crisp 8-point chart labels and OCR accuracy; reserve ",
+      "translatedText": " மிருதுவான 8-புள்ளி விளக்கப்பட லேபிள்கள் மற்றும் ஓ. சி. ஆர் துல்லியம்; இருப்பு ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " for dense CAD drawings, since doubling DPI quadruples memory usage.\n    ",
+      "translatedText": " அடர்த்தியான சிஏடி வரைபடங்களுக்கு, டிபிஐ இரட்டிப்பாக்குவது நினைவக பயன்பாட்டை நான்கு மடங்காக அதிகரிக்கிறது.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Browser Viewers, PDF.js Canvases &amp; Web Previews",
+      "translatedText": "உலாவி பார்வையாளர்கள், PDF.js கேன்வாஸ்கள் & வலை முன்னோட்டங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " or HTML brochure viewers expose rendered ",
+      "translatedText": " அல்லது எச். டி. எம். எல் சிற்றேடு பார்வையாளர்கள் வெளிப்படுத்தியதை அம்பலப்படுத்துகிறார்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " layers, page PNGs, and inline SVGs directly in the page.\n    ",
+      "translatedText": " அடுக்குகள், பக்க பி. என். ஜி. க்கள் மற்றும் இன்லைன் எஸ். வி. ஜி. க்கள் நேரடியாக பக்கத்தில் உள்ளன.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "\n      Browsers isolate native PDFs inside Chrome's sandboxed PDFium plugin frame, blocking DOM extensions from reading internal XObjects. However, web portals using Mozilla ",
+      "translatedText": "\n      உலாவிகள் குரோமின் சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் சொந்த பி. டி. எஃப்-களை தனிமைப்படுத்துகின்றன, டிஓஎம் நீட்டிப்புகள் உள் எக்ஸ்ஓபிஜெக்ட்களைப் படிப்பதைத் தடுக்கின்றன. இருப்பினும், மொஸில்லாவைப் பயன்படுத்தி வலை இணையதளங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " or review our ",
+      "translatedText": " அல்லது எங்களைப் பரிசீலனை செய்யுங்கள் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "\n      When platforms publish web previews alongside a PDF, extract those rendered assets immediately with the ",
+      "translatedText": "\n      தளங்கள் ஒரு PDF உடன் வலை முன்னோட்டங்களை வெளியிடும்போது, வழங்கப்பட்ட சொத்துக்களை உடனடியாக பிரித்தெடுக்கவும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Image Downloader capabilities",
+      "translatedText": "படத்தைப் பதிவிறக்கும் திறன்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": ". For authenticated portals, use the ",
+      "translatedText": "அங்கீகரிக்கப்பட்ட இணையதளங்களுக்கு, இதைப் பயன்படுத்தவும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " to download rendered galleries as ZIP archives, or check batch tiers on our ",
+      "translatedText": " வழங்கப்பட்ட காட்சியகங்களை ஜிப் காப்பகங்களாகப் பதிவிறக்க, அல்லது எங்கள் தளத்தில் தொகுதி அடுக்குகளைச் சரிபார்க்கவும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "5. Embedded Extraction vs. Page Rendering Comparison Table",
+      "translatedText": "5. உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் மற்றும் பக்க ரெண்டரிங் ஒப்பீட்டு அட்டவணை",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": ". For raw PDF binaries inside Chrome's viewer, save the file via DevTools Network and run ",
+      "translatedText": "குரோமின் பார்வையாளருக்குள் உள்ள பி. டி. எஃப் பைனரிகளுக்கு, டெவ்டூல்ஸ் நெட்வொர்க் வழியாக கோப்பைச் சேமித்து இயக்கவும். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "\n      Compare ",
+      "translatedText": "\n      ஒப்பிடுங்கள். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " across eight production criteria:\n    ",
+      "translatedText": " எட்டு உற்பத்தி அளவுகோல்களில்ஃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Technical Factor",
+      "translatedText": "தொழில்நுட்பக் காரணி",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Embedded Image Extraction",
+      "translatedText": "உட்பொதிக்கப்பட்ட படப் பிரித்தெடுத்தல்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Rendered Page Rasterization",
+      "translatedText": "தரவரிசைப்படுத்தப்பட்ட பக்க மறுசீரமைப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "PDF Data Read",
+      "translatedText": "PDF தரவு வாசிப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Individual ",
+      "translatedText": "தனிநபர் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": " streams only",
+      "translatedText": " நீரோடைகள் மட்டுமே",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Output Resolution",
+      "translatedText": "வெளியீட்டு தீர்மானம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Full page content stream (text + vector + raster)",
+      "translatedText": "முழு பக்க உள்ளடக்க ஸ்ட்ரீம் (உரை + திசையன் + ராஸ்டர்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Native stored pixels (100% original)",
+      "translatedText": "சொந்தமாக சேமிக்கப்பட்ட பிக்சல்கள் (100% அசல்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Fixed by target DPI (150, 300, 600 DPI)",
+      "translatedText": "இலக்கு டிபிஐ மூலம் நிர்ணயிக்கப்படுகிறது (150,300,600 டிபிஐ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "Compression Quality",
+      "translatedText": "சுருக்கத் தரம்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Re-rasterized; lossless PNG recommended",
+      "translatedText": "மறுசீரமைக்கப்பட்டது; இழப்பற்ற பி. என். ஜி பரிந்துரைக்கப்படுகிறது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "Zero generational loss on JPEG/JP2/Flate",
+      "translatedText": "ஜே. பி. இ. ஜி./ஜே. பி. 2/ஃப்ளேட்டில் பூஜ்ஜிய தலைமுறை இழப்பு",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Vector Charts &amp; CAD",
+      "translatedText": "திசையன் வரைபடங்கள் & சிஏடி",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Skipped completely (0 files output)",
+      "translatedText": "முழுவதுமாக நீக்கப்பட்டது (0 கோப்புகளின் வெளியீடு)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Captured crisply at chosen DPI",
+      "translatedText": "தேர்ந்தெடுக்கப்பட்ட டி. பி. ஐ. யில் தெளிவாகப் பிடிக்கப்பட்டது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Text Labels &amp; Callouts",
+      "translatedText": "உரை முத்திரைகள் மற்றும் அழைப்பிதழ்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "Excluded (bare background photo only)",
+      "translatedText": "விலக்கப்பட்ட (வெறும் பின்னணி புகைப்படம் மட்டும்)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Included in exact typographic position",
+      "translatedText": "துல்லியமான அச்சுக்கலை நிலையில் சேர்க்கப்பட்டுள்ளது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Clipping &amp; Rotations",
+      "translatedText": "கிளிபிங் & சுழற்சிகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Ignored; outputs uncropped raw asset",
+      "translatedText": "புறக்கணிக்கப்பட்டது; வெட்டப்படாத மூலச் சொத்தை வெளியிடுகிறது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Applied accurately as seen in viewer",
+      "translatedText": "பார்வையாளரிடம் பார்த்தபடி துல்லியமாகப் பயன்படுத்தப்பட்டது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Tiled Strips",
+      "translatedText": "ஓடுகள் கொண்ட கோடுகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "Splits one visual into thin horizontal bands",
+      "translatedText": "ஒரு காட்சியை மெல்லிய கிடைமட்ட பட்டைகளாகப் பிரிக்கிறது",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Stitches all strips into one seamless bitmap",
+      "translatedText": "அனைத்து கீற்றுகளையும் ஒரு தடையற்ற பிட்மேப்பில் இணைக்கவும்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Primary CLI Tools",
+      "translatedText": "முதன்மை சிஎல்ஐ கருவிகள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": ", PyMuPDF ",
+      "translatedText": ", பைமூபிடிஎஃப் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "6. Edge Cases: Tiled Strips, Soft Masks, CMYK &amp; Hybrid Figures",
+      "translatedText": "6. விளிம்புப் பகுதிகள்ஃ ஓடுகள் கொண்ட கோடுகள், மென்மையான முகமூடிகள், சிஎம்ஒய்கே மற்றும் கலப்பு உருவங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": ", PyMuPDF ",
+      "translatedText": ", பைமூபிடிஎஃப் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Tiled Horizontal Image Strips:",
+      "translatedText": "ஓடுகள் கொண்ட கிடைமட்ட படக் கோடுகள்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "\n      Real-world PDFs from scanners, print shops, and spreadsheet tools trigger four common edge cases:\n    ",
+      "translatedText": "\n      ஸ்கேனர்கள், அச்சுக் கடைகள் மற்றும் விரிதாள் கருவிகளிலிருந்து நிஜ உலக PDF கள் நான்கு பொதுவான விளிம்பு நிகழ்வுகளைத் தூண்டுகின்றனஃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": " Legacy PDF writers slice large photos into 16 or 32 ",
+      "translatedText": " மரபு பி. டி. எஃப் எழுத்தாளர்கள் பெரிய புகைப்படங்களை 16 அல்லது 32 ஆக வெட்டுகின்றனர் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "Separate ",
+      "translatedText": "பிரிந்தது. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": " bands. Embedded extraction produces unusable slices, whereas 300-DPI rendering stitches them seamlessly.",
+      "translatedText": " பட்டைகள். உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் பயன்படுத்த முடியாத துண்டுகளை உருவாக்குகிறது, அதே நேரத்தில் 300-டிபிஐ ரெண்டரிங் அவற்றை தடையின்றி தையல் போடுகிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": " Alpha &amp; Inverted CMYK:",
+      "translatedText": " ஆல்பா & தலைகீழ் CMYK:",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": " Print PDFs store transparency in a separate ",
+      "translatedText": " அச்சிடப்பட்ட பி. டி. எஃப்-கள் வெளிப்படைத்தன்மையை தனித்தனியாக சேமித்து வைக்கின்றன. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": " stream and embed ",
+      "translatedText": " ஸ்ட்ரீம் மற்றும் உட்பொதிக்கவும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " JPEGs with inverted decode arrays. Pass ",
+      "translatedText": " தலைகீழ் டிகோட் வரிசைகளுடன் கூடிய ஜே. பி. இ. ஜி. கள். கடந்து செல்லுங்கள். ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": "Pre-Downsampled Exports:",
+      "translatedText": "முன்-குறைக்கப்பட்ட ஏற்றுமதிகள்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": ", composite masks in PyMuPDF, or render the page to avoid black boxes and negative colors.",
+      "translatedText": ", பைமூபிடிஎஃப் இல் கலப்பு முகமூடிகள், அல்லது கருப்பு பெட்டிகள் மற்றும் எதிர்மறை வண்ணங்களைத் தவிர்க்க பக்கத்தை வழங்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": " If an author exported a PDF at 72 DPI, raising ",
+      "translatedText": " ஒரு எழுத்தாளர் 72 டிபிஐக்கு ஒரு பிடிஎஃப்-ஐ ஏற்றுமதி செய்தால், அது அதிகரிக்கிறது. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": " to 600 DPI only upscales blurry blocks. Verify ",
+      "translatedText": " 600 டிபிஐ வரை மங்கலான தொகுதிகளை மட்டுமே அளவிடுகிறது. சரிபார்க்கவும் ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "Hybrid Figures:",
+      "translatedText": "கலப்பு புள்ளிவிவரங்கள்ஃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Pro Tip: Crop Rendered Regions Instead of Full Pages",
+      "translatedText": "உதவிக்குறிப்புஃ முழு பக்கங்களுக்கு பதிலாக பயிர் வழங்கப்பட்ட பிராந்தியங்கள்",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": " Scientific plates often layer vector scale bars over raster micrographs. Extract the XObject for raw specimen analysis, or render the cropped region for publication figures.",
+      "translatedText": " அறிவியல் தகடுகள் பெரும்பாலும் அடுக்கு திசையன் அளவுகோல் கம்பிகளை ராஸ்டர் மைக்ரோகிராஃப்களின் மீது அடுக்குகின்றன. மூல மாதிரி பகுப்பாய்விற்காக XObject ஐ பிரித்தெடுக்கவும், அல்லது பயிர் செய்யப்பட்ட பகுதியை வெளியீட்டு புள்ளிவிவரங்களுக்கு வழங்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "In PyMuPDF, passing ",
+      "translatedText": "பைமூபிடிஎஃப் இல், கடந்து செல்கிறது ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "What is the main difference between PDF embedded images vs rendered pages?",
+      "translatedText": "பி. டி. எஃப் உட்பொதிக்கப்பட்ட படங்களுக்கும் வழங்கப்பட்ட பக்கங்களுக்கும் உள்ள முக்கிய வேறுபாடு என்ன?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Extracting embedded images copies raw raster Image XObjects directly from the PDF at their native resolution. Rendering pages runs the entire PDF content stream through a rasterizer, flattening text, vectors, clipping masks, and photos into one composite bitmap at a chosen DPI.",
+      "translatedText": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது மூல ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை பி. டி. எஃப் இலிருந்து அவற்றின் சொந்த தெளிவுத்திறனில் நேரடியாக நகலெடுக்கிறது. ரெண்டரிங் பக்கங்கள் முழு பி. டி. எஃப் உள்ளடக்க ஸ்ட்ரீமை ஒரு ராஸ்டரைசர், தட்டையான உரை, திசையன்கள், கிளிப்பிங் முகமூடிகள் மற்றும் புகைப்படங்கள் மூலம் தேர்ந்தெடுக்கப்பட்ட டிபிஐயில் ஒரு கலப்பு பிட்மேப்பில் இயக்குகின்றன.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Which method gives higher image quality for photographs inside a PDF?",
+      "translatedText": "பி. டி. எஃப்-க்குள் உள்ள புகைப்படங்களுக்கு அதிக படத் தரத்தை வழங்கும் முறை எது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Extracting embedded images delivers higher quality for photographs because it retrieves the exact stored pixel dimensions and avoids JPEG generational recompression. Full-page rendering at 150 or 300 DPI frequently downsamples large photos placed inside small layout boxes.",
+      "translatedText": "உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுப்பது புகைப்படங்களுக்கு உயர் தரத்தை வழங்குகிறது, ஏனெனில் இது சரியான சேமிக்கப்பட்ட பிக்சல் பரிமாணங்களை மீட்டெடுக்கிறது மற்றும் ஜேபிஇஜி தலைமுறை மறு சுருக்கத்தைத் தவிர்க்கிறது. 150 அல்லது 300 டிபிஐயில் முழு பக்க ரெண்டரிங் பெரும்பாலும் சிறிய தளவமைப்பு பெட்டிகளுக்குள் வைக்கப்பட்டுள்ள பெரிய புகைப்படங்களை குறைக்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Why does pdfimages return zero files on pages with charts and diagrams?",
+      "translatedText": "அட்டவணைகள் மற்றும் வரைபடங்களைக் கொண்ட பக்கங்களில் உள்ள பூஜ்ஜிய கோப்புகளை பி. டி. படங்கள் ஏன் திருப்பித் தருகின்றன?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "Many charts, flowcharts, and CAD drawings use PDF vector paths and font glyphs rather than raster Image XObjects. Because pdfimages only extracts embedded raster streams, you must render those pages with pdftoppm or convert them to SVG.",
+      "translatedText": "பல விளக்கப்படங்கள், ஃப்ளோசார்ட்கள் மற்றும் சிஏடி வரைபடங்கள் ராஸ்டர் இமேஜ் எக்ஸ்ஓபிஜெக்ட்களை விட பிடிஎப் திசையன் பாதைகள் மற்றும் எழுத்துரு கிளைஃப்களைப் பயன்படுத்துகின்றன. ஏனெனில் பிடிஃபிமேஜ்கள் உட்பொதிக்கப்பட்ட ராஸ்டர் ஸ்ட்ரீம்களை மட்டுமே பிரித்தெடுக்கின்றன, எனவே நீங்கள் அந்த பக்கங்களை பிடிஎஃப்டோபிபிஎம் மூலம் வழங்க வேண்டும் அல்லது அவற்றை எஸ்விஜியாக மாற்ற வேண்டும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "What DPI should I use when rendering PDF pages as images?",
+      "translatedText": "PDF பக்கங்களை படங்களாக வழங்கும்போது நான் என்ன டிபிஐ பயன்படுத்த வேண்டும்?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Use 150 DPI for lightweight screen previews, 300 DPI for crisp publication figures, quiz diagrams, and OCR pipelines, and 600 DPI only for dense CAD schematics or tiny technical labels.",
+      "translatedText": "இலகுரக திரை முன்னோட்டங்களுக்கு 150 டிபிஐ, தெளிவான வெளியீட்டு புள்ளிவிவரங்கள், வினாடி வினா வரைபடங்கள் மற்றும் ஓ. சி. ஆர் குழாய்களுக்கு 300 டிபிஐ மற்றும் அடர்த்தியான சிஏடி திட்டவட்டங்கள் அல்லது சிறிய தொழில்நுட்ப லேபிள்களுக்கு மட்டுமே 600 டிபிஐ ஆகியவற்றைப் பயன்படுத்தவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Why did embedded extraction split one PDF picture into 20 thin horizontal slices?",
+      "translatedText": "உட்பொதிக்கப்பட்ட பிரித்தெடுத்தல் ஒரு PDF படத்தை 20 மெல்லிய கிடைமட்ட துண்டுகளாக ஏன் பிரித்தது?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Certain PDF exporters and scanner drivers tile large images into horizontal Image XObject bands to save memory. Rendering the page or bounding box at 300 DPI composites those strips back into one seamless image.",
+      "translatedText": "சில பி. டி. எஃப் ஏற்றுமதியாளர்கள் மற்றும் ஸ்கேனர் இயக்கிகள் நினைவகத்தை சேமிக்க பெரிய படங்களை கிடைமட்ட பட எக்ஸ்ஓபிஜெக்ட் பட்டைகளில் டைல் செய்கிறார்கள். 300 டிபிஐ இல் பக்கம் அல்லது எல்லை பெட்டியை வழங்குவது அந்த கீற்றுகளை மீண்டும் ஒரு தடையற்ற படமாக ஒருங்கிணைக்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Can browser extensions extract embedded images directly from Chrome's PDF viewer?",
+      "translatedText": "உலாவி நீட்டிப்புகள் குரோமின் PDF பார்வையாளரிடமிருந்து நேரடியாக உட்பொதிக்கப்பட்ட படங்களை பிரித்தெடுக்க முடியுமா?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "No. Chrome and Edge render PDFs inside a sandboxed PDFium plugin frame that blocks DOM extensions from inspecting internal XObjects. Use imagedownloader.org or our Chrome and Firefox extensions on HTML document previews and PDF.js galleries, or save raw PDF files to run pdfimages locally.",
+      "translatedText": "இல்லை. குரோம் மற்றும் எட்ஜ் பி. டி. எஃப்-களை சாண்ட்பாக்ஸ் செய்யப்பட்ட பி. டி. எஃப்.ியம் சொருகி சட்டகத்திற்குள் வழங்குகின்றன, இது டிஓஎம் நீட்டிப்புகளை உள் எக்ஸ்ஓபிஜெக்ட்களை ஆய்வு செய்வதிலிருந்து தடுக்கிறது. எச். டி. எம். எல் ஆவண முன்னோட்டங்கள் மற்றும் PDF.js கேலரிகளில் imagedownloader.org அல்லது நமது குரோம் மற்றும் ஃபயர்பாக்ஸ் நீட்டிப்புகளைப் பயன்படுத்தவும் அல்லது பி. டி. எஃப் கோப்புகளை உள்ளூர் அளவில் இயக்க மூல பி. டி. எஃப் கோப்புகளைச் சேமிக்கவும்.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": " rasterizes only a target chart or hybrid figure at 400 DPI without wasting RAM on surrounding margins.",
+      "translatedText": " சுற்றியுள்ள ஓரங்களில் ரேமை வீணாக்காமல் 400 டிபிஐ இல் இலக்கு விளக்கப்படம் அல்லது கலப்பின உருவத்தை மட்டுமே ராஸ்டரைஸ் செய்கிறது.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  }
+}
