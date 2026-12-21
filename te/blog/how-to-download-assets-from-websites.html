@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Telugu (te) | status: needs_review | humanReviewed: false -->
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలిః డెవ్టూల్స్, ఎక్స్టెన్షన్స్ &amp; CLI | imagedownloader.org</title>
+  <meta name="description" content="వెబ్సైట్లు-చిత్రాలు, SVGలు, ఫాంట్లు మరియు మీడియా-ఉపయోగించే DevTools, పొడిగింపులు మరియు CLI సాధనాల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. మా గైడ్తో స్వచ్ఛమైన ఆస్తులను వేగంగా సేకరించండి!" />
+  <meta name="keywords" content="వెబ్సైట్ల నుండి ఆస్తులను డౌన్లోడ్ చేయడం, వెబ్సైట్ ఆస్తులను డౌన్లోడ్ చేయడం, వెబ్ ఆస్తులను వెలికితీయడం, వెబ్సైట్ నుండి చిత్రాలను డౌన్లోడ్ చేయడం, వెబ్సైట్ అసెట్ డౌన్లోడర్" />
+  <link rel="canonical" href="https://imagedownloader.org/te/blog/how-to-download-assets-from-websites" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలిః డెవ్టూల్స్, ఎక్స్టెన్షన్స్ &amp; సిఎల్ఐ" />
+  <meta property="og:description" content="వెబ్సైట్లు-చిత్రాలు, SVGలు, ఫాంట్లు మరియు మీడియా-ఉపయోగించే DevTools, పొడిగింపులు మరియు CLI సాధనాల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. మా గైడ్తో స్వచ్ఛమైన ఆస్తులను వేగంగా సేకరించండి!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta property="og:url" content="https://imagedownloader.org/te/blog/how-to-download-assets-from-websites" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలిః డెవ్టూల్స్, ఎక్స్టెన్షన్స్ &amp; సిఎల్ఐ" />
+  <meta name="twitter:description" content="వెబ్సైట్లు-చిత్రాలు, SVGలు, ఫాంట్లు మరియు మీడియా-ఉపయోగించే DevTools, పొడిగింపులు మరియు CLI సాధనాల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. మా గైడ్తో స్వచ్ఛమైన ఆస్తులను వేగంగా సేకరించండి!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "హోమ్",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "బ్లాగ్",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి",
+        "item": "https://imagedownloader.org/blog/how-to-download-assets-from-websites"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలిః డెవ్టూల్స్, ఎక్స్టెన్షన్స్ & సిఎల్ఐ",
+    "description": "వెబ్సైట్లు-చిత్రాలు, SVGలు, ఫాంట్లు మరియు మీడియా-ఉపయోగించే DevTools, పొడిగింపులు మరియు CLI సాధనాల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. మా గైడ్తో స్వచ్ఛమైన ఆస్తులను వేగంగా సేకరించండి!",
+    "image": "https://imagedownloader.org/og/how-to-download-assets-from-websites.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/te/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి",
+    "description": "వెబ్సైట్లు-చిత్రాలు, SVGలు, ఫాంట్లు మరియు మీడియా-ఉపయోగించే DevTools, పొడిగింపులు మరియు CLI సాధనాల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. మా గైడ్తో స్వచ్ఛమైన ఆస్తులను వేగంగా సేకరించండి!",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "లక్ష్య పేజీలో ఆస్తుల రకాలను ఆడిట్ చేయండి",
+        "text": "మీకు అవసరమైన ఫైళ్లు ప్రామాణిక ఐఎమ్జి ట్యాగ్లు, సిఎస్ఎస్ నేపథ్యాలు, ఇన్లైన్ ఎస్. వి. జి. లు, డబ్ల్యూఓఎఫ్ఎఫ్2 వెబ్ ఫాంట్లు లేదా డైనమిక్గా లోడ్ చేయబడిన మీడియా స్ట్రీమ్లు కాదా అని గుర్తించండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "బల్క్ ఎక్స్ట్రాక్టర్ లేదా బ్రౌజర్ పొడిగింపును నడపండి",
+        "text": "పేజీని తెరిచి, చిత్రాలు, నేపథ్య పొరలు మరియు ఎంబెడెడ్ వెక్టర్లను స్వయంచాలకంగా గుర్తించడానికి ఆన్లైన్ సాధనం లేదా బ్రౌజర్ పొడిగింపుతో రెండర్ చేసిన డిఓఎమ్ను స్కాన్ చేయండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "చిహ్నాలు, స్ప్రిట్స్ మరియు ట్రాకింగ్ పిక్సెల్లను ఫిల్టర్ అవుట్ చేయండి",
+        "text": "కనీస పరిమాణం, ఫైల్ ఫార్మాట్ లేదా URL నమూనా ఫిల్టర్లను వర్తింపజేయండి, తద్వారా 1x1 విశ్లేషణాత్మక బీకాన్లు మరియు UI చిహ్నాలు మీ ఎగుమతిని అస్తవ్యస్తం చేయవు."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ఫాంట్లు, మీడియా మరియు మాస్టర్ URLల కోసం డెవ్టూల్స్ నెట్వర్క్ను తనిఖీ చేయండి",
+        "text": "చిత్రం కాని ఆస్తులను సంగ్రహించడానికి మరియు CDN పునఃపరిమాణం ప్రశ్న పారామితులను తీసివేయడానికి ఫాంట్, IMG లేదా మీడియా ద్వారా ఫిల్టర్ చేయబడిన క్రోమ్ లేదా ఫైర్ఫాక్స్ డెవ్టూల్స్ నెట్వర్క్ ప్యానెల్ను ఉపయోగించండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "సిఎల్ఐ లేదా ప్లే రైట్తో బహుళ-పేజీ సంగ్రహాలను స్వయంచాలకంగా చేయండి",
+        "text": "డజన్ల కొద్దీ యుఆర్ఎల్లలో పునరావృతమయ్యే వర్క్ఫ్లోల కోసం, కర్ల్, స్టాటిక్ సైట్ల కోసం డబ్ల్యూజెట్ లేదా జావాస్క్రిప్ట్-రెండర్ చేసిన యాప్ల కోసం హెడ్లెస్ ప్లే రైట్ రెస్పాన్స్ వినేవారిని ఉపయోగించండి."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "వెబ్సైట్ నుండి అన్ని చిత్రాలు మరియు ఆస్తులను డౌన్లోడ్ చేయడానికి వేగవంతమైన మార్గం ఏమిటి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "చిత్రాలు, SVGలు మరియు పేజ్ మీడియా కోసం, imagedownloader.org వంటి బ్రౌజర్ ఎక్స్టెన్షన్ లైవ్ డోమ్ను స్కాన్ చేస్తుంది, సోమరితనం-లోడ్ చేసిన URLలను పరిష్కరిస్తుంది, ట్రాకింగ్ పిక్సెల్లను ఫిల్టర్ చేస్తుంది మరియు జిప్ ఫైల్ను సెకన్లలో ఎగుమతి చేస్తుంది. ఫాంట్లు, CSS లేదా వీడియో స్ట్రీమ్ల కోసం, దీనిని క్రోమ్ డెవ్టూల్స్ నెట్వర్క్ ఫిల్టరింగ్ లేదా ప్లే రైట్తో కలపండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "\"సేవ్ ఇమేజ్ యాజ్\" పై కుడి క్లిక్ చేయడం వల్ల ఆధునిక వెబ్సైట్లలో ఆస్తులు ఎందుకు కోల్పోతాయి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ఆధునిక సైట్లు CSS నేపథ్య-చిత్ర నియమాలు, ఇన్లైన్ SVGలు, కాన్వాస్ బఫర్లు, బ్లాబ్ URLలు లేదా పారదర్శక ఓవర్లే డివ్ల ద్వారా దృశ్యాలను అందిస్తాయి. రైట్-క్లిక్ మెనూలు ప్రత్యక్ష IMG ట్యాగ్లను మాత్రమే బహిర్గతం చేస్తాయి, అయితే డెవ్టూల్స్, కన్సోల్ స్క్రిప్ట్లు మరియు పొడిగింపులు అంతర్లీన మీడియా మూలాలను నేరుగా తనిఖీ చేస్తాయి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "కంప్రెస్డ్ సిడిఎన్ సూక్ష్మచిత్రాలకు బదులుగా పూర్తి-రిజల్యూషన్ ఒరిజినల్లను ఎలా డౌన్లోడ్ చేయాలి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "సిడిఎన్లు తరచుగా'w = 400'వంటి పరిమాణం మార్పిడి పారామితులను లేదా'/ _ నెక్స్ట్/ఇమేజ్? యుఆర్ఎల్ =... మరియు/సిడిఎన్-సిజిఐ/ఇమేజ్/వంటి ప్రాక్సీ మార్గాలను జతచేస్తాయి. డెవ్టూల్స్ నెట్వర్క్లో ఆస్తి యుఆర్ఎల్ను తనిఖీ చేయండి, ఏదైనా సమూహ యుఆర్ఎల్ = ప్రశ్న పారామీటర్ను డీకోడ్ చేయండి లేదా మాస్టర్ ఫైల్ను పొందడానికి స్ట్రిప్ వెడల్పు మరియు నాణ్యత పారామితులను జోడించండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "రియాక్ట్, Next.js, లేదా వ్యూ వెబ్సైట్ల నుండి ఆస్తులను డౌన్లోడ్ చేయవచ్చా లేదా తగ్గించవచ్చా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "క్లయింట్-సైడ్ జావాస్క్రిప్ట్ లేదా సోమరితనం-లోడింగ్ పరిశీలకులచే ఇంజెక్ట్ చేయబడిన ఆస్తులు తప్పిపోయినప్పుడు, సాదా విగెట్ మరియు కర్ల్ ప్రారంభ హెచ్. టి. ఎం. ఎల్ ప్రతిస్పందనను మాత్రమే చదువుతాయి. హైడ్రేటెడ్ ఎస్. పి. ఏ ఆస్తులను సంగ్రహించడానికి, అందించిన నెట్వర్క్ ప్రతిస్పందనలను రికార్డ్ చేయడానికి ఇన్-బ్రౌజర్ ఎక్స్టెన్షన్ లేదా హెడ్లెస్ ప్లే రైట్ను ఉపయోగించండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "వెబ్పేజీ నుండి ఇన్లైన్ ఎస్. వి. జి. లు మరియు డబ్ల్యూ. ఓ. ఎఫ్. ఎఫ్. 2 వెబ్ ఫాంట్లను నేను ఎలా వెలికితీయగలను?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "వెబ్ ఫాంట్ల కోసం, డెవ్టూల్స్ నెట్వర్క్ను తెరవండి, ఫాంట్ ద్వారా ఫిల్టర్ చేయండి, రీలోడ్ చేయండి మరియు. వూఫ్2 ఫైళ్ళను సేవ్ చేయండి. ఇన్లైన్ SVGల కోసం, కన్సోల్లోని XMLSerialiser తో SVG డోమ్ నోడ్ను క్రమబద్ధీకరించండి లేదా ఇన్లైన్ వెక్టర్లను డౌన్లోడ్ చేయదగిన. svg ఫైళ్ళగా మార్చే ఎక్స్ట్రాక్టర్ పొడిగింపును ఉపయోగించండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "వెబ్సైట్ నుండి ఆస్తులను డౌన్లోడ్ చేయడం చట్టబద్ధమేనా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "మీకు చెందిన సైట్లు, అధీకృత క్లయింట్ వలసలు, ఓపెన్ సోర్స్ లేదా క్రియేటివ్ కామన్స్ లైబ్రరీలు మరియు ప్రైవేట్ యుఐ ఆడిట్ల నుండి ఆస్తులను డౌన్లోడ్ చేయడం ప్రామాణిక పద్ధతి. కాపీరైట్ చేసిన ఫోటోగ్రఫీ, బ్రాండ్ దృష్టాంతాలు లేదా లైసెన్స్ పొందిన ఫాంట్ల వాణిజ్య పున ist పంపిణీకి ఇప్పటికీ హక్కుల హోల్డర్ నుండి అనుమతి అవసరం."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="te_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/te/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/te/">హోమ్</a></li>
+        <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+        <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+        <li><a href="/te/pricing">ధరల పెంపు</a></li>
+        <li><a href="/blog">బ్లాగ్</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TE</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-assets-from-websites" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-assets-from-websites" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-assets-from-websites" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-assets-from-websites" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-assets-from-websites" hreflang="te" class="active">తెలుగు (TE)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">పొడిగింపును వ్యవస్థాపించండి</a>
+        <a href="/te/pricing" class="btn btn-outline-cyan">ప్రో పొందండి</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">వెబ్ వెలికితీత మార్గదర్శిని imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలిః పూర్తి సాంకేతిక గైడ్</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org బృందం ద్వారా</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>డిసెంబర్ 2026 లో నవీకరించబడింది</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 నిమిషాలు చదవండి</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">త్వరిత సమాధానంః వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      తెలుసుకోవడం. <strong>వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</strong> ప్రతి ఆస్తి పొరకు సరైన సాధనాన్ని సరిపోల్చడంపై ఆధారపడి ఉంటుంది. చిత్రాలు, లోగోలు మరియు SVGల కోసం, అమలు చేయండి. <a href="/te/" style="color: #38bdf8;">imagedownloader.org</a> లేదా లైవ్ డిఓఎమ్ను స్కాన్ చేయడానికి, శబ్దాన్ని ఫిల్టర్ చేయడానికి మరియు జిప్ ఆర్కైవ్ను ఎగుమతి చేయడానికి దాని బ్రౌజర్ పొడిగింపు. <code>.woff2</code> ఫాంట్లు, స్టైల్షీట్లు మరియు వీడియో స్ట్రీమ్లు, డెవ్టూల్స్ నెట్వర్క్ ప్యానెల్ను వనరుల రకం ద్వారా ఫిల్టర్ చేస్తాయి లేదా ప్లే రైట్ ద్వారా ప్రతిస్పందనలను అడ్డుకుంటాయి.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">విషయాల పట్టిక</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-are-website-assets" style="color: #06b6d4; text-decoration: none;">1. వెబ్సైట్ ఆస్తుల రకాలు &amp; రైట్-క్లిక్ ఎందుకు విఫలమవుతుంది</a></li>
+      <li><a href="#browser-extensions-online-tools" style="color: #06b6d4; text-decoration: none;">2. ఆన్లైన్ సాధనాలు మరియు పొడిగింపులతో వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</a></li>
+      <li><a href="#devtools-extraction-workflow" style="color: #06b6d4; text-decoration: none;">3. క్రోమ్ &amp; ఫైర్ఫాక్స్ డెవ్టూల్స్ ద్వారా ఆస్తులను సేకరించడం</a></li>
+      <li><a href="#cli-headless-workflows" style="color: #06b6d4; text-decoration: none;">4. సిఎల్ఐ వర్క్ఫ్లోలుః విగెట్, సిఆర్ఎల్, మరియు హెడ్లెస్ ప్లే రైట్</a></li>
+      <li><a href="#method-comparison" style="color: #06b6d4; text-decoration: none;">5. పద్ధతి పోలిక మ్యాట్రిక్స్</a></li>
+      <li><a href="#troubleshooting-best-practices" style="color: #06b6d4; text-decoration: none;">6. ఎడ్జ్ కేసులు, సిడిఎన్ శుభ్రపరచడం మరియు చట్టపరమైన ఉత్తమ పద్ధతులు</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. తరచుగా అడిగే ప్రశ్నలు</a></li>
+    </ul>
+  </div>
+
+  <section id="what-are-website-assets" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. వెబ్సైట్ ఆస్తుల రకాలు &amp; రైట్-క్లిక్ ఎందుకు విఫలమవుతుంది</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మీరు వలస వెళ్ళే ముందు లెగసీ సైట్ను ఆర్కైవ్ చేస్తున్నా లేదా డిజైన్ సిస్టమ్ను ఆడిట్ చేస్తున్నా, నేర్చుకున్నా <strong>వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</strong> బ్రౌజర్లు ఆధునిక పేజీలను ఎలా సమీకరిస్తాయో అర్థం చేసుకోవడంతో ప్రారంభమవుతుంది. ప్రత్యక్ష వెబ్పేజీ అనేది ఒక స్థిరమైన ఫైల్కు బదులుగా సిడిఎన్-హోస్ట్ చేసిన చిత్రాలు, ఫాంట్ బైనరీలు, స్టైల్షీట్లు, స్క్రిప్ట్లు మరియు మెమరీ బఫర్ల రన్టైమ్ గ్రాఫ్.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ఫ్రంట్-ఎండ్ ఆస్తులు సాధారణంగా ఆరు వర్గాలుగా విభజించబడతాయిః
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>రాస్టర్ &amp; ప్రతిస్పందించే చిత్రాలుః</strong> <code>&lt;img&gt;</code> ట్యాగ్లు, <code>srcset</code> సాంద్రత గల అభ్యర్థులు, <code>&lt;picture&gt;</code> ఎవిఐఎఫ్ లేదా వెబ్పి, మరియు సిఎస్ఎస్ లకు సేవలందిస్తున్న వనరులు <code>background-image</code> పొరలు.</li>
+      <li><strong>వెక్టర్స్ &amp; బ్రాండ్ మార్కులుః</strong> బాహ్య <code>.svg</code> ఫైళ్లు, ఇన్లైన్ <code>&lt;svg&gt;</code> నోడ్స్, సింబల్ స్ప్రిట్స్, ఫేవికాన్స్ మరియు ఓపెన్ గ్రాఫ్ కార్డ్లు-మా గైడ్లో కవర్ చేయబడ్డాయి <a href="/te/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">వెబ్సైట్ లోగోలు, ఫేవికాన్లు మరియు సామాజిక చిత్రాలను డౌన్లోడ్ చేయడం</a>.</li>
+      <li><strong>వెబ్ ఫాంట్లుః</strong> కుదించబడింది. <code>.woff2</code>, <code>.woff</code>, మరియు <code>.ttf</code> దీని ద్వారా లోడ్ చేయబడిన ఫైళ్లు <code>@font-face</code> నియమాలు, తరచుగా యూనికోడ్ పరిధి ద్వారా విభజించబడతాయి.</li>
+      <li><strong>స్టైలీషీట్లు మరియు కట్టలుః</strong> మినిఫైడ్ సిఎస్ఎస్, ఇఎస్ మాడ్యూల్ భాగాలు, జెఎస్ఓఎన్ లోకలైజేషన్ ఫైల్లు మరియు ఎక్స్పోజ్డ్ సోర్స్ మ్యాప్లు.</li>
+      <li><strong>మీడియా &amp; మోషన్ః</strong> పొందుపరచబడింది <code>.mp4</code>/<code>.webm</code> లూప్స్, హెచ్ఎల్ఎస్ (<code>.m3u8</code>) విభాగాలు, ఆడియో ఫైళ్లు మరియు లోట్టీ జెఎస్ఓఎన్ యానిమేషన్లు.</li>
+      <li><strong>తాత్కాలిక బఫర్లుః</strong> రన్ టైమ్ <code>blob:</code> URLలు, బేస్64 <code>data:</code> యుఆర్ఐలు, మరియు <code>&lt;canvas&gt;</code> మా వాక్ త్రూ లో అవుట్పుట్లు-వివరాలు <a href="/te/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">బ్లాబ్ మరియు డేటా URL చిత్రాలను డౌన్లోడ్ చేస్తోంది</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      వంటి సత్వరమార్గాలు <em>పేజీని ఇలా భద్రపరచండి</em> లేదా రైట్-క్లిక్ చేయడం వల్ల ఈ వనరులు చాలావరకు మిస్ అవుతాయి ఎందుకంటే పారదర్శక అతివ్యాప్తి సందర్భ మెనూలను నిరోధిస్తుంది, <code>IntersectionObserver</code> ఆఫ్-స్క్రీన్ మీడియాను వాయిదా వేస్తుంది, షాడో డిఓఎం మార్కప్ను కప్పిపుచ్చుతుంది, మరియు సిఎస్ఎస్ సూడో-ఎలిమెంట్స్ (<code>::before</code>/<code>::after</code>) హెచ్టిఎమ్ఎల్ ఇమేజ్ ట్యాగ్లు లేకుండా గ్రాఫిక్స్ను అందించండి.
+    </p>
+  </section>
+
+  <section id="browser-extensions-online-tools" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ఆన్లైన్ సాధనాలు మరియు పొడిగింపులతో వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఫోటోలు, చిహ్నాలు, ఉత్పత్తి దృశ్యాలు మరియు SVGల కోసం, స్వయంచాలక డిఓఎం స్కానర్లు మాన్యువల్ పొదుపు కంటే గంటలను ఆదా చేస్తాయి. పబ్లిక్ URLల కోసం ఆన్లైన్ ఎక్స్ట్రాక్టర్ను ఎంచుకోండి లేదా ప్రామాణీకరించబడిన లేదా డైనమిక్ పేజీల కోసం బ్రౌజర్ పొడిగింపును ఎంచుకోండి.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ఎంపిక A: జీరో-ఇన్స్టాల్ ఆన్లైన్ పేజ్ ఎక్స్ట్రాక్షన్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      పబ్లిక్ ల్యాండింగ్ పేజీలు లేదా పోర్ట్ఫోలియోల కోసం, పేజీ లింక్ను మా వెబ్సైట్లో అతికించండి. <a href="/te/image-downloader-online" style="color: #38bdf8;">ఆన్లైన్ చిత్ర డౌన్లోడర్</a> లేదా <a href="/te/" style="color: #38bdf8;">imagedownloader.org వెబ్ ఎక్స్ట్రాక్టర్</a>ఇది పార్స్ చేస్తుంది. <code>&lt;img&gt;</code> ట్యాగ్లు, <code>srcset</code> ఒక-క్లిక్ జిప్ ఎగుమతి కోసం ఫిల్టర్ చేయదగిన గ్రిడ్లోకి లక్షణాలు, మెటాడేటా చిహ్నాలు మరియు సిఎస్ఎస్ నేపథ్యాలు.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ఎంపిక B: ప్రామాణీకరించబడిన &amp; JS-భారీ అనువర్తనాల కోసం బ్రౌజర్ పొడిగింపులు</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      రిమోట్ పార్సర్లు లాగిన్ల వెనుక లేదా క్లయింట్-రెండర్ చేసిన SPAలను చూడలేరు. మా వెబ్సైట్ని ఉపయోగించి <a href="/te/chrome-extension" style="color: #38bdf8;">క్రోమ్ పొడిగింపు</a> లేదా <a href="/te/firefox-extension" style="color: #38bdf8;">ఫైర్ఫాక్స్ పొడిగింపు</a> పూర్తి సెషన్ కుకీలు మరియు హైడ్రేటెడ్ డిఓఎం యాక్సెస్తో మీ క్రియాశీల ట్యాబ్ లోపల వెలికితీతను నడుపుతుందిః
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>సోమరితనం లోడింగ్ను ప్రేరేపిస్తుందిః</strong> వర్చువలైజ్డ్ గ్రిడ్లుగా పేజీని స్క్రోల్ చేయండి మరియు <code>loading="lazy"</code> ప్లేస్హోల్డర్లు నిజమైన URLలను పరిష్కరిస్తారు.</li>
+      <li><strong>ప్రతి దృశ్య పొరను స్కాన్ చేయండిః</strong> సేకరించడానికి పొడిగింపును ప్రారంభించండి <code>&lt;img&gt;</code> ట్యాగ్లు, అత్యధిక వెడల్పు <code>srcset</code> అభ్యర్థులు, CSS నేపథ్యాలు మరియు ఇన్లైన్ SVGలు.</li>
+      <li><strong>శబ్దాన్ని ముందుగానే ఫిల్టర్ చేయండిః</strong> కనీస పరిమాణం మరియు మైమ్ నియమాలను ఉపయోగించి 16x16 UI చెవ్రాన్లు మరియు 1x1 బీకాన్లను మినహాయించండి-మా గైడ్ను చూడండి <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">ఫిల్టరింగ్ చిహ్నాలు మరియు ట్రాకింగ్ పిక్సెల్స్</a>.</li>
+      <li><strong>క్లీన్ జిప్ లను ఎగుమతి చేయండిః</strong> ఎంచుకున్న ఆస్తులను ప్యాకేజీ చేయండి లేదా వెబ్పిని పిఎన్జి/జెపిజికి మార్చండి. అధిక-పరిమాణ బృందాలు మా వెబ్సైట్లో బ్యాచ్ స్క్రాపింగ్ పరిమితులను సమీక్షించవచ్చు. <a href="/te/pricing" style="color: #38bdf8;">ప్రో ధరల పేజీ</a>.</li>
+    </ol>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">వర్క్ఫ్లో చిట్కాః నకిలీ సూక్ష్మచిత్రాలను తొలగించండి</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">సమీక్షించండి <a href="/te/image-downloader" style="color: #38bdf8;">ఇమేజ్ డౌన్లోడర్ ఫీచర్ అవలోకనం</a> ప్రతిస్పందించే సూక్ష్మచిత్ర వైవిధ్యాలు మీ ఆర్కైవ్ను అస్తవ్యస్తం చేయకుండా ఉండటానికి రిజల్యూషన్ సార్టింగ్ మరియు ఫార్మాట్ ఫిల్టర్లను ఉపయోగించడం.</span>
+    </div>
+  </section>
+
+  <section id="devtools-extraction-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. క్రోమ్ &amp; ఫైర్ఫాక్స్ డెవ్టూల్స్ ద్వారా ఆస్తులను సేకరించడం</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మీకు చిత్రం కాని ఆస్తులు అవసరమైనప్పుడు -<code>.woff2</code> వెబ్ ఫాంట్లు, కంపైల్ చేసిన సిఎస్ఎస్, జెఎస్ఓఎన్ పేలోడ్లు లేదా వీడియో స్ట్రీమ్స్-బ్రౌజర్ డెవలపర్ టూల్స్ ప్రతి నెట్వర్క్ ప్రతిస్పందనకు నష్టరహిత ప్రాప్యతను అందిస్తాయి.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పద్ధతి A: నెట్వర్క్ ప్యానెల్ వనరుల వడపోత</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 18px; padding-left: 24px;">
+      <li>ప్రెస్ <code>F12</code> (<code>Cmd+Option+I</code> macOS లో) మరియు తెరవండి <strong>నెట్వర్క్</strong> టాబ్.</li>
+      <li>తనిఖీ చేయండి <strong>కాష్ను నిలిపివేయండి</strong>, అప్పుడు రీలోడ్ చేయండి (<code>Ctrl+R</code>) మరియు వాయిదా వేసిన అభ్యర్థనలను ప్రేరేపించడానికి రంగులరాట్నం లేదా ఆటగాళ్లతో సంభాషించండి.</li>
+      <li>దీని ద్వారా ఫిల్టర్ చేయండి <strong>ఇమ్గ్.</strong>, <strong>అక్షరశైలి</strong>, <strong>CSS</strong>, <strong>మీడియా</strong>, లేదా <strong>పొందండి/XHR</strong>, మరియు క్రమబద్ధీకరించండి <strong>పరిమాణం.</strong> పూర్తి-రిజల్యూషన్ మాస్టర్స్ మరియు ప్రాధమిక ఫాంట్ బరువులను సర్ఫేస్ చేయడానికి.</li>
+      <li>ఏదైనా వరుసపై కుడి-నొక్కండి మరియు ఎంచుకోండి <strong>కొత్త ట్యాబ్లో తెరవండి</strong> దానిని రక్షించడానికి, లేదా <strong>కాపీ చేయండి → కాపీ చేయండి cURL గా</strong> మీ టెర్మినల్లో ధృవీకరించబడిన అభ్యర్థనను రీప్లే చేయడానికి.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పద్ధతి బిః అప్లికేషన్ → ఫ్రేమ్స్ ట్రీ &amp; ఫాంట్ సబ్సెట్ ఇన్స్పెక్షన్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      క్రోమ్ డెవ్టూల్స్లో, తెరవండి <strong>అనువర్తనం → ఫ్రేమ్లు → పైభాగం</strong> లోడ్ చేయబడిన వాటిని బ్రౌజ్ చేయడానికి <strong>చిత్రాలు</strong>, <strong>అక్షరశైలులు</strong>, మరియు <strong>స్క్రిప్ట్లు</strong> చిన్న మార్కప్ ద్వారా వేటాడకుండా చక్కనైన ఫోల్డర్ చెట్టులో. టైపోగ్రఫీని వెలికితీసేటప్పుడు, గూగుల్ ఫాంట్లు మరియు ఆధునిక సిడిఎన్లు ఫాంట్ కుటుంబాలను బహుళ వర్గాలుగా విభజించాయని గమనించండి. <code>.woff2</code> అక్షరాల పరిధి ప్రకారం ఉపసమితులు (వంటివి) <code>latin</code>, <code>latin-ext</code>, మరియు <code>cyrillic</code>); ధృవీకరించండి <code>unicode-range</code> సరిపోలే స్టైల్షీట్లో డిస్క్రిప్టర్ లేదా నెట్వర్క్ను క్రమబద్ధీకరించండి <strong>అక్షరశైలి</strong> మీ ప్రాజెక్టుకు అవసరమైన ఖచ్చితమైన గ్లిఫ్ ఉపసమితిని డౌన్లోడ్ చేయడానికి పరిమాణాన్ని బట్టి ఫిల్టర్ చేయండి. మీరు ఏదైనా ప్రతిస్పందించేదాన్ని కూడా ఎంచుకోవచ్చు. <code>&lt;picture&gt;</code> ఎలిమెంట్స్ ప్యానెల్లోని ఎలిమెంట్ మరియు రన్ <code>$0.currentSrc</code> బ్రౌజర్ ఎంచుకున్న ఖచ్చితమైన హై-డిపిఐ యుఆర్ఎల్ను ముద్రించడానికి కన్సోల్ లో.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పద్ధతి C: వనరుల URLలు &amp; ఇన్లైన్ SVGల కోసం కన్సోల్ స్క్రిప్ట్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ఈ భాగాన్ని డెవ్టూల్స్ లో అమలు చేయండి <strong>కన్సోల్</strong> లోడ్ చేయబడిన మీడియా/ఫాంట్ URLలు, CSS నేపథ్యాలు మరియు క్రమబద్ధీకరించిన ఇన్లైన్లను జాబితా చేయడానికి <code>&lt;svg&gt;</code> ఫైళ్లుః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const urls = new Set();
+
+  performance.getEntriesByType('resource').forEach((entry) =&gt; {
+    if (['img', 'css', 'link', 'video', 'audio'].includes(entry.initiatorType) ||
+        /.(png|jpe?g|webp|avif|svg|woff2?|ttf|mp4|webm)(?|$)/i.test(entry.name)) {
+      urls.add(entry.name);
+    }
+  });
+
+  document.querySelectorAll('*').forEach((el) =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    for (const m of bg.matchAll(/url(["']?(.*?)["']?)/g)) {
+      if (m[1] &amp;&amp; !m[1].startsWith('data:')) urls.add(m[1]);
+    }
+  });
+
+  const inlineSvgs = [...document.querySelectorAll('svg')].map((svg, idx) =&gt; {
+    const xml = new XMLSerializer().serializeToString(svg);
+    const blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+    return { index: idx, blobUrl: URL.createObjectURL(blob) };
+  });
+
+  console.table([...urls].map((assetUrl) =&gt; ({ assetUrl })));
+  console.log('Serialized inline SVGs:', inlineSvgs);
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <code>performance.getEntriesByType('resource')</code> డైనమిక్గా తీసుకువచ్చిన మీడియాను పట్టుకుంటుంది, అయితే <code>XMLSerializer</code> SVG నేమ్స్పేస్లను సంరక్షిస్తుంది, తద్వారా ఎగుమతులు డిజైన్ టూల్స్లో శుభ్రంగా తెరవబడతాయి.
+    </p>
+  </section>
+
+  <section id="cli-headless-workflows" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. సిఎల్ఐ వర్క్ఫ్లోలుః విగెట్, సిఆర్ఎల్, మరియు హెడ్లెస్ ప్లే రైట్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      పునరుత్పాదక బ్యాకప్లు లేదా బహుళ-పేజీ పైప్లైన్ల కోసం, సైట్ హెచ్టిఎమ్ఎల్ను ఎలా అందిస్తుందో దానికి సిఎల్ఐ సాధనాన్ని సరిపోల్చండి.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">స్టాటిక్ సైట్లను Wget తో ప్రతిబింబిస్తోంది</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      స్థిరమైన హెచ్. టి. ఎం. ఎల్/సి. ఎస్. ఎస్ లో యు. ఆర్. ఎల్ లు ఉన్న సర్వర్-రెండర్ సైట్లలో, <code>wget</code> క్రాస్-డొమైన్ సిడిఎన్లను గౌరవించేటప్పుడు పేజీ అవసరాలను లాగుతుంది <code>--span-hosts</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>wget --page-requisites --span-hosts --convert-links --adjust-extension   --no-parent --wait=1 --random-wait   --accept=jpg,jpeg,png,webp,avif,svg,woff2,css   -P ./site-assets https://example.com/target-page</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఇక్కడ, <code>--page-requisites</code> పేజీని ఆఫ్లైన్లో అందించడానికి అవసరమైన ప్రతి స్టైల్షీట్, ఫాంట్ మరియు చిత్రాన్ని లాగుతుంది, <code>--adjust-extension</code> సరిగ్గా జతచేస్తుంది <code>.html</code> లేదా <code>.css</code> పొడిగింపులు, మరియు <code>--wait=1 --random-wait</code> రేటు పరిమితులను ప్రేరేపించడాన్ని నిరోధిస్తుంది. సంకేతపదం-రక్షిత స్టేజింగ్ సర్వర్ల కోసం, మీ సెషన్ కుకీలను నెట్స్కేప్ కు ఎగుమతి చేయండి. <code>cookies.txt</code> ఫైలు మరియు పాస్ <code>--load-cookies cookies.txt</code> (లేదా <code>-b cookies.txt</code> లో <code>curl</code>).
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">హాట్లింక్ తనిఖీలను సి. యు. ఆర్. ఎల్. తో బైపాస్ చేయడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ఒక సిడిఎన్ తిరిగి వచ్చినప్పుడు <code>403 Forbidden</code>, ఆశించినది సరఫరా చేయండి <code>Referer</code> మరియు <code>User-Agent</code> శీర్షికలుః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>curl -L -f -J -O   -H "Referer: https://example.com/"   -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"   "https://cdn.example.com/media/hero-banner.webp"</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">నాటక రచయితతో డైనమిక్ SPA ఆస్తులను అడ్డుకోవడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      రియాక్ట్, Next.js, లేదా వ్యూ యాప్ల కోసం, పేజీని స్క్రోల్ చేయడానికి మరియు సరిపోలే నెట్వర్క్ ప్రతిస్పందనలను నేరుగా డిస్క్కు సేవ్ చేయడానికి హెడ్లెస్ ప్లేరైట్ను అమలు చేయండిః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const outDir = './downloaded-assets';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+page.on('response', async (res) =&gt; {
+  const type = res.request().resourceType();
+  if (!['image', 'font', 'media'].includes(type) || res.status() !== 200) return;
+  const pathname = new URL(res.url()).pathname;
+  const filename = path.basename(pathname) || ('asset-' + Date.now());
+  fs.writeFileSync(path.join(outDir, filename), await res.body());
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+  </section>
+
+  <section id="method-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. పద్ధతి పోలిక మ్యాట్రిక్స్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మీ పని ప్రవాహాన్ని మీ లక్ష్య స్టాక్ మరియు ఆస్తి పరిధికి సరిపోల్చండిః
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">పద్ధతి</th>
+            <th style="padding: 14px 16px;">ఉత్తమ ఆస్తుల రకాలు</th>
+            <th style="padding: 14px 16px;">JS &amp; లేజీ లోడ్</th>
+            <th style="padding: 14px 16px;">ఔత్ &amp; హాట్లిన్క్లు</th>
+            <th style="padding: 14px 16px;">నైపుణ్యం స్థాయి</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ఆన్లైన్ సాధనం (<a href="/te/" style="color: #38bdf8;">imagedownloader.org</a>)</td>
+            <td style="padding: 12px 16px;">చిత్రాలు, SVGలు, ఫేవికాన్లు, OG ట్యాగ్లు</td>
+            <td style="padding: 12px 16px;">పాక్షిక (పబ్లిక్)</td>
+            <td style="padding: 12px 16px;">పబ్లిక్ URLలు మాత్రమే</td>
+            <td style="padding: 12px 16px;">ఏమీ లేదు.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">పొడిగింపు (<a href="/te/chrome-extension" style="color: #38bdf8;">క్రోమ్</a> / <a href="/te/firefox-extension" style="color: #38bdf8;">ఫైర్ఫాక్స్</a>)</td>
+            <td style="padding: 12px 16px;">స్థూల చిత్రాలు, CSS నేపథ్యాలు, SVGలు</td>
+            <td style="padding: 12px 16px;">పూర్తి (లైవ్ డోమ్)</td>
+            <td style="padding: 12px 16px;">పూర్తి (సెషన్)</td>
+            <td style="padding: 12px 16px;">తక్కువ.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">డెవ్టూల్స్ నెట్వర్క్ &amp; కన్సోల్</td>
+            <td style="padding: 12px 16px;">ఫాంట్లు, సిఎస్ఎస్, జెఎస్ఓఎన్, వీడియో, చిత్రాలు</td>
+            <td style="padding: 12px 16px;">నిండింది.</td>
+            <td style="padding: 12px 16px;">నిండింది.</td>
+            <td style="padding: 12px 16px;">మధ్యంతరం</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Wget/cURL CLI</td>
+            <td style="padding: 12px 16px;">స్టాటిక్ ఫైళ్లు, సిడిఎన్ ఆస్తులు, సిఎస్ఎస్</td>
+            <td style="padding: 12px 16px;">లేదు.</td>
+            <td style="padding: 12px 16px;">మాన్యువల్ శీర్షికలు</td>
+            <td style="padding: 12px 16px;">మధ్యంతరం</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">తలలేని నాటక రచయిత</td>
+            <td style="padding: 12px 16px;">అందించిన అన్ని నెట్వర్క్ వనరులు</td>
+            <td style="padding: 12px 16px;">పూర్తి (స్క్రిప్ట్)</td>
+            <td style="padding: 12px 16px;">స్క్రిప్ట్ చేసిన కుకీలు</td>
+            <td style="padding: 12px 16px;">డెవలపర్</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      వాస్తవ ప్రపంచ వలసలలో, రెండు విధానాలను కలపడం ఉత్తమంగా పనిచేస్తుందిః లైవ్ డిఓఎం నుండి బల్క్-ఎక్స్పోర్ట్ ఫిల్టర్ చేసిన చిత్రాలు మరియు ఎస్విజిలకు బ్రౌజర్ పొడిగింపును అమలు చేయండి, ఆపై డెవ్టూల్స్ నెట్వర్క్లో ముప్పై సెకన్లు గడపండి (<strong>అక్షరశైలి</strong> మరియు <strong>మీడియా</strong> టాబ్లు) కస్టమ్ను పట్టుకోడానికి <code>.woff2</code> టైపోగ్రఫీ మరియు నేపథ్య వీడియోలు. పునరావృతమయ్యే బహుళ-యుఆర్ఎల్ పైపులైన్ల కోసం ప్లే రైట్ స్క్రిప్ట్లను రిజర్వ్ చేయండి.
+    </p>
+  </section>
+
+  <section id="troubleshooting-best-practices" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ఎడ్జ్ కేసులు, సిడిఎన్ శుభ్రపరచడం మరియు చట్టపరమైన ఉత్తమ పద్ధతులు</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఆస్తులను డౌన్లోడ్ చేసేటప్పుడు ఈ మూడు ఉత్పత్తి ఆపదలను గమనించండిః
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>సిడిఎన్ ప్రాక్సీ &amp; రీసైజ్ పారామితులుః</strong> Next.js (<code>/_next/image?url=...&amp;w=640</code>), క్లౌడ్ఫ్లేర్ (<code>/cdn-cgi/image/...</code>), మరియు ఇమ్జిక్స్ డిఫాల్ట్గా డౌన్స్కేల్ చేసిన వేరియంట్లను సర్వ్ చేస్తాయి. నెస్టెడ్ను డీకోడ్ చేయండి <code>url=</code> పరామితి లేదా స్ట్రిప్ <code>w</code>, <code>width</code>, మరియు <code>q</code> కంప్రెస్ చేయని మూలం ఫైలును డౌన్లోడ్ చేయడానికి పారామితులు.</li>
+      <li><strong>కన్సోల్ స్క్రిప్ట్లలో సి. ఓ. ఆర్. ఎస్. బ్లాక్స్ః</strong> పరుగెత్తటం <code>fetch(url)</code> డెవ్టూల్స్ కన్సోల్ మూడవ పార్టీ సిడిఎన్లపై సిఓఆర్ఎస్ పరిమితులను తాకుతుంది. బ్రౌజర్ పొడిగింపులు హోస్ట్ అనుమతుల ద్వారా పేజీ-స్థాయి సిఓఆర్ఎస్ను దాటవేస్తాయి, మరియు <code>curl</code> సిఓఆర్ఎస్ను పూర్తిగా విస్మరిస్తుంది.</li>
+      <li><strong>ఉపసంహరించుకున్న బ్లాబ్ URLలు &amp; కాన్వాస్ బఫర్లుః</strong> ఇంటరాక్టివ్ వీక్షకులు తరచుగా ఫ్రేమ్లను గీస్తారు <code>&lt;canvas&gt;</code> లేదా ఉపసంహరించుకోండి <code>blob:</code> వెంటనే యుఆర్ఎల్లు. ముడి నెట్వర్క్ పేలోడ్ను అడ్డుకోండి లేదా మా వెబ్సైట్ని ఉపయోగించి కాన్వాస్ పిక్సెల్లను ఎగుమతి చేయండి <a href="/te/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">బ్లాబ్ మరియు డేటా URL ఇమేజ్ గైడ్</a>.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">కాపీరైట్ &amp; బాధ్యతాయుతమైన వెలికితీత</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">సాంకేతిక వెలికితీత సామర్ధ్యం వాణిజ్య పునఃపంపిణీ హక్కులను మంజూరు చేయదు. సర్వర్ రేటు పరిమితులను గౌరవిస్తూ మీ స్వంత ఆస్తులు, అధీకృత క్లయింట్ వలసలు, క్రియేటివ్ కామన్స్ లేదా పబ్లిక్-డొమైన్ వనరులు మరియు పనితీరు తనిఖీలకు పెద్ద మొత్తంలో డౌన్లోడ్లను పరిమితం చేయండి.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. తరచుగా అడిగే ప్రశ్నలు</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>వెబ్సైట్ నుండి అన్ని చిత్రాలు మరియు ఆస్తులను డౌన్లోడ్ చేయడానికి వేగవంతమైన మార్గం ఏమిటి?</summary>
+        <p>చిత్రాలు, SVGలు మరియు పేజ్ మీడియా కోసం, imagedownloader.org వంటి బ్రౌజర్ ఎక్స్టెన్షన్ లైవ్ డోమ్ను స్కాన్ చేస్తుంది, సోమరితనం-లోడ్ చేసిన URLలను పరిష్కరిస్తుంది, ట్రాకింగ్ పిక్సెల్లను ఫిల్టర్ చేస్తుంది మరియు జిప్ ఫైల్ను సెకన్లలో ఎగుమతి చేస్తుంది. ఫాంట్లు, CSS లేదా వీడియో స్ట్రీమ్ల కోసం, దీనిని క్రోమ్ డెవ్టూల్స్ నెట్వర్క్ ఫిల్టరింగ్ లేదా ప్లే రైట్తో కలపండి.</p>
+      </details>
+      <details>
+        <summary>"సేవ్ ఇమేజ్ యాజ్" పై కుడి క్లిక్ చేయడం వల్ల ఆధునిక వెబ్సైట్లలో ఆస్తులు ఎందుకు కోల్పోతాయి?</summary>
+        <p>ఆధునిక సైట్లు CSS నేపథ్య-చిత్ర నియమాలు, ఇన్లైన్ SVGలు, కాన్వాస్ బఫర్లు, బ్లాబ్ URLలు లేదా పారదర్శక ఓవర్లే డివ్ల ద్వారా దృశ్యాలను అందిస్తాయి. రైట్-క్లిక్ మెనూలు ప్రత్యక్ష IMG ట్యాగ్లను మాత్రమే బహిర్గతం చేస్తాయి, అయితే డెవ్టూల్స్, కన్సోల్ స్క్రిప్ట్లు మరియు పొడిగింపులు అంతర్లీన మీడియా మూలాలను నేరుగా తనిఖీ చేస్తాయి.</p>
+      </details>
+      <details>
+        <summary>కంప్రెస్డ్ సిడిఎన్ సూక్ష్మచిత్రాలకు బదులుగా పూర్తి-రిజల్యూషన్ ఒరిజినల్లను ఎలా డౌన్లోడ్ చేయాలి?</summary>
+        <p>సిడిఎన్లు తరచుగా'w = 400'వంటి పరిమాణం మార్పిడి పారామితులను లేదా'/ _ నెక్స్ట్/ఇమేజ్? యుఆర్ఎల్ =... మరియు/సిడిఎన్-సిజిఐ/ఇమేజ్/వంటి ప్రాక్సీ మార్గాలను జతచేస్తాయి. డెవ్టూల్స్ నెట్వర్క్లో ఆస్తి యుఆర్ఎల్ను తనిఖీ చేయండి, ఏదైనా సమూహ యుఆర్ఎల్ = ప్రశ్న పారామీటర్ను డీకోడ్ చేయండి లేదా మాస్టర్ ఫైల్ను పొందడానికి స్ట్రిప్ వెడల్పు మరియు నాణ్యత పారామితులను జోడించండి.</p>
+      </details>
+      <details>
+        <summary>రియాక్ట్, Next.js, లేదా వ్యూ వెబ్సైట్ల నుండి ఆస్తులను డౌన్లోడ్ చేయవచ్చా లేదా తగ్గించవచ్చా?</summary>
+        <p>క్లయింట్-సైడ్ జావాస్క్రిప్ట్ లేదా సోమరితనం-లోడింగ్ పరిశీలకులచే ఇంజెక్ట్ చేయబడిన ఆస్తులు తప్పిపోయినప్పుడు, సాదా విగెట్ మరియు కర్ల్ ప్రారంభ హెచ్. టి. ఎం. ఎల్ ప్రతిస్పందనను మాత్రమే చదువుతాయి. హైడ్రేటెడ్ ఎస్. పి. ఏ ఆస్తులను సంగ్రహించడానికి, అందించిన నెట్వర్క్ ప్రతిస్పందనలను రికార్డ్ చేయడానికి ఇన్-బ్రౌజర్ ఎక్స్టెన్షన్ లేదా హెడ్లెస్ ప్లే రైట్ను ఉపయోగించండి.</p>
+      </details>
+      <details>
+        <summary>వెబ్పేజీ నుండి ఇన్లైన్ ఎస్. వి. జి. లు మరియు డబ్ల్యూ. ఓ. ఎఫ్. ఎఫ్. 2 వెబ్ ఫాంట్లను నేను ఎలా వెలికితీయగలను?</summary>
+        <p>వెబ్ ఫాంట్ల కోసం, డెవ్టూల్స్ నెట్వర్క్ను తెరవండి, ఫాంట్ ద్వారా ఫిల్టర్ చేయండి, రీలోడ్ చేయండి మరియు. వూఫ్2 ఫైళ్ళను సేవ్ చేయండి. ఇన్లైన్ SVGల కోసం, కన్సోల్లోని XMLSerialiser తో SVG డోమ్ నోడ్ను క్రమబద్ధీకరించండి లేదా ఇన్లైన్ వెక్టర్లను డౌన్లోడ్ చేయదగిన. svg ఫైళ్ళగా మార్చే ఎక్స్ట్రాక్టర్ పొడిగింపును ఉపయోగించండి.</p>
+      </details>
+      <details>
+        <summary>వెబ్సైట్ నుండి ఆస్తులను డౌన్లోడ్ చేయడం చట్టబద్ధమేనా?</summary>
+        <p>మీకు చెందిన సైట్లు, అధీకృత క్లయింట్ వలసలు, ఓపెన్ సోర్స్ లేదా క్రియేటివ్ కామన్స్ లైబ్రరీలు మరియు ప్రైవేట్ యుఐ ఆడిట్ల నుండి ఆస్తులను డౌన్లోడ్ చేయడం ప్రామాణిక పద్ధతి. కాపీరైట్ చేసిన ఫోటోగ్రఫీ, బ్రాండ్ దృష్టాంతాలు లేదా లైసెన్స్ పొందిన ఫాంట్ల వాణిజ్య పున ist పంపిణీకి ఇప్పటికీ హక్కుల హోల్డర్ నుండి అనుమతి అవసరం.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">వందలాది యుఆర్ఎల్ ల నుండి పెద్దమొత్తంలో డౌన్లోడ్ చేసుకోవాల్సిన అవసరం ఉందా?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">పూర్తి-రిజల్యూషన్ ఫోటోలను వెలికితీసి, రైట్-క్లిక్ బైపాస్ డిసేబుల్ చేసి, సెకన్లలో వేలాది చిత్రాలను క్లీన్ జిప్ ఫైల్స్గా డౌన్లోడ్ చేయండి.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/te/" class="btn btn-primary" style="padding: 12px 28px;">ఉచిత ఆన్లైన్ సాధనాన్ని ఉపయోగించండి</a>
+          <a href="/te/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">క్రోమ్ పొడిగింపును వ్యవస్థాపించండి</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/te/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org అనేది ఒక ఉచిత ఇమేజ్ డౌన్లోడర్-డిజైనర్లు, డెవలపర్లు మరియు పరిశోధకులకు ఏదైనా వెబ్సైట్ నుండి చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేయడానికి ఒక వెబ్ సాధనం మరియు బ్రౌజర్ పొడిగింపు. కన్వర్టర్వర్డ్టోపిడిఎఫ్ ల్యాబ్స్ ద్వారా సృష్టించబడింది.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="గూగుల్ ప్లేలో ఇమేజ్ డౌన్లోడర్ను డౌన్లోడ్ చేయండి">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="గూగుల్ ప్లే స్టోర్లో పొందండి" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">పొడిగింపులు</div>
+          <ul>
+            <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+            <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+            <li><a href="/te/edge-extension">అంచు పొడిగింపు</a></li>
+            <li><a href="/te/brave-extension">సాహసోపేతమైన పొడిగింపు</a></li>
+            <li><a href="/te/opera-extension">ఒపేరా పొడిగింపు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">చట్టబద్ధమైనది.</div>
+          <ul>
+            <li><a href="/te/privacy-policy">గోప్యతా విధానం</a></li>
+            <li><a href="/te/terms-of-service">సేవా నిబంధనలు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">మద్దతు</div>
+          <ul>
+            <li><a href="/te/about">మా గురించి</a></li>
+            <li><a href="/te/contact">మద్దతు సంప్రదించండి</a></li>
+            <li><a href="/te/pricing">ప్రో ధర</a></li>
+            <li><a href="/install">పొడిగింపు వ్యవస్థాపించబడింది</a></li>
+            <li><a href="/uninstall">పొడిగింపు వ్యవస్థాపించబడలేదు</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. అన్ని హక్కులు రిజర్వు చేయబడ్డాయి.</p>
+        <p>గోప్యతను దృష్టిలో ఉంచుకుని నిర్మించబడింది. ట్రాకర్లు లేవు.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

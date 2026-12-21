@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Telugu (te) | status: needs_review | humanReviewed: false -->
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి (డెవ్టూల్స్, JS &amp; ఎక్స్టెన్షన్ గైడ్) | imagedownloader.org</title>
+  <meta name="description" content="డెవ్టూల్స్, జావాస్క్రిప్ట్, ప్లేరైట్ లేదా పొడిగింపులను ఉపయోగించి బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. బేస్64 మరియు బ్లాబ్ః అసెట్స్ ను వెలికితీసి మా సాధనాన్ని వేగంగా ప్రయత్నించండి." />
+  <meta name="keywords" content="బ్లాబ్ మరియు డేటా యుఆర్ఎల్ చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి, బ్లాబ్ చిత్రాన్ని డౌన్లోడ్ చేయాలి, డేటా యుఆర్ఎల్ చిత్రాన్ని సేవ్ చేయాలి, బేస్64 చిత్రాన్ని తీయాలి, బ్లాబ్ యుఆర్ఎల్ ఇమేజ్ డౌన్లోడర్, కాన్వాస్ బ్లాబ్ వెలికితీత" />
+  <link rel="canonical" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి (డెవ్టూల్స్, JS &amp; ఎక్స్టెన్షన్ గైడ్)" />
+  <meta property="og:description" content="డెవ్టూల్స్, జావాస్క్రిప్ట్, ప్లేరైట్ లేదా పొడిగింపులను ఉపయోగించి బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. బేస్64 మరియు బ్లాబ్ః అసెట్స్ ను వెలికితీసి మా సాధనాన్ని వేగంగా ప్రయత్నించండి." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి (డెవ్టూల్స్, JS &amp; ఎక్స్టెన్షన్ గైడ్)" />
+  <meta name="twitter:description" content="డెవ్టూల్స్, జావాస్క్రిప్ట్, ప్లేరైట్ లేదా పొడిగింపులను ఉపయోగించి బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. బేస్64 మరియు బ్లాబ్ః అసెట్స్ ను వెలికితీసి మా సాధనాన్ని వేగంగా ప్రయత్నించండి." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "హోమ్",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "బ్లాగ్",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి (డెవ్టూల్స్, JS & ఎక్స్టెన్షన్ గైడ్)",
+    "description": "డెవ్టూల్స్, జావాస్క్రిప్ట్, ప్లేరైట్ లేదా పొడిగింపులను ఉపయోగించి బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. బేస్64 మరియు బ్లాబ్ః అసెట్స్ ను వెలికితీసి మా సాధనాన్ని వేగంగా ప్రయత్నించండి.",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/te/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి",
+    "description": "డెవ్టూల్స్, జావాస్క్రిప్ట్, ప్లేరైట్ లేదా పొడిగింపులను ఉపయోగించి బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలో తెలుసుకోండి. బేస్64 మరియు బ్లాబ్ః అసెట్స్ ను వెలికితీసి మా సాధనాన్ని వేగంగా ప్రయత్నించండి.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ఇమేజ్ సోర్స్ స్కీమ్ను తనిఖీ చేయండి",
+        "text": "బ్రౌజర్ డెవ్టూల్స్ను తెరిచి, లక్ష్య చిత్రం src లేదా CSS నేపథ్యం ఇన్-మెమరీ బ్లాబ్ః పాయింటర్ లేదా ఇన్లైన్ డేటాః ఇమేజ్/* పేలోడ్ను ఉపయోగిస్తుందో లేదో తనిఖీ చేయండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "నెట్వర్క్ ట్యాబ్లో అప్స్ట్రీమ్ పేలోడ్లను సంగ్రహించండి",
+        "text": "డెవ్టూల్స్ నెట్వర్క్ ట్యాబ్లో ప్రిసర్వ్ లాగ్ను ప్రారంభించండి, పేజీని రీలోడ్ చేయండి మరియు బ్లాబ్ సృష్టికి ముందు సోర్స్ బైట్లను గుర్తించడానికి IMG లేదా Fetch/XHR ప్రతిస్పందనలను తనిఖీ చేయండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ఇన్-పేజ్ ఎక్స్ట్రాక్షన్ స్క్రిప్ట్ లేదా పొడిగింపును అమలు చేయండి",
+        "text": "క్రియాశీల బ్లాబ్ను పొందండిః URLలు లేదా డేటాను డీకోడ్ చేయండిః డెవ్టూల్స్ కన్సోల్ లేదా imagedownloader.org బ్రౌజర్ ఎక్స్టెన్షన్ను ఉపయోగించి అదే మూలం సందర్భంలో తీగలను పొందండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "రివోక్డ్ బ్లాబ్స్ కోసం హుక్ క్రియేట్ ఆబ్జెక్ట్ యుఆర్ఎల్",
+        "text": "సైట్ బ్లాబ్ URL లను రెండరింగ్ చేసిన వెంటనే ఉపసంహరించుకుంటే, గ్యాలరీని లోడ్ చేసే ముందు URL.createObjectURL ను చుట్టండి, తద్వారా అంతర్లీన బ్లాబ్ అందుబాటులో ఉంటుంది."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "డీకోడ్ చేసిన ఆస్తులను సరైన మైమ్ పొడిగింపులతో భద్రపరచండి",
+        "text": "ప్రతి బ్లాబ్ మైమ్ రకాన్ని దానికి సరిపోయే పొడిగింపుకు (. png,. jpg,. webp,. svg,. avif) మ్యాప్ చేసి, ఒక్కొక్కటిగా డౌన్లోడ్ చేయండి లేదా ఒకే జిప్ ఫైల్గా ప్యాకేజీ చేయండి."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "నేను కర్ల్ లేదా కొత్త బ్రౌజర్ ట్యాబ్ను ఉపయోగించి బ్లాబ్ః ఇమేజ్ యుఆర్ఎల్ను ఎందుకు డౌన్లోడ్ చేయలేను?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ఒక బ్లాబ్ః URL అనేది URL.createObjectURL () చే సృష్టించబడిన మూలం-పరిధి సూచిక, ఇది క్రియాశీల ట్యాబ్ యొక్క మెమరీలో బైనరీ డేటాను సూచిస్తుంది. ఆ ఖచ్చితమైన బ్రౌజర్ సెషన్ మరియు మూలం వెలుపల, సూచిక ఏమీ లేదని పరిష్కరిస్తుంది."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "బ్లాబ్ః యుఆర్ఎల్ మరియు డేటాః యుఆర్ఎల్ చిత్రం మధ్య తేడా ఏమిటి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "డేటాః యుఆర్ఎల్ చిత్ర పేలోడ్ను నేరుగా హెచ్ టి ఎమ్ ఎల్ లేదా సిఎస్ఎస్ (సాధారణంగా బేస్ 64 లేదా యుటిఎఫ్-8 ఎస్ వి జి టెక్స్ట్) లోపల పొందుపరుస్తుంది. బ్లాబ్ః యుఆర్ఎల్ అనేది ప్రస్తుత డాక్యుమెంట్ యాజమాన్యంలోని ఇన్-మెమరీ బ్లాబ్ లేదా ఫైల్ ఆబ్జెక్ట్ను సూచించే చిన్న పాయింటర్."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "బ్లాబ్ః యుఆర్ఎల్ను తీసుకువచ్చినప్పుడు నెట్ను ఎలా సరిచేయాలిః: ERR _ FILE _ NOT _ FOUND?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ఆ లోపం అంటే రెండరింగ్ చేసిన తర్వాత URL.revokeObjectURL () అని పిలువబడే పేజీ. డెవ్టూల్స్ నెట్వర్క్ ట్యాబ్లో అసలు ప్రతిస్పందనను పట్టుకోండి లేదా ఇమేజ్ లోడ్ను ప్రేరేపించే ముందు హుక్ URL.createObjectURL చేయండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "బ్రౌజర్ పొడిగింపులు బ్లాబ్ మరియు డేటా URL చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేయగలవా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "అవును. కంటెంట్ స్క్రిప్ట్లు క్రియాశీల ట్యాబ్ యొక్క మూలం లోపల నడుస్తాయి, పొడిగింపులను డేటాను చదవడానికి అనుమతిస్తాయిః యుఆర్ఐలు, క్రియాశీల బ్లాబ్ః యుఆర్ఎల్లను బఫర్లలోకి తీసుకురావడం మరియు సేకరించిన ఫైల్లను జిప్ ఆర్కైవ్లోకి ప్యాకేజీ చేయడం."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "canvas.toBlob () కొన్ని వెబ్సైట్లలో సెక్యూరిటీ ఎర్రర్ను ఎందుకు విసురుతుంది?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "సి. ఓ. ఆర్. ఎస్. శీర్షికలు లేకుండా క్రాస్-ఆరిజిన్ చిత్రాన్ని గీయడం వల్ల హెచ్. టి. ఎం. ఎల్. 5 కాన్వాస్ కళంకం చెందుతుంది. అదే మూలం గల విధానం బ్లాబ్ () మరియు టుడేటా యుఆర్ఎల్ () పిక్సెల్ రీడ్స్ను నిరోధిస్తుంది, కాబట్టి బదులుగా నెట్వర్క్ ట్యాబ్ నుండి అసలు ఆస్తిని వెలికితీస్తుంది."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ప్రామాణిక చిత్ర ఫైళ్ళతో పోలిస్తే బేస్64 డేటా URL చిత్రాలు నష్టరహితంగా ఉన్నాయా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "అవును. బేస్64 అనేది బైనరీ-టు-టెక్స్ట్ ఎన్కోడింగ్ స్కీమ్, లాస్సీ కంప్రెషన్ కాదు. బేస్64 డేటాను డీకోడింగ్ చేయడంః చిత్రం/png లేదా డేటాః చిత్రం/వెబ్పి స్ట్రింగ్ ఖచ్చితమైన అసలు బైట్లను పునరుద్ధరిస్తుంది."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="te_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/te/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/te/">హోమ్</a></li>
+        <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+        <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+        <li><a href="/te/pricing">ధరల పెంపు</a></li>
+        <li><a href="/blog">బ్లాగ్</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TE</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-blob-and-data-url-images" hreflang="te" class="active">తెలుగు (TE)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">పొడిగింపును వ్యవస్థాపించండి</a>
+        <a href="/te/pricing" class="btn btn-outline-cyan">ప్రో పొందండి</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">సాంకేతిక వెలికితీత • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలిః పూర్తి సాంకేతిక గైడ్</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org బృందం ద్వారా</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>డిసెంబర్ 2026 లో నవీకరించబడింది</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 నిమిషాలు చదవండి</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">త్వరిత సమాధానంః బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      పరిష్కరించడానికి <strong>బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి</strong>, వాటిని యూఆర్ఎల్ను బాహ్య ఫెచర్కు పంపే బదులు క్రియాశీల ట్యాబ్ మూలం లోపల వెలికితీయండి. డెవ్టూల్స్ (తెరవండి) తెరవండి.<code>F12</code>) తనిఖీ చేయడానికి <code>data:</code> నెట్వర్క్లో ఎలిమెంట్స్ లేదా అప్స్ట్రీమ్ బైట్లలో పేలోడ్లు, రన్ <code>fetch(blobUrl)</code> కన్సోల్ లో, లేదా ఉపయోగించండి <a href="/te/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org క్రోమ్ పొడిగింపు</a> బేస్64ని డీకోడ్ చేసి ప్రత్యక్షంగా సంగ్రహించడానికి <code>blob:</code> పెద్దమొత్తంలో ఆస్తులు.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">విషయాల పట్టిక</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. బ్లాబ్ మరియు డేటా URL చిత్రాలు ప్రామాణిక డౌన్లోడర్లను ఎందుకు విచ్ఛిన్నం చేస్తాయి?</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. పద్ధతి 1: బ్రౌజర్ డెవ్టూల్స్ తో బ్లాబ్ మరియు డేటా యుఆర్ఎల్ లను వెలికితీయడం</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. పద్ధతి 2: బల్క్ ఎక్స్ట్రాక్షన్ కోసం ఇన్-పేజ్ జావాస్క్రిప్ట్ కన్సోల్ స్క్రిప్ట్లు</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. పద్ధతి 3: బ్రౌజర్ పొడిగింపులతో స్వయంచాలక వెలికితీత</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. పద్ధతి 4: Node.js, పైథాన్, మరియు ప్లే రైట్ ఆటోమేషన్</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. పోలికః సరైన వెలికితీత పని ప్రవాహాన్ని ఎంచుకోవడం</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. ఉపసంహరించుకున్న బ్లాబ్లు, కళంకిత క్యాన్వాస్లు మరియు బ్యాచ్ పరిమితులను పరిష్కరించడం</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. తరచుగా అడిగే ప్రశ్నలు</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. బ్లాబ్ మరియు డేటా URL చిత్రాలు ప్రామాణిక డౌన్లోడర్లను ఎందుకు విచ్ఛిన్నం చేస్తాయి?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      AI జనరేటర్లు, క్లౌడ్ ఫోటో ఎడిటర్లు మరియు రియాక్ట్ గ్యాలరీలతో సహా ఆధునిక వెబ్ యాప్లు తరచుగా రెండర్ చేస్తాయి. <code>src="blob:https://example.com/9f8c2a1b-..."</code> లేదా <code>src="data:image/webp;base64,UklGR..."</code> స్టాటిక్ HTTPS లింకులకు బదులుగా. అవగాహన <strong>బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి</strong> ఎందుకో తెలుసుకోవడంతో ప్రారంభమవుతుంది <code>curl</code> మరియు సర్వర్-సైడ్ స్క్రాపర్లు రెండు పథకాలలో విఫలమవుతాయి.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఎ. <code>blob:</code> యుఆర్ఎల్ (డబ్ల్యు3సి ఫైల్ ఎపిఐ) నెట్వర్క్ ఎండ్ పాయింట్ కాదు. ఎన్క్రిప్టెడ్ బైట్లను తీసుకువచ్చిన తర్వాత లేదా నెట్వర్క్ ఎండ్ పాయింట్ను ఎగుమతి చేసిన తర్వాత. <code>&lt;canvas&gt;</code>, జావాస్క్రిప్ట్ కాల్స్ <code>URL.createObjectURL(blob)</code> మూలం-కట్టుబడి ఉన్న మెమరీ పాయింటర్ను రూపొందించడానికి. ట్యాబ్ను మూసివేయడం లేదా కాల్ చేయడం <code>URL.revokeObjectURL()</code> దానిని నాశనం చేస్తుంది, కాబట్టి ఆ బ్రౌజర్ సెషన్ వెలుపల ఉన్న బాహ్య సాధనాలు ప్రోటోకాల్ లోపాలను అందుకుంటాయి.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఎ. <code>data:</code> యుఆర్ఎల్ (ఆర్ఎఫ్సి 2397) ద్వారా మొత్తం పేలోడ్ను ఇన్లైన్లో పొందుపరుస్తుంది. <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>పెద్ద బేస్64 తీగలు వందల కిలోబైట్ల వరకు విస్తరించి ఉండవచ్చు, దీనివల్ల అమాయక స్క్రాపర్లు యుఆర్ఎల్లను కత్తిరించగలవు లేదా యుటిఎఫ్-8 ఇన్లైన్ ఎస్విజిలను దాటవేయగలవు. విస్తృత యాంటీ-స్క్రాపింగ్ రక్షణల కోసం, మా గైడ్ను చూడండి <a href="/te/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">రక్షిత వెబ్సైట్ల నుండి చిత్రాలను డౌన్లోడ్ చేస్తున్నారు</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. పద్ధతి 1: బ్రౌజర్ డెవ్టూల్స్ తో బ్లాబ్ మరియు డేటా యుఆర్ఎల్ లను వెలికితీయడం</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మీకు కొన్ని నిర్దిష్ట ఆస్తులు మాత్రమే అవసరమైనప్పుడు మరియు సున్నా థర్డ్ పార్టీ టూల్స్ కావాలనుకున్నప్పుడు, క్రోమియం డెవ్టూల్స్ లేదా ఫైర్ఫాక్స్ డెవలపర్ టూల్స్ ముడి మెమరీ మరియు నెట్వర్క్ పేలోడ్లను నేరుగా తనిఖీ చేయవచ్చు.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">బ్లాబ్ యుఆర్ఎల్ వెనుక ఉన్న చెల్లింపు మూలాన్ని సంగ్రహించడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఎందుకంటే ప్రతి <code>blob:</code> చిత్రం ఎక్కడో ఒక API ప్రతిస్పందన, వెబ్ సాకెట్ ఫ్రేమ్ లేదా క్లయింట్-సైడ్ రెండరింగ్ నుండి ఉద్భవించాలి-డెవ్టూల్స్ నెట్వర్క్ ప్యానెల్ సాధారణంగా అప్స్ట్రీమ్ బైనరీ స్ట్రీమ్ను ఆబ్జెక్ట్ URL కావడానికి ముందే సంగ్రహిస్తుందిః
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>ప్రెస్ <strong>ఎఫ్12</strong> (విండోస్/లైనక్స్) లేదా <strong>CMD + ఎంపిక + I</strong> (macOS) డెవ్టూల్స్ తెరవడానికి, ఆపై ఎంచుకోండి <strong>నెట్వర్క్</strong> టాబ్.</li>
+      <li>తనిఖీ చేయండి <strong>లాగ్ను భద్రపరచండి</strong> మరియు కాష్ను తాత్కాలికంగా నిలిపివేయండి, తద్వారా బ్రౌజర్ రీలోడ్పై తాజా పేలోడ్లను అభ్యర్థిస్తుంది.</li>
+      <li>పేజీని రీలోడ్ చేయండి లేదా గ్యాలరీ చర్యను ప్రేరేపించండి (హై-రిజల్యూషన్ ప్రివ్యూ లోకి జూమ్ చేయడం వంటివి).</li>
+      <li>దీని ద్వారా ఫిల్టర్ చేయండి <strong>ఇమ్గ్.</strong> మొదట; బ్లాబ్ను సమీకరించే ముందు సైట్ ఎన్క్రిప్టెడ్ లేదా బైనరీ భాగాలను డౌన్లోడ్ చేస్తే, వడపోతను దీనికి మార్చండి <strong>పొందండి/XHR</strong> లేదా <strong>అన్నీ.</strong> మరియు క్రమబద్ధీకరించండి <strong>పరిమాణం.</strong>.</li>
+      <li>పెద్ద ఎంట్రీని క్లిక్ చేసి, దాన్ని తెరవండి <strong>ప్రివ్యూ</strong> లేదా <strong>ప్రతిస్పందన</strong> ఇది మీ చిత్రం అని ధృవీకరించడానికి ట్యాబ్, ఆపై అభ్యర్థనపై కుడి-క్లిక్ చేసి ఎంచుకోండి <strong>కొత్త ట్యాబ్లో తెరవండి</strong> లేదా <strong>అన్నింటినీ HAR గా సేవ్ చేయండి</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ఎలిమెంట్స్ ప్యానెల్ నుండి ఇన్లైన్ డేటా URL చిత్రాలను భద్రపరుస్తోంది</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      కోసం <code>data:image/*</code> హెచ్. టి. ఎం. ఎల్. ట్యాగ్లు లేదా సి. ఎస్. ఎస్. లో పొందుపరచబడిన ఆస్తులు <code>background-image</code> నియమాలు, తెరవండి <strong>ఎలిమెంట్స్</strong> (లేదా <strong>ఇన్స్పెక్టర్</strong>) ట్యాబ్ చేసి, దృశ్య చిత్రాన్ని నొక్కడానికి ఎలిమెంట్ పికర్ను ఉపయోగించండి. కుడివైపు నొక్కండి <code>data:...</code> లక్షణ విలువ, ఎంచుకోండి <strong>కొత్త ట్యాబ్లో తెరవండి</strong>, మరియు నొక్కండి <strong>సి. టి. ఆర్. ఎల్ + ఎస్</strong> (లేదా <strong>CMD + S</strong>) డీకోడ్ చేయబడిన ఫైలును దాని సరైన పొడిగింపుతో సేవ్ చేయడానికి.
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. పద్ధతి 2: బల్క్ ఎక్స్ట్రాక్షన్ కోసం ఇన్-పేజ్ జావాస్క్రిప్ట్ కన్సోల్ స్క్రిప్ట్లు</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      డజన్ల కొద్దీ వస్తువులను కలిగి ఉన్న గ్యాలరీలలో మాన్యువల్ పొదుపు త్వరగా విచ్ఛిన్నమవుతుంది <code>blob:</code> సూక్ష్మచిత్రాలు లేదా బేస్64 ప్రివ్యూలు. డెవ్టూల్స్ లో ఒక చిన్న లిపిని నడుపుతోంది <strong>కన్సోల్</strong> క్రియాశీల వస్తువు URLలను పరిష్కరించడానికి మరియు బేస్64 తీగలను ద్వైపాక్షికంగా డీకోడ్ చేయడానికి జావాస్క్రిప్ట్కు పూర్తి అనుమతిని ఇస్తూ, పేజీ యొక్క ఒకే-మూలం సందర్భంలో అమలు చేస్తుంది <code>Blob</code> డౌన్లోడ్లు.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">బ్లాబ్, డేటా URL మరియు కాన్వాస్ చిత్రాల కోసం యూనిఫైడ్ కన్సోల్ స్క్రిప్ట్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఈ క్రింది ES6 స్నిప్పెట్ స్కాన్లు కనిపిస్తాయి <code>&lt;img&gt;</code> అంశాలు మరియు CSS <code>background-image</code> రెండింటికీ విలువలు <code>blob:</code> మరియు <code>data:</code> స్కీమ్లు, కనుగొనబడిన మైమ్ రకాన్ని ఖచ్చితమైన ఫైల్ ఎక్స్టెన్షన్కు మ్యాప్ చేస్తుంది మరియు బ్రౌజర్ ఏకకాలంలో సేవ్ చేయకుండా ఉండటానికి క్యూలు అస్థిరమైన డౌన్లోడ్లుః
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">బ్లాబ్ ఉపసంహరణకు ముందు హుక్ చేయడం URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      గోప్యత-కేంద్రీకృత వీక్షకులు కొన్నిసార్లు కాల్ చేస్తారు <code>URL.revokeObjectURL(url)</code> వెంటనే లోపల <code>img.onload</code> హ్యాండ్లర్. అది జరిగినప్పుడు, పరుగెత్తండి <code>fetch(blobUrl)</code> తరువాత విఫలమవుతుంది <code>ERR_FILE_NOT_FOUND</code>ఈ తేలికపాటి హుక్ను కన్సోల్ (లేదా యూజర్స్క్రిప్ట్) లోకి అతికించడం ద్వారా మీరు సృష్టి సమయంలో బ్లాబ్లను అడ్డుకోవచ్చు. <em>అంతకు ముందు</em> గ్యాలరీ ద్వారా స్క్రోలింగ్ లేదా క్లిక్ చేయడంః
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ప్రో చిట్కాః హుక్ చేసిన తర్వాత క్యాప్చర్ చేసిన బ్లాబ్లను ఎగుమతి చేయడం</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        ఎందుకంటే <code>window.__capturedBlobs</code> అంతర్లీనానికి ప్రత్యక్ష సూచనను కలిగి ఉంది <code>Blob</code> మెమరీలో ఉన్న ఆబ్జెక్ట్, URL స్ట్రింగ్ను ఉపసంహరించుకోవడం వలన ఇమేజ్ బైట్లను నాశనం చేయదు. మీరు బ్రౌజ్ చేయడం పూర్తి చేసిన తర్వాత, మళ్లీ పునరావృతం చేయండి <code>window.__capturedBlobs</code> మరియు ప్రతి ఒక్కటి పాస్ చేయండి <code>item.blob</code> ఒక ఫ్రెష్ లోకి <code>URL.createObjectURL(item.blob)</code> దానిని శుభ్రంగా భద్రపరచడానికి కాల్ చేయండి.
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. పద్ధతి 3: బ్రౌజర్ పొడిగింపులతో స్వయంచాలక వెలికితీత</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      డెవ్టూల్స్లో స్క్రిప్ట్లను అతికించడం స్వీయ-ఎక్స్ఎస్ఎస్ హెచ్చరికలను ప్రేరేపిస్తుంది మరియు బహుళ-పేజీల పనిని మందగిస్తుంది. అంకితమైన పొడిగింపులు పరిష్కరిస్తాయి <strong>బ్లాబ్ మరియు డేటా URL చిత్రాలను ఎలా డౌన్లోడ్ చేయాలి</strong> మైమ్ మ్యాపింగ్, డైమెన్షన్ ఫిల్టర్లు మరియు జిప్ ప్యాకేజింగ్ను స్వయంచాలకంగా నిర్వహించడానికి క్రియాశీల ట్యాబ్లో వివిక్త కంటెంట్ స్క్రిప్ట్ను అమలు చేయడం ద్వారా.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      దీనితో <a href="/te/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org క్రోమ్ పొడిగింపు</a> లేదా <a href="/te/firefox-extension" style="color: #38bdf8; text-decoration: underline;">ఫైర్ఫాక్స్ యాడ్-ఆన్</a>, మీరు 1x1 ను మినహాయించవచ్చు <code>data:image/gif</code> ట్రాకర్లు మరియు ప్రత్యక్ష ఆస్తులను జిప్గా ఎగుమతి చేయండి. ప్రామాణిక పబ్లిక్ యూఆర్ఎల్ల కోసం, మమ్మల్ని ప్రయత్నించండి <a href="/te/" style="color: #38bdf8; text-decoration: underline;">ఉచిత ఆన్లైన్ ఎక్స్ట్రాక్టర్</a> లేదా <a href="/te/image-downloader" style="color: #38bdf8; text-decoration: underline;">ఇమేజ్ డౌన్లోడర్ టూల్కిట్</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      డైనమిక్ ఫీడ్లలో, పొడిగింపు స్కాన్లను మా గైడ్తో కలపండి <a href="/te/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">అనంతమైన స్క్రోల్ గ్యాలరీల నుండి చిత్రాలను డౌన్లోడ్ చేస్తున్నారు</a>, లేదా చూడండి <a href="/te/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ప్రో ప్రణాళికలు</a> అధిక-వాల్యూమ్ బ్యాచ్ ఆటోమేషన్ కోసం.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. పద్ధతి 4: Node.js, పైథాన్, మరియు ప్లే రైట్ ఆటోమేషన్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఆర్కైవల్ పైప్లైన్లు లేదా క్యూఏ విజువల్-రిగ్రెషన్ స్క్రాపర్లను నిర్మించే ఇంజనీర్లకు తరచుగా మాన్యువల్ క్లిక్లకు బదులుగా పునరావృతమయ్యే కమాండ్-లైన్ వర్క్ఫ్లోలు అవసరం. పేజీ ఇన్లైన్ ఉపయోగిస్తుందా అనే దానిపై ఆధారపడి ఉంటుంది. <code>data:</code> యుఆర్ఐలు లేదా రన్ టైమ్ <code>blob:</code> యుఆర్ఎల్ లు, మీ సాధనాల ఎంపిక ముఖ్యమైనవి.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js లో బేస్64 మరియు SVG డేటా URLలను డీకోడింగ్ చేయడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మీ హెచ్. టి. ఎం. ఎల్ స్క్రాపర్ ఇప్పటికే పచ్చిగా సేకరించినట్లయితే <code>data:</code> స్ట్రింగ్స్, మీకు అస్సలు బ్రౌజర్ అవసరం లేదు. మైమ్ రకం మరియు ఎన్కోడింగ్ ఫ్లాగ్ను పేలోడ్ నుండి వేరు చేయడానికి హెడర్ను పార్స్ చేయండి, ఆపై బేస్64 బైట్లను లేదా శాతం-ఎన్కోడ్ చేసిన యుటిఎఫ్-8 ఎస్విజి మార్కప్ను డీకోడ్ చేయండిః
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ప్లే రైట్తో లైవ్ బ్లాబ్ URLలను సంగ్రహించడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఎందుకంటే <code>blob:</code> URLలు జావాస్క్రిప్ట్ రన్టైమ్ లోపల మాత్రమే ఉంటాయి, ప్లే రైట్ వంటి హెడ్లెస్ టూల్స్ తప్పనిసరిగా బ్రౌజర్ సందర్భంలో కన్వర్షన్ ఫంక్షన్ను మూల్యాంకనం చేయాలి మరియు ఫలితంగా వచ్చే బైట్లను తిరిగి Node.js (లేదా పైథాన్) కు క్రమబద్ధీకరించాలిః
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      చిత్రాలతో పాటు ఫాంట్లు, స్టైల్షీట్లు మరియు మీడియాను కవర్ చేసే విస్తృత ఆస్తి సేకరణ వర్క్ఫ్లోల కోసం, మా సాంకేతిక వివరణను చూడండి <a href="/te/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. పోలికః సరైన వెలికితీత పని ప్రవాహాన్ని ఎంచుకోవడం</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      వేర్వేరు పేజీలకు వేర్వేరు వెలికితీత పొరలు అవసరం. మీ దృష్టాంతాన్ని వేగవంతమైన నమ్మదగిన పద్ధతికి సరిపోల్చడానికి క్రింది మాతృకను ఉపయోగించండిః
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">పద్ధతి</th>
+            <th style="padding: 14px 16px;">హ్యాండిల్స్ <code>blob:</code></th>
+            <th style="padding: 14px 16px;">హ్యాండిల్స్ <code>data:</code></th>
+            <th style="padding: 14px 16px;">ఉపసంహరించుకున్న బ్లాబ్ ఫిక్స్</th>
+            <th style="padding: 14px 16px;">ఉత్తమ కోసం</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">డెవ్టూల్స్ నెట్వర్క్/ఎలిమెంట్స్</td>
+            <td style="padding: 12px 16px;">అప్స్ట్రీమ్ ప్రతిస్పందన ద్వారా</td>
+            <td style="padding: 12px 16px;">అవును (మాన్యువల్)</td>
+            <td style="padding: 12px 16px;">అవును (లాగిన్ అయి ఉంటే)</td>
+            <td style="padding: 12px 16px;">1-5 రక్షిత లేదా డైనమిక్ ఫైళ్లు</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools కన్సోల్ JS</td>
+            <td style="padding: 12px 16px;">అవును (క్రియాశీల URLలు)</td>
+            <td style="padding: 12px 16px;">అవును (బ్యాచ్)</td>
+            <td style="padding: 12px 16px;">తో. <code>createObjectURL</code> హుక్</td>
+            <td style="padding: 12px 16px;">డెవలపర్లకు సున్నా సంస్థాపనలు అవసరం</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">బ్రౌజర్ పొడిగింపు</td>
+            <td style="padding: 12px 16px;">అవును (ఇన్-ట్యాబ్ సందర్భం)</td>
+            <td style="padding: 12px 16px;">అవును (ఫిల్టర్ చేయబడింది)</td>
+            <td style="padding: 12px 16px;">పాక్షిక (క్యాన్వాస్/నెట్వర్క్)</td>
+            <td style="padding: 12px 16px;">బల్క్ జిప్ డౌన్లోడ్లు &amp; ఫిల్టరింగ్</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">నాటక రచయిత/తోలుబొమ్మలాట</td>
+            <td style="padding: 12px 16px;">అవును (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">అవును.</td>
+            <td style="padding: 12px 16px;">అవును (<code>addInitScript</code> హుక్)</td>
+            <td style="padding: 12px 16px;">స్వయంచాలక పైప్లైన్లు &amp; సిఐ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/సాదా HTTP స్క్రాపర్</td>
+            <td style="padding: 12px 16px;">లేదు.</td>
+            <td style="padding: 12px 16px;">అవును (హెచ్. టి. ఎం. ఎల్ పార్స్)</td>
+            <td style="padding: 12px 16px;">లేదు.</td>
+            <td style="padding: 12px 16px;">స్టాటిక్ హెచ్. టి. ఎం. ఎల్. బేస్64 ఆస్తులు మాత్రమే</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. ఉపసంహరించుకున్న బ్లాబ్లు, కళంకిత క్యాన్వాస్లు మరియు బ్యాచ్ పరిమితులను పరిష్కరించడం</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      బ్లాబ్ మరియు బేస్64 వెలికితీత సమయంలో నాలుగు అత్యంత సాధారణ వైఫల్య రీతులను ఎలా పరిష్కరించాలో ఇక్కడ ఉందిః
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> మీద <code>fetch(blobUrl)</code>:</strong> సైట్ పేరు <code>URL.revokeObjectURL()</code> రెండర్ చేసిన తరువాత. ఇంజెక్ట్ చేయండి <code>createObjectURL</code> డెవ్టూల్స్ లేదా ప్లే రైట్స్ ద్వారా హుక్ చేయండి <code>page.addInitScript()</code> అంతర్లీనాన్ని నిలుపుకోడానికి లోడ్ చేయడానికి ముందు <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> సి. ఓ. ఆర్. ఎస్. శీర్షికలు లేని క్రాస్-ఆరిజిన్ చిత్రాలు కళంకం <code>&lt;canvas&gt;</code> మరియు బ్లాక్ చేయండి <code>toBlob()</code>నెట్వర్క్ ట్యాబ్ నుండి లేదా బదులుగా పొడిగింపు నుండి అప్స్ట్రీమ్ ప్రతిస్పందనను లాగండి.</li>
+      <li><strong>10 ఫైళ్ళ తర్వాత డౌన్లోడ్లను క్రోమ్ అడ్డుకుంటుందిః</strong> మధ్య 250 మి. సె. ల ఆలస్యాన్ని జోడించండి <code>a.click()</code> పొదుపు చేసే ముందు బ్లాబ్లను ఒకే జిప్ లోకి ప్రేరేపిస్తుంది లేదా కట్టుతుంది.</li>
+      <li><strong>అవినీతికి పాల్పడ్డారు. <code>data:image/svg+xml</code> పదబంధాలుః</strong> ముడి తో ఎన్కోడ్ చేయని UTF-8 SVGలు <code>#</code> ద్వారా డీకోడ్ చేయకపోతే రంగులు విఫలమవుతాయి <code>decodeURIComponent()</code> ఎప్పుడు <code>;base64,</code> లేకపోవడం.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">బాధ్యతాయుతమైన వెలికితీత గమనిక</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        సేకరించిన ఆస్తులను పునఃపంపిణీ చేసే ముందు కాపీరైట్, లైసెన్సింగ్ మరియు సైట్ నిబంధనలను ధృవీకరించండి. మీ స్వంత మీడియా, క్యూఏ ఆడిట్లు మరియు లైసెన్స్ పొందిన విజువల్స్ కోసం ఈ వర్క్ఫ్లోలను ఉపయోగించండి.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. తరచుగా అడిగే ప్రశ్నలు</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>నేను కర్ల్ లేదా కొత్త బ్రౌజర్ ట్యాబ్ను ఉపయోగించి బ్లాబ్ః ఇమేజ్ యుఆర్ఎల్ను ఎందుకు డౌన్లోడ్ చేయలేను?</summary>
+        <p>ఒక బ్లాబ్ః URL అనేది URL.createObjectURL () చే సృష్టించబడిన మూలం-పరిధి సూచిక, ఇది క్రియాశీల ట్యాబ్ యొక్క మెమరీలో బైనరీ డేటాను సూచిస్తుంది. ఆ ఖచ్చితమైన బ్రౌజర్ సెషన్ మరియు మూలం వెలుపల, సూచిక ఏమీ లేదని పరిష్కరిస్తుంది.</p>
+      </details>
+      <details>
+        <summary>బ్లాబ్ః యుఆర్ఎల్ మరియు డేటాః యుఆర్ఎల్ చిత్రం మధ్య తేడా ఏమిటి?</summary>
+        <p>డేటాః యుఆర్ఎల్ చిత్ర పేలోడ్ను నేరుగా హెచ్ టి ఎమ్ ఎల్ లేదా సిఎస్ఎస్ (సాధారణంగా బేస్ 64 లేదా యుటిఎఫ్-8 ఎస్ వి జి టెక్స్ట్) లోపల పొందుపరుస్తుంది. బ్లాబ్ః యుఆర్ఎల్ అనేది ప్రస్తుత డాక్యుమెంట్ యాజమాన్యంలోని ఇన్-మెమరీ బ్లాబ్ లేదా ఫైల్ ఆబ్జెక్ట్ను సూచించే చిన్న పాయింటర్.</p>
+      </details>
+      <details>
+        <summary>బ్లాబ్ః యుఆర్ఎల్ను తీసుకువచ్చినప్పుడు నెట్ను ఎలా సరిచేయాలిః: ERR _ FILE _ NOT _ FOUND?</summary>
+        <p>ఆ లోపం అంటే రెండరింగ్ చేసిన తర్వాత URL.revokeObjectURL () అని పిలువబడే పేజీ. డెవ్టూల్స్ నెట్వర్క్ ట్యాబ్లో అసలు ప్రతిస్పందనను పట్టుకోండి లేదా ఇమేజ్ లోడ్ను ప్రేరేపించే ముందు హుక్ URL.createObjectURL చేయండి.</p>
+      </details>
+      <details>
+        <summary>బ్రౌజర్ పొడిగింపులు బ్లాబ్ మరియు డేటా URL చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేయగలవా?</summary>
+        <p>అవును. కంటెంట్ స్క్రిప్ట్లు క్రియాశీల ట్యాబ్ యొక్క మూలం లోపల నడుస్తాయి, పొడిగింపులను డేటాను చదవడానికి అనుమతిస్తాయిః యుఆర్ఐలు, క్రియాశీల బ్లాబ్ః యుఆర్ఎల్లను బఫర్లలోకి తీసుకురావడం మరియు సేకరించిన ఫైల్లను జిప్ ఆర్కైవ్లోకి ప్యాకేజీ చేయడం.</p>
+      </details>
+      <details>
+        <summary>canvas.toBlob () కొన్ని వెబ్సైట్లలో సెక్యూరిటీ ఎర్రర్ను ఎందుకు విసురుతుంది?</summary>
+        <p>సి. ఓ. ఆర్. ఎస్. శీర్షికలు లేకుండా క్రాస్-ఆరిజిన్ చిత్రాన్ని గీయడం వల్ల హెచ్. టి. ఎం. ఎల్. 5 కాన్వాస్ కళంకం చెందుతుంది. అదే మూలం గల విధానం బ్లాబ్ () మరియు టుడేటా యుఆర్ఎల్ () పిక్సెల్ రీడ్స్ను నిరోధిస్తుంది, కాబట్టి బదులుగా నెట్వర్క్ ట్యాబ్ నుండి అసలు ఆస్తిని వెలికితీస్తుంది.</p>
+      </details>
+      <details>
+        <summary>ప్రామాణిక చిత్ర ఫైళ్ళతో పోలిస్తే బేస్64 డేటా URL చిత్రాలు నష్టరహితంగా ఉన్నాయా?</summary>
+        <p>అవును. బేస్64 అనేది బైనరీ-టు-టెక్స్ట్ ఎన్కోడింగ్ స్కీమ్, లాస్సీ కంప్రెషన్ కాదు. బేస్64 డేటాను డీకోడింగ్ చేయడంః చిత్రం/png లేదా డేటాః చిత్రం/వెబ్పి స్ట్రింగ్ ఖచ్చితమైన అసలు బైట్లను పునరుద్ధరిస్తుంది.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">వందలాది యుఆర్ఎల్ ల నుండి పెద్దమొత్తంలో డౌన్లోడ్ చేసుకోవాల్సిన అవసరం ఉందా?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">పూర్తి-రిజల్యూషన్ ఫోటోలను వెలికితీసి, రైట్-క్లిక్ బైపాస్ డిసేబుల్ చేసి, సెకన్లలో వేలాది చిత్రాలను క్లీన్ జిప్ ఫైల్స్గా డౌన్లోడ్ చేయండి.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/te/" class="btn btn-primary" style="padding: 12px 28px;">ఉచిత ఆన్లైన్ సాధనాన్ని ఉపయోగించండి</a>
+          <a href="/te/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">క్రోమ్ పొడిగింపును వ్యవస్థాపించండి</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/te/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org అనేది ఒక ఉచిత ఇమేజ్ డౌన్లోడర్-డిజైనర్లు, డెవలపర్లు మరియు పరిశోధకులకు ఏదైనా వెబ్సైట్ నుండి చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేయడానికి ఒక వెబ్ సాధనం మరియు బ్రౌజర్ పొడిగింపు. కన్వర్టర్వర్డ్టోపిడిఎఫ్ ల్యాబ్స్ ద్వారా సృష్టించబడింది.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="గూగుల్ ప్లేలో ఇమేజ్ డౌన్లోడర్ను డౌన్లోడ్ చేయండి">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="గూగుల్ ప్లే స్టోర్లో పొందండి" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">పొడిగింపులు</div>
+          <ul>
+            <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+            <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+            <li><a href="/te/edge-extension">అంచు పొడిగింపు</a></li>
+            <li><a href="/te/brave-extension">సాహసోపేతమైన పొడిగింపు</a></li>
+            <li><a href="/te/opera-extension">ఒపేరా పొడిగింపు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">చట్టబద్ధమైనది.</div>
+          <ul>
+            <li><a href="/te/privacy-policy">గోప్యతా విధానం</a></li>
+            <li><a href="/te/terms-of-service">సేవా నిబంధనలు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">మద్దతు</div>
+          <ul>
+            <li><a href="/te/about">మా గురించి</a></li>
+            <li><a href="/te/contact">మద్దతు సంప్రదించండి</a></li>
+            <li><a href="/te/pricing">ప్రో ధర</a></li>
+            <li><a href="/install">పొడిగింపు వ్యవస్థాపించబడింది</a></li>
+            <li><a href="/uninstall">పొడిగింపు వ్యవస్థాపించబడలేదు</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. అన్ని హక్కులు రిజర్వు చేయబడ్డాయి.</p>
+        <p>గోప్యతను దృష్టిలో ఉంచుకుని నిర్మించబడింది. ట్రాకర్లు లేవు.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
