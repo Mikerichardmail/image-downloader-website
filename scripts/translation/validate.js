@@ -53,9 +53,7 @@ for (const lang of targetLangs) {
       });
     } else if (!recCheck.valid) {
       recCheck.errors.forEach((e) => {
-        const msg = `[${lang.code}] ${route.routePath} (unpublished, status=${rec.status}): ${e}`;
-        if (IS_GHA && rec.status === 'failed') console.warn(`::warning::${msg}`);
-        else console.log(`  INFO (unpublished): ${e}`);
+        console.log(`  INFO (unpublished, status=${rec.status}): ${e}`);
       });
     }
 
@@ -83,7 +81,7 @@ for (const lang of targetLangs) {
     `[${lang.code}] Summary: published=${publishedCount}/${indexableCount}, failed=${failedCount}, awaiting_quota=${awaitingQuotaCount}, draft=${draftCount}, untranslated=${untranslatedCount}`
   );
   if (IS_GHA && failedCount > 0) {
-    console.warn(`::warning::[${lang.code}] ${failedCount} page record(s) have status=failed and were not published.`);
+    console.log(`::notice::[${lang.code}] ${failedCount} page record(s) have status=failed (unpublished, tracked in translations/missing-translations.json).`);
   }
 }
 

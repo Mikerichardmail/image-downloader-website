@@ -2,8 +2,8 @@ name: Automated Incremental Translation & Deploy
 
 on:
   schedule:
-    # Runs daily at 00:30 UTC (shortly after Cloudflare Workers AI 00:00 UTC Neuron reset)
-    - cron: '30 0 * * *'
+    # Runs 4 staggered windows after 00:00 UTC Neuron reset; skips in ~2s once daily quota is exhausted
+    - cron: '30 0,1,2,4 * * *'
   workflow_dispatch:
     inputs:
       language:
@@ -24,6 +24,11 @@ on:
         default: '2'
       auto_enable_next:
         description: 'Automatically enable the next language once current enabled languages finish'
+        type: boolean
+        required: false
+        default: true
+      retry_failed:
+        description: 'Force re-attempting previously deferred failed pages recorded in missing-translations.json'
         type: boolean
         required: false
         default: false
@@ -52,12 +57,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
           cache: 'npm'
@@ -77,8 +82,8 @@ jobs:
           LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
           GSC_OAUTH_CREDENTIALS: ${{ secrets.GSC_OAUTH_CREDENTIALS }}
           GSC_TOKEN: ${{ secrets.GSC_TOKEN }}
-          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '260000' }}
-          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
+          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '1500000' }}
+          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'true' }}
         run: |
           flag() { if [ -n "$1" ]; then echo "SET"; else echo "MISSING"; fi; }
 
@@ -159,11 +164,11 @@ jobs:
           TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER || 'auto' }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '260000' }}
+          CLOUDFLARE_DAILY_CHAR_BUDGET: ${{ vars.CLOUDFLARE_DAILY_CHAR_BUDGET || '1500000' }}
           MYMEMORY_CONTACT_EMAIL: ${{ secrets.MYMEMORY_CONTACT_EMAIL }}
           LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
           LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
-          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'false' }}
+          AUTO_ENABLE_NEXT_LANGUAGE: ${{ vars.AUTO_ENABLE_NEXT_LANGUAGE || 'true' }}
         run: |
           ARGS=("--concurrency=${{ inputs.concurrency || '2' }}" "--time-budget-mins=${{ inputs.time_budget_mins || '25' }}")
           if [ -n "${{ inputs.language }}" ]; then
@@ -172,8 +177,11 @@ jobs:
           if [ -n "${{ inputs.max_pages }}" ]; then
             ARGS+=("--max-pages=${{ inputs.max_pages }}")
           fi
-          if [ "${{ inputs.auto_enable_next }}" = "true" ]; then
+          if [ "${{ inputs.auto_enable_next }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
             ARGS+=("--auto-enable-next")
+          fi
+          if [ "${{ inputs.retry_failed }}" = "true" ]; then
+            ARGS+=("--retry-failed")
           fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS+=("--dry-run")

@@ -13,7 +13,7 @@ import {
   translateLanguageBatch
 } from '../../lib/translation/translator-service.js';
 
-const IS_GHA = process.env.GITHUB_ACTIONS === 'true';
+const IS_GHA = process.env.GITHUB_ACTIONS === 'true' && !process.env.NODE_TEST_CONTEXT;
 
 function ghaNotice(msg) {
   if (IS_GHA) console.log(`::notice::${msg}`);
@@ -43,12 +43,14 @@ function parseArgs(argv) {
     timeBudgetMs: Infinity,
     autoEnableNext: process.env.AUTO_ENABLE_NEXT_LANGUAGE === 'true',
     dryRun: false,
-    skipPreflight: false
+    skipPreflight: false,
+    retryFailed: false
   };
   for (const arg of argv) {
     if (arg === '--auto-enable-next') args.autoEnableNext = true;
     else if (arg === '--dry-run') args.dryRun = true;
     else if (arg === '--skip-preflight') args.skipPreflight = true;
+    else if (arg === '--retry-failed') args.retryFailed = true;
     else if (arg.startsWith('--lang=')) args.lang = arg.split('=')[1].trim() || null;
     else if (arg.startsWith('--concurrency=')) args.concurrency = Number(arg.split('=')[1]) || 1;
     else if (arg.startsWith('--limit=') || arg.startsWith('--max-pages=')) {
@@ -127,7 +129,7 @@ export async function runAutoTranslation({
   if (!providerOverride && envCfg.activeProvider === 'cloudflare') {
     console.log(`Cloudflare models  : indic=${envCfg.cloudflare.indicModel}, m2m=${envCfg.cloudflare.m2mModel}, dailyCharBudget=${envCfg.cloudflare.dailyCharBudget}`);
   }
-  console.log(`Run options        : concurrency=${args.concurrency}, limit=${Number.isFinite(args.limit) ? args.limit : 'none'}, timeBudgetMins=${Number.isFinite(args.timeBudgetMs) ? args.timeBudgetMs / 60000 : 'none'}, autoEnableNext=${Boolean(args.autoEnableNext)}, dryRun=${args.dryRun}`);
+  console.log(`Run options        : concurrency=${args.concurrency}, limit=${Number.isFinite(args.limit) ? args.limit : 'none'}, timeBudgetMins=${Number.isFinite(args.timeBudgetMs) ? args.timeBudgetMs / 60000 : 'none'}, autoEnableNext=${Boolean(args.autoEnableNext)}, retryFailed=${Boolean(args.retryFailed)}, dryRun=${args.dryRun}`);
 
   if (!providerOverride) {
     for (const w of envDiag.warnings) {
@@ -145,6 +147,28 @@ export async function runAutoTranslation({
       ghaError(msg);
       appendStepSummary(['## Translation Failed', `- **Error:** ${msg}`]);
       process.exit(1);
+    }
+  }
+
+  if (!args.dryRun) {
+    const quotaCheckCtx = createTranslatorContext(rootDir, { providerOverride });
+    if (quotaCheckCtx.quota.state.quotaExhausted || quotaCheckCtx.quota.getRemaining() <= 0) {
+      const reason = quotaCheckCtx.quota.state.exhaustedReason || 'Daily quota limit reached';
+      ghaNotice(
+        `Daily quota for ${quotaCheckCtx.provider.name} is already exhausted for ${quotaCheckCtx.quota.today} (${reason}). Skipping preflight and API calls until 00:00 UTC reset.`
+      );
+      appendStepSummary([
+        '## Automated Translation Run Summary',
+        `- **Provider:** \`${quotaCheckCtx.provider.name}\``,
+        `- **UTC Date:** \`${quotaCheckCtx.quota.today}\``,
+        `- **Status:** Skipped precheck — daily quota already exhausted (\`${reason}\`), 0 API calls made.`
+      ]);
+      return {
+        quotaExhausted: true,
+        skippedPrecheck: true,
+        missingItems: Object.values(loadMissingTranslations(rootDir).items || {}),
+        summaryRows: []
+      };
     }
   }
 
@@ -203,7 +227,7 @@ export async function runAutoTranslation({
     const pf = await probeCtx.provider.preflight(sourceArg, targetArg);
     if (!pf.ok) {
       if (pf.isQuotaExhausted) {
-        ghaWarning(`Provider quota already exhausted during preflight (${pf.provider}): ${pf.error}`);
+        ghaNotice(`Provider quota already exhausted during preflight (${pf.provider}): ${pf.error}`);
         appendStepSummary([
           '## Automated Translation Run Summary',
           `- **Provider:** \`${envDiag.activeProvider}\``,
@@ -240,7 +264,7 @@ export async function runAutoTranslation({
     info: (m) => console.log(m),
     warn: (m) => {
       warningNotes.push(m);
-      ghaWarning(m);
+      console.log(`[WARN] ${m}`);
     },
     error: (m) => ghaError(m)
   };
@@ -275,6 +299,7 @@ export async function runAutoTranslation({
         timeBudgetMs: args.timeBudgetMs,
         startedAt,
         publish: true,
+        retryFailed: Boolean(args.retryFailed),
         providerOverride,
         logger
       });
@@ -283,7 +308,8 @@ export async function runAutoTranslation({
         throw err;
       }
       const errMsg = `[${lang.code}] Unexpected batch error (${err.message}); skipping remaining work for ${lang.name} and continuing to next language.`;
-      logger.warn(errMsg);
+      warningNotes.push(errMsg);
+      ghaWarning(errMsg);
       summaryRows.push(`- **${lang.name} (${lang.code})**: error (${err.message}) — skipped cleanly to continue next language`);
       continue;
     }
@@ -301,7 +327,7 @@ export async function runAutoTranslation({
     if (failedPages.length > 0) {
       const sample = failedPages[0];
       const errDetail = sample.failedErrors?.[0]?.error || 'segment validation/translation error';
-      ghaWarning(
+      ghaNotice(
         `[${lang.code}] ${failedPages.length} page(s) failed and were recorded in translations/missing-translations.json (e.g. ${sample.routePath}: ${errDetail}). Moving on without blocking other pages/languages.`
       );
     }
@@ -354,7 +380,7 @@ export async function runAutoTranslation({
     `- **Provider:** \`${providerOverride?.name || envDiag.activeProvider}\``,
     `- **Elapsed:** ${((Date.now() - startedAt) / 1000).toFixed(1)}s`,
     ...summaryRows,
-    ...(warningNotes.length > 0 ? ['', '### Warnings', ...warningNotes.slice(0, 20).map((w) => `- ${w}`)] : []),
+    ...(warningNotes.length > 0 ? ['', '### Skipped / Deferred Notes', ...warningNotes.slice(0, 20).map((w) => `- ${w}`)] : []),
     '',
     latestMd
   ]);

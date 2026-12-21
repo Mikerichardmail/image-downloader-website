@@ -9,7 +9,12 @@ import {
   splitTextIntoUtf8Segments,
   utf8ByteLength
 } from '../lib/translation/segmenter.js';
-import { describeTranslationEnv, getConfiguredContactEmail, getTranslationEnvConfig } from '../lib/translation/env.js';
+import {
+  describeTranslationEnv,
+  getConfiguredContactEmail,
+  getTranslationEnvConfig,
+  parseDailyCharBudget
+} from '../lib/translation/env.js';
 import { MyMemoryTranslator, QuotaExhaustedError } from '../lib/translation/mymemory-client.js';
 import {
   CLOUDFLARE_HARD_MAX_BYTES,
@@ -733,6 +738,140 @@ test('Failed page is skipped, tracked in missing list, next page & next language
     assert.equal(run3.missingItems[0].routePath, '/pricing');
     assert.equal(run3.missingItems[0].languageCode, 'fr');
     assert.equal(run3.missingItems[0].status, 'failed');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Smart daily limit, pre-check skip, protected-token recovery, and retry cap behave cleanly', async () => {
+  // 1. parseDailyCharBudget & restoreTokens bracket normalization
+  assert.equal(parseDailyCharBudget('unlimited'), Infinity);
+  assert.equal(parseDailyCharBudget('0'), Infinity);
+  assert.equal(parseDailyCharBudget('2000000'), 2000000);
+  const spacedBracket = restoreTokens('हमसे [ [ 0 ] ] और 【1】 पर संपर्क करें', ['admin@imagedownloader.org', 'https://imagedownloader.org']);
+  assert.equal(spacedBracket.missingTokens.length, 0);
+  assert.ok(spacedBracket.text.includes('admin@imagedownloader.org'));
+  assert.ok(spacedBracket.text.includes('https://imagedownloader.org'));
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-smart-limit-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'translations'), { recursive: true });
+    fs.copyFileSync(path.join(process.cwd(), 'translations', 'glossary.json'), path.join(tmpDir, 'translations', 'glossary.json'));
+    fs.writeFileSync(
+      path.join(tmpDir, 'translations', 'languages.json'),
+      JSON.stringify(
+        {
+          en: { order: 0, code: 'en', name: 'English', nativeName: 'English', hreflang: 'en', myMemoryCode: 'en', ogLocale: 'en_US', dir: 'ltr', urlPrefix: '', source: true, enabled: true },
+          fr: { order: 1, code: 'fr', name: 'French', nativeName: 'Français', hreflang: 'fr', myMemoryCode: 'fr', ogLocale: 'fr_FR', dir: 'ltr', urlPrefix: '/fr', source: false, enabled: true }
+        },
+        null,
+        2
+      ) + '\n'
+    );
+
+    // Soft-cap exhaustion resets if budget increases; real API exhaustion remains locked today
+    const q1 = QuotaTracker.load(tmpDir, { provider: 'cloudflare', dailyLimit: 260000, safetyReserve: 5000 });
+    q1.recordUsage(255000);
+    q1.markExhausted('Daily character limit / safety reserve reached');
+    q1.save();
+    const qRaised = QuotaTracker.load(tmpDir, { provider: 'cloudflare', dailyLimit: 1500000, safetyReserve: 5000 });
+    assert.equal(qRaised.state.quotaExhausted, false);
+    assert.equal(qRaised.canSpend(10000), true);
+
+    qRaised.markExhausted('Daily Neuron limit exceeded');
+    qRaised.save();
+    const qRealExhausted = QuotaTracker.load(tmpDir, { provider: 'cloudflare', dailyLimit: 1500000, safetyReserve: 5000 });
+    assert.equal(qRealExhausted.state.quotaExhausted, true);
+
+    // 2. Protected-token recovery: MT drops [[0]] on masked call, succeeds on unmasked URL/email retry
+    fs.rmSync(path.join(tmpDir, 'translations', 'quota.json'), { force: true });
+    fs.writeFileSync(
+      path.join(tmpDir, 'terms-of-service.html'),
+      '<!DOCTYPE html><html lang="en"><head><title>Terms</title><meta name="description" content="Terms" /><link rel="canonical" href="https://imagedownloader.org/terms-of-service" /></head><body><p>Email our agent at admin@imagedownloader.org. Thank you.</p><p>BROKEN_FOREVER_SEGMENT</p></body></html>'
+    );
+
+    let brokenCalls = 0;
+    const tokenRecoveryProvider = {
+      name: 'mock',
+      version: 'mock-v1',
+      dailyCharLimit: 50000,
+      async translateSegment(text) {
+        if (text.includes('BROKEN_FOREVER_SEGMENT')) {
+          brokenCalls += 1;
+          return { ok: false, failed: true, error: 'Chronic MT error', charsUsed: 0 };
+        }
+        // Simulate IndicTrans2 dropping [[0]] when masked, but keeping raw email when unmasked
+        if (text.includes('[[0]]')) {
+          return { ok: true, translatedText: text.replace('[[0]]', ''), match: 1, charsUsed: text.length };
+        }
+        return { ok: true, translatedText: `[FR] ${text}`, match: 1, charsUsed: text.length };
+      }
+    };
+
+    // Run 1: admin@imagedownloader.org segment recovers automatically; BROKEN_FOREVER_SEGMENT fails (attempts=1)
+    await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: false, dryRun: false, skipPreflight: true, retryFailed: false },
+      providerOverride: tokenRecoveryProvider
+    });
+    const recAfter1 = JSON.parse(fs.readFileSync(path.join(tmpDir, 'translations', 'pages', 'fr', 'terms-of-service.json'), 'utf8'));
+    assert.equal(recAfter1.segments['text:0'].status, 'needs_review', 'Token recovery should translate email paragraph cleanly');
+    assert.ok(recAfter1.segments['text:0'].translatedText.includes('admin@imagedownloader.org'));
+    assert.equal(recAfter1.failedAttempts, 1);
+
+    // Run 2: attempts (1) < maxFailedRetries (2) -> retries BROKEN_FOREVER_SEGMENT (attempts becomes 2)
+    await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: false, dryRun: false, skipPreflight: true, retryFailed: false },
+      providerOverride: tokenRecoveryProvider
+    });
+    assert.equal(brokenCalls, 2);
+
+    // Run 3: attempts (2) >= maxFailedRetries (2) -> defers chronic failure (0 API calls) while keeping missing-translations entry
+    await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: false, dryRun: false, skipPreflight: true, retryFailed: false },
+      providerOverride: tokenRecoveryProvider
+    });
+    assert.equal(brokenCalls, 2, 'Deferred chronic failure must not burn quota on Run 3 without --retry-failed');
+    const missingItem = loadMissingTranslations(tmpDir).items['fr:/terms-of-service'];
+    assert.ok(missingItem);
+    assert.equal(missingItem.status, 'failed');
+    assert.equal(missingItem.attempts, 2);
+
+    // Run 4: --retry-failed forces retrying the deferred page
+    await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: false, dryRun: false, skipPreflight: true, retryFailed: true },
+      providerOverride: tokenRecoveryProvider
+    });
+    assert.equal(brokenCalls, 3, '--retry-failed must override retry cap');
+
+    // Run 5: Quota pre-check skips preflight & API calls cleanly when today's quota is already exhausted
+    const exhaustedQuota = QuotaTracker.load(tmpDir, { provider: 'mock', dailyLimit: 50000, safetyReserve: 250 });
+    exhaustedQuota.markExhausted('Upstream 429 daily limit');
+    exhaustedQuota.save();
+    let apiCallsWhenExhausted = 0;
+    const precheckResult = await runAutoTranslation({
+      rootDir: tmpDir,
+      args: { lang: null, concurrency: 1, limit: Infinity, timeBudgetMs: Infinity, autoEnableNext: false, dryRun: false, skipPreflight: false, retryFailed: false },
+      providerOverride: {
+        name: 'mock',
+        version: 'mock-v1',
+        dailyCharLimit: 50000,
+        async preflight() {
+          apiCallsWhenExhausted += 1;
+          return { ok: true, provider: 'mock' };
+        },
+        async translateSegment() {
+          apiCallsWhenExhausted += 1;
+          return { ok: true, translatedText: 'x', charsUsed: 1 };
+        }
+      }
+    });
+    assert.equal(precheckResult.quotaExhausted, true);
+    assert.equal(precheckResult.skippedPrecheck, true);
+    assert.equal(apiCallsWhenExhausted, 0, 'Precheck must exit before making preflight/translation API calls');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
