@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Tamil (ta) | status: needs_review | humanReviewed: false -->
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது (முழு தெளிவுத்திறன் வழிகாட்டி) | imagedownloader.org</title>
+  <meta name="description" content="- WxH மற்றும்-அளவிடப்பட்ட பின்னொட்டுகளை அகற்றுவதன் மூலமும், REST ஏபிஐகளை வினவுவதன் மூலமும், கோப்புகளைச் சரிபார்ப்பதன் மூலமும் அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது என்பதை அறிக. இன்று எங்கள் இலவச கருவியை முயற்சிக்கவும்." />
+  <meta name="keywords" content="அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுங்கள், வேர்ட்பிரஸ் முழு அளவிலான பட URL, அளவிடப்பட்ட பின்னொட்டு வேர்ட்பிரஸ் அகற்றவும், WP-உள்ளடக்கம் அசல் படத்தைப் பதிவேற்றுகிறது, வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ மீடியா" />
+  <link rel="canonical" href="https://imagedownloader.org/ta/blog/recover-original-wordpress-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது (முழு தெளிவுத்திறன் வழிகாட்டி)" />
+  <meta property="og:description" content="- WxH மற்றும்-அளவிடப்பட்ட பின்னொட்டுகளை அகற்றுவதன் மூலமும், REST ஏபிஐகளை வினவுவதன் மூலமும், கோப்புகளைச் சரிபார்ப்பதன் மூலமும் அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது என்பதை அறிக. இன்று எங்கள் இலவச கருவியை முயற்சிக்கவும்." />
+  <meta property="og:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ta/blog/recover-original-wordpress-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது (முழு தெளிவுத்திறன் வழிகாட்டி)" />
+  <meta name="twitter:description" content="- WxH மற்றும்-அளவிடப்பட்ட பின்னொட்டுகளை அகற்றுவதன் மூலமும், REST ஏபிஐகளை வினவுவதன் மூலமும், கோப்புகளைச் சரிபார்ப்பதன் மூலமும் அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது என்பதை அறிக. இன்று எங்கள் இலவச கருவியை முயற்சிக்கவும்." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "வீடு.",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "வலைப்பதிவு",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுக்கவும்",
+        "item": "https://imagedownloader.org/blog/recover-original-wordpress-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது (முழு தெளிவுத்திறன் வழிகாட்டி)",
+    "description": "- WxH மற்றும்-அளவிடப்பட்ட பின்னொட்டுகளை அகற்றுவதன் மூலமும், REST ஏபிஐகளை வினவுவதன் மூலமும், கோப்புகளைச் சரிபார்ப்பதன் மூலமும் அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது என்பதை அறிக. இன்று எங்கள் இலவச கருவியை முயற்சிக்கவும்.",
+    "image": "https://imagedownloader.org/og/recover-original-wordpress-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ta/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுப்பது எப்படி",
+    "description": "- WxH மற்றும்-அளவிடப்பட்ட பின்னொட்டுகளை அகற்றுவதன் மூலமும், CDNகளை அவிழ்ப்பதன் மூலமும், WP REST API ஐ வினவுவதன் மூலமும், WP-CLI வழியாக ஏற்றுமதி செய்வதன் மூலமும் அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுப்பதற்கான படிப்படியான தொழில்நுட்ப வழிகாட்டி.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "எட்ஜ் சி. டி. என் மற்றும் ஆப்டிமைசர் URLகளை அவிழ்த்து விடுங்கள்",
+        "text": "ஜெட்பேக் ஃபோட்டான் முன்னொட்டுகள் (i0.wp.com), கிளவுட்ஃப்ளேர்/சிடிஎன்-சிசிஐ/படம்/பிரிவுகள், ஷார்ட் பிக்சல்/ஸ்பாய்/பாதைகள் மற்றும் பின்தங்கிய. வெப் நீட்டிப்புகளை அகற்றி அடிப்படை/டபிள்யூபி-உள்ளடக்கம்/பதிவேற்றங்கள்/பாதையை அம்பலப்படுத்துங்கள்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ஸ்ட்ரிப் வேர்ட்பிரஸ் பரிமாணம் மற்றும்-அளவிடப்பட்ட சஃபிக்ஸ்",
+        "text": "- 1 போன்ற மோதல் கவுண்டர்களைப் பாதுகாக்கும் போது கோப்பு நீட்டிப்புக்கு முன் பின்தங்கிய-WxH பரிமாணங்கள்,-அளவிடப்பட்ட,-சுழற்றப்பட்ட அல்லது-e சகாப்த எடிட்டர் குறிச்சொற்களை நீக்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ அல்லது சர்வர் போஸ்ட்மெட்டாவைக் கேளுங்கள்",
+        "text": "பொதுத் தளங்களில் media_details.original_image க்கான/WP-json/WP/v2/ஊடகத்தை ஆய்வு செய்யுங்கள் அல்லது சேவையக அணுகல் இருக்கும்போது WP-CLI வழியாக WP _ Get _ Original _ இமேஜ் _ பாதை () ஐ இயக்கவும்."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "HTTP தலைப்புகள் மற்றும் மொத்த ஏற்றுமதியை சரிபார்க்கவும்",
+        "text": "HTTP 200, படம்/* உள்ளடக்க வகை மற்றும் பெரிய பைட் அளவை உறுதிப்படுத்த HTTP HEAD காசோலைகளை இயக்கவும் அல்லது முழு தெளிவுத்திறன் கொண்ட காட்சியகங்களை ஒரு ஜிப் ஆக வடிகட்டவும் பதிவிறக்கவும் imagedownloader.org நீட்டிப்புகளைப் பயன்படுத்தவும்."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "சிறுபட URL இலிருந்து அசல் வேர்ட்பிரஸ் படங்களை நான் எவ்வாறு மீட்டெடுப்பது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "- 300x200 அல்லது-1024x683 போன்ற பின்வரும் பரிமாண பின்னொட்டு உள்ள கோப்பு நீட்டிப்புக்கு உடனடியாக முன்பு அகற்றவும்/wp-உள்ளடக்கம்/பதிவேற்றங்கள் /. இதன் விளைவாக வரும் கோப்பு பெயர் இன்னும்-அளவிடப்பட்ட நிலையில் முடிவடைந்தால், அகற்றப்பட்ட-அளவிடப்பட்ட அதே போல் மூல சேவையகத்திலிருந்து முழு வெட்டப்படாத பதிவேற்றத்தைக் கோரவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "நீக்குதல்-அளவிடுதல் ஏன் சில நேரங்களில் 404 கண்டுபிடிக்கப்படாத பிழையைத் தருகிறது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "வேர்ட்பிரஸ் 5.3 + முத்திரையிடப்படாத மாஸ்டர்-அளவிடப்பட்ட வழித்தோன்றலுடன் இயல்பாகவே வைத்திருக்கும்போது, இம்சானிட்டி அல்லது ஹோஸ்ட் க்ளீனப் ஸ்கிரிப்ட்கள் போன்ற வட்டு-சேமிப்பு செருகுநிரல்கள் பெரும்பாலும் அசல் பதிவேற்றத்தை நீக்குகின்றன. அப்படியானால்,-அளவிடப்பட்ட 2560பிஎக்ஸ் கோப்பு சேவையகத்தில் உகப்பாக்க காப்புப்பிரதி இல்லாவிட்டால் இன்னும் வழங்கப்பட்ட மிக உயர்ந்த தெளிவுத்திறனாக இருக்கும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ஜெட் பேக் அல்லது கிளவுட்ஃப்ளேர் URL ஐ மாற்றியமைக்கும்போது அசல் வேர்ட்பிரஸ் படங்களை நான் எவ்வாறு கண்டுபிடிப்பது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ப்ராக்ஸி முன்னொட்டுகள் https://i0.wp.com/ மற்றும் ஜெட் பேக்கிற்கான'ரீசைஸ் = அல்லது'ஃபிட் = போன்ற வினவல் அளவுருக்கள் அல்லது கிளவுட்ஃப்ளேர் பட மறுஅளவிடுதலுக்கான/சிடிஎன்-சிசிஐ/இமேஜ் /.../பிரிவுகளை அகற்றவும். நீங்கள் சுத்தமான/டபிள்யூபி-உள்ளடக்கம்/பதிவேற்றங்கள்/யுஆர்எல் வைத்தவுடன், எந்த-டபிள்யூஎக்ஸ்எச் அல்லது-அளவிடப்பட்ட பின்னொட்டுகளையும் அகற்றவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ அச்சிடப்படாத அசல் கோப்பு பெயரை வெளிப்படுத்த முடியுமா?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ஆம். பொது இணைப்புகளுக்கு சோர்ஸ் _ யுஆர்எல் மற்றும் மீடியா _ விவரங்களை வினவுதல்/டபிள்யூபி-ஜ்சோன்/டபிள்யூபி/வி2/மீடியா காட்டுகிறது. வேர்ட்பிரஸ் ஒரு அளவிடப்பட்ட நகலை உருவாக்கும்போது, media_details.original_image புலம் அதே பதிவேற்ற கோப்பகத்திற்குள் முத்திரையிடப்படாத மாஸ்டரின் சரியான கோப்பு பெயரை சேமிக்கிறது."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "வேர்ட்பிரஸ் சர்வர் காப்புப்பிரதி அல்லது இடம்பெயர்வு போது சிறு நகங்களைப் பதிவிறக்குவதைத் தவிர்ப்பது எப்படி?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "டபிள்யூபி _ அட்டாச்மென்ட் _ மெட்டாடேட்டாவில் கண்காணிக்கப்பட்ட பதிவுசெய்யப்பட்ட அசல் கோப்புகளை மட்டுமே ஏற்றுமதி செய்ய டபிள்யூபி _ கெட் _ ஒரிஜினல் _ இமேஜ் _ பாத் () உடன் டபிள்யூபி-சிஎல்ஐ ஐப் பயன்படுத்தவும் அல்லது புதிய ஹோஸ்டில் டபிள்யூபி மீடியாவை மீண்டும் உருவாக்குவதற்கு முன்பு பொருத்தமான-டபிள்யூஎக்ஸ்எச்,-அளவிடப்பட்ட மற்றும்-சுழற்றப்பட்ட கோப்பு பெயர்களை விலக்க கண்டுபிடிப்புடன் நிலையான காப்புப்பிரதியை வடிகட்டவும்."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ஒரு வேர்ட்பிரஸ். ஜே. பி. ஜி URL ஏன் எனது உலாவியில் ஒரு வெப். பி கோப்பாக சேமிக்கிறது?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "உகப்பாக்கம் செருகுநிரல்கள் என்ஜின்எக்ஸ் அல்லது கிளவுட்ஃப்ளேர் அமைப்பை ஏற்பு கோரிக்கை தலைப்பை ஆய்வு செய்வதற்கும், அசல். ஜே. பி. ஜி URL இன் கீழ் வெப். பி பைட்டுகளை வழங்குவதற்கும் அமைக்கின்றன. நீங்கள் உண்மையான ஜே. பி. இ. ஜி பைனரியை மீட்டெடுக்க முடியும்ஃ படம்/ஜே. பி. இ. ஜி, படம்/பி. என். ஜி, */* ஐ சி. யு. ஆர். எல் இல் அனுப்புவதன் மூலம் அல்லது ஏற்றுமதியை imagedownloader.org உடன் மாற்றுவதன் மூலம்."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ta_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ta/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ta/">வீடு.</a></li>
+        <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+        <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+        <li><a href="/ta/pricing">விலை நிர்ணயம்</a></li>
+        <li><a href="/ta/blog">வலைப்பதிவு</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/recover-original-wordpress-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/recover-original-wordpress-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/recover-original-wordpress-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/recover-original-wordpress-images" hreflang="ta" class="active">தமிழ் (TA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">நீட்டிப்பை நிறுவவும்</a>
+        <a href="/ta/pricing" class="btn btn-outline-cyan">புரோவைப் பெறுங்கள்</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">CMS &amp; மீட்பு imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">அசல் வேர்ட்பிரஸ் படங்களை எவ்வாறு மீட்டெடுப்பது (முழு தெளிவுத்திறன் வழிகாட்டி)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>மூலம் imagedownloader.org குழு</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>புதுப்பிக்கப்பட்டது டிசம்பர் 2026</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 நிமிடங்கள் வாசிப்பு</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">விரைவான பதில்ஃ அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுங்கள்</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      க்கு. <strong>அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுங்கள்</strong>, போன்ற துண்டு உருவாக்கப்பட்ட அளவு பின்னொட்டு <code>-300x200</code>, <code>-1024x683</code>, அல்லது <code>-scaled</code> கோப்பு நீட்டிப்புக்கு முன் <code>/wp-content/uploads/</code>, போன்ற சி. டி. என் ப்ராக்ஸிகளை அவிழ்த்து விடுங்கள் <code>i0.wp.com</code>, அல்லது கேள்வி <code>/wp-json/wp/v2/media</code> இதற்காக <code>original_image</code> மெட்டாடேட்டா. முழு காட்சியகங்கள் அல்லது இடம்பெயர்வுகளுக்கு, ஸ்கேன் செய்து முழு அளவிலான சொத்துக்களை ஏற்றுமதி செய்யுங்கள் <a href="/ta/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">உள்ளடக்க அட்டவணை</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-wordpress-stores-image-variants" style="color: #06b6d4; text-decoration: none;">1. வேர்ட்பிரஸ் எவ்வாறு பட வழித்தோன்றல்களை உருவாக்குகிறது மற்றும் சேமித்து வைக்கிறது</a></li>
+      <li><a href="#strip-wordpress-filename-suffixes" style="color: #06b6d4; text-decoration: none;">2. ஸ்ட்ரிப் டைமென்ஷன்,-ஸ்கேல்டு மற்றும் சி. டி. என் சஃபிக்ஸ் பாதுகாப்பாக இருக்கும்.</a></li>
+      <li><a href="#query-wp-rest-api-and-sitemaps" style="color: #06b6d4; text-decoration: none;">3. வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ மற்றும் தள வரைபடங்கள் மூலம் முதன்மை URLகளை பிரித்தெடுக்கவும்.</a></li>
+      <li><a href="#recover-wordpress-images-server-side" style="color: #06b6d4; text-decoration: none;">4. காப்புப்பிரதிகள், டபிள்யூபி-சிஎல்ஐ மற்றும் போஸ்ட்மெட்டா ஆகியவற்றிலிருந்து அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுக்கவும்.</a></li>
+      <li><a href="#bulk-recovery-and-verification-workflow" style="color: #06b6d4; text-decoration: none;">5. மொத்த சரிபார்ப்பு, கருவி மற்றும் முறை ஒப்பீடு</a></li>
+      <li><a href="#troubleshooting-missing-originals" style="color: #06b6d4; text-decoration: none;">6. காணாமல் போன அசல், 404கள் மற்றும் வெப் பி மறுவரையறைகளை சரிசெய்வது</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</a></li>
+    </ul>
+  </div>
+
+  <section id="how-wordpress-stores-image-variants" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. வேர்ட்பிரஸ் எவ்வாறு பட வழித்தோன்றல்களை உருவாக்குகிறது மற்றும் சேமித்து வைக்கிறது</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      நீங்கள் ஒரு உயர் தெளிவுத்திறன் கொண்ட புகைப்படத்தை வேர்ட்பிரஸ் மீடியா நூலகத்தில் பதிவேற்றும்போது, CMS அரிதாகவே அந்த சரியான பைனரி இடுகை உள்ளடக்கத்திற்குள் சேவை செய்கிறது. அதற்கு பதிலாக, அது பல மறுஅளவிடப்பட்ட வழித்தோன்றல்களை எழுதுகிறது <code>/wp-content/uploads/YYYY/MM/</code> மற்றும் பதிலளிக்கும் வகையில் செருகுகிறது <code>srcset</code> சிறிய பயிர்களை குறிக்கும் மார்க்அப். எப்படி செய்ய வேண்டும் என்பதைக் கற்றுக்கொள்வது. <strong>அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுங்கள்</strong> உட்செலுத்துதல் மற்றும் திருத்தத்தின் போது வேர்ட்பிரஸ் உருவாக்கும் ஒவ்வொரு கோப்பு பெயர் மரபையும் புரிந்துகொள்வதன் மூலம் தொடங்குகிறது.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ஒரு நிலையான நிறுவலில், பெயரிடப்பட்ட ஒற்றை பதிவேற்றம் <code>product-shot.jpg</code> (எடுத்துக்காட்டாக, 4000 × 3000 பிக்சல்கள்) வட்டில் பல தனித்துவமான கோப்புகளை உருவாக்குகிறதுஃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>மைய இடைநிலை அளவுகள்ஃ</strong> வேர்ட்பிரஸ் உருவாக்குகிறது <code>thumbnail</code> (<code>-150x150</code>), <code>medium</code> (<code>-300x225</code>), <code>medium_large</code> (<code>-768x576</code>) மற்றும் <code>large</code> (<code>-1024x768</code>), பிளஸ் <code>1536x1536</code> மற்றும் <code>2048x2048</code> பதிலளிக்கக்கூடிய அளவுகள்.</li>
+      <li><strong>கருப்பொருள் மற்றும் வூ காமர்ஸ் பயிர்கள்ஃ</strong> கருப்பொருள்கள் மூலம் தனிப்பயன் அளவுகளை பதிவு செய்கின்றன <code>add_image_size()</code>, போன்ற பின்னொட்டுகளைச் சேர்ப்பது <code>-600x600</code> அல்லது <code>-1200x630</code>.</li>
+      <li><strong>வேர்ட்பிரஸ் 5.3 + <code>-scaled</code> வரம்புஃ</strong> 2560 பிஎக்ஸை தாண்டிய படங்களின் அளவு குறைக்கப்படுகிறது. <code>product-shot-scaled.jpg</code> பொது "முழு" URL ஆக, அதே நேரத்தில் <code>product-shot.jpg</code> வட்டில் இணைக்கப்படாமல் உள்ளது.</li>
+      <li><strong>எடிட்டர் மற்றும் சுழற்சி டோக்கன்கள்ஃ</strong> ஊடக நூலகத் திருத்தங்கள் இது போன்ற ஒரு சகாப்தக் குறிச்சொல்லைச் சேர்க்கின்றன <code>-e1733619204112</code>EXIF நோக்குநிலை திருத்தங்கள் ஒரு உருவாக்க <code>-rotated</code> கோப்பு.</li>
+      <li><strong>மோதல் கவுண்டர்கள்ஃ</strong> இணைக்கப்பட்ட கோப்பு பெயர்களை நகலெடுக்கவும் <code>-1</code> பரிமாண பின்னொட்டு முன் (<code>product-shot-1-300x225.jpg</code>), தயாரித்தல் <code>product-shot-1.jpg</code> அடிப்படை கோப்பு.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      வலைப்பதிவு புகைப்படத்தை வலது கிளிக் செய்தால் மென்மையான 768 பிஎக்ஸ் கோப்பு சேமிக்கப்படும், மதிப்பாய்வு செய்யுங்கள் <a href="/ta/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">பதிவிறக்கம் செய்யப்பட்ட படங்கள் ஏன் மங்கலாகத் தோன்றுகின்றன</a> மற்றும் எங்கள் பரந்த வழிகாட்டி <a href="/ta/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">சிறுபடங்களுக்கு பதிலாக முழு அளவிலான படங்களைக் கண்டறியவும்</a> கீழே உள்ள வேர்ட்பிரஸ்-குறிப்பிட்ட பிரித்தெடுத்தலுக்குள் செல்வதற்கு முன்.
+    </p>
+  </section>
+
+  <section id="strip-wordpress-filename-suffixes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ஸ்ட்ரிப் டைமென்ஷன்,-ஸ்கேல்டு மற்றும் சி. டி. என் சஃபிக்ஸ் பாதுகாப்பாக இருக்கும்.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      சுமார் 80 சதவீதம் பொது வேர்ட்பிரஸ் தளங்களில், வெட்டப்படாத மாஸ்டர் வழங்கப்பட்ட சிறுபடத்தைப் போலவே அதே கோப்பகத்தில் அமர்ந்திருக்கிறார். URL உருமாற்றத்தை மாற்றியமைப்பது அசல் வேர்ட்பிரஸ் படங்களை நிர்வாக அணுகல் இல்லாமல் உங்கள் உலாவி அல்லது முனையத்தில் நேரடியாக மீட்டெடுக்க உதவுகிறது.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">மீண்டும் எழுதப்படும்-WxH,-அளவிடப்பட்ட மற்றும்-சுழற்றப்பட்ட கோப்பு பெயர்கள்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      DevTools இல் உள்ள URL ஐப் பரிசோதிக்கவும்ஃ திருப்புதல் <code>studio-desk-1024x683.jpg</code> உள்ளுக்குள் <code>studio-desk.jpg</code> அல்லது அகற்றுதல் <code>-scaled</code> இருந்து <code>studio-desk-scaled.jpg</code> பெரும்பாலும் 2560 பிஎக்ஸ் வரம்பிலிருந்து 5000 பிஎக்ஸ் + பதிவேற்றத்திற்கு அப்படியே எக்ஸிஃப் தரவுகளுடன் குதிக்கிறார்கள்.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      இரண்டு விளிம்பு நிகழ்வுகளைப் பாருங்கள்ஃ மோதல் கவுண்டர்களை ஒருபோதும் அகற்ற வேண்டாம் <code>-1</code>, மற்றும் நீக்குதல் மட்டுமே என்பதைக் கவனியுங்கள் <code>-768x512</code> இருந்து <code>photo-e1733619204112-768x512.jpg</code> அகற்றும்போது, திருத்தப்பட்ட மாஸ்டர் கிடைக்கும் <code>-e1733619204112-768x512</code> முன்-எடிட் பதிவேற்றத்தை குறிவைக்கிறது.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ஜெட்பேக் ஃபோட்டான், கிளவுட்ஃப்ளேர் மற்றும் ஆப்டிமைசர் சி. டி. என். க்களை அவிழ்த்தல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      செயல்திறன் செருகுநிரல்கள் வேர்ட்பிரஸ் பதிவேற்ற பாதைகளை விளிம்பு ப்ராக்ஸி URL களுக்குள் மூடுகின்றன. பரிமாண பின்னொட்டுகளை அகற்றுவதற்கு முன்பு இந்த அடுக்குகளை அவிழ்த்து விடுங்கள்ஃ
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>ஜெட் பேக் தள முடுக்கி (<code>i0.wp.com</code> - என்றனர். <code>i3.wp.com</code>):</strong> அகற்றவும் <code>https://i0.wp.com/</code> முன்னொட்டு மற்றும் துண்டு வினவல் அளவுருக்கள் போன்றவை <code>?fit=1200%2C800&amp;ssl=1</code> அல்லது <code>?resize=600%2C400</code> மூல HTTPS URL ஐ மறுகட்டமைக்க.</li>
+        <li><strong>கிளவுட்ஃப்ளேர் பட அளவீடுஃ</strong> நீக்கு <code>/cdn-cgi/image/width=800,format=auto,quality=80/</code> உடனடியாக முந்தைய பாதை பிரிவு <code>wp-content/uploads/...</code>.</li>
+        <li><strong>குறுகிய பிக்சல் தகவமைப்பு படங்கள் (<code>cdn.shortpixel.ai</code>):</strong> அளவுரு தொகுதியைத் தொடர்ந்து மூல URL ஐ பிரித்தெடுக்கவும் (எடுத்துக்காட்டாக, பிறகு <code>/spai/w_800+q_glossy+ret_img+to_webp/</code>).</li>
+        <li><strong>ஈ. டபிள்யூ. டபிள்யூ. டபிள்யூ/வெப். பி எக்ஸ்பிரஸ் இரட்டை நீட்டிப்புகள்ஃ</strong> ஒரு URL முடிவடைந்தால் <code>photo-768x512.jpg.webp</code> அல்லது <code>photo-768x512.png.webp</code>, இரண்டையும் விட்டு விடுங்கள் <code>.webp</code> மற்றும் <code>-768x512</code> சோதனைக்கு பின்னொட்டு <code>photo.jpg</code>.</li>
+      </ul>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      செயலில் உள்ள பக்கத்தில் உள்ள அனைத்து வேர்ட்பிரஸ் பதிவேற்ற URL களையும் பிரித்தெடுக்கவும், தூய்மையான கேண்டிடேட் அசல் URL களை தானாக உருவாக்கவும் இந்த வாசிப்பு-மட்டும் துணுக்கை குரோம் அல்லது பயர்பாக்ஸ் டெவ்டூல்ஸ் கன்சோலில் இயக்கவும்ஃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>const candidates = new Set();
+const normalizeWpUrl = (raw) =&gt; {
+  try {
+    let clean = raw.replace(/^https?://i[0-3].wp.com//i, 'https://');
+    clean = clean.replace(//cdn-cgi/image/[^/]+//i, '/');
+    clean = clean.replace(/^https?://cdn.shortpixel.ai/spai/[^/]+//i, '');
+    const u = new URL(clean, location.href);
+    u.search = '';
+    u.pathname = u.pathname
+      .replace(/(.(?:jpe?g|png|gif)).webp$/i, '$1')
+      .replace(/(?:-d+xd+|-scaled|-rotated|-ed{10,14})+(?=.[a-z0-9]+$)/gi, '');
+    return u.href;
+  } catch { return null; }
+};
+document.querySelectorAll('img, source, a[href*="/wp-content/uploads/"]').forEach(el =&gt; {
+  const vals = [el.src, el.href, el.dataset?.src, el.dataset?.large_image, el.srcset];
+  vals.filter(Boolean).flatMap(v =&gt; v.split(',').map(s =&gt; s.trim().split(/s+/)[0])).forEach(url =&gt; {
+    if (url.includes('/wp-content/uploads/')) {
+      const orig = normalizeWpUrl(url);
+      if (orig) candidates.add(orig);
+    }
+  });
+});
+console.table([...candidates]);</code></pre>
+  </section>
+
+  <section id="query-wp-rest-api-and-sitemaps" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ மற்றும் தள வரைபடங்கள் மூலம் முதன்மை URLகளை பிரித்தெடுக்கவும்.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ஃப்ரண்ட்-எண்ட் வார்ப்புருக்கள் பெரும்பாலும் வெட்டப்படாத கோப்பு பெயர்களை மறைக்கின்றன அல்லது சோம்பேறி ஸ்லைடர்கள் வழியாக படங்களை ஏற்றுகின்றன. எச். டி. எம். எல் இடுகையை தபால் மூலம் ஸ்கிராப் செய்வதற்குப் பதிலாக, வேர்ட்பிரஸின் உள்ளமைக்கப்பட்ட ஜே. எஸ். ஓ. என் எண்ட் பாயிண்டுகள் மற்றும் எக்ஸ். எம். எல் தள வரைபடங்களை சி. எம். எஸ் பட்டியலிலிருந்து நேரடியாக முழு தெளிவுத்திறன் கொண்ட ஊடகத்தை கணக்கிட வினவுகின்றன.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">சோர்ஸ் _ யுஆர்எல் மற்றும் ஒரிஜினல் _ இமேஜிற்கான வினவல்/டபிள்யூபி-ஜேஸன்/டபிள்யூபி/வி2/மீடியா</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      பெரும்பாலான பொது வேர்ட்பிரஸ் நிறுவல்கள் REST API ஐ இங்கு வெளிப்படுத்துகின்றன <code>/wp-json/wp/v2/media</code>. ஜேஎஸ்ஓஎன் வரிசையில் உள்ள ஒவ்வொரு உருப்படியும் கொண்டுள்ளது <code>source_url</code> (பொதுவாக முழு அல்லது <code>-scaled</code> URL) கூட்டல் a <code>media_details</code> பொருள். வேர்ட்பிரஸ் 5.3 + ஒரு பொருளை உருவாக்கிய போது <code>-scaled</code> பதிப்பு, <code>media_details.original_image</code> அதே பதிவேற்ற கோப்புறையின் உள்ளே சரியாக முத்திரையிடப்படாத கோப்பு பெயரைப் பதிவு செய்கிறது.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -s "https://example.com/wp-json/wp/v2/media?per_page=100&amp;page=1"   | jq -r '.[] | .source_url as $src | if .media_details.original_image then ($src | sub("[^/]+$"; .media_details.original_image)) else $src end'</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      சரிபார்க்கவும் <code>X-WP-TotalPages</code> பெரிய நூலகங்களை பக்கவாட்டில் இணைக்க தலைப்பு, அல்லது அவற்றுடன் வடிகட்டவும் <code>?parent=POST_ID</code> ஒரு கட்டுரையின் ஊடகத்திற்கு. REST அணுகல் HTTP 401 அல்லது 403 ஐத் தந்தால், அதற்கு பதிலாக XML இறுதிப் புள்ளிகளைப் பயன்படுத்தவும்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">எக்ஸ்எம்எல் தள வரைபடங்கள், இணைப்பு பக்கங்கள் மற்றும் ஆர்எஸ்எஸ் ஊட்டங்களை சரிபார்க்கிறது</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>வேர்ட்பிரஸ் கோர் மற்றும் எஸ்சிஓ தள வரைபடங்கள்ஃ</strong> ஆய்வு செய்யுங்கள். <code>/wp-sitemap.xml</code> அல்லது <code>/sitemap_index.xml</code> (Yoast எஸ்சிஓ மற்றும் தரவரிசை கணிதம்). இடுகை தள வரைபடங்கள் அடிக்கடி அடங்கும் <code>&lt;image:loc&gt;</code> வெட்டப்படாத சிறப்பு படங்களை சுட்டிக்காட்டும் குறிச்சொற்கள், அதே நேரத்தில் <code>attachment-sitemap.xml</code> தனித்துவமான ஊடக பக்கங்களை பட்டியலிடுகிறது.</li>
+      <li><strong>இணைப்பு இணைப்புகள்ஃ</strong> வருகை தருதல் <code>https://example.com/?attachment_id=1234</code> பெரும்பாலும் வெட்டப்படாததை வழங்குகிறது <code>&lt;a href&gt;</code> இணைப்பு அல்லது <code>og:image</code> மாஸ்டர் கோப்பை நேரடியாக சுட்டிக்காட்டும் மெட்டா குறிச்சொல்.</li>
+      <li><strong>ஆர்எஸ்எஸ் மற்றும் அணு ஊட்டங்கள்ஃ</strong> சேர்க்கவும். <code>/feed/</code> எந்தவொரு இடுகை அல்லது வகை URL க்கு; சிண்டிகேஷன் ஊட்டங்கள் பெரும்பாலும் முழு அளவிலான கோப்புகளை உட்பொதிக்கின்றன <code>&lt;media:content&gt;</code> அல்லது <code>&lt;enclosure&gt;</code> வலை கருப்பொருள் அவற்றை ஆக்ரோஷமாக வளர்க்கும்போது கூட குறிச்சொற்கள்.</li>
+    </ul>
+  </section>
+
+  <section id="recover-wordpress-images-server-side" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. காப்புப்பிரதிகள், டபிள்யூபி-சிஎல்ஐ மற்றும் போஸ்ட்மெட்டா ஆகியவற்றிலிருந்து அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுக்கவும்.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      மீட்பு அல்லது இடம்பெயர்வு போது நீங்கள் சேவையகத்தை கட்டுப்படுத்தும்போது, URL களை யூகிப்பதற்குப் பதிலாக மாஸ்டர் சேவையக பக்கத்தை பிரித்தெடுக்கவும். <a href="/ta/blog/website-image-inventory" style="color: #38bdf8;">வலைத்தளப் பட சரக்கு வழிகாட்டி</a> மற்றும் <a href="/ta/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">வலைத்தள இடம்பெயர்வு படம் கியூஏ சரிபார்ப்பு பட்டியல்</a> துவக்கத்திற்கு முன்.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">வினவுதல் _ டபிள்யூபி _ இணைப்பு _ மெட்டாடேட்டா மற்றும் டபிள்யூபி-சிஎல்ஐ வழியாக மூலங்களை ஏற்றுமதி செய்தல்</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      வேர்ட்பிரஸ் ஒவ்வொரு பதிவேற்றத்தையும் உள்ளே கண்காணிக்கிறது <code>wp_postmeta</code> இரண்டு விசைகளைப் பயன்படுத்துதல்ஃ <code>_wp_attached_file</code> (முதன்மை அல்லது தொடர்புடைய பாதை <code>-scaled</code> கோப்பு) மற்றும் <code>_wp_attachment_metadata</code> (ஒரு வரிசைப்படுத்தப்பட்ட PHP வரிசை கொண்டுள்ளது <code>file</code>, <code>original_image</code>, மற்றும் பதிவு செய்யப்பட்ட அனைத்தும் <code>sizes</code>). எஸ்எஸ்எச் மற்றும் டபிள்யூபி-சிஎல்ஐ அணுகல் மூலம், இடைநிலை பயிர்களை நகலெடுப்பதற்குப் பதிலாக உண்மையான அசல் பாதைகளை சுத்தமாக பட்டியலிடலாம்ஃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Print true original file path for every image attachment via WP-CLI
+wp eval '
+$ids = get_posts(["post_type" =&gt; "attachment", "post_mime_type" =&gt; "image", "posts_per_page" =&gt; -1, "fields" =&gt; "ids"]);
+foreach ($ids as $id) {
+  $meta = wp_get_attachment_metadata($id);
+  $orig = function_exists("wp_get_original_image_path") ? wp_get_original_image_path($id) : get_attached_file($id);
+  if ($orig &amp;&amp; file_exists($orig)) echo $orig . PHP_EOL;
+}
+' &gt; original-images.txt</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      நிலையான காப்புப்பிரதிக்கான மூல ஷெல் அணுகல் மட்டுமே உங்களிடம் இருந்தால் <code>wp-content/uploads/</code> பிஎச்பி அல்லது மைஎஸ்கியூஎல் இல்லாமல், நீங்கள் காப்பகப்படுத்துவதற்கு முன்பு உருவாக்கப்பட்ட சிறுபடங்கள் மற்றும் அளவிடப்பட்ட நகல்களை விலக்கலாம். <code>find</code> மற்றும் <code>rsync</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>find wp-content/uploads -type f -regextype posix-extended   -iregex '.*.(jpe?g|png|gif|webp|avif)$'   ! -iregex '.*-([0-9]+x[0-9]+|scaled|rotated|e[0-9]{10,14}).(jpe?g|png|gif|webp|avif)$'   &gt; filtered-originals.txt</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ஆப்டிமைசர் காப்புப்பிரதி அடைவுகள் மற்றும் வலை காப்பகங்களை சரிபார்க்கிறது</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      இழப்பு உகப்பாக்கிகள் பெரும்பாலும் முன்கூட்டியே சுருக்கப்பட்ட கோப்புகளை உள்ளே சேமித்து வைக்கின்றன. <code>ShortpixelBackups/</code>, <code>ew-backup/</code>, <code>backup-originals/</code>, அல்லது அப்ட்ராஃப்ட் பிளஸ் <code>uploads.zip</code> காப்பகங்கள். அசல் ஆவணங்கள் பல ஆண்டுகளுக்கு முன்பு அகற்றப்பட்டிருந்தால், வேபேக் மெஷின் சிடிஏக்ஸ் ஏபிஐ (<code>web.archive.org/cdx/search/cdx?url=example.com/wp-content/uploads/*&amp;output=json</code>) காப்பகப்படுத்தப்படாத நகல்களுக்காக.
+    </p>
+  </section>
+
+  <section id="bulk-recovery-and-verification-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. மொத்த சரிபார்ப்பு, கருவி மற்றும் முறை ஒப்பீடு</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      வேட்பாளர் URLகளை சேகரித்த பிறகு, உள்ளூர் கோப்புறைகளை மேல் எழுதுவதற்கு முன்பு அல்லது புதிய CMS க்குள் இறக்குமதி செய்வதற்கு முன்பு ஒவ்வொரு கோப்பையும் சரிபார்க்கவும். HTTP ஐ அனுப்பவும் <code>HEAD</code> உறுதிப்படுத்துவதற்கான கோரிக்கைகள் <code>HTTP 200</code> அந்தஸ்து, ஒரு <code>image/*</code> <code>Content-Type</code>, மற்றும் ஒரு கண்டிப்பாக பெரிய <code>Content-Length</code> சிறுபடத்தை விடஃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk-scaled.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      ஸ்கிரிப்ட்கள் இல்லாமல் பல பக்கங்களில் அசல் வேர்ட்பிரஸ் படங்களை மீட்டெடுக்க, எந்த பொது URL ஐயும் ஒட்டவும் <a href="/ta/image-downloader" style="color: #38bdf8;">படப் பதிவிறக்கக் கருவி</a> மீது <a href="/ta/" style="color: #38bdf8;">imagedownloader.org</a> குறைந்தபட்ச பிக்சல் அகலத்தால் வடிகட்டவும். அங்கீகரிக்கப்பட்ட தளங்கள் அல்லது வூ காமர்ஸ் பட்டியல்களுக்கு, எங்களைப் பயன்படுத்தவும் <a href="/ta/chrome-extension" style="color: #38bdf8;">குரோம் நீட்டிப்பு</a> அல்லது <a href="/ta/firefox-extension" style="color: #38bdf8;">பயர்பாக்ஸ் சேர்க்கை</a> டிஓஎம்/ஐ தீர்க்க<code>srcset</code> யுஆர்எல் மற்றும் ஏற்றுமதி ஒரு ஜிப் (மேல் தொகுதி வரம்புகள்) <a href="/ta/pricing" style="color: #38bdf8;">ப்ரோ விலை நிர்ணயம்</a>).
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">மீட்பு முறை</th>
+            <th style="padding: 13px 16px;">அணுகல் தேவை</th>
+            <th style="padding: 13px 16px;">புறவழிச்சாலைகள் <code>-scaled</code></th>
+            <th style="padding: 13px 16px;">சிறந்த பயன்பாட்டு வழக்கு</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">சஃபிக்ஸ் &amp; சி. டி. என் ஸ்ட்ரிபிங்</td>
+            <td style="padding: 12px 16px;">பொது URL மட்டும்</td>
+            <td style="padding: 12px 16px;">ஆம் (தோற்றம் அப்படியே இருந்தால்)</td>
+            <td style="padding: 12px 16px;">தனிப்பட்ட வலைப்பதிவு இடுகைகள் மற்றும் ஜெட் பேக் தளங்கள்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">டபிள்யூபி ரெஸ்ட் ஏபிஐ (<code>/wp/v2/media</code>)</td>
+            <td style="padding: 12px 16px;">பொது ஜேஎஸ்ஓஎன் இறுதிப்புள்ளி</td>
+            <td style="padding: 12px 16px;">ஆம் (<code>original_image</code>)</td>
+            <td style="padding: 12px 16px;">தள அளவிலான ஊடக தணிக்கைகள் மற்றும் ஸ்கிரிப்ட்கள்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">டபிள்யூபி-சிஎல்ஐ &amp; போஸ்ட்மெட்டா</td>
+            <td style="padding: 12px 16px;">எஸ்எஸ்எச்/டிபி நிர்வாகி</td>
+            <td style="padding: 12px 16px;">100% அதிகாரபூர்வமானது</td>
+            <td style="padding: 12px 16px;">இடம்பெயர்வுகள், சுத்தம் செய்தல் மற்றும் முழு காப்புப்பிரதிகள்</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">உகப்பாக்கி காப்புப்பிரதி கோப்புறைகள்</td>
+            <td style="padding: 12px 16px;">SFTP/சேவையக வட்டு</td>
+            <td style="padding: 12px 16px;">நஷ்டத்திற்கு முந்தைய எஜமானரை மீட்டெடுக்கிறது</td>
+            <td style="padding: 12px 16px;">அதிகப்படியான சுருக்கப்பட்ட ஷார்ட் பிக்சல்/இமாஜிஃபை தளங்கள்</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org நீட்டிப்பு</td>
+            <td style="padding: 12px 16px;">உலாவி அமர்வு</td>
+            <td style="padding: 12px 16px;">மிகப்பெரிய டிஓஎம்/யூஆர்எல் தீர்க்கிறது</td>
+            <td style="padding: 12px 16px;">அங்கீகரிக்கப்பட்ட காட்சியகங்கள் மற்றும் மொத்த ஜிப்</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-missing-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. காணாமல் போன அசல், 404கள் மற்றும் வெப் பி மறுவரையறைகளை சரிசெய்வது</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      சரியான ரெஜெக்ஸ் விதிகளுடன் கூட, சேவையக உள்ளமைவுகள் மற்றும் சுத்தம் செய்யும் செருகுநிரல்கள் மீட்பில் தலையிடலாம். இந்த நான்கு தோல்வி முறைகளை கவனிக்கவும்ஃ
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">புரோ உதவிக்குறிப்புஃ எப்போது <code>-scaled</code> உயிர் பிழைத்திருக்கும் ஒரே கோப்பு இதுதானா?</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        இம்சானிட்டி, ஷார்ட் பிக்சல் அல்லது தனிப்பயன் போன்ற செருகுநிரல்கள் <code>big_image_size_threshold</code> வடிகட்டிகள் வட்டு இடத்தை சேமிக்க முத்திரையிடப்படாத எஜமானரை மேல் எழுதலாம் அல்லது தூய்மைப்படுத்தலாம். அகற்றப்பட்டால் <code>-scaled</code> திரும்பும் <code>HTTP 404</code>, மீண்டும் விழும் <code>-scaled</code> (2560பிஎக்ஸ்) அல்லது <code>-2048x...</code> சொத்தை நிராகரிப்பதை விட மாறுபாடு, அது ஒரு சாப்ட்-404 எச். டி. எம். எல் திருப்பி அனுப்பும் நிலை அல்ல என்பதை சரிபார்க்கவும் <code>200</code>.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong><code>.jpg</code> வெப் பி பைட்டுகளை URL பதிவிறக்குகிறதுஃ</strong> என்ஜின்க்ஸ் அல்லது அப்பாச்சி மீண்டும் எழுதும் விதிகள் உலாவியின் திறனை ஆய்வு செய்கின்றன. <code>Accept: image/avif,image/webp,*/*</code> தலைப்பு மற்றும் அமைதியாக ஒரு வெப். பி பேலோடை மாற்றவும். மூலமான ஜே. பி. இ. ஜி அல்லது பி. என். ஜி ஐ சி. யு. ஆர். எல் இல் கட்டாயப்படுத்துங்கள் <code>-H "Accept: image/jpeg,image/png,*/*"</code>.</li>
+      <li><strong>HTTP 403 ஹாட்லிங்க் பாதுகாப்புஃ</strong> நிர்வகிக்கப்பட்ட வேர்ட்பிரஸ் புரவலன்கள் பொருந்தாத நேரடி கோரிக்கைகளைத் தடுக்கின்றன <code>Referer</code> தலைப்பு. கடந்து செல்லுங்கள் <code>-e "https://target-site.com/"</code> உங்கள் செயலில் உள்ள உலாவி அமர்வுக்குள் சி. யு. ஆர். எல் அல்லது பதிவிறக்கம் செய்யுங்கள்.</li>
+      <li><strong>ஏற்றப்பட்ட S3 அல்லது R2 மீடியா வாளிகள்ஃ</strong> டபிள்யூபி ஆஃப்லோட் மீடியா போன்ற செருகுநிரல்கள் கோப்புகளை இங்கிருந்து நகர்த்துகின்றன <code>/wp-content/uploads/</code> கிளவுட்ஃப்ரண்ட், அமேசான் எஸ்3, அல்லது கிளவுட்ஃப்ளேர் ஆர்2 ஆகியவற்றுக்கும் இதைப் பயன்படுத்துங்கள். <code>-WxH</code> மற்றும் <code>-scaled</code> கையொப்பமிடப்பட்ட கிளவுட்ஃபிரண்ட் வினவல் சரங்கள் இல்லாவிட்டால், வாளி பாதையில் விதிகளை அகற்றுதல் (<code>?Signature=</code>) திருத்தங்களைத் தடுக்கவும்.</li>
+      <li><strong>தனிப்பயன் ஏற்றுதல் பாதைகள்ஃ</strong> பாதுகாப்பு கடினப்படுத்தப்பட்ட வேர்ட்பிரஸ் தளங்களின் பெயர் மாற்றம் <code>wp-content/uploads</code> க்கு <code>/media/</code> அல்லது <code>/assets/</code> மூலம் <code>UPLOADS</code> மாறிலிகள்; உறவினர் ஆய்வு <code>YYYY/MM/filename</code> கோப்புறையின் பெயரை கண்டிப்பாக நம்புவதை விட வடிவம்.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>சிறுபட URL இலிருந்து அசல் வேர்ட்பிரஸ் படங்களை நான் எவ்வாறு மீட்டெடுப்பது?</summary>
+        <p>- 300x200 அல்லது-1024x683 போன்ற பின்வரும் பரிமாண பின்னொட்டு உள்ள கோப்பு நீட்டிப்புக்கு உடனடியாக முன்பு அகற்றவும்/wp-உள்ளடக்கம்/பதிவேற்றங்கள் /. இதன் விளைவாக வரும் கோப்பு பெயர் இன்னும்-அளவிடப்பட்ட நிலையில் முடிவடைந்தால், அகற்றப்பட்ட-அளவிடப்பட்ட அதே போல் மூல சேவையகத்திலிருந்து முழு வெட்டப்படாத பதிவேற்றத்தைக் கோரவும்.</p>
+      </details>
+
+      <details>
+        <summary>நீக்குதல்-அளவிடுதல் ஏன் சில நேரங்களில் 404 கண்டுபிடிக்கப்படாத பிழையைத் தருகிறது?</summary>
+        <p>வேர்ட்பிரஸ் 5.3 + முத்திரையிடப்படாத மாஸ்டர்-அளவிடப்பட்ட வழித்தோன்றலுடன் இயல்பாகவே வைத்திருக்கும்போது, இம்சானிட்டி அல்லது ஹோஸ்ட் க்ளீனப் ஸ்கிரிப்ட்கள் போன்ற வட்டு-சேமிப்பு செருகுநிரல்கள் பெரும்பாலும் அசல் பதிவேற்றத்தை நீக்குகின்றன. அப்படியானால்,-அளவிடப்பட்ட 2560பிஎக்ஸ் கோப்பு சேவையகத்தில் உகப்பாக்க காப்புப்பிரதி இல்லாவிட்டால் இன்னும் வழங்கப்பட்ட மிக உயர்ந்த தெளிவுத்திறனாக இருக்கும்.</p>
+      </details>
+
+      <details>
+        <summary>ஜெட் பேக் அல்லது கிளவுட்ஃப்ளேர் URL ஐ மாற்றியமைக்கும்போது அசல் வேர்ட்பிரஸ் படங்களை நான் எவ்வாறு கண்டுபிடிப்பது?</summary>
+        <p>ப்ராக்ஸி முன்னொட்டுகள் https://i0.wp.com/ மற்றும் ஜெட் பேக்கிற்கான'ரீசைஸ் = அல்லது'ஃபிட் = போன்ற வினவல் அளவுருக்கள் அல்லது கிளவுட்ஃப்ளேர் பட மறுஅளவிடுதலுக்கான/சிடிஎன்-சிசிஐ/இமேஜ் /.../பிரிவுகளை அகற்றவும். நீங்கள் சுத்தமான/டபிள்யூபி-உள்ளடக்கம்/பதிவேற்றங்கள்/யுஆர்எல் வைத்தவுடன், எந்த-டபிள்யூஎக்ஸ்எச் அல்லது-அளவிடப்பட்ட பின்னொட்டுகளையும் அகற்றவும்.</p>
+      </details>
+
+      <details>
+        <summary>வேர்ட்பிரஸ் ரெஸ்ட் ஏபிஐ அச்சிடப்படாத அசல் கோப்பு பெயரை வெளிப்படுத்த முடியுமா?</summary>
+        <p>ஆம். பொது இணைப்புகளுக்கு சோர்ஸ் _ யுஆர்எல் மற்றும் மீடியா _ விவரங்களை வினவுதல்/டபிள்யூபி-ஜ்சோன்/டபிள்யூபி/வி2/மீடியா காட்டுகிறது. வேர்ட்பிரஸ் ஒரு அளவிடப்பட்ட நகலை உருவாக்கும்போது, media_details.original_image புலம் அதே பதிவேற்ற கோப்பகத்திற்குள் முத்திரையிடப்படாத மாஸ்டரின் சரியான கோப்பு பெயரை சேமிக்கிறது.</p>
+      </details>
+
+      <details>
+        <summary>வேர்ட்பிரஸ் சர்வர் காப்புப்பிரதி அல்லது இடம்பெயர்வு போது சிறு நகங்களைப் பதிவிறக்குவதைத் தவிர்ப்பது எப்படி?</summary>
+        <p>டபிள்யூபி _ அட்டாச்மென்ட் _ மெட்டாடேட்டாவில் கண்காணிக்கப்பட்ட பதிவுசெய்யப்பட்ட அசல் கோப்புகளை மட்டுமே ஏற்றுமதி செய்ய டபிள்யூபி _ கெட் _ ஒரிஜினல் _ இமேஜ் _ பாத் () உடன் டபிள்யூபி-சிஎல்ஐ ஐப் பயன்படுத்தவும் அல்லது புதிய ஹோஸ்டில் டபிள்யூபி மீடியாவை மீண்டும் உருவாக்குவதற்கு முன்பு பொருத்தமான-டபிள்யூஎக்ஸ்எச்,-அளவிடப்பட்ட மற்றும்-சுழற்றப்பட்ட கோப்பு பெயர்களை விலக்க கண்டுபிடிப்புடன் நிலையான காப்புப்பிரதியை வடிகட்டவும்.</p>
+      </details>
+
+      <details>
+        <summary>ஒரு வேர்ட்பிரஸ். ஜே. பி. ஜி URL ஏன் எனது உலாவியில் ஒரு வெப். பி கோப்பாக சேமிக்கிறது?</summary>
+        <p>உகப்பாக்கம் செருகுநிரல்கள் என்ஜின்எக்ஸ் அல்லது கிளவுட்ஃப்ளேர் அமைப்பை ஏற்பு கோரிக்கை தலைப்பை ஆய்வு செய்வதற்கும், அசல். ஜே. பி. ஜி URL இன் கீழ் வெப். பி பைட்டுகளை வழங்குவதற்கும் அமைக்கின்றன. நீங்கள் உண்மையான ஜே. பி. இ. ஜி பைனரியை மீட்டெடுக்க முடியும்ஃ படம்/ஜே. பி. இ. ஜி, படம்/பி. என். ஜி, */* ஐ சி. யு. ஆர். எல் இல் அனுப்புவதன் மூலம் அல்லது ஏற்றுமதியை imagedownloader.org உடன் மாற்றுவதன் மூலம்.</p>
+      </details>
+
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">நூற்றுக்கணக்கான URL களிலிருந்து மொத்தமாக பதிவிறக்கம் செய்ய வேண்டுமா?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">முழு தெளிவுத்திறன் கொண்ட புகைப்படங்களை பிரித்தெடுக்கவும், வலது கிளிக் செயலிழக்கச் செய்யவும், ஆயிரக்கணக்கான படங்களை சுத்தமான ஜிப் கோப்புகளாக சில நொடிகளில் பதிவிறக்கவும்.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ta/" class="btn btn-primary" style="padding: 12px 28px;">இலவச ஆன்லைன் கருவியைப் பயன்படுத்துங்கள்</a>
+          <a href="/ta/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">குரோம் நீட்டிப்பை நிறுவவும்</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ta/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org லோகோ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ஒரு இலவச பட பதிவிறக்குபவர்-வடிவமைப்பாளர்கள், உருவாக்குநர்கள் மற்றும் ஆராய்ச்சியாளர்களுக்கு எந்த வலைத்தளத்திலிருந்தும் படங்களை மொத்தமாக பதிவிறக்கம் செய்ய ஒரு வலை கருவி மற்றும் உலாவி நீட்டிப்பு. கன்வெர்ட்டர்வோர்டு டூபிடிஎஃப் ஆய்வகங்களால் உருவாக்கப்பட்டது.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="கூகிள் பிளேயில் பட பதிவிறக்கியைப் பதிவிறக்கவும்">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="கூகுள் பிளே ஸ்டோரில் கிடைக்கும்" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">விரிவாக்கங்கள்</div>
+          <ul>
+            <li><a href="/ta/chrome-extension">குரோம் நீட்டிப்பு</a></li>
+            <li><a href="/ta/firefox-extension">பயர்பாக்ஸ் சேர்க்கை</a></li>
+            <li><a href="/ta/edge-extension">விளிம்பு நீட்டிப்பு</a></li>
+            <li><a href="/ta/brave-extension">துணிச்சலான நீட்டிப்பு</a></li>
+            <li><a href="/ta/opera-extension">ஓபரா நீட்டிப்பு</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">சட்டபூர்வமான</div>
+          <ul>
+            <li><a href="/ta/privacy-policy">தனியுரிமைக் கொள்கை</a></li>
+            <li><a href="/ta/terms-of-service">சேவை விதிமுறைகள்</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ஆதரவு</div>
+          <ul>
+            <li><a href="/ta/about">எங்களைப் பற்றி</a></li>
+            <li><a href="/ta/contact">தொடர்பு ஆதரவு</a></li>
+            <li><a href="/ta/pricing">புரோ விலை நிர்ணயம்</a></li>
+            <li><a href="/install">நீட்டிப்பு நிறுவப்பட்டது</a></li>
+            <li><a href="/uninstall">நீட்டிப்பு நிறுவப்படவில்லை</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.</p>
+        <p>தனியுரிமையை மனதில் கொண்டு கட்டப்பட்டது. கண்காணிப்பாளர்கள் இல்லை.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

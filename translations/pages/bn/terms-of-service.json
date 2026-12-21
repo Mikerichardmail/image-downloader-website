@@ -4,12 +4,12 @@
   "sourceLanguage": "en",
   "targetLanguage": "bn",
   "sourceHash": "f3e27327286a82ee8da08d0c2c2f89b0144647fb038361da2d24f24cfdf1d35b",
-  "status": "awaiting_quota",
+  "status": "needs_review",
   "humanReviewed": false,
-  "published": false,
-  "lastmod": "2026-12-16",
+  "published": true,
+  "lastmod": "2026-12-21",
   "createdAt": "2026-12-16T18:47:21.538Z",
-  "updatedAt": "2026-12-20T12:43:05.079Z",
+  "updatedAt": "2026-12-21T04:55:46.286Z",
   "segments": {
     "head:title": {
       "id": "head:title",
@@ -1072,6 +1072,16 @@
       "status": "needs_review",
       "provider": "cloudflare",
       "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "We respect the intellectual property rights of others. Since we do not host any images on our servers (our tool acts solely as a client-side inspect-and-proxy utility), copyright issues typically occur on the source websites. However, if you believe that any content hosted directly on our website or within our extensions infringes your copyright, you may submit a takedown notice under the Digital Millennium Copyright Act (DMCA) to our designated agent at admin@imagedownloader.org. Your notice must include:",
+      "translatedText": "আমরা অন্যের বুদ্ধিবৃত্তিক সম্পত্তির অধিকারকে সম্মান করি। যেহেতু আমরা আমাদের সার্ভারে কোনও ছবি হোস্ট করি না (আমাদের সরঞ্জামটি কেবল ক্লায়েন্ট-সাইড ইন্সপেক্ট-অ্যান্ড-প্রক্সি ইউটিলিটি হিসাবে কাজ করে), তাই কপিরাইটের সমস্যাগুলি সাধারণত উৎস ওয়েবসাইটগুলিতে ঘটে। যাইহোক, আপনি যদি বিশ্বাস করেন যে সরাসরি আমাদের ওয়েবসাইটে বা আমাদের এক্সটেনশনের মধ্যে হোস্ট করা কোনও বিষয়বস্তু আপনার কপিরাইট লঙ্ঘন করে, তাহলে আপনি ডিজিটাল মিলেনিয়াম কপিরাইট অ্যাক্ট (ডি. এম. সি. এ)-এর অধীনে আমাদের মনোনীত এজেন্টের কাছে admin@imagedownloader.org এ একটি প্রত্যাহার বিজ্ঞপ্তি জমা দিতে পারেন। আপনার নোটিশে অবশ্যই অন্তর্ভুক্ত থাকতে হবেঃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
     }
-  }
+  },
+  "failedAttempts": 0
 }

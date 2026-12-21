@@ -1,0 +1,1177 @@
+{
+  "routePath": "/bulk-image-downloader",
+  "sourceFile": "bulk-image-downloader.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "te",
+  "sourceHash": "0c8e624308b4071c8405fcc8699093ba5c489e04bde618b8f9d5d2295eb4e953",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-21",
+  "createdAt": "2026-12-21T05:14:00.159Z",
+  "updatedAt": "2026-12-21T05:21:10.641Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "ఉచితం.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "ప్రో లైఫ్టైమ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.itemListElement[0].name": {
+      "id": "jsonld:3.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "హోమ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "కంటెంట్కు దాటవేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org లోగో",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "హోమ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "చిత్ర డౌన్లోడర్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "పొడిగింపులు ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "క్రోమ్ పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ఫైర్ఫాక్స్ పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "అంచు పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "సాహసోపేతమైన పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ఒపేరా పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "మొబైల్ యాప్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "ధరల పెంపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "బ్లాగ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "గురించి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "ప్రో పొందండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime ($9.99)",
+      "translatedText": "ప్రో లైఫ్టైమ్ పొందండి ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Get started for free or unlock the full power of ImageMaster Pro.",
+      "translatedText": "ఉచితంగా ప్రారంభించండి లేదా ఇమేజ్మాస్టర్ ప్రో యొక్క పూర్తి శక్తిని అన్లాక్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "ఉచిత సంస్కరణ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": " Responsive visual image gallery preview",
+      "translatedText": " ప్రతిస్పందించే విజువల్ ఇమేజ్ గ్యాలరీ ప్రివ్యూ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Install Free Extension",
+      "translatedText": "ఉచిత పొడిగింపును వ్యవస్థాపించండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "సిఫార్సు చేయబడింది",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "ప్రో అప్గ్రేడ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "ఉచిత + లో ప్రతిదీ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Unlimited scans & downloads",
+      "translatedText": "అపరిమిత స్కాన్లు & డౌన్లోడ్లు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": " (no caps)",
+      "translatedText": " (టోపీలు లేవు)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "హెచ్. డి. చిత్ర పరిష్కారాలుః",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " Instagram, Amazon, Pinterest, Shopify",
+      "translatedText": " ఇన్స్టాగ్రామ్, అమెజాన్, పిన్టెస్ట్, షాపిఫై",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "స్వయంచాలకంగా స్క్రోల్ చేయండిః",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " Save WebP as JPG or PNG",
+      "translatedText": " వెబ్పిని జెపిజి లేదా పిఎన్జిగా భద్రపరుచుకోండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "అన్నీ ఎంచుకోండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org లోగో",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "డిజైనర్లు, డెవలపర్లు మరియు పరిశోధకుల కోసం ఉచిత బల్క్ ఇమేజ్ డౌన్లోడ్ వెబ్ సాధనం మరియు బ్రౌజర్ పొడిగింపు. కన్వర్టర్వర్డ్ టూపిడిఎఫ్ ల్యాబ్స్ రూపొందించింది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "గూగుల్ ప్లేలో ఇమేజ్ డౌన్లోడర్ను డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "గూగుల్ ప్లే స్టోర్లో పొందండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "పొడిగింపులు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "క్రోమ్ పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ఫైర్ఫాక్స్ యాడ్ఆన్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "అంచు పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "సాహసోపేతమైన పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ఒపేరా పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "చట్టబద్ధమైనది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "గోప్యతా విధానం",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "సేవా నిబంధనలు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "మద్దతు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "మా గురించి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "మద్దతు సంప్రదించండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "ప్రో ధర",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "పొడిగింపు వ్యవస్థాపించబడింది",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "పొడిగింపు వ్యవస్థాపించబడలేదు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. అన్ని హక్కులు రిజర్వు చేయబడ్డాయి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "గోప్యతను దృష్టిలో ఉంచుకుని నిర్మించబడింది. ట్రాకర్లు లేవు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Bulk Image Downloader � Download All Images at Once Free",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్ అన్ని చిత్రాలను ఒకేసారి ఉచితంగా డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "bulk image downloader, download all images from website, save images in bulk, bulk image saver, download images zip",
+      "translatedText": "పెద్దమొత్తంలో ఇమేజ్ డౌన్లోడర్, వెబ్సైట్ నుండి అన్ని చిత్రాలను డౌన్లోడ్ చేయండి, పెద్దమొత్తంలో చిత్రాలను సేవ్ చేయండి, పెద్దమొత్తంలో ఇమేజ్ సేవర్, జిప్ చిత్రాలను డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Bulk Image Downloader � Download All Images at Once Free",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్ అన్ని చిత్రాలను ఒకేసారి ఉచితంగా డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Free bulk image downloader. Download all images from any website at once. Filter by size and format, save as ZIP. Works as extension on Chrome, Firefox & Edge.",
+      "translatedText": "ఉచిత బల్క్ ఇమేజ్ డౌన్లోడర్. ఏ వెబ్సైట్ నుండి అయినా ఒకేసారి అన్ని చిత్రాలను డౌన్లోడ్ చేయండి. పరిమాణం మరియు ఆకృతిని బట్టి ఫిల్టర్ చేయండి, జిప్గా సేవ్ చేయండి. క్రోమ్, ఫైర్ఫాక్స్ & ఎడ్జ్లో పొడిగింపుగా పనిచేస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Bulk Image Downloader � Download All Images at Once",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్ అన్ని చిత్రాలను ఒకేసారి డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Download all images from any website in one click. Works as a Chrome, Firefox & Edge extension. Filter by size and export as ZIP instantly.",
+      "translatedText": "ఏదైనా వెబ్సైట్ నుండి అన్ని చిత్రాలను ఒకే క్లిక్తో డౌన్లోడ్ చేయండి. ఇది క్రోమ్, ఫైర్ఫాక్స్ & ఎడ్జ్ పొడిగింపుగా పనిచేస్తుంది. పరిమాణం ప్రకారం ఫిల్టర్ చేయండి మరియు తక్షణమే జిప్గా ఎగుమతి చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Bulk Image Downloader - ImageMaster",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్-ఇమేజ్మాస్టర్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Save all images from any website directly as a ZIP file. Free and fast browser extension.",
+      "translatedText": "ఏదైనా వెబ్సైట్ నుండి అన్ని చిత్రాలను నేరుగా జిప్ ఫైల్గా సేవ్ చేయండి. ఉచిత మరియు వేగవంతమైన బ్రౌజర్ పొడిగింపు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.name": {
+      "id": "jsonld:1.name",
+      "kind": "jsonld",
+      "sourceText": "How to Bulk Download Images from Any Website",
+      "translatedText": "ఏదైనా వెబ్సైట్ నుండి చిత్రాలను ఎలా పెద్దమొత్తంలో డౌన్లోడ్ చేయాలి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Download all images from any website in one click. Filter by width, height, and format, and save all selected files compiled in a ZIP archive.",
+      "translatedText": "ఏదైనా వెబ్సైట్ నుండి అన్ని చిత్రాలను ఒకే క్లిక్తో డౌన్లోడ్ చేయండి. వెడల్పు, ఎత్తు మరియు ఆకృతి ద్వారా ఫిల్టర్ చేయండి మరియు జిప్ ఆర్కైవ్లో సంకలనం చేయబడిన అన్ని ఎంచుకున్న ఫైల్లను సేవ్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.tool.name": {
+      "id": "jsonld:1.tool.name",
+      "kind": "jsonld",
+      "sourceText": "ImageDownloader Browser Extension",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ బ్రౌజర్ పొడిగింపు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].name": {
+      "id": "jsonld:1.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Install the Extension",
+      "translatedText": "పొడిగింపును వ్యవస్థాపించండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Download all images from any webpage at once using the ImageDownloader extension.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ పొడిగింపును ఉపయోగించి ఏదైనా వెబ్పేజీ నుండి అన్ని చిత్రాలను ఒకేసారి డౌన్లోడ్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].name": {
+      "id": "jsonld:1.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Navigate to the Website",
+      "translatedText": "వెబ్సైట్కు నావిగేట్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].text": {
+      "id": "jsonld:1.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Install ImageDownloader from the Chrome Web Store, Firefox Add-ons, or Microsoft Edge Add-ons.",
+      "translatedText": "క్రోమ్ వెబ్ స్టోర్, ఫైర్ఫాక్స్ యాడ్-ఆన్లు లేదా మైక్రోసాఫ్ట్ ఎడ్జ్ యాడ్-ఆన్ల నుండి ఇమేజ్ డౌన్లోడర్ను ఇన్స్టాల్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[2].name": {
+      "id": "jsonld:1.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Open ImageDownloader",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ను తెరవండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].text": {
+      "id": "jsonld:1.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Open any webpage that contains the images you want to download.",
+      "translatedText": "మీరు డౌన్లోడ్ చేయాలనుకుంటున్న చిత్రాలను కలిగి ఉన్న ఏదైనా వెబ్పేజీని తెరవండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[3].name": {
+      "id": "jsonld:1.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Select and Download",
+      "translatedText": "ఎంచుకోండి మరియు డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[2].text": {
+      "id": "jsonld:1.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Click the ImageDownloader icon in your browser toolbar. All images on the page will appear in a grid.",
+      "translatedText": "మీ బ్రౌజర్ టూల్బార్లోని ఇమేజ్ డౌన్లోడర్ చిహ్నాన్ని నొక్కండి. పేజీలోని అన్ని చిత్రాలు గ్రిడ్లో కనిపిస్తాయి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].name": {
+      "id": "jsonld:2.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "How do I download all images from a website at once?",
+      "translatedText": "వెబ్సైట్ నుండి అన్ని చిత్రాలను ఒకేసారి ఎలా డౌన్లోడ్ చేయాలి?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[3].text": {
+      "id": "jsonld:1.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Select all or specific images, then click Download. They will save to your device as a ZIP file instantly.",
+      "translatedText": "అన్ని లేదా నిర్దిష్ట చిత్రాలను ఎంచుకోండి, ఆపై డౌన్లోడ్ క్లిక్ చేయండి. అవి తక్షణమే మీ పరికరంలో జిప్ ఫైల్గా సేవ్ చేయబడతాయి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].name": {
+      "id": "jsonld:2.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Is there a limit to how many images I can download at once?",
+      "translatedText": "నేను ఒకేసారి ఎన్ని చిత్రాలను డౌన్లోడ్ చేయగలను అనేదానికి పరిమితి ఉందా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Install ImageDownloader, navigate to the webpage containing the images, and click the extension icon. A panel will show every image on the page. Click 'Select All' then 'Download' � all images will be saved to your device as a ZIP file in seconds.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ను ఇన్స్టాల్ చేయండి, చిత్రాలను కలిగి ఉన్న వెబ్పేజీకి నావిగేట్ చేయండి మరియు పొడిగింపు చిహ్నాన్ని నొక్కండి. ఒక ప్యానెల్ పేజీలోని ప్రతి చిత్రాన్ని చూపుతుంది.'అన్నింటిని ఎంచుకోండి'నొక్కండి, ఆపై'డౌన్లోడ్'అన్ని చిత్రాలు సెకన్లలో జిప్ ఫైల్గా మీ పరికరంలో సేవ్ చేయబడతాయి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "There is no hard limit set by ImageDownloader. You can download hundreds of images at once. Very large batches may take a moment to package into a ZIP file depending on your connection speed.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ ద్వారా కఠినమైన పరిమితి సెట్ చేయబడలేదు. మీరు ఒకేసారి వందలాది చిత్రాలను డౌన్లోడ్ చేసుకోవచ్చు. మీ కనెక్షన్ వేగాన్ని బట్టి చాలా పెద్ద బ్యాచ్లు జిప్ ఫైలులోకి ప్యాకేజీ చేయడానికి కొంత సమయం పట్టవచ్చు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].name": {
+      "id": "jsonld:2.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Can I filter images by size when bulk downloading?",
+      "translatedText": "పెద్దమొత్తంలో డౌన్లోడ్ చేస్తున్నప్పుడు నేను చిత్రాలను పరిమాణం ప్రకారం ఫిల్టర్ చేయవచ్చా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].name": {
+      "id": "jsonld:2.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Are bulk downloaded images saved as a ZIP file?",
+      "translatedText": "పెద్దమొత్తంలో డౌన్లోడ్ చేసిన చిత్రాలు జిప్ ఫైల్గా సేవ్ చేయబడుతున్నాయా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader includes a size filter so you can set a minimum image width and height. This lets you skip small icons and ads, and only bulk download the large, high-quality images on the page.",
+      "translatedText": "అవును. ఇమేజ్ డౌన్లోడర్ పరిమాణ వడపోతను కలిగి ఉంటుంది, తద్వారా మీరు కనీస చిత్ర వెడల్పు మరియు ఎత్తును సెట్ చేయవచ్చు. ఇది చిన్న చిహ్నాలు మరియు ప్రకటనలను దాటవేయడానికి మిమ్మల్ని అనుమతిస్తుంది, మరియు పేజీలోని పెద్ద, అధిక-నాణ్యత గల చిత్రాలను మాత్రమే పెద్దమొత్తంలో డౌన్లోడ్ చేసుకోండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. When you download multiple images, ImageDownloader packages them into a ZIP file that downloads to your default downloads folder. You can then extract the ZIP to access all the images.",
+      "translatedText": "అవును. మీరు బహుళ చిత్రాలను డౌన్లోడ్ చేసినప్పుడు, ఇమేజ్ డౌన్లోడర్ వాటిని మీ డిఫాల్ట్ డౌన్లోడ్ల ఫోల్డర్కు డౌన్లోడ్ చేసే జిప్ ఫైల్లో ప్యాకేజీ చేస్తుంది. అప్పుడు మీరు అన్ని చిత్రాలను యాక్సెస్ చేయడానికి జిప్ని వెలికితీయవచ్చు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].name": {
+      "id": "jsonld:2.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Does bulk download work on image-heavy sites like Pinterest or Instagram?",
+      "translatedText": "Pinterest లేదా Instagram వంటి ఇమేజ్-హెవీ సైట్లలో బల్క్ డౌన్లోడ్ పనిచేస్తుందా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[5].name": {
+      "id": "jsonld:2.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "What browsers support the bulk image downloader?",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్కు ఏ బ్రౌజర్లు మద్దతు ఇస్తాయి?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader works on social media platforms and image-heavy sites. Scroll down the page to load more images before opening the extension for the most complete results.",
+      "translatedText": "అవును. ఇమేజ్ డౌన్లోడర్ సోషల్ మీడియా ప్లాట్ఫారమ్లు మరియు ఇమేజ్-హెవీ సైట్లలో పనిచేస్తుంది. పూర్తి ఫలితాల కోసం పొడిగింపును తెరవడానికి ముందు మరిన్ని చిత్రాలను లోడ్ చేయడానికి పేజీని క్రిందికి స్క్రోల్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "ImageDownloader's bulk download feature is available on Google Chrome, Mozilla Firefox, and Microsoft Edge. It works the same way on all three browsers.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ యొక్క భారీ డౌన్లోడ్ ఫీచర్ గూగుల్ క్రోమ్, మొజిల్లా ఫైర్ఫాక్స్ మరియు మైక్రోసాఫ్ట్ ఎడ్జ్లో అందుబాటులో ఉంది. ఇది మూడు బ్రౌజర్లలోనూ అదే విధంగా పనిచేస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.itemListElement[1].name": {
+      "id": "jsonld:3.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Bulk Image Downloader",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "\n          Optimized Bulk Downloader\n        ",
+      "translatedText": "\n          ఆప్టిమైజ్డ్ బల్క్ డౌన్లోడర్\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Bulk Image Downloader - Save All Images At Once",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్-అన్ని చిత్రాలను ఒకేసారి సేవ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "\n            Install Browser Extension\n          ",
+      "translatedText": "\n            బ్రౌజర్ పొడిగింపును వ్యవస్థాపించండి\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Local Scrape Execution",
+      "translatedText": "లోకల్ స్క్రాప్ ఎగ్జిక్యూషన్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "A fast, lightweight solution designed specifically for bulk image scraping. Filter by dimensions and format, and save hundreds of images into a single ZIP archive instantly. Free to use.",
+      "translatedText": "బల్క్ ఇమేజ్ స్క్రాపింగ్ కోసం ప్రత్యేకంగా రూపొందించిన వేగవంతమైన, తేలికపాటి పరిష్కారం. కొలతలు మరియు ఆకృతి ద్వారా ఫిల్టర్ చేయండి మరియు వందలాది చిత్రాలను ఒకే జిప్ ఆర్కైవ్లో తక్షణమే సేవ్ చేయండి. ఉపయోగించడానికి ఉచితం.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Fast ZIP Packing",
+      "translatedText": "వేగవంతమైన జిప్ ప్యాకింగ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Once you filter and select your assets, ImageMaster packages them into a clean, well-structured ZIP archive entirely client-side using JavaScript. This avoids uploading your downloads to third-party databases, ensuring 100% privacy.",
+      "translatedText": "మీరు మీ ఆస్తులను ఫిల్టర్ చేసి, ఎంచుకున్న తర్వాత, ఇమేజ్మాస్టర్ వాటిని జావాస్క్రిప్ట్ ఉపయోగించి పూర్తిగా క్లయింట్-సైడ్గా శుభ్రమైన, బాగా నిర్మించిన జిప్ ఆర్కైవ్లోకి ప్యాకేజీ చేస్తుంది. ఇది మీ డౌన్లోడ్లను మూడవ పార్టీ డేటాబేస్లకు అప్లోడ్ చేయడాన్ని నివారిస్తుంది, 100% గోప్యతను నిర్ధారిస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Unlike online servers that block CORS requests, ImageMaster runs directly inside your active browser tab. This allows it to easily crawl authorized page DOMs, protected CDNs, and session-locked feeds that online web tools cannot access.",
+      "translatedText": "సిఓఆర్ఎస్ అభ్యర్థనలను నిరోధించే ఆన్లైన్ సర్వర్ల మాదిరిగా కాకుండా, ఇమేజ్మాస్టర్ నేరుగా మీ క్రియాశీల బ్రౌజర్ ట్యాబ్ లోపల నడుస్తుంది. ఇది ఆన్లైన్ వెబ్ సాధనాలు యాక్సెస్ చేయలేని అధీకృత పేజీ డిఓఎంలు, రక్షిత సిడిఎన్లు మరియు సెషన్-లాక్ ఫీడ్లను సులభంగా క్రాల్ చేయడానికి అనుమతిస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "Capabilities & Limits",
+      "translatedText": "సామర్థ్యాలు మరియు పరిమితులు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": " Bulk download all detected page assets",
+      "translatedText": " కనుగొనబడిన అన్ని పేజీ ఆస్తులను పెద్దమొత్తంలో డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": " Scan up to 50 images per tab",
+      "translatedText": " ప్రతి ట్యాబ్కు 50 చిత్రాల వరకు స్కాన్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": " Size dimensional filters (width & height)",
+      "translatedText": " పరిమాణ డైమెన్షనల్ ఫిల్టర్లు (వెడల్పు & ఎత్తు)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Download all compiled as ZIP",
+      "translatedText": "జిప్ గా సంకలనం చేసిన అన్నింటినీ డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " Automated scrolling for lazy-loaded assets",
+      "translatedText": " సోమరితనం-లోడ్ చేయబడిన ఆస్తుల కోసం స్వయంచాలక స్క్రోలింగ్",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": " Format filters (PNG, JPG, WEBP, SVG, GIF)",
+      "translatedText": " ఫార్మాట్ ఫిల్టర్లు (పిఎన్జి, జెపిజి, డబ్ల్యుఇబిపి, ఎస్విజి, జిఐఎఫ్)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Bulk format converters:",
+      "translatedText": "బల్క్ ఫార్మాట్ కన్వర్టర్లుః",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime � $9.99",
+      "translatedText": "ప్రో లైఫ్టైమ్ $9,99 పొందండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "How to Bulk Download Website Images",
+      "translatedText": "వెబ్సైట్ చిత్రాలను ఎలా పెద్దమొత్తంలో డౌన్లోడ్ చేయాలి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Scrape every asset on any webpage in under 60 seconds.",
+      "translatedText": "ఏదైనా వెబ్పేజీలోని ప్రతి ఆస్తిని 60 సెకన్లలోపు స్క్రాప్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Open the Page",
+      "translatedText": "పేజీని తెరవండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Filter the Grid",
+      "translatedText": "గ్రిడ్ను ఫిల్టర్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Open the website containing the images you want to save. Scroll down to load any lazy-loaded graphics.",
+      "translatedText": "మీరు సేవ్ చేయాలనుకుంటున్న చిత్రాలను కలిగి ఉన్న వెబ్సైట్ను తెరవండి. ఏదైనా సోమరితనం లోడెడ్ గ్రాఫిక్స్ను లోడ్ చేయడానికి క్రిందికి స్క్రోల్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "Click the ImageMaster icon in your toolbar. Set size dimension thresholds to hide small buttons, icons, or banners.",
+      "translatedText": "మీ సాధనపట్టీలోని ఇమేజ్ మాస్టర్ చిహ్నాన్ని నొక్కండి. చిన్న బటన్లు, చిహ్నాలు లేదా బ్యానర్లు దాచడానికి పరిమాణ పరిమితులను అమర్చండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Click ",
+      "translatedText": "క్లిక్ చేయండి ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Download as ZIP",
+      "translatedText": "జిప్ గా డౌన్లోడ్ చేయండి",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": ", then hit ",
+      "translatedText": ", అప్పుడు నొక్కండి ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Download",
+      "translatedText": "డౌన్లోడ్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Frequently Asked Questions",
+      "translatedText": "తరచుగా అడిగే ప్రశ్నలు",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": ". Your browser compiles and downloads all files as a ZIP instantly.",
+      "translatedText": "మీ బ్రౌజర్ అన్ని ఫైళ్ళను తక్షణమే జిప్గా కంపైల్ చేసి డౌన్లోడ్ చేస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "How do I download all images from a website at once?",
+      "translatedText": "వెబ్సైట్ నుండి అన్ని చిత్రాలను ఒకేసారి ఎలా డౌన్లోడ్ చేయాలి?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Answers to common questions about bulk downloading image assets.",
+      "translatedText": "చిత్ర ఆస్తులను పెద్దమొత్తంలో డౌన్లోడ్ చేయడం గురించి సాధారణ ప్రశ్నలకు సమాధానాలు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Is there a limit to how many images I can download at once?",
+      "translatedText": "నేను ఒకేసారి ఎన్ని చిత్రాలను డౌన్లోడ్ చేయగలను అనేదానికి పరిమితి ఉందా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "There is no hard limit set by ImageDownloader. You can download hundreds of images at once. Very large batches may take a moment to package into a ZIP file depending on your connection speed.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ ద్వారా కఠినమైన పరిమితి సెట్ చేయబడలేదు. మీరు ఒకేసారి వందలాది చిత్రాలను డౌన్లోడ్ చేసుకోవచ్చు. మీ కనెక్షన్ వేగాన్ని బట్టి చాలా పెద్ద బ్యాచ్లు జిప్ ఫైలులోకి ప్యాకేజీ చేయడానికి కొంత సమయం పట్టవచ్చు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Can I filter images by size when bulk downloading?",
+      "translatedText": "పెద్దమొత్తంలో డౌన్లోడ్ చేస్తున్నప్పుడు నేను చిత్రాలను పరిమాణం ప్రకారం ఫిల్టర్ చేయవచ్చా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Yes. ImageDownloader includes a size filter so you can set a minimum image width and height. This lets you skip small icons and ads, and only bulk download the large, high-quality images on the page.",
+      "translatedText": "అవును. ఇమేజ్ డౌన్లోడర్ పరిమాణ వడపోతను కలిగి ఉంటుంది, తద్వారా మీరు కనీస చిత్ర వెడల్పు మరియు ఎత్తును సెట్ చేయవచ్చు. ఇది చిన్న చిహ్నాలు మరియు ప్రకటనలను దాటవేయడానికి మిమ్మల్ని అనుమతిస్తుంది, మరియు పేజీలోని పెద్ద, అధిక-నాణ్యత గల చిత్రాలను మాత్రమే పెద్దమొత్తంలో డౌన్లోడ్ చేసుకోండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Are bulk downloaded images saved as a ZIP file?",
+      "translatedText": "పెద్దమొత్తంలో డౌన్లోడ్ చేసిన చిత్రాలు జిప్ ఫైల్గా సేవ్ చేయబడుతున్నాయా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "Yes. When you download multiple images, ImageDownloader packages them into a ZIP file that downloads to your default downloads folder. You can then extract the ZIP to access all the images.",
+      "translatedText": "అవును. మీరు బహుళ చిత్రాలను డౌన్లోడ్ చేసినప్పుడు, ఇమేజ్ డౌన్లోడర్ వాటిని మీ డిఫాల్ట్ డౌన్లోడ్ల ఫోల్డర్కు డౌన్లోడ్ చేసే జిప్ ఫైల్లో ప్యాకేజీ చేస్తుంది. అప్పుడు మీరు అన్ని చిత్రాలను యాక్సెస్ చేయడానికి జిప్ని వెలికితీయవచ్చు.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Does bulk download work on image-heavy sites like Pinterest or Instagram?",
+      "translatedText": "Pinterest లేదా Instagram వంటి ఇమేజ్-హెవీ సైట్లలో బల్క్ డౌన్లోడ్ పనిచేస్తుందా?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Yes. ImageDownloader works on social media platforms and image-heavy sites. Scroll down the page to load more images before opening the extension for the most complete results.",
+      "translatedText": "అవును. ఇమేజ్ డౌన్లోడర్ సోషల్ మీడియా ప్లాట్ఫారమ్లు మరియు ఇమేజ్-హెవీ సైట్లలో పనిచేస్తుంది. పూర్తి ఫలితాల కోసం పొడిగింపును తెరవడానికి ముందు మరిన్ని చిత్రాలను లోడ్ చేయడానికి పేజీని క్రిందికి స్క్రోల్ చేయండి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "What browsers support the bulk image downloader?",
+      "translatedText": "బల్క్ ఇమేజ్ డౌన్లోడర్కు ఏ బ్రౌజర్లు మద్దతు ఇస్తాయి?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "ImageDownloader's bulk download feature is available on Google Chrome, Mozilla Firefox, and Microsoft Edge. It works the same way on all three browsers.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ యొక్క భారీ డౌన్లోడ్ ఫీచర్ గూగుల్ క్రోమ్, మొజిల్లా ఫైర్ఫాక్స్ మరియు మైక్రోసాఫ్ట్ ఎడ్జ్లో అందుబాటులో ఉంది. ఇది మూడు బ్రౌజర్లలోనూ అదే విధంగా పనిచేస్తుంది.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Install ImageDownloader, navigate to the webpage containing the images, and click the extension icon. A panel will show every image on the page. Click \"Select All\" then \"Download\" � all images will be saved to your device as a ZIP file in seconds.",
+      "translatedText": "ఇమేజ్ డౌన్లోడర్ను ఇన్స్టాల్ చేయండి, చిత్రాలను కలిగి ఉన్న వెబ్పేజీకి నావిగేట్ చేయండి మరియు పొడిగింపు చిహ్నాన్ని నొక్కండి. ఒక ప్యానెల్ పేజీలోని ప్రతి చిత్రాన్ని చూపుతుంది. \"అన్నింటినీ ఎంచుకోండి\" క్లిక్ చేయండి, ఆపై \"డౌన్లోడ్ చేయండి\" అన్ని చిత్రాలు సెకన్లలో జిప్ ఫైల్గా మీ పరికరంలో సేవ్ చేయబడతాయి.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

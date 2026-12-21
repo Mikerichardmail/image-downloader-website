@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:43:06.718Z",
+  "generatedAt": "2026-12-21T05:21:12.447Z",
   "sourceRoutesTotal": 86,
   "indexableSourcePages": 83,
   "excludedNoindexPages": [
@@ -8,13 +8,13 @@
     "/uninstall"
   ],
   "cacheStats": {
-    "total": 21858,
+    "total": 24347,
     "approved": 0,
-    "needsReview": 21858,
+    "needsReview": 24347,
     "draft": 0,
     "failed": 0
   },
-  "missingTranslationsCount": 10,
+  "missingTranslationsCount": 61,
   "languages": [
     {
       "code": "en",
@@ -218,10 +218,10 @@
       "enabled": true,
       "source": false,
       "totalSourcePages": 83,
-      "publishedCount": 82,
-      "pendingReviewCount": 82,
+      "publishedCount": 83,
+      "pendingReviewCount": 83,
       "failedCount": 0,
-      "awaitingQuotaCount": 1,
+      "awaitingQuotaCount": 0,
       "pages": {
         "published": [
           "/about",
@@ -305,7 +305,8 @@
           "/mobile-app",
           "/opera-extension",
           "/pricing",
-          "/privacy-policy"
+          "/privacy-policy",
+          "/terms-of-service"
         ],
         "pendingReview": [
           "/about",
@@ -389,13 +390,12 @@
           "/mobile-app",
           "/opera-extension",
           "/pricing",
-          "/privacy-policy"
+          "/privacy-policy",
+          "/terms-of-service"
         ],
         "draft": [],
         "failed": [],
-        "awaitingQuota": [
-          "/terms-of-service"
-        ]
+        "awaitingQuota": []
       }
     },
     {
@@ -404,10 +404,10 @@
       "enabled": true,
       "source": false,
       "totalSourcePages": 83,
-      "publishedCount": 74,
-      "pendingReviewCount": 74,
-      "failedCount": 2,
-      "awaitingQuotaCount": 1,
+      "publishedCount": 83,
+      "pendingReviewCount": 83,
+      "failedCount": 0,
+      "awaitingQuotaCount": 0,
       "pages": {
         "published": [
           "/about",
@@ -470,6 +470,14 @@
           "/blog/migrate-product-images-without-quality-loss",
           "/blog/pdf-embedded-images-vs-rendered-pages",
           "/blog/photo-downloader-online-free",
+          "/blog/recover-original-wordpress-images",
+          "/blog/responsive-images-srcset-picture",
+          "/blog/reuse-images-from-old-worksheets-for-a-new-quiz",
+          "/blog/shopify-image-backup-guide",
+          "/blog/website-image-inventory",
+          "/blog/website-migration-image-qa-checklist",
+          "/blog/what-is-an-image-downloader",
+          "/blog/why-downloaded-images-look-blurry",
           "/blog",
           "/brave-extension",
           "/bulk-image-downloader",
@@ -482,6 +490,7 @@
           "/",
           "/mobile-app",
           "/opera-extension",
+          "/pricing",
           "/privacy-policy",
           "/terms-of-service"
         ],
@@ -546,6 +555,14 @@
           "/blog/migrate-product-images-without-quality-loss",
           "/blog/pdf-embedded-images-vs-rendered-pages",
           "/blog/photo-downloader-online-free",
+          "/blog/recover-original-wordpress-images",
+          "/blog/responsive-images-srcset-picture",
+          "/blog/reuse-images-from-old-worksheets-for-a-new-quiz",
+          "/blog/shopify-image-backup-guide",
+          "/blog/website-image-inventory",
+          "/blog/website-migration-image-qa-checklist",
+          "/blog/what-is-an-image-downloader",
+          "/blog/why-downloaded-images-look-blurry",
           "/blog",
           "/brave-extension",
           "/bulk-image-downloader",
@@ -558,32 +575,74 @@
           "/",
           "/mobile-app",
           "/opera-extension",
+          "/pricing",
           "/privacy-policy",
           "/terms-of-service"
         ],
         "draft": [],
-        "failed": [
-          "/blog/recover-original-wordpress-images",
-          "/pricing"
-        ],
-        "awaitingQuota": [
-          "/blog/responsive-images-srcset-picture"
-        ]
+        "failed": [],
+        "awaitingQuota": []
       }
     },
     {
       "code": "te",
       "name": "Telugu",
-      "enabled": false,
+      "enabled": true,
       "source": false,
       "totalSourcePages": 83,
-      "publishedCount": 0,
-      "pendingReviewCount": 0,
+      "publishedCount": 22,
+      "pendingReviewCount": 22,
       "failedCount": 0,
       "awaitingQuotaCount": 0,
       "pages": {
-        "published": [],
-        "pendingReview": [],
+        "published": [
+          "/about",
+          "/blog/best-free-image-downloader-tools",
+          "/blog/best-image-downloader-chrome-extensions",
+          "/blog/best-image-downloader-tools-2026",
+          "/blog/bulk-download-images-ecommerce",
+          "/blog/download-all-images-from-pinterest-board",
+          "/blog/download-all-images-from-webpage",
+          "/blog/download-images-from-infinite-scroll-galleries",
+          "/brave-extension",
+          "/bulk-image-downloader",
+          "/chrome-extension",
+          "/contact",
+          "/edge-extension",
+          "/firefox-extension",
+          "/image-downloader-online",
+          "/image-downloader",
+          "/",
+          "/mobile-app",
+          "/opera-extension",
+          "/pricing",
+          "/privacy-policy",
+          "/terms-of-service"
+        ],
+        "pendingReview": [
+          "/about",
+          "/blog/best-free-image-downloader-tools",
+          "/blog/best-image-downloader-chrome-extensions",
+          "/blog/best-image-downloader-tools-2026",
+          "/blog/bulk-download-images-ecommerce",
+          "/blog/download-all-images-from-pinterest-board",
+          "/blog/download-all-images-from-webpage",
+          "/blog/download-images-from-infinite-scroll-galleries",
+          "/brave-extension",
+          "/bulk-image-downloader",
+          "/chrome-extension",
+          "/contact",
+          "/edge-extension",
+          "/firefox-extension",
+          "/image-downloader-online",
+          "/image-downloader",
+          "/",
+          "/mobile-app",
+          "/opera-extension",
+          "/pricing",
+          "/privacy-policy",
+          "/terms-of-service"
+        ],
         "draft": [],
         "failed": [],
         "awaitingQuota": []
