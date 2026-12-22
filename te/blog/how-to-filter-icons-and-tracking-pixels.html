@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Telugu (te) | status: needs_review | humanReviewed: false -->
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>బల్క్ ఎక్స్ట్రాక్షన్ సమయంలో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి | imagedownloader.org</title>
+  <meta name="description" content="పరిమాణ నియమాలు, మైమ్ ఫిల్టర్లు, దేవ్టూల్స్ మరియు సిఎల్ఐ స్క్రిప్ట్లను ఉపయోగించి వెబ్సైట్ చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేసేటప్పుడు చిహ్నాలను ఎలా ఫిల్టర్ చేయాలో మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలో తెలుసుకోండి. ఉచితంగా ప్రయత్నించండి!" />
+  <meta name="keywords" content="ఐకాన్లు మరియు ట్రాకింగ్ పిక్సెల్లను ఎలా ఫిల్టర్ చేయాలి, ట్రాకింగ్ పిక్సెల్లను పెద్దమొత్తంలో డౌన్లోడ్ చేయడం, వెబ్సైట్ ఐకాన్ల ఇమేజ్ డౌన్లోడర్ను మినహాయించడం, 1x1 ట్రాకింగ్ పిక్సెల్లను తొలగించడం, ఇమేజ్ వెలికితీతను శుభ్రపరచడం" />
+  <link rel="canonical" href="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="బల్క్ ఎక్స్ట్రాక్షన్ సమయంలో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి" />
+  <meta property="og:description" content="పరిమాణ నియమాలు, మైమ్ ఫిల్టర్లు, దేవ్టూల్స్ మరియు సిఎల్ఐ స్క్రిప్ట్లను ఉపయోగించి వెబ్సైట్ చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేసేటప్పుడు చిహ్నాలను ఎలా ఫిల్టర్ చేయాలో మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలో తెలుసుకోండి. ఉచితంగా ప్రయత్నించండి!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta property="og:url" content="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="బల్క్ ఎక్స్ట్రాక్షన్ సమయంలో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి" />
+  <meta name="twitter:description" content="పరిమాణ నియమాలు, మైమ్ ఫిల్టర్లు, దేవ్టూల్స్ మరియు సిఎల్ఐ స్క్రిప్ట్లను ఉపయోగించి వెబ్సైట్ చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేసేటప్పుడు చిహ్నాలను ఎలా ఫిల్టర్ చేయాలో మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలో తెలుసుకోండి. ఉచితంగా ప్రయత్నించండి!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "హోమ్",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "బ్లాగ్",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "చిహ్నాలను మరియు పిక్సెల్లను ట్రాక్ చేయడాన్ని ఎలా ఫిల్టర్ చేయాలి",
+        "item": "https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "బల్క్ ఎక్స్ట్రాక్షన్ సమయంలో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి",
+    "description": "పరిమాణ నియమాలు, మైమ్ ఫిల్టర్లు, దేవ్టూల్స్ మరియు సిఎల్ఐ స్క్రిప్ట్లను ఉపయోగించి వెబ్సైట్ చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేసేటప్పుడు చిహ్నాలను ఎలా ఫిల్టర్ చేయాలో మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలో తెలుసుకోండి. ఉచితంగా ప్రయత్నించండి!",
+    "image": "https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/te/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "బల్క్ ఇమేజ్ ఎక్స్ట్రాక్షన్ సమయంలో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి",
+    "description": "పరిమాణ నియమాలు, మైమ్ ఫిల్టర్లు, దేవ్టూల్స్ మరియు సిఎల్ఐ స్క్రిప్ట్లను ఉపయోగించి వెబ్సైట్ చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేసేటప్పుడు చిహ్నాలను ఎలా ఫిల్టర్ చేయాలో మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలో తెలుసుకోండి.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "లేజీ-లోడెడ్ ఇమేజ్ ప్లేస్హోల్డర్లను పరిష్కరించడానికి స్క్రోల్ చేయండి",
+        "text": "పేజీని స్క్రోల్ చేయండి, తద్వారా 1x1 బేస్64 సోమరితనం-లోడ్ స్టబ్స్ ఏదైనా సైజు వడపోత నడిచే ముందు పూర్తి-రిజల్యూషన్ URLలలోకి మారుతాయి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "కనీస అంతర్గత వెడల్పు మరియు ఎత్తు నియమాలను వర్తించండి",
+        "text": "1x1 బీకాన్లు మరియు 16x-64x నావిగేషన్ చిహ్నాలను తొలగించడానికి సహజ వెడల్పు మరియు సహజ ఎత్తు కనిష్టాలను కనీసం 150px నుండి 200px వరకు సెట్ చేయండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ఫైల్-సైజ్ ఫ్లోర్ మరియు యాస్పెక్ట్-రేషియో క్యాప్ను అమలు చేయండి",
+        "text": "ప్రతి చిత్రానికి కనీసం 10 కెబి అవసరం మరియు రెటీనా యుఐ బ్యాడ్జ్లు మరియు 1పిఎక్స్ డివైడర్ స్ట్రిప్స్ను తొలగించడానికి 8:1 కంటే ఎక్కువ ఉన్న తీవ్రమైన కారక నిష్పత్తులను తిరస్కరించండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "మైమ్ రకం, ఫైలు పొడిగింపు మరియు ట్రాకర్ అడ్డు జాబితా ద్వారా వడపోత",
+        "text": ". ico ఫైళ్లు, 1x1 GIFలు, చిన్న ఇన్లైన్ SVGలు మరియు google-analytics.com, doubleclick.net, మరియు facebook.com/tr వంటి విశ్లేషణాత్మక హోస్ట్ పేర్లను మినహాయించండి."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "డెవ్టూల్స్, ప్లే రైట్ లేదా పైథాన్ లో స్వయంచాలకంగా శుభ్రపరచండి",
+        "text": "శుభ్రమైన ఇమేజ్ ఆర్కైవ్ను ఎగుమతి చేయడానికి 10k కంటే పెద్ద ఫిల్టర్లు, ప్లే రైట్ అభ్యర్థన అంతరాయం లేదా పిల్లో పోస్ట్-ప్రాసెసింగ్ స్క్రిప్ట్ను ఉపయోగించండి."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "వెబ్సైట్ చిహ్నాలు మరియు ట్రాకింగ్ పిక్సెల్లను ఏ కనీస చిత్ర కొలతలు ఉత్తమంగా ఫిల్టర్ చేస్తాయి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "కనీస సహజ వెడల్పు మరియు కనీస సహజ ఎత్తు రెండింటినీ 150 పిక్సెల్స్-200 పిక్సెల్స్కు అమర్చడం అనేది సంపాదకీయ సూక్ష్మచిత్రాలు మరియు ఉత్పత్తి ఫోటోగ్రఫీని చెక్కుచెదరకుండా ఉంచుతూ అన్ని 1x1 ట్రాకింగ్ పిక్సెల్స్, 16 పిక్సెల్స్-48 పిక్సెల్స్ నావిగేషన్ ఐకాన్లు మరియు చిన్న రేటింగ్ బ్యాడ్జ్లను తొలగిస్తుంది."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "చిత్రాలను డౌన్లోడ్ చేసే ముందు 1x1 ట్రాకింగ్ పిక్సెల్ను నేను ఎలా గుర్తించగలను?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "డిఓఎంలో చిత్రం యొక్క సహజ వెడల్పు మరియు సహజ ఎత్తును తనిఖీ చేయండి (రెండూ సమానంగా 1 లేదా 0), డెవ్టూల్స్ నెట్వర్క్లో ప్రతిస్పందన పరిమాణాన్ని తనిఖీ చేయండి (సాధారణంగా 1 కెబి కింద), మరియు/ట్ర్,/కలెక్ట్, doubleclick.net, లేదా google-analytics.com వంటి విశ్లేషణాత్మక ముగింపు పాయింట్ల కోసం చూడండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "సోమరితనం ఉన్న వెబ్సైట్లు 1x1 ప్లేస్హోల్డర్ GIF లను మాత్రమే కలిగి ఉన్నట్లు ఎందుకు కనిపిస్తాయి?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "చాలా సైట్లు src లక్షణంలో 1x1 బేస్64 GIF స్టబ్ను ఉంచి, డేటా-src లేదా ఇంటర్సెక్షన్ అబ్జర్వర్ కాల్బ్యాక్ లోపల నిజమైన అధిక-రిజల్యూషన్ URLను వాయిదా వేస్తాయి. మీ పరిమాణ వడపోతను అమలు చేయడానికి ముందు ఎల్లప్పుడూ పేజీని స్క్రోల్ చేయండి లేదా సోమరితనం లక్షణాలను హైడ్రేట్ చేయండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "పెద్ద SVG దృష్టాంతాలు లేదా లోగోలను ఉంచేటప్పుడు నేను చిహ్నాలను ఫిల్టర్ చేయవచ్చా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "అవును. సరిహద్దు-పెట్టె కొలతలను అందించడం ద్వారా ఇన్లైన్ మరియు బాహ్య SVGలను కొలవండి (ఉదాహరణకు, SVGలను> = 200px వెడల్పుతో ఉంచడం) మరియు బటన్, Nav లేదా ఆరియా-హిడెన్ UI కంటైనర్ల లోపల ఉన్న వెక్టర్లను మినహాయించండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "పొడిగింపు లేకుండా క్రోమ్ డెవ్టూల్స్ నెట్వర్క్లో ట్రాకింగ్ పిక్సెల్లను నేను ఎలా మినహాయించగలను?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "నెట్వర్క్ ప్యానెల్ని తెరిచి, IMG ఫిల్టర్ను క్లిక్ చేసి, చిన్న బీకాన్లు మరియు టెలిమెట్రీ అభ్యర్థనలను దాచడానికి-డొమైన్ః *. గూగుల్-analytics.com-డొమైన్ః www.facebook.com వంటి ప్రతికూల డొమైన్ ఫిల్టర్లతో పాటు పెద్దదిః 10k అని టైప్ చేయండి."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ఫైలు పరిమాణం ద్వారా మాత్రమే వడపోత అన్ని UI చిహ్నాలను తొలగిస్తుందా?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "సాధారణంగా, చిన్న 1 కెబి-4 కెబి చిహ్నాలకు అవును, కానీ అధిక-రిజల్యూషన్ పిఎన్జి స్ప్రైట్ షీట్లు లేదా కంప్రెస్ చేయని 3x రెటీనా బ్యాడ్జ్లు 15 కెబికి మించిపోవచ్చు. 10 కెబి ఫైల్-సైజ్ ఫ్లోర్ను 200x200పిఎక్స్ డైమెన్షన్ థ్రెషోల్డ్ మరియు యుఆర్ఎల్ పాత్ మినహాయింపులతో కలపడం చాలా పరిశుభ్రమైన ఫలితాలను అందిస్తుంది."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="te_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/te/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/te/">హోమ్</a></li>
+        <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+        <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+        <li><a href="/te/pricing">ధరల పెంపు</a></li>
+        <li><a href="/te/blog">బ్లాగ్</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>TE</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-filter-icons-and-tracking-pixels" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-filter-icons-and-tracking-pixels" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-filter-icons-and-tracking-pixels" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-filter-icons-and-tracking-pixels" hreflang="te" class="active">తెలుగు (TE)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">పొడిగింపును వ్యవస్థాపించండి</a>
+        <a href="/te/pricing" class="btn btn-outline-cyan">ప్రో పొందండి</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">వర్క్ఫ్లో ఆప్టిమైజేషన్ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలిః క్లీన్ బల్క్ ఇమేజ్ ఎక్స్ట్రాక్షన్ గైడ్</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org బృందం ద్వారా</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>డిసెంబర్ 2026 లో నవీకరించబడింది</span>
+      <span>* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *</span>
+      <span>9 నిమిషాలు చదవండి</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">త్వరిత సమాధానంః చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      నేర్చుకోవడం <strong>చిహ్నాలు మరియు ట్రాకింగ్ పిక్సెల్లను ఎలా ఫిల్టర్ చేయాలి</strong> మూడు పొరల నియమాలకు వస్తుందిః కనీస సహజ కొలతలను అమలు చేయడం (<code>&gt;= 150&times;150px</code> లేదా <code>200&times;200px</code>), ఒక ఫైలు-పరిమాణ నేలను అమర్చండి (<code>&gt;= 10 KB</code>), మరియు బ్లాక్ చేయండి <code>.ico</code> ఫైళ్లు, <code>1&times;1</code> బేస్64 జిఐఎఫ్ లు, మరియు విశ్లేషణ డొమైన్లు. ఈ ఫిల్టర్లను ఆటోమేట్ చేయండి <a href="/te/" style="color: #38bdf8;">imagedownloader.org</a>, మా <a href="/te/image-downloader" style="color: #38bdf8;">ఇమేజ్ డౌన్లోడర్ కార్యస్థలం</a>, డెవ్టూల్స్, లేదా ప్లే రైట్.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">విషయాల పట్టిక</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-noise-pollutes-exports" style="color: #06b6d4; text-decoration: none;">1. ఎందుకు UI చిహ్నాలు మరియు పిక్సెల్స్ ట్రాకింగ్ పెద్ద మొత్తంలో డౌన్లోడ్లను కలుషితం చేస్తాయి</a></li>
+      <li><a href="#extension-and-online-filtering" style="color: #06b6d4; text-decoration: none;">2. పొడిగింపులు మరియు ఆన్లైన్ సాధనాలతో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి</a></li>
+      <li><a href="#devtools-console-filter-script" style="color: #06b6d4; text-decoration: none;">3. క్రోమ్ డెవ్టూల్స్ ద్వారా లైవ్ డిఓఎమ్ &amp; నెట్వర్క్ పొరను ఫిల్టర్ చేయడం</a></li>
+      <li><a href="#cli-and-playwright-filtering" style="color: #06b6d4; text-decoration: none;">4. సిఎల్ఐ పైప్లైన్లలో ఆటోమేటెడ్ ఫిల్టరింగ్ః ప్లే రైట్ &amp; పైథాన్</a></li>
+      <li><a href="#filtering-rules-comparison" style="color: #06b6d4; text-decoration: none;">5. వడపోత నియమాలు మరియు పద్ధతి పోలిక మ్యాట్రిక్స్</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. ఎడ్జ్ కేసులు &amp; ట్రబుల్షూటింగ్ ఫాల్స్ పాజిటివ్స్</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. తరచుగా అడిగే ప్రశ్నలు</a></li>
+    </ul>
+  </div>
+
+  <section id="why-noise-pollutes-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ఎందుకు UI చిహ్నాలు మరియు పిక్సెల్స్ ట్రాకింగ్ పెద్ద మొత్తంలో డౌన్లోడ్లను కలుషితం చేస్తాయి</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఇ-కామర్స్ కేటలాగ్లు, సాస్ ల్యాండింగ్ పేజీలు మరియు వార్తా సైట్లలో, నిజమైన కంటెంట్ ఫోటోగ్రఫీ తరచుగా లోడ్ చేయబడిన చిత్ర అభ్యర్థనలలో 25 శాతం కంటే తక్కువగా ఉంటుంది. ఎగుమతి ముందు నియమాలు లేకుండా, పెద్ద మొత్తంలో జిప్ ఆర్కైవ్ బీకాన్లు, నావిగేషన్ క్రోమ్ మరియు ప్లేస్హోల్డర్ స్టబ్లతో నిండి ఉంటుంది.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      దృశ్య శబ్దం యొక్క నాలుగు వర్గాలు దాదాపు అన్ని వెలికితీత అస్తవ్యస్తతకు కారణమవుతాయిః
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>1x1 ట్రాకింగ్ పిక్సెల్స్ &amp; బీకాన్లుః</strong> మెటా పిక్సెల్, గూగుల్ అనలిటిక్స్, లింక్డ్ఇన్ ఇన్సైట్ ట్యాగ్ మరియు యాడ్ నెట్వర్క్లు అదృశ్యంగా ఉంటాయి. <code>1&times;1</code> GIF లేదా PNG అభ్యర్థనలు (ఉదా. <code>/tr?id=...</code> లేదా <code>/collect</code>) ముద్రలను లాగ్ చేయడానికి.</li>
+      <li><strong>UI మైక్రో-చిహ్నాలు &amp; క్రోమ్ః</strong> చెవ్రాన్స్, స్టార్ రేటింగ్స్, సోషల్ షేర్ బటన్లు మరియు చెల్లింపు బ్యాడ్జ్లు సాధారణంగా విస్తరించి ఉంటాయి. <code>12&times;12px</code> కి <code>48&times;48px</code>, లేదా వరకు <code>128&times;128px</code> రెటీనా వేరియంట్ల కోసం.</li>
+      <li><strong>సోమరితనం-లోడ్ షిమ్మర్స్ &amp; స్పేసర్స్ః</strong> ఫ్రేమ్వర్క్లు తరచుగా 1x1 బేస్64 GIF ని ఉంచుతాయి (<code>R0lGODlhAQABAIAAAAAAAP...</code>) లేదా లోపల చిన్న అస్పష్టమైన SVG <code>src</code> నిజమైన URL లో మార్పిడులను స్క్రోలింగ్ చేయడానికి ముందు.</li>
+      <li><strong>ఫేవికాన్స్ &amp; స్ప్రిట్స్ః</strong> బ్రౌజర్ <code>.ico</code> ఫైళ్లు, ఆపిల్ టచ్ ఐకాన్లు మరియు CSS స్ప్రైట్ షీట్లు మెటాడేటా మరియు స్టైల్షీట్లలో ఉంటాయి. మీకు ఉద్దేశపూర్వకంగా బదులుగా బ్రాండ్ ఐకాన్లు కావాలనుకుంటే, మా గైడ్ను చదవండి <a href="/te/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">వెబ్సైట్ లోగోలు, ఫేవికాన్లు మరియు సామాజిక చిత్రాలను డౌన్లోడ్ చేయడం</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఎందుకంటే బ్రౌజర్లు ఒక <code>1&times;1</code> బెకన్ మరియు ఎ <code>4000&times;3000</code> అదే ఇమేజ్ పైప్లైన్ ద్వారా హీరో ఫోటో, తెలుసు <strong>చిహ్నాలు మరియు ట్రాకింగ్ పిక్సెల్లను ఎలా ఫిల్టర్ చేయాలి</strong> ఎగుమతులు గందరగోళంగా ఉండటాన్ని ముందుగానే నిరోధిస్తుంది.
+    </p>
+  </section>
+
+  <section id="extension-and-online-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. పొడిగింపులు మరియు ఆన్లైన్ సాధనాలతో చిహ్నాలను ఎలా ఫిల్టర్ చేయాలి మరియు పిక్సెల్లను ఎలా ట్రాక్ చేయాలి</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      డౌన్లోడ్ చేసిన వందలాది సూక్ష్మచిత్రాలను మానవీయంగా క్రమబద్ధీకరించడం వల్ల సమయం వృధా అవుతుంది. స్మార్ట్ ఎక్స్ట్రాక్టర్ను ఉపయోగించడం వల్ల మీ జిప్ని నిర్మించే ముందు UI క్రోమ్ మరియు మెమరీలోని బీకాన్లను తిరస్కరించవచ్చు.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">దశ 1: సహజ పరిమాణం మరియు ఫైల్-పరిమాణ పరిమితులను అమలు చేయండి</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మనతో లక్ష్య పేజీని తెరవండి <a href="/te/chrome-extension" style="color: #38bdf8;">క్రోమ్ పొడిగింపు</a> లేదా <a href="/te/firefox-extension" style="color: #38bdf8;">ఫైర్ఫాక్స్ పొడిగింపు</a>, లేదా ఒక పబ్లిక్ యుఆర్ఎల్ను అతికించండి <a href="/te/" style="color: #38bdf8;">imagedownloader.org</a>మూడు ఫిల్టర్లను వర్తించండిః
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>కనీస వెడల్పు మరియు ఎత్తు (150పిఎక్స్-200పిఎక్స్):</strong> అంతర్గతంగా వడపోత <code>naturalWidth</code> మరియు <code>naturalHeight</code>, CSS పరిమాణం కాదు. A <code>200&times;200px</code> నేల 1x1 పిక్సెల్స్, 16x16 గ్లిఫ్లు మరియు చిన్న అవతారాలను తొలగిస్తుంది.</li>
+      <li><strong>10 కెబి ఫైలు పరిమాణం కనీసః</strong> రెటీనా <code>2x</code> చిహ్నాలు తరచుగా రవాణా చేయబడతాయి <code>128&times;128px</code> లేదా <code>192&times;192px</code>, తక్కువ పిక్సెల్ కట్ఆఫ్లను దాటవేయడం. ఫ్లాట్ UI చిహ్నాలు గట్టిగా కుదించబడటం వలన, a <code>10 KB</code> బైట్ మినిమమ్ ఫోటోలను తాకకుండా వాటిని కత్తిరిస్తుంది.</li>
+      <li><strong>యాస్పెక్ట్-రేషియో క్యాప్ః</strong> పైన పేర్కొన్న నిష్పత్తులను తిరస్కరించడం <code>8:1</code> 1px క్షితిజ సమాంతర విభజనలు మరియు సన్నని ప్రవణత బార్లు పడిపోతాయి.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">దశ 2: మైమ్ రకం, ఆకృతి &amp; URL మార్గం ద్వారా ఫిల్టర్ చేయండి</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      తరువాత, లోపల ఆకృతి మార్పిడులను మెరుగుపరచండి <a href="/te/image-downloader" style="color: #38bdf8;">ఇమేజ్ డౌన్లోడర్ కార్యస్థలం</a>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ICO &amp; చిన్న GIFలను నిలిపివేయండిః</strong> మినహాయించండి <code>.ico</code> బేషరతుగా మరియు తనిఖీ చేయకుండా ఫేవికాన్లు <code>.gif</code> యానిమేషన్లను సంగ్రహించకపోతే, లెగసీ ట్రాకర్లు ఇప్పటికీ 1x1 GIF లను అందిస్తాయి.</li>
+      <li><strong>SVG వెలికితీతను నియంత్రించండిః</strong> ఆఫ్ చేయండి <code>SVG</code> ఫోటో-ఓన్లీ ఎగుమతుల కోసం, లేదా చిన్న బటన్ చిహ్నాలను పడేసేటప్పుడు పెద్ద రేఖాచిత్రాలను ఉంచడానికి బౌండింగ్ బాక్స్ ద్వారా SVGలను ఫిల్టర్ చేయండి.</li>
+      <li><strong>UI మార్గం కీలక పదాలను నిరోధించండిః</strong> కలిగి ఉన్న URLలను మినహాయించండి <code>/icons/</code>, <code>/favicon</code>, <code>/sprites/</code>, <code>/pixel</code>, లేదా <code>/analytics</code>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">బ్యాచ్ చిట్కాః బహుళ-యుఆర్ఎల్ ఉద్యోగాలలో క్లీన్ ఫిల్టర్లను సంరక్షించడం</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">పెద్ద కేటలాగ్లను వెలికితీసే బృందాలు మా జాబితాను సమీక్షించవచ్చు <a href="/te/pricing" style="color: #38bdf8;">ప్రో ధరల ప్రణాళికలు</a> బ్యాచ్ URL లలో సేవ్ చేయబడిన వడపోత ప్రీసెట్ల కోసం-లేదా మా విస్తృత మార్గదర్శిని చదవండి <a href="/te/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">వెబ్సైట్ల నుండి ఆస్తులను ఎలా డౌన్లోడ్ చేయాలి</a>.</span>
+    </div>
+  </section>
+
+  <section id="devtools-console-filter-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. క్రోమ్ డెవ్టూల్స్ ద్వారా లైవ్ డిఓఎమ్ &amp; నెట్వర్క్ పొరను ఫిల్టర్ చేయడం</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      మొండి పట్టుదలగల సింగిల్-పేజ్ అప్లికేషన్లను డీబగ్ చేసేటప్పుడు లేదా థర్డ్-పార్టీ ట్రాకర్లను మాన్యువల్గా ఆడిట్ చేసేటప్పుడు, బ్రౌజర్ డెవలపర్ టూల్స్ నెట్వర్క్ మరియు డిఓఎం సరిహద్దుల వద్ద ఇమేజ్ పేలోడ్లను తనిఖీ చేయడానికి మరియు ఫిల్టర్ చేయడానికి మిమ్మల్ని అనుమతిస్తుంది.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పద్ధతి A: నెట్వర్క్ ప్యానెల్లో ప్రతికూల డొమైన్ &amp; సైజ్ ఆపరేటర్లు</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ప్రెస్ <code>F12</code> (<code>Cmd+Option+I</code> macOS లో), తెరవండి <strong>నెట్వర్క్</strong> ట్యాబ్, ప్రారంభించండి <strong>కాష్ను నిలిపివేయండి</strong>, ఎంచుకోండి <strong>ఇమ్గ్.</strong> మాత్రను వడపోత చేసి, పేజీని మళ్లీ లోడ్ చేయండి. ఈ క్రింది వడపోత వ్యక్తీకరణను నేరుగా నెట్వర్క్ శోధన పట్టీలో అతికించండిః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>larger-than:10k -domain:*.google-analytics.com -domain:*.doubleclick.net -domain:www.facebook.com -domain:px.ads.linkedin.com -.ico -.svg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      క్రోమ్ డెవ్టూల్స్ స్థానికంగా మూల్యాంకనం చేస్తుంది <code>larger-than:10k</code> బదిలీ చేయబడిన ప్రతిస్పందన బైట్లకు వ్యతిరేకంగా, 43-బైట్ ట్రాకింగ్ GIFలు, 1x1 PNG పిక్సెల్లు మరియు చిన్న UI స్ప్రిట్లను తక్షణమే దాచండి. <code>-domain:</code> మినహాయింపులు ప్రకటన-నెట్వర్క్ బీకాన్లు ఉబ్బిన ట్రాకింగ్ పేలోడ్లను తిరిగి ఇచ్చినప్పటికీ వాటిని కనిపించకుండా ఉంచుతాయి.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పద్ధతి B: క్లీన్ ఇమేజ్ డిస్కవరీ కోసం డెవ్టూల్స్ కన్సోల్ స్క్రిప్ట్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ఐకాన్లు, ఇన్లైన్ బేస్64 స్పేసర్లు మరియు ట్రాకర్ ఎండ్ పాయింట్లను తొలగించేటప్పుడు రెండర్ చేయబడిన డిఓఎమ్ నుండి కంటెంట్ చిత్రాల శుభ్రమైన, ఊహించిన జాబితాను సేకరించడానికి, ఈ స్నిప్పెట్ను క్రింది భాగంలో అమలు చేయండి. <strong>కన్సోల్</strong>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const MIN_WIDTH = 180;
+  const MIN_HEIGHT = 180;
+  const MIN_BYTES = 8192; // 8 KB when Timing-Allow-Origin exposes size
+  const TRACKER_RE = /(google-analytics|doubleclick|facebook.com/tr|linkedin.com/px|bat.bing|analytics|beacon|pixel|1x1)/i;
+  const ICON_PATH_RE = /(/icons?/|/sprites?/|favicon|apple-touch-icon|.ico($|?))/i;
+
+  const sizeMap = new Map(
+    performance.getEntriesByType('resource').map((r) =&gt; [r.name, r.decodedBodySize || r.encodedBodySize || 0])
+  );
+
+  const clean = new Map();
+
+  for (const img of document.querySelectorAll('img')) {
+    const src = img.currentSrc || img.src;
+    if (!src || src.startsWith('data:')) continue;
+    if (TRACKER_RE.test(src) || ICON_PATH_RE.test(src)) continue;
+
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    if (w &lt; MIN_WIDTH || h &lt; MIN_HEIGHT) continue;
+
+    const ratio = w / h;
+    if (ratio &gt; 8 || ratio &lt; 0.125) continue;
+
+    const bytes = sizeMap.get(src) || 0;
+    if (bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES) continue;
+
+    clean.set(src, { width: w, height: h, kb: bytes ? (bytes / 1024).toFixed(1) : 'CORS-hidden' });
+  }
+
+  console.table([...clean.entries()].map(([url, meta]) =&gt; ({ url, ...meta })));
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      తనిఖీ <code>bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES</code> క్లిష్టమైనదిః క్రాస్-ఆరిజిన్ సిడిఎన్లు <code>Timing-Allow-Origin</code> శీర్షిక తిరిగి రావడం <code>0</code> కోసం <code>decodedBodySize</code>కాబట్టి సున్నా విలువలను దాటవేయడం చెల్లుబాటు అయ్యే మూడవ పార్టీ ఫోటోలను రక్షిస్తుంది.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. సిఎల్ఐ పైప్లైన్లలో ఆటోమేటెడ్ ఫిల్టరింగ్ః ప్లే రైట్ &amp; పైథాన్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      షెడ్యూల్ చేయబడిన ఆస్తి బ్యాకప్లను నడుపుతున్న లేదా స్వచ్ఛమైన దృశ్య డేటాసెట్లను నిర్మించే ఇంజనీరింగ్ బృందాలకు, HTTP ప్రతిస్పందన మరియు బైనరీ-హెడర్ పొరల వద్ద వడపోత అనేది సున్నా UI అస్తవ్యస్తత డిస్క్కు చేరుతుందని హామీ ఇస్తుంది.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ట్రాకర్లను నిలిపివేయడం మరియు ప్లే రైట్లో ప్రతిస్పందనలను ఫిల్టర్ చేయడం</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      హెడ్లెస్ ప్లే రైట్ లో, అవుట్గోయింగ్ అభ్యర్థనలను ఇలా అడ్డగించండి <code>page.route()</code> తెలిసిన టెలిమెట్రీ డొమైన్లు బ్యాండ్విడ్త్ను వినియోగించే ముందు వాటిని నిలిపివేయడానికి, ఆపై చిత్రం మైమ్ రకాలు మరియు లోపల పేలోడ్ బైట్ పొడవును ధృవీకరించండి <code>response</code> వినేవారుః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const BLOCKED_HOSTS = ['google-analytics.com', 'doubleclick.net', 'facebook.com', 'ads.linkedin.com', 'clarity.ms'];
+const MIN_BYTES = 10240; // 10 KB minimum
+const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+
+const outDir = './clean-images';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+await page.route('**/*', (route) =&gt; {
+  const url = route.request().url();
+  if (BLOCKED_HOSTS.some((host) =&gt; url.includes(host))) {
+    return route.abort();
+  }
+  return route.continue();
+});
+
+page.on('response', async (res) =&gt; {
+  if (res.status() !== 200 || res.request().resourceType() !== 'image') return;
+  const mime = (res.headers()['content-type'] || '').split(';')[0].trim().toLowerCase();
+  if (!ALLOWED_MIME.has(mime)) return;
+
+  const body = await res.body();
+  if (body.length &lt; MIN_BYTES) return; // Drops 1x1 pixels and tiny UI icons
+
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  const base = path.basename(new URL(res.url()).pathname).replace(/[^a-zA-Z0-9._-]/g, '_') || 'image';
+  const filename = base.endsWith('.' + ext) ? base : `${base}.${ext}`;
+  fs.writeFileSync(path.join(outDir, filename), body);
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">పైథాన్ &amp; దిండుతో పోస్ట్-డౌన్లోడ్ క్లీనప్</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      మీరు ఇప్పటికే ఒక డైరెక్టరీని ప్రతిబింబించినట్లయితే <code>wget</code> లేదా ఫిల్టర్ చేయని స్క్రాప్ను వారసత్వంగా పొంది, ఒక చిన్న పైథాన్ స్క్రిప్ట్ను ఉపయోగించండి <code>Pillow</code> కంటే చిన్నదిగా ఉన్న ఏదైనా డౌన్లోడ్ చేసిన ఫైలును నిర్బంధించడానికి <code>200&times;200px</code> లేదా <code>10 KB</code>- మరియు సృష్టించడంపై మా గైడ్ను తనిఖీ చేయండి <a href="/blog/website-image-inventory" style="color: #38bdf8;">వెబ్సైట్ చిత్ర జాబితా</a> మిగిలి ఉన్న వాటిని ఆడిట్ చేయడానికిః
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, UnidentifiedImageError
+
+src_dir = Path('./raw-images')
+junk_dir = Path('./filtered-junk')
+junk_dir.mkdir(exist_ok=True)
+
+for file in src_dir.iterdir():
+    if not file.is_file():
+        continue
+    if file.suffix.lower() in {'.ico', '.cur'} or file.stat().st_size &lt; 10240:
+        file.rename(junk_dir / file.name)
+        continue
+    try:
+        with Image.open(file) as img:
+            w, h = img.size
+            if w &lt; 200 or h &lt; 200 or max(w / h, h / w) &gt; 8:
+                file.rename(junk_dir / file.name)
+    except UnidentifiedImageError:
+        file.rename(junk_dir / file.name)</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      చెత్తను నిర్బంధించడం <code>./filtered-junk</code> వెంటనే తొలగించే బదులు, అవసరమైతే ఏదైనా చిన్న చట్టబద్ధమైన బ్యాడ్జ్ను తిరిగి పొందడానికి మిమ్మల్ని అనుమతిస్తుంది.
+    </p>
+  </section>
+
+  <section id="filtering-rules-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. వడపోత నియమాలు మరియు పద్ధతి పోలిక మ్యాట్రిక్స్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ప్రతి ఐకాన్, స్ప్రైట్ మరియు ట్రాకింగ్ బెకన్ను ఏ ఒక్క హ్యూరిస్టిక్ క్యాచ్ చేయదు. ప్రతి ఫిల్టరింగ్ పొర ఎలా ప్రవర్తిస్తుందో పోల్చండి, తద్వారా మీరు మీ స్టాక్ కోసం సరైన నియమాలను మిళితం చేయవచ్చుః
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">వడపోత నియమం</th>
+            <th style="padding: 14px 16px;">శబ్దం తొలగించబడింది</th>
+            <th style="padding: 14px 16px;">తప్పుడు సానుకూల ప్రమాదం</th>
+            <th style="padding: 14px 16px;">ఇన్లైన్ ఎస్. వి. జి. లను పట్టుకుంటారా?</th>
+            <th style="padding: 14px 16px;">ఉత్తమ పొర</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">అంతర్గత కొలతలు (<code>&gt;= 200px</code>)</td>
+            <td style="padding: 12px 16px;">1 × 1 పిక్సెల్స్, 16-64 px UI చిహ్నాలు, ఫేవికాన్లు</td>
+            <td style="padding: 12px 16px;">తక్కువ (చిన్న అవతారాలను దాటవేయవచ్చు)</td>
+            <td style="padding: 12px 16px;">ద్వారా. <code>getBoundingClientRect()</code></td>
+            <td style="padding: 12px 16px;">పొడిగింపు/డిఓఎమ్</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ఫైలు పరిమాణపు అంతస్తు (<code>&gt;= 10 KB</code>)</td>
+            <td style="padding: 12px 16px;">రెటీనా 2x చిహ్నాలు, 43-బైట్ GIF బీకాన్లు</td>
+            <td style="padding: 12px 16px;">తక్కువ-మధ్యస్థం (చిన్న వెబ్పి లోగోలు)</td>
+            <td style="padding: 12px 16px;">లేదు (క్రమబద్ధీకరించిన పొడవును ఉపయోగించండి)</td>
+            <td style="padding: 12px 16px;">నెట్వర్క్/CLI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">డొమైన్ &amp; మార్గం అడ్డు జాబితా</td>
+            <td style="padding: 12px 16px;">ప్రకటన పిక్సెల్స్, <code>/icons/</code>, <code>/sprites/</code></td>
+            <td style="padding: 12px 16px;">చాలా తక్కువ.</td>
+            <td style="padding: 12px 16px;">లేదు.</td>
+            <td style="padding: 12px 16px;">నాటక రచయిత/నెట్వర్క్</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">మైమ్ &amp; ఫార్మాట్ అనుమతుల జాబితా</td>
+            <td style="padding: 12px 16px;"><code>.ico</code>, <code>.cur</code>, ట్రాకింగ్ GIFలు, SVGలు</td>
+            <td style="padding: 12px 16px;">తక్కువ (మినహాయించినట్లయితే డ్రాప్స్ వెక్టర్ ఆర్ట్)</td>
+            <td style="padding: 12px 16px;">అవును (బ్లాక్లు) <code>svg+xml</code>)</td>
+            <td style="padding: 12px 16px;">పొడిగింపు/CLI</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">యాస్పెక్ట్ రేషియో &amp; డిఓఎం సందర్భం</td>
+            <td style="padding: 12px 16px;">1పిఎక్స్ డివైడర్లు, <code>&lt;button&gt;</code> &amp; <code>&lt;nav&gt;</code> చిహ్నాలు</td>
+            <td style="padding: 12px 16px;">తక్కువ (పనోరమాల కోసం సర్దుబాటు చేయండి)</td>
+            <td style="padding: 12px 16px;">అవును.</td>
+            <td style="padding: 12px 16px;">డిఓఎమ్/కన్సోల్</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ఎడ్జ్ కేసులు &amp; ట్రబుల్షూటింగ్ ఫాల్స్ పాజిటివ్స్</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ఐకాన్ మరియు పిక్సెల్ ఫిల్టర్లను ట్యూన్ చేసేటప్పుడు ఈ నాలుగు ఉత్పత్తి ఆపదలను గమనించండిః
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>సోమరితనం-లోడ్ చేయబడింది <code>1&times;1</code> బుట్టలుః</strong> ఒక చిత్రం బేస్64 GIF ని ఉంచినట్లయితే <code>src</code> మరియు నిజమైన యుఆర్ఎల్ను వాయిదా వేస్తుంది <code>data-src</code>, స్క్రోలింగ్ ముందు వడపోత నిజమైన ఫోటోలను తగ్గిస్తుంది. మొదట స్క్రోల్ చేయండి లేదా ఉపయోగించండి <a href="/te/chrome-extension" style="color: #38bdf8;">మా బ్రౌజర్ పొడిగింపు</a> వాయిదా వేసిన URLలను పరిష్కరించడానికి.</li>
+      <li><strong>పెద్ద CSS స్ప్రైట్ షీట్లుః</strong> బహుళ-ఐకాన్ స్ప్రైట్ పిఎన్జీలు కొలవగలవు <code>480&times;240px</code> మరియు బరువు <code>35 KB</code>దీనికి ఫైలు పేరు మినహాయింపులను జోడించండి <code>sprite</code> మరియు <code>icon-set</code>.</li>
+      <li><strong>అంతర్గత పరిమాణం లేకుండా ఇన్లైన్ SVGలుః</strong> ఇన్లైన్ను కొలవండి <code>&lt;svg&gt;</code> వాటితో కూడిన అంశాలు <code>getBoundingClientRect()</code> మరియు వెక్టర్లను లోపల వదిలివేయండి <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code>, లేదా <code>aria-hidden="true"</code>.</li>
+      <li><strong>అల్ట్రా వైడ్ హీరో బ్యానర్లుః</strong> విస్తృత శీర్షికలు ఒకదానిని మించగలవు <code>6:1</code> నిష్పత్తి; మీ కారక నిష్పత్తి పరిమితిని పెంచండి <code>8:1</code> లేదా <code>10:1</code> పూర్తి రక్తస్రావం గల బ్యానర్లు ఆర్కైవ్ చేస్తున్నప్పుడు.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">సిఫార్సు చేయబడిన డిఫాల్ట్ ప్రీసెట్</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">కలపండి. <code>minWidth &gt;= 200px</code>, <code>minHeight &gt;= 200px</code>, మరియు <code>minFileSize &gt;= 10 KB</code>, నిరోధించేటప్పుడు <code>.ico</code>, <code>data:</code> యుఆర్ఐలు మరియు విశ్లేషణలు హోస్ట్ చేస్తాయి. ఇది 98 శాతం + యుఐ క్రోమ్ మరియు ట్రాకింగ్ పిక్సెల్లను శుభ్రంగా తొలగిస్తుంది.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. తరచుగా అడిగే ప్రశ్నలు</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>వెబ్సైట్ చిహ్నాలు మరియు ట్రాకింగ్ పిక్సెల్లను ఏ కనీస చిత్ర కొలతలు ఉత్తమంగా ఫిల్టర్ చేస్తాయి?</summary>
+        <p>కనీస సహజ వెడల్పు మరియు కనీస సహజ ఎత్తు రెండింటినీ 150 పిక్సెల్స్-200 పిక్సెల్స్కు అమర్చడం అనేది సంపాదకీయ సూక్ష్మచిత్రాలు మరియు ఉత్పత్తి ఫోటోగ్రఫీని చెక్కుచెదరకుండా ఉంచుతూ అన్ని 1x1 ట్రాకింగ్ పిక్సెల్స్, 16 పిక్సెల్స్-48 పిక్సెల్స్ నావిగేషన్ ఐకాన్లు మరియు చిన్న రేటింగ్ బ్యాడ్జ్లను తొలగిస్తుంది.</p>
+      </details>
+      <details>
+        <summary>చిత్రాలను డౌన్లోడ్ చేసే ముందు 1x1 ట్రాకింగ్ పిక్సెల్ను నేను ఎలా గుర్తించగలను?</summary>
+        <p>డిఓఎంలో చిత్రం యొక్క సహజ వెడల్పు మరియు సహజ ఎత్తును తనిఖీ చేయండి (రెండూ సమానంగా 1 లేదా 0), డెవ్టూల్స్ నెట్వర్క్లో ప్రతిస్పందన పరిమాణాన్ని తనిఖీ చేయండి (సాధారణంగా 1 కెబి కింద), మరియు/ట్ర్,/కలెక్ట్, doubleclick.net, లేదా google-analytics.com వంటి విశ్లేషణాత్మక ముగింపు పాయింట్ల కోసం చూడండి.</p>
+      </details>
+      <details>
+        <summary>సోమరితనం ఉన్న వెబ్సైట్లు 1x1 ప్లేస్హోల్డర్ GIF లను మాత్రమే కలిగి ఉన్నట్లు ఎందుకు కనిపిస్తాయి?</summary>
+        <p>చాలా సైట్లు src లక్షణంలో 1x1 బేస్64 GIF స్టబ్ను ఉంచి, డేటా-src లేదా ఇంటర్సెక్షన్ అబ్జర్వర్ కాల్బ్యాక్ లోపల నిజమైన అధిక-రిజల్యూషన్ URLను వాయిదా వేస్తాయి. మీ పరిమాణ వడపోతను అమలు చేయడానికి ముందు ఎల్లప్పుడూ పేజీని స్క్రోల్ చేయండి లేదా సోమరితనం లక్షణాలను హైడ్రేట్ చేయండి.</p>
+      </details>
+      <details>
+        <summary>పెద్ద SVG దృష్టాంతాలు లేదా లోగోలను ఉంచేటప్పుడు నేను చిహ్నాలను ఫిల్టర్ చేయవచ్చా?</summary>
+        <p>అవును. సరిహద్దు-పెట్టె కొలతలను అందించడం ద్వారా ఇన్లైన్ మరియు బాహ్య SVGలను కొలవండి (ఉదాహరణకు, SVGలను&gt; = 200px వెడల్పుతో ఉంచడం) మరియు బటన్, Nav లేదా ఆరియా-హిడెన్ UI కంటైనర్ల లోపల ఉన్న వెక్టర్లను మినహాయించండి.</p>
+      </details>
+      <details>
+        <summary>పొడిగింపు లేకుండా క్రోమ్ డెవ్టూల్స్ నెట్వర్క్లో ట్రాకింగ్ పిక్సెల్లను నేను ఎలా మినహాయించగలను?</summary>
+        <p>నెట్వర్క్ ప్యానెల్ని తెరిచి, IMG ఫిల్టర్ను క్లిక్ చేసి, చిన్న బీకాన్లు మరియు టెలిమెట్రీ అభ్యర్థనలను దాచడానికి-డొమైన్ః *. గూగుల్-analytics.com-డొమైన్ః www.facebook.com వంటి ప్రతికూల డొమైన్ ఫిల్టర్లతో పాటు పెద్దదిః 10k అని టైప్ చేయండి.</p>
+      </details>
+      <details>
+        <summary>ఫైలు పరిమాణం ద్వారా మాత్రమే వడపోత అన్ని UI చిహ్నాలను తొలగిస్తుందా?</summary>
+        <p>సాధారణంగా, చిన్న 1 కెబి-4 కెబి చిహ్నాలకు అవును, కానీ అధిక-రిజల్యూషన్ పిఎన్జి స్ప్రైట్ షీట్లు లేదా కంప్రెస్ చేయని 3x రెటీనా బ్యాడ్జ్లు 15 కెబికి మించిపోవచ్చు. 10 కెబి ఫైల్-సైజ్ ఫ్లోర్ను 200x200పిఎక్స్ డైమెన్షన్ థ్రెషోల్డ్ మరియు యుఆర్ఎల్ పాత్ మినహాయింపులతో కలపడం చాలా పరిశుభ్రమైన ఫలితాలను అందిస్తుంది.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">వందలాది యుఆర్ఎల్ ల నుండి పెద్దమొత్తంలో డౌన్లోడ్ చేసుకోవాల్సిన అవసరం ఉందా?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">పూర్తి-రిజల్యూషన్ ఫోటోలను వెలికితీసి, రైట్-క్లిక్ బైపాస్ డిసేబుల్ చేసి, సెకన్లలో వేలాది చిత్రాలను క్లీన్ జిప్ ఫైల్స్గా డౌన్లోడ్ చేయండి.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/te/" class="btn btn-primary" style="padding: 12px 28px;">ఉచిత ఆన్లైన్ సాధనాన్ని ఉపయోగించండి</a>
+          <a href="/te/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">క్రోమ్ పొడిగింపును వ్యవస్థాపించండి</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/te/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org లోగో" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org అనేది ఒక ఉచిత ఇమేజ్ డౌన్లోడర్-డిజైనర్లు, డెవలపర్లు మరియు పరిశోధకులకు ఏదైనా వెబ్సైట్ నుండి చిత్రాలను పెద్దమొత్తంలో డౌన్లోడ్ చేయడానికి ఒక వెబ్ సాధనం మరియు బ్రౌజర్ పొడిగింపు. కన్వర్టర్వర్డ్టోపిడిఎఫ్ ల్యాబ్స్ ద్వారా సృష్టించబడింది.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="గూగుల్ ప్లేలో ఇమేజ్ డౌన్లోడర్ను డౌన్లోడ్ చేయండి">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="గూగుల్ ప్లే స్టోర్లో పొందండి" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">పొడిగింపులు</div>
+          <ul>
+            <li><a href="/te/chrome-extension">క్రోమ్ పొడిగింపు</a></li>
+            <li><a href="/te/firefox-extension">ఫైర్ఫాక్స్ యాడ్ఆన్</a></li>
+            <li><a href="/te/edge-extension">అంచు పొడిగింపు</a></li>
+            <li><a href="/te/brave-extension">సాహసోపేతమైన పొడిగింపు</a></li>
+            <li><a href="/te/opera-extension">ఒపేరా పొడిగింపు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">చట్టబద్ధమైనది.</div>
+          <ul>
+            <li><a href="/te/privacy-policy">గోప్యతా విధానం</a></li>
+            <li><a href="/te/terms-of-service">సేవా నిబంధనలు</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">మద్దతు</div>
+          <ul>
+            <li><a href="/te/about">మా గురించి</a></li>
+            <li><a href="/te/contact">మద్దతు సంప్రదించండి</a></li>
+            <li><a href="/te/pricing">ప్రో ధర</a></li>
+            <li><a href="/install">పొడిగింపు వ్యవస్థాపించబడింది</a></li>
+            <li><a href="/uninstall">పొడిగింపు వ్యవస్థాపించబడలేదు</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. అన్ని హక్కులు రిజర్వు చేయబడ్డాయి.</p>
+        <p>గోప్యతను దృష్టిలో ఉంచుకుని నిర్మించబడింది. ట్రాకర్లు లేవు.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
