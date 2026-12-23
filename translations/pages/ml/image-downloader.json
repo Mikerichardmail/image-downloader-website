@@ -1,0 +1,1852 @@
+{
+  "routePath": "/image-downloader",
+  "sourceFile": "image-downloader.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "3be7ac01f9430c9642c2700182da614c99bc131e743aabe09c4c7500be974307",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-23",
+  "createdAt": "2026-12-23T06:43:10.356Z",
+  "updatedAt": "2026-12-23T06:49:45.945Z",
+  "segments": {
+    "jsonld:1.step[2].name": {
+      "id": "jsonld:1.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Bulk Download",
+      "translatedText": "ബൾക്ക് ഡൌൺലോഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].name": {
+      "id": "jsonld:2.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "ഒരു ഇമേജ് ഡൌൺലോഡർ എന്താണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "വിപുലീകരണങ്ങൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "മൊബൈൽ ആപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "അതിനെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Fast &amp; Free",
+      "translatedText": "വേഗത്തിലും സൌജന്യമായും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Bulk Download",
+      "translatedText": "ബൾക്ക് ഡൌൺലോഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "High Quality",
+      "translatedText": "ഉയർന്ന നിലവാരം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "No Signup",
+      "translatedText": "സൈൻ അപ്പ് ഇല്ല",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:placeholder:1": {
+      "id": "attr:placeholder:1",
+      "kind": "attr",
+      "sourceText": "Paste website URL here (e.g., example.com)",
+      "translatedText": "വെബ്സൈറ്റിൻറെ യു. ആർ. എൽ ഇവിടെ ഒട്ടിക്കുക (ഉദാഹരണത്തിന്, <ഐ. ഡി. 1>)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Website URL",
+      "translatedText": "വെബ്സൈറ്റിൻറെ യു. ആർ. എൽ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "\n                  Extract Images\n                ",
+      "translatedText": "\n                  ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുക\n                ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "Download All Images",
+      "translatedText": "എല്ലാ ചിത്രങ്ങളും ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Filter by Size",
+      "translatedText": "വലിപ്പം അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Save as ZIP",
+      "translatedText": "സിപ് ആയി സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Choose &amp; Download",
+      "translatedText": "തിരഞ്ഞെടുക്കുകയും ഡൌൺലോഡ് ചെയ്യുകയും ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Fetching webpage and parsing assets...",
+      "translatedText": "വെബ്പേജ് എടുക്കുകയും ആസ്തികൾ പാഴ്സ് ചെയ്യുകയും ചെയ്യുന്നു...",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Search / Filter by Name",
+      "translatedText": "പേര് ഉപയോഗിച്ച് തിരയുക/ഫിൽറ്റർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:placeholder:3": {
+      "id": "attr:placeholder:3",
+      "kind": "attr",
+      "sourceText": "Filter by keyword...",
+      "translatedText": "കീവേഡ് ഉപയോഗിച്ച് ഫിൽറ്റർ ചെയ്യുക...",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "Min Width: ",
+      "translatedText": "കുറഞ്ഞ വീതിഃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0പിഎക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Min Height: ",
+      "translatedText": "കുറഞ്ഞ ഉയരംഃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0പിഎക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "Filter by Format",
+      "translatedText": "ഫോർമാറ്റ് അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Showing 0 images",
+      "translatedText": "0 ചിത്രങ്ങൾ കാണിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "എല്ലാം തിരഞ്ഞെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Deselect All",
+      "translatedText": "എല്ലാം തിരഞ്ഞെടുക്കാതിരിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Download Selected ZIP (0)",
+      "translatedText": "തിരഞ്ഞെടുത്ത സിപ്പ് (0) ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "How Our Image Downloader Works",
+      "translatedText": "ഞങ്ങളുടെ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ പ്രവർത്തിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Extract Images",
+      "translatedText": "ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "എല്ലാം തിരഞ്ഞെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Image Downloader: Online Tool vs Browser Extension",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർഃ ഓൺലൈൻ ടൂൾ വേഴ്സസ് ബ്രൌസർ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Feature Comparison",
+      "translatedText": "സവിശേഷതകളുടെ താരതമ്യം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "\n              Install Chrome Extension\n            ",
+      "translatedText": "\n              ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "\n              Get Firefox Addon\n            ",
+      "translatedText": "\n              ഫയർഫോക്സ് ആഡോൺ നേടുക\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime � $9.99",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം $9,99 നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "ഒരു ഇമേജ് ഡൌൺലോഡർ എന്താണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "How do I download images from a URL?",
+      "translatedText": "ഒരു യു. ആർ. എല്ലിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Downloading: 0 of 0 images (0%)",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്യുന്നത്ഃ 0-ൽ 0 ചിത്രങ്ങൾ (0%)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:4": {
+      "id": "attr:alt:4",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:5": {
+      "id": "attr:aria-label:5",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:6": {
+      "id": "attr:alt:6",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ സൌജന്യ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ടൂൾ (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Download images from any website for free. Our image downloader extracts, filters, and saves images as ZIP. Works on Chrome, Firefox & Edge. No signup.",
+      "translatedText": "ഏതൊരു വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ സൌജന്യമായി ഡൌൺലോഡ് ചെയ്യുക. ഞങ്ങളുടെ ഇമേജ് ഡൌൺലോഡർ ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുകയും ഫിൽട്ടർ ചെയ്യുകയും സിപ്പായി സേവ് ചെയ്യുകയും ചെയ്യുന്നു. ക്രോം, ഫയർഫോക്സ്, എഡ്ജ് എന്നിവയിൽ പ്രവർത്തിക്കുന്നു. സൈൻ അപ്പ് ഇല്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ സൌജന്യ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ടൂൾ (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader, free image downloader, image downloader online, download images from website, image downloader tool, photo downloader, image saver",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ, സൌജന്യ ഇമേജ് ഡൌൺലോഡർ, ഇമേജ് ഡൌൺലോഡർ ഓൺലൈൻ, വെബ്സൈറ്റിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക, ഇമേജ് ഡൌൺലോഡർ ടൂൾ, ഫോട്ടോ ഡൌൺലോഡർ, ഇമേജ് സേവർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ സൌജന്യ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ടൂൾ (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Free image downloader tool. Paste any URL to download images from any website instantly. Filter by size and format, save as ZIP. No signup needed.",
+      "translatedText": "സൌജന്യ ഇമേജ് ഡൌൺലോഡർ ഉപകരണം. ഏതെങ്കിലും വെബ്സൈറ്റിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിന് ഏതെങ്കിലും യുആർഎൽ ഉടൻ ഒട്ടിക്കുക. വലുപ്പവും ഫോർമാറ്റും അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക, സിപ്പായി സേവ് ചെയ്യുക. സൈൻ അപ്പ് ആവശ്യമില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Download images from any website for free. Paste any URL to extract, filter, and save images as ZIP instantly. No signup required.",
+      "translatedText": "ഏതെങ്കിലും വെബ്സൈറ്റിൽ നിന്ന് ചിത്രങ്ങൾ സൌജന്യമായി ഡൌൺലോഡ് ചെയ്യുക. ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യാനും ഫിൽറ്റർ ചെയ്യാനും സേവ് ചെയ്യാനും ഏതെങ്കിലും യുആർഎൽ ഒട്ടിക്കുക. സൈൻ അപ്പ് ആവശ്യമില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader � imagedownloader.org",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.name": {
+      "id": "jsonld:1.name",
+      "kind": "jsonld",
+      "sourceText": "How to Use Our Free Image Downloader",
+      "translatedText": "ഞങ്ങളുടെ സൌജന്യ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ ഉപയോഗിക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Free online image downloader tool to extract, filter, and save website images in bulk as a ZIP archive.",
+      "translatedText": "വെബ്സൈറ്റ് ചിത്രങ്ങൾ ഒരു സിപ്പ് ആർക്കൈവ് ആയി എക്സ്ട്രാക്റ്റ് ചെയ്യാനും ഫിൽറ്റർ ചെയ്യാനും സേവ് ചെയ്യാനുമുള്ള സൌജന്യ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ടൂൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].name": {
+      "id": "jsonld:1.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Paste Webpage Link",
+      "translatedText": "വെബ്പേജ് ലിങ്ക് ഒട്ടിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step guide on how to extract, filter, and download images from any URL or webpage online.",
+      "translatedText": "ഓൺലൈനിൽ ഏതെങ്കിലും യു. ആർ. എല്ലിൽ നിന്നോ വെബ്പേജിൽ നിന്നോ ചിത്രങ്ങൾ എങ്ങനെ എക്സ്ട്രാക്റ്റ് ചെയ്യാം, ഫിൽറ്റർ ചെയ്യാം, ഡൌൺലോഡ് ചെയ്യാം എന്നതിനെക്കുറിച്ചുള്ള ഘട്ടം ഘട്ടമായുള്ള ഗൈഡ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].name": {
+      "id": "jsonld:1.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Filter Media Files",
+      "translatedText": "മീഡിയ ഫയലുകൾ ഫിൽറ്റർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].text": {
+      "id": "jsonld:1.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Copy the website address (URL) containing the photos you want, paste it into the search box, and click Extract Images.",
+      "translatedText": "നിങ്ങൾക്ക് ആവശ്യമുള്ള ഫോട്ടോകൾ അടങ്ങിയ വെബ്സൈറ്റ് വിലാസം (യു. ആർ. എൽ) പകർത്തി സെർച്ച് ബോക്സിൽ ഒട്ടിച്ച് എക്സ്ട്രാക്റ്റ് ഇമേജുകൾ ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].text": {
+      "id": "jsonld:1.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Adjust the width and height sliders to screen out small layout elements and select your desired image formats.",
+      "translatedText": "ചെറിയ ലേഔട്ട് ഘടകങ്ങൾ സ്ക്രീൻ ഔട്ട് ചെയ്യുന്നതിനും നിങ്ങൾക്ക് ആവശ്യമുള്ള ഇമേജ് ഫോർമാറ്റുകൾ തിരഞ്ഞെടുക്കുന്നതിനും വീതിയും ഉയരവും സ്ലൈഡറുകൾ ക്രമീകരിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[2].text": {
+      "id": "jsonld:1.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Choose 'Select All' or select specific checkboxes, then click 'Download Selected ZIP' to save all graphics in one go.",
+      "translatedText": "'എല്ലാം തിരഞ്ഞെടുക്കുക'അല്ലെങ്കിൽ നിർദ്ദിഷ്ട ചെക്ക് ബോക്സുകൾ തിരഞ്ഞെടുക്കുക, തുടർന്ന് എല്ലാ ഗ്രാഫിക്സും ഒറ്റയടിക്ക് സേവ് ചെയ്യുന്നതിന്'തിരഞ്ഞെടുത്ത സിപ്പ് ഡൌൺലോഡ് ചെയ്യുക'ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "An image downloader is a digital tool that scans a webpage's source code, identifies all visual assets, and lets users download them simultaneously in a single package instead of saving them one by one.",
+      "translatedText": "ഒരു വെബ്പേജിന്റെ സോഴ്സ് കോഡ് സ്കാൻ ചെയ്യുകയും എല്ലാ വിഷ്വൽ അസറ്റുകളും തിരിച്ചറിയുകയും ഓരോന്നായി സേവ് ചെയ്യുന്നതിനുപകരം ഒരേ പാക്കേജിൽ ഒരേസമയം ഡൌൺലോഡ് ചെയ്യാൻ ഉപയോക്താക്കളെ അനുവദിക്കുകയും ചെയ്യുന്ന ഒരു ഡിജിറ്റൽ ഉപകരണമാണ് ഇമേജ് ഡൌൺലോഡർ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].name": {
+      "id": "jsonld:2.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How can I download all images from a website at once?",
+      "translatedText": "ഒരു വെബ്സൈറ്റിൽ നിന്ന് എനിക്ക് എങ്ങനെ എല്ലാ ചിത്രങ്ങളും ഒരേസമയം ഡൌൺലോഡ് ചെയ്യാൻ കഴിയും?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].name": {
+      "id": "jsonld:2.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Does this image downloader require installing software?",
+      "translatedText": "ഈ ഇമേജ് ഡൌൺലോഡറിന് സോഫ്റ്റ്വെയർ ഇൻസ്റ്റാൾ ചെയ്യേണ്ടതുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "By using our free image downloader tool. Simply enter the webpage link, filter the photos by size, and export them together as a packed ZIP archive.",
+      "translatedText": "ഞങ്ങളുടെ സൌജന്യ ഇമേജ് ഡൌൺലോഡർ ടൂൾ ഉപയോഗിക്കുന്നതിലൂടെ. വെബ്പേജ് ലിങ്ക് നൽകുക, വലുപ്പമനുസരിച്ച് ഫോട്ടോകൾ ഫിൽട്ടർ ചെയ്യുക, പായ്ക്ക് ചെയ്ത സിപ്പ് ആർക്കൈവായി അവ ഒരുമിച്ച് എക്സ്പോർട്ട് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].name": {
+      "id": "jsonld:2.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Is my privacy protected when using this tool?",
+      "translatedText": "ഈ ഉപകരണം ഉപയോഗിക്കുമ്പോൾ എന്റെ സ്വകാര്യത സംരക്ഷിക്കപ്പെടുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "No. Our web application runs completely online in your web browser. We also offer optional browser extensions for advanced local extraction.",
+      "translatedText": "ഇല്ല. ഞങ്ങളുടെ വെബ് ആപ്ലിക്കേഷൻ നിങ്ങളുടെ വെബ് ബ്രൌസറിൽ പൂർണ്ണമായും ഓൺലൈനിൽ പ്രവർത്തിക്കുന്നു. വിപുലമായ പ്രാദേശിക വേർതിരിച്ചെടുക്കലിനായി ഞങ്ങൾ ഓപ്ഷണൽ ബ്രൌസർ വിപുലീകരണങ്ങളും വാഗ്ദാനം ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].name": {
+      "id": "jsonld:2.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Can I download images from Instagram or Pinterest?",
+      "translatedText": "എനിക്ക് ഇൻസ്റ്റാഗ്രാമിൽ നിന്നോ പിന്ററെസ്റ്റിൽ നിന്നോ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, our tool processes images client-side within your browser. We do not store, view, or log any URLs or images that you process.",
+      "translatedText": "അതെ, ഞങ്ങളുടെ ഉപകരണം നിങ്ങളുടെ ബ്രൌസറിനുള്ളിൽ ക്ലയന്റ്-സൈഡ് ചിത്രങ്ങൾ പ്രോസസ്സ് ചെയ്യുന്നു. നിങ്ങൾ പ്രോസസ്സ് ചെയ്യുന്ന ഏതെങ്കിലും യുആർഎല്ലുകളോ ചിത്രങ്ങളോ ഞങ്ങൾ സംഭരിക്കുകയോ കാണുകയോ ലോഗ് ചെയ്യുകയോ ചെയ്യുന്നില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "\n          Professional Web Asset Extractor\n        ",
+      "translatedText": "\n          പ്രൊഫഷണൽ വെബ് അസറ്റ് എക്സ്ട്രാക്ടർ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Free Image Downloader � Extract & Save Images ",
+      "translatedText": "സൌജന്യ ഇമേജ് ഡൌൺലോഡർ ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്ത് സേവ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Our online tool handles standard websites. For complex social media feeds like Instagram and Pinterest that block public scraping, we suggest using our desktop browser extension.",
+      "translatedText": "ഞങ്ങളുടെ ഓൺലൈൻ ഉപകരണം സ്റ്റാൻഡേർഡ് വെബ്സൈറ്റുകൾ കൈകാര്യം ചെയ്യുന്നു. പൊതു സ്ക്രാപ്പിംഗ് തടയുന്ന ഇൻസ്റ്റാഗ്രാം, പിന്ററെസ്റ്റ് പോലുള്ള സങ്കീർണ്ണമായ സോഷ്യൽ മീഡിയ ഫീഡുകൾക്കായി, ഞങ്ങളുടെ ഡെസ്ക്ടോപ്പ് ബ്രൌസർ എക്സ്റ്റൻഷൻ ഉപയോഗിക്കാൻ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "from Any Website",
+      "translatedText": "ഏതൊരു വെബ്സൈറ്റിൽ നിന്നും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "What Is an Image Downloader?",
+      "translatedText": "ഒരു ഇമേജ് ഡൌൺലോഡർ എന്താണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "An ",
+      "translatedText": "അൻ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "image downloader",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "The ultimate free online image downloader tool. Paste any website URL below to fetch, inspect, filter, and bulk download all webpage photos, vector icons, and graphics instantly as a compiled ZIP archive.",
+      "translatedText": "ആത്യന്തിക സൌജന്യ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ഉപകരണം. എല്ലാ വെബ്പേജ് ഫോട്ടോകളും വെക്റ്റർ ഐക്കണുകളും ഗ്രാഫിക്സും സമാഹരിച്ച സിപ്പ് ആർക്കൈവ് ആയി തൽക്ഷണം ഡൌൺലോഡ് ചെയ്യാനും പരിശോധിക്കാനും ഫിൽട്ടർ ചെയ്യാനും ബൾക്ക് ഡൌൺലോഡ് ചെയ്യാനും ചുവടെയുള്ള ഏതെങ്കിലും വെബ്സൈറ്റ് യുആർഎൽ ഒട്ടിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " is a highly specialized web utility or browser software extension engineered to automate the process of scraping, isolating, and downloading visual content from webpages. In the early days of the web, downloading an image was as simple as right-clicking on a photo and choosing \"Save Image As...\". However, modern websites employ advanced layout protocols, JavaScript scripts, and complex style configurations. This means that a standard right-click download is often disabled or technically impossible.",
+      "translatedText": " വെബ്പേജുകളിൽ നിന്ന് വിഷ്വൽ ഉള്ളടക്കം സ്ക്രാപ്പ് ചെയ്യുന്നതിനും വേർതിരിക്കുന്നതിനും ഡൌൺലോഡ് ചെയ്യുന്നതിനുമുള്ള പ്രക്രിയ ഓട്ടോമേറ്റ് ചെയ്യുന്നതിനായി രൂപകൽപ്പന ചെയ്തിട്ടുള്ള വളരെ സവിശേഷമായ ഒരു വെബ് യൂട്ടിലിറ്റി അല്ലെങ്കിൽ ബ്രൌസർ സോഫ്റ്റ്വെയർ എക്സ്റ്റെൻഷനാണ് ഇത്. വെബിന്റെ ആദ്യകാലങ്ങളിൽ, ഒരു ചിത്രം ഡൌൺലോഡ് ചെയ്യുന്നത് ഒരു ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് പോലെ ലളിതമായിരുന്നു.... എന്നിരുന്നാലും, ആധുനിക വെബ്സൈറ്റുകൾ നൂതന ലേഔട്ട് പ്രോട്ടോക്കോളുകൾ, ജാവാസ്ക്രിപ്റ്റ് സ്ക്രിപ്റ്റുകൾ, സങ്കീർണ്ണമായ സ്റ്റൈൽ കോൺഫിഗറേഷനുകൾ എന്നിവ ഉപയോഗിക്കുന്നു. ഇതിനർത്ഥം ഒരു സ്റ്റാൻഡേർഡ് റൈറ്റ് ക്ലിക്ക് ഡൌൺലോഡ് പലപ്പോഴും പ്രവർത്തനരഹിതമോ സാങ്കേതികമായി അസാധ്യമോ ആണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "A modern image downloader bypasses these barriers. It reads the underlying Document Object Model (DOM) of a webpage, identifies image tags, parses CSS style blocks for hidden background assets, extracts responsive srcsets, and displays all these files in a unified gallery. From there, users can instantly select which items they want and pack them into a compressed ZIP file or download them individually. This tool is essential for graphic designers, frontend developers, digital marketers, and academics who rely on bulk media collection.",
+      "translatedText": "ഒരു ആധുനിക ഇമേജ് ഡൌൺലോഡർ ഈ തടസ്സങ്ങൾ മറികടക്കുന്നു. ഇത് ഒരു വെബ്പേജിന്റെ അടിസ്ഥാന ഡോക്യുമെന്റ് ഒബ്ജക്റ്റ് മോഡൽ (ഡിഒഎം) വായിക്കുകയും ഇമേജ് ടാഗുകൾ തിരിച്ചറിയുകയും മറഞ്ഞിരിക്കുന്ന പശ്ചാത്തല ആസ്തികൾക്കായി സിഎസ്എസ് സ്റ്റൈൽ ബ്ലോക്കുകൾ പാഴ്സ് ചെയ്യുകയും പ്രതികരിക്കുന്ന എസ്ആർസെറ്റുകൾ വേർതിരിച്ചെടുക്കുകയും ഈ ഫയലുകളെല്ലാം ഒരു ഏകീകൃത ഗാലറിയിൽ പ്രദർശിപ്പിക്കുകയും ചെയ്യുന്നു. അവിടെ നിന്ന്, ഉപയോക്താക്കൾക്ക് അവർക്ക് ആവശ്യമുള്ള ഇനങ്ങൾ തൽക്ഷണം തിരഞ്ഞെടുക്കാനും കംപ്രസ് ചെയ്ത സിപ്പ് ഫയലിലേക്ക് പായ്ക്ക് ചെയ്യാനോ അല്ലെങ്കിൽ വ്യക്തിഗതമായി ഡൌൺലോഡ് ചെയ്യാനോ കഴിയും. ഗ്രാഫിക് ഡിസൈനർമാർ, ഫ്രണ്ട് എൻഡ് ഡവലപ്പർമാർ, ഡിജിറ്റൽ മാർക്കറ്റർമാർ, ബൾക്ക് മീഡിയ ശേഖരണത്തെ ആശ്രയിക്കുന്ന അക്കാദമിക് വിദഗ്ധർ എന്നിവർക്ക് ഈ ഉപകരണം അത്യാവശ്യമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "Paste the Webpage Link",
+      "translatedText": "വെബ്പേജ് ലിങ്ക് ഒട്ടിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Our online image downloader is designed to make bulk extraction incredibly straightforward. You don't need any technical coding background or programming skills. The system handles all the scraping logic client-side. Here is a step-by-step breakdown of how the process works:",
+      "translatedText": "ഞങ്ങളുടെ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ബൾക്ക് എക്സ്ട്രാക്ഷൻ അവിശ്വസനീയമാംവിധം ലളിതമാക്കുന്നതിനാണ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്. നിങ്ങൾക്ക് സാങ്കേതിക കോഡിംഗ് പശ്ചാത്തലമോ പ്രോഗ്രാമിംഗ് കഴിവുകളോ ആവശ്യമില്ല. സിസ്റ്റം എല്ലാ സ്ക്രാപ്പിംഗ് ലോജിക് ക്ലയന്റ് വശങ്ങളും കൈകാര്യം ചെയ്യുന്നു. പ്രക്രിയ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ ഘട്ടം ഘട്ടമായുള്ള ബ്രേക്ക്ഡൌൺ ഇതാഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Filter Layout Artifacts",
+      "translatedText": "ലേഔട്ട് ആർട്ടിഫാക്റ്റുകൾ ഫിൽട്ടർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Locate the target webpage containing the graphics you want. Copy its full URL address from your browser's address bar, paste it into the extraction input above, and click ",
+      "translatedText": "നിങ്ങൾക്ക് ആവശ്യമുള്ള ഗ്രാഫിക്സ് അടങ്ങിയ ടാർഗെറ്റ് വെബ്പേജ് കണ്ടെത്തുക. നിങ്ങളുടെ ബ്രൌസറിന്റെ അഡ്രസ് ബാറിൽ നിന്ന് അതിന്റെ മുഴുവൻ യുആർഎൽ വിലാസവും പകർത്തി മുകളിലുള്ള എക്സ്ട്രാക്ഷൻ ഇൻപുട്ടിൽ ഒട്ടിക്കുക, എന്നിട്ട് ക്ലിക്കുചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "One-Click Bulk Download",
+      "translatedText": "ഒറ്റ ക്ലിക്കിൽ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Once you've isolated the images, click ",
+      "translatedText": "ചിത്രങ്ങൾ വേർതിരിച്ചുകഴിഞ്ഞാൽ, ക്ലിക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Webpages are full of tiny icons, tracking trackers, and spacers. Use our real-time resolution filters (width and height sliders) and format tags to hide unwanted layout files and pinpoint exact assets.",
+      "translatedText": "വെബ്പേജുകളിൽ ചെറിയ ഐക്കണുകൾ, ട്രാക്കിംഗ് ട്രാക്കറുകൾ, സ്പെയ്സറുകൾ എന്നിവ നിറഞ്ഞിരിക്കുന്നു. അനാവശ്യമായ ലേഔട്ട് ഫയലുകൾ മറയ്ക്കാനും കൃത്യമായ ആസ്തികൾ കണ്ടെത്താനും ഞങ്ങളുടെ തത്സമയ റെസല്യൂഷൻ ഫിൽട്ടറുകളും (വീതിയും ഉയരവും സ്ലൈഡറുകൾ) ഫോർമാറ്റ് ടാഗുകളും ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " or check individual images. Press ",
+      "translatedText": " അല്ലെങ്കിൽ ഓരോ ചിത്രങ്ങൾ പരിശോധിക്കുക. അമർത്തുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Download Selected ZIP",
+      "translatedText": "തിരഞ്ഞെടുത്ത സിപ്പ് ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " to package all files into a single ZIP file instantly.",
+      "translatedText": " എല്ലാ ഫയലുകളും ഉടൻ തന്നെ ഒരൊറ്റ സിപ്പ് ഫയലിലേക്ക് പാക്കേജുചെയ്യാൻ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": ") into absolute pathways (like ",
+      "translatedText": ") സമ്പൂർണ്ണ പാതകളിലേക്ക് (പോലെ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Behind the scenes, our extractor script acts as a browser simulator. It crawls the HTML elements, resolves relative URLs (like ",
+      "translatedText": "തിരശ്ശീലയ്ക്ക് പിന്നിൽ, ഞങ്ങളുടെ എക്സ്ട്രാക്ടർ സ്ക്രിപ്റ്റ് ഒരു ബ്രൌസർ സിമുലേറ്ററായി പ്രവർത്തിക്കുന്നു. ഇത് എച്ച്. ടി. എം. എൽ ഘടകങ്ങളെ ക്രോൾ ചെയ്യുന്നു, ആപേക്ഷിക യു. ആർ. എല്ലുകൾ പരിഹരിക്കുന്നു (ഉദാ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "), and handles cross-origin (CORS) image rendering requests to let you compile resources cleanly.",
+      "translatedText": "), കൂടാതെ ക്രോസ്-ഒറിജിൻ (കോർസ്) ഇമേജ് റെൻഡറിംഗ് അഭ്യർത്ഥനകൾ കൈകാര്യം ചെയ്യുകയും വിഭവങ്ങൾ വൃത്തിയായി സമാഹരിക്കാൻ നിങ്ങളെ അനുവദിക്കുകയും ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Key Features of Our Image Downloader",
+      "translatedText": "ഞങ്ങളുടെ ഇമേജ് ഡൌൺലോഡറിന്റെ പ്രധാന സവിശേഷതകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Client-Side Processing & Privacy:",
+      "translatedText": "ക്ലയന്റ്-സൈഡ് പ്രോസസ്സിംഗും സ്വകാര്യതയുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Our tool is packed with advanced features that place it ahead of typical online copy-paste scraper scripts. Here is what you get for free:",
+      "translatedText": "ഞങ്ങളുടെ ഉപകരണം സാധാരണ ഓൺലൈൻ കോപ്പി-പേസ്റ്റ് സ്ക്രാപ്പർ സ്ക്രിപ്റ്റുകളേക്കാൾ മുൻപന്തിയിൽ നിർത്തുന്ന നൂതന സവിശേഷതകളാൽ നിറഞ്ഞിരിക്കുന്നു. നിങ്ങൾക്ക് സൌജന്യമായി ലഭിക്കുന്നത് ഇതാഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Multi-Format Image Identification:",
+      "translatedText": "മൾട്ടി ഫോർമാറ്റ് ഇമേജ് ഐഡന്റിഫിക്കേഷൻഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " Unlike other tools that route your requested pages and images through remote databases (which poses severe privacy risks), our tool renders and packs files directly inside your local web browser. Your data never leaves your system.",
+      "translatedText": " നിങ്ങളുടെ അഭ്യർത്ഥിച്ച പേജുകളും ചിത്രങ്ങളും വിദൂര ഡാറ്റാബേസുകളിലൂടെ (ഗുരുതരമായ സ്വകാര്യത അപകടസാധ്യതകൾ സൃഷ്ടിക്കുന്ന) വഴിതിരിച്ചുവിടുന്ന മറ്റ് ഉപകരണങ്ങളിൽ നിന്ന് വ്യത്യസ്തമായി, ഞങ്ങളുടെ ഉപകരണം നിങ്ങളുടെ പ്രാദേശിക വെബ് ബ്രൌസറിനുള്ളിൽ നേരിട്ട് ഫയലുകൾ റെൻഡർ ചെയ്യുകയും പായ്ക്ക് ചെയ്യുകയും ചെയ്യുന്നു. നിങ്ങളുടെ ഡാറ്റ ഒരിക്കലും നിങ്ങളുടെ സിസ്റ്റത്തിൽ നിന്ന് പുറത്തുപോകില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Real-Time Size Filtering:",
+      "translatedText": "തത്സമയ വലുപ്പ ഫിൽട്ടറിംഗ്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " We scan and support all modern visual formats, including JPEG, PNG, high-performance WebP, vector SVGs, animated GIFs, BMP, and website ICO files.",
+      "translatedText": " ജെപിഇജി, പിഎൻജി, ഉയർന്ന പ്രകടനമുള്ള വെബ്ബ്പി, വെക്റ്റർ എസ്വിജികൾ, ആനിമേറ്റഡ് ജിഐഎഫുകൾ, ബിഎംപി, വെബ്സൈറ്റ് ഐസിഒ ഫയലുകൾ എന്നിവയുൾപ്പെടെ എല്ലാ ആധുനിക വിഷ്വൽ ഫോർമാറ്റുകളും ഞങ്ങൾ സ്കാൻ ചെയ്യുകയും പിന്തുണയ്ക്കുകയും ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " Eliminate background noises. Adjust our min-width and min-height sliders dynamically to exclude standard UI icons (e.g., shopping carts, social logos) and isolate only high-resolution content photos.",
+      "translatedText": " പശ്ചാത്തല ശബ്ദങ്ങൾ ഒഴിവാക്കുക. സ്റ്റാൻഡേർഡ് യുഐ ഐക്കണുകൾ (ഉദാഹരണത്തിന്, ഷോപ്പിംഗ് കാർട്ടുകൾ, സോഷ്യൽ ലോഗോകൾ) ഒഴിവാക്കാനും ഉയർന്ന റെസല്യൂഷനുള്ള ഉള്ളടക്ക ഫോട്ടോകൾ മാത്രം വേർതിരിക്കാനും ഞങ്ങളുടെ മിനി-വീതിയും മിനി-ഉയരവും സ്ലൈഡറുകൾ ചലനാത്മകമായി ക്രമീകരിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Alt-Tag Search Indexing:",
+      "translatedText": "ആൾട്ട്-ടാഗ് തിരയൽ സൂചികകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " description attributes instantly to highlight matches.",
+      "translatedText": " പൊരുത്തങ്ങൾ ഹൈലൈറ്റ് ചെയ്യുന്നതിന് വിവരണ ആട്രിബ്യൂട്ടുകൾ തൽക്ഷണം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Batch ZIP Archiving:",
+      "translatedText": "ബാച്ച് സിപ്പ് ആർക്കൈവിംഗ്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " Can't find a specific image in a huge grid of 500 files? Type keywords in the search box. Our tool searches through filenames and HTML image ",
+      "translatedText": " 500 ഫയലുകളുടെ ഒരു വലിയ ഗ്രിഡിൽ ഒരു നിർദ്ദിഷ്ട ചിത്രം കണ്ടെത്താൻ കഴിയുന്നില്ലേ? തിരയൽ ബോക്സിൽ കീവേഡുകൾ ടൈപ്പ് ചെയ്യുക. ഞങ്ങളുടെ ഉപകരണം ഫയൽനാമങ്ങളിലൂടെയും എച്ച്ടിഎംഎൽ ചിത്രത്തിലൂടെയും തിരയുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " Avoid the hassle of clicking \"Save\" fifty times. Select your items and let our script compile them together into a light ZIP folder for immediate local storage.",
+      "translatedText": " \"സേവ് ചെയ്യുക\" എന്നതിൽ അമ്പത് തവണ ക്ലിക്കുചെയ്യുന്ന ബുദ്ധിമുട്ട് ഒഴിവാക്കുക. നിങ്ങളുടെ ഇനങ്ങൾ തിരഞ്ഞെടുക്കുക, ഉടനടി പ്രാദേശിക സംഭരണത്തിനായി ഞങ്ങളുടെ സ്ക്രിപ്റ്റ് അവയെ ഒരു ലൈറ്റ് സിപ്പ് ഫോൾഡറിലേക്ക് സമാഹരിക്കട്ടെ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Depending on your media collection needs, you can choose between our quick online tool and our advanced browser extensions. Below is a comparison to help you choose the best option:",
+      "translatedText": "നിങ്ങളുടെ മാധ്യമ ശേഖരണ ആവശ്യങ്ങളെ ആശ്രയിച്ച്, നിങ്ങൾക്ക് ഞങ്ങളുടെ ദ്രുത ഓൺലൈൻ ഉപകരണവും ഞങ്ങളുടെ നൂതന ബ്രൌസർ വിപുലീകരണങ്ങളും തിരഞ്ഞെടുക്കാം. ഏറ്റവും മികച്ച ഓപ്ഷൻ തിരഞ്ഞെടുക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് ഒരു താരതമ്യം ചുവടെയുണ്ട്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Online Extractor (Web Tool)",
+      "translatedText": "ഓൺലൈൻ എക്സ്ട്രാക്ടർ (വെബ് ടൂൾ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "ImageMaster Extension (Free)",
+      "translatedText": "ഇമേജ്മാസ്റ്റർ എക്സ്റ്റൻഷൻ (സൌജന്യമായി)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro ($9.99)",
+      "translatedText": "ഇമേജ്മാസ്റ്റർ പ്രോ ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "No Installation Required",
+      "translatedText": "ഇൻസ്റ്റലേഷൻ ആവശ്യമില്ല",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": " Yes, instant web access",
+      "translatedText": " അതെ, തൽക്ഷണ വെബ് ആക്സസ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " Requires browser install",
+      "translatedText": " ബ്രൌസർ ഇൻസ്റ്റാൾ ചെയ്യേണ്ടതുണ്ട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": " Requires browser install",
+      "translatedText": " ബ്രൌസർ ഇൻസ്റ്റാൾ ചെയ്യേണ്ടതുണ്ട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " Cannot crawl behind logins",
+      "translatedText": " ലോഗിനുകൾക്ക് പിന്നിൽ ക്രോൾ ചെയ്യാൻ കഴിയില്ല",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Protected & Auth Pages (Logins)",
+      "translatedText": "പരിരക്ഷിതവും രചിക്കപ്പെട്ടതുമായ താളുകൾ (ലോഗിനുകൾ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " Yes, scrapes active tab",
+      "translatedText": " അതെ, സജീവമായ ടാബ് സ്ക്രാപ്പ് ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " Yes, scrapes active tab",
+      "translatedText": " അതെ, സജീവമായ ടാബ് സ്ക്രാപ്പ് ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " Subject to server headers",
+      "translatedText": " സെർവർ തലക്കെട്ടുകൾക്ക് വിധേയമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Bypass CORS Content Blocks",
+      "translatedText": "ബൈപാസ് കോർസ് ഉള്ളടക്ക ബ്ലോക്കുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " Yes, runs in local context",
+      "translatedText": " അതെ, പ്രാദേശിക പശ്ചാത്തലത്തിലാണ് പ്രവർത്തിക്കുന്നത്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " Yes, runs in local context",
+      "translatedText": " അതെ, പ്രാദേശിക പശ്ചാത്തലത്തിലാണ് പ്രവർത്തിക്കുന്നത്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " Thumbnails only",
+      "translatedText": " ലഘുചിത്രങ്ങൾ മാത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": " Thumbnails only",
+      "translatedText": " ലഘുചിത്രങ്ങൾ മാത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "E-Commerce & Social HD Resolvers",
+      "translatedText": "ഇ-കൊമേഴ്സ് & സോഷ്യൽ എച്ച്ഡി റിസോൾവറുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Auto-Scroll Lazy Loader",
+      "translatedText": "ഓട്ടോ-സ്ക്രോൾ ലേസി ലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " Resolves full high-res files",
+      "translatedText": " പൂർണ്ണമായ ഉയർന്ന റെസല്യൂഷനുള്ള ഫയലുകൾ പരിഹരിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": " Static snapshot only",
+      "translatedText": " സ്റ്റാറ്റിക് സ്നാപ്പ്ഷോട്ട് മാത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " Manual scrolling required",
+      "translatedText": " മാനുവൽ സ്ക്രോളിംഗ് ആവശ്യമാണ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " Automatic page scroll trigger",
+      "translatedText": " ഓട്ടോമാറ്റിക് പേജ് സ്ക്രോൾ ട്രിഗർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " Save format as-is",
+      "translatedText": " ഫോർമാറ്റ് അതേപടി സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " Save format as-is",
+      "translatedText": " ഫോർമാറ്റ് അതേപടി സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "WebP to PNG/JPG Format Converter",
+      "translatedText": "വെബ്ബ് പി. എൻ. ജി/ജെ. പി. ജി ഫോർമാറ്റ് കൺവെർട്ടറിലേക്ക്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " Converts formats in-flight",
+      "translatedText": " ഇൻ-ഫ്ലൈറ്റ് ഫോർമാറ്റുകൾ പരിവർത്തനം ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Common Image Downloader Use Cases",
+      "translatedText": "സാധാരണ ഇമേജ് ഡൌൺലോഡർ ഉപയോഗ കേസുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Frontend Developers:",
+      "translatedText": "ഫ്രണ്ടെൻഡ് ഡെവലപ്പർമാർഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Our visual asset extractor is utilized daily by thousands of professionals across multiple digital industries. Some of the most common applications include:",
+      "translatedText": "ഞങ്ങളുടെ വിഷ്വൽ അസറ്റ് എക്സ്ട്രാക്ടർ ഒന്നിലധികം ഡിജിറ്റൽ വ്യവസായങ്ങളിലുടനീളമുള്ള ആയിരക്കണക്കിന് പ്രൊഫഷണലുകൾ ദിവസേന ഉപയോഗിക്കുന്നു. ഏറ്റവും സാധാരണമായ ചില ആപ്ലിക്കേഷനുകളിൽ ഇവ ഉൾപ്പെടുന്നുഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Graphic & UX/UI Designers:",
+      "translatedText": "ഗ്രാഫിക് & യുഎക്സ്/യുഐ ഡിസൈനർമാർഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": " When cloning mockups, migrating legacy websites, or developing responsive CMS themes, developers use our tool to gather original asset files (logos, backgrounds, team headshots) in bulk.",
+      "translatedText": " ക്ലോണിംഗ് ചെയ്യുമ്പോഴോ ലെഗസി വെബ്സൈറ്റുകൾ മൈഗ്രേറ്റ് ചെയ്യുമ്പോഴോ പ്രതികരിക്കുന്ന സിഎംഎസ് തീമുകൾ വികസിപ്പിക്കുമ്പോഴോ ഡെവലപ്പർമാർ യഥാർത്ഥ അസറ്റ് ഫയലുകൾ (ലോഗോകൾ, പശ്ചാത്തലങ്ങൾ, ടീം ഹെഡ്ഷോട്ടുകൾ) വൻതോതിൽ ശേഖരിക്കാൻ ഞങ്ങളുടെ ഉപകരണം ഉപയോഗിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Content Creators & Copywriters:",
+      "translatedText": "ഉള്ളടക്ക സ്രഷ്ടാക്കളും പകർപ്പവകാശികളുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " Designers use it to extract reference design elements, compile mood boards, review layout wireframes, and gather typographic or vector assets from inspiring websites.",
+      "translatedText": " റഫറൻസ് ഡിസൈൻ ഘടകങ്ങൾ വേർതിരിച്ചെടുക്കാനും മൂഡ് ബോർഡുകൾ സമാഹരിക്കാനും ലേഔട്ട് വയർഫ്രെയിമുകൾ അവലോകനം ചെയ്യാനും പ്രചോദനാത്മകമായ വെബ്സൈറ്റുകളിൽ നിന്ന് ടൈപ്പോഗ്രാഫിക് അല്ലെങ്കിൽ വെക്റ്റർ ആസ്തികൾ ശേഖരിക്കാനും ഡിസൈനർമാർ ഇത് ഉപയോഗിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "E-Commerce Professionals:",
+      "translatedText": "ഇ-കൊമേഴ്സ് പ്രൊഫഷണലുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": " When writing guides, product reviews, or social media updates, creators download brand assets or product photographs in high resolution.",
+      "translatedText": " ഗൈഡുകൾ, ഉൽപ്പന്ന അവലോകനങ്ങൾ അല്ലെങ്കിൽ സോഷ്യൽ മീഡിയ അപ്ഡേറ്റുകൾ എന്നിവ എഴുതുമ്പോൾ, സ്രഷ്ടാക്കൾ ബ്രാൻഡ് ആസ്തികളോ ഉൽപ്പന്ന ഫോട്ടോഗ്രാഫുകളോ ഉയർന്ന റെസല്യൂഷനിൽ ഡൌൺലോഡ് ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Data Scientists & Researchers:",
+      "translatedText": "ഡാറ്റാ ശാസ്ത്രജ്ഞരും ഗവേഷകരുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": " Machine learning developers download image sets in bulk to train computer vision models, classify objects, and build training datasets.",
+      "translatedText": " കമ്പ്യൂട്ടർ വിഷൻ മോഡലുകളെ പരിശീലിപ്പിക്കുന്നതിനും വസ്തുക്കളെ തരംതിരിക്കുന്നതിനും പരിശീലന ഡാറ്റാസെറ്റുകൾ നിർമ്മിക്കുന്നതിനും മെഷീൻ ലേണിംഗ് ഡെവലപ്പർമാർ ചിത്ര സെറ്റുകൾ മൊത്തത്തിൽ ഡൌൺലോഡ് ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " Dropshippers and shop owners use the Pro extension to extract original high-res product photos and lifestyle pictures directly from manufacturer URLs or supplier pages to format their store galleries.",
+      "translatedText": " ഡ്രോപ്പ്ഷിപ്പർമാരും കടയുടമകളും അവരുടെ സ്റ്റോർ ഗാലറികൾ ഫോർമാറ്റ് ചെയ്യുന്നതിന് നിർമ്മാതാവിന്റെ യുആർഎല്ലുകളിൽ നിന്നോ വിതരണ പേജുകളിൽ നിന്നോ നേരിട്ട് ഉയർന്ന റെസല്യൂഷനുള്ള യഥാർത്ഥ ഉൽപ്പന്ന ഫോട്ടോകളും ജീവിതശൈലി ചിത്രങ്ങളും എക്സ്ട്രാക്റ്റുചെയ്യാൻ പ്രോ എക്സ്റ്റൻഷൻ ഉപയോഗിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Supported Platforms",
+      "translatedText": "പിന്തുണയ്ക്കുന്ന പ്ലാറ്റ്ഫോമുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro Extension",
+      "translatedText": "ഇമേജ്മാസ്റ്റർ പ്രോ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": " provides custom HD extraction rules for the following platforms:",
+      "translatedText": " ഇനിപ്പറയുന്ന പ്ലാറ്റ്ഫോമുകൾക്കായി ഇഷ്ടാനുസൃത എച്ച്ഡി എക്സ്ട്രാക്ഷൻ നിയമങ്ങൾ നൽകുന്നുഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Pinterest Boards",
+      "translatedText": "Pinterest ബോർഡുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Our online bulk image downloader is capable of parsing standard public HTML sites, blogs, portfolios, and news sites. For major secure networks, our ",
+      "translatedText": "ഞങ്ങളുടെ ഓൺലൈൻ ബൾക്ക് ഇമേജ് ഡൌൺലോഡറിന് സാധാരണ പൊതു എച്ച്ടിഎംഎൽ സൈറ്റുകൾ, ബ്ലോഗുകൾ, പോർട്ട്ഫോളിയോകൾ, വാർത്താ സൈറ്റുകൾ എന്നിവ പാഴ്സ് ചെയ്യാൻ കഴിയും. പ്രധാന സുരക്ഷിത നെറ്റ്വർക്കുകൾക്കായി, ഞങ്ങളുടെ ബൾക്ക് ഇമേജ് ഡൌൺലോഡറിന് സാധാരണ പൊതു എച്ച്ടിഎംഎൽ സൈറ്റുകൾ, ബ്ലോഗുകൾ, പോർട്ട്ഫോളിയോകൾ, വാർത്താ സൈറ്റുകൾ എന്നിവ പാഴ്സ് ചെയ്യാൻ കഴിയും. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "Save full-quality pins",
+      "translatedText": "പൂർണ്ണ ഗുണനിലവാരമുള്ള പിന്നുകൾ സൂക്ഷിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "Instagram Feeds",
+      "translatedText": "ഇൻസ്റ്റഗ്രാം ഫീഡുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "Extract posts & profiles",
+      "translatedText": "പോസ്റ്റുകളും പ്രൊഫൈലുകളും എക്സ്ട്രാക്റ്റ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Amazon Products",
+      "translatedText": "ആമസോൺ ഉൽപ്പന്നങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Shopify Stores",
+      "translatedText": "ഷോപ്പിഫൈ സ്റ്റോറുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Fetch original HD zoom pics",
+      "translatedText": "യഥാർത്ഥ എച്ച്ഡി സൂം ചിത്രങ്ങൾ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Get the Image Downloader Browser Extension",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ ബ്രൌസർ എക്സ്റ്റെൻഷൻ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Download product graphics",
+      "translatedText": "ഉൽപ്പന്ന ഗ്രാഫിക്സ് ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Image Downloader � Frequently Asked Questions",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Here are answers to some of the most common questions digital creators ask about downloading images from websites.",
+      "translatedText": "വെബ്സൈറ്റുകളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിനെക്കുറിച്ച് ഡിജിറ്റൽ സ്രഷ്ടാക്കൾ ചോദിക്കുന്ന ഏറ്റവും സാധാരണമായ ചില ചോദ്യങ്ങൾക്കുള്ള ഉത്തരങ്ങൾ ഇതാ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Is this online image downloader free to use?",
+      "translatedText": "ഈ ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ ഉപയോഗിക്കാൻ സൌജന്യമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Want to download images behind login portals, bypass server CORS restrictions, auto-scroll pages to trigger lazy-loading, and extract full-resolution source images from social media or e-commerce sites? Install our free extension or upgrade to Pro for just $9.99 lifetime.",
+      "translatedText": "ലോഗിൻ പോർട്ടലുകൾക്ക് പിന്നിലുള്ള ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യണോ, സെർവർ കോർസ് നിയന്ത്രണങ്ങൾ മറികടക്കണോ, അലസമായ ലോഡിംഗ് ട്രിഗർ ചെയ്യുന്നതിന് ഓട്ടോ-സ്ക്രോൾ പേജുകൾ, സോഷ്യൽ മീഡിയയിൽ നിന്നോ ഇ-കൊമേഴ്സ് സൈറ്റുകളിൽ നിന്നോ ഫുൾ റെസല്യൂഷൻ സോഴ്സ് ഇമേജുകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യണോ? ഞങ്ങളുടെ സൌജന്യ എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക അല്ലെങ്കിൽ വെറും 9,99 ഡോളറിന് പ്രോയിലേക്ക് അപ്ഗ്രേഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Why did some images fail to load or download?",
+      "translatedText": "എന്തുകൊണ്ടാണ് ചില ചിത്രങ്ങൾ ലോഡുചെയ്യുന്നതിനോ ഡൌൺലോഡ് ചെയ്യുന്നതിനോ പരാജയപ്പെട്ടത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Yes. The web extraction tool on imagedownloader.org is 100% free, requires no signup, and has no rate limits on the number of pages you scrape or files you download.",
+      "translatedText": "അതെ. imagedownloader.org ലെ വെബ് എക്സ്ട്രാക്ഷൻ ടൂൾ 100% സൌജന്യമാണ്, സൈൻ അപ്പ് ആവശ്യമില്ല, നിങ്ങൾ സ്ക്രാപ്പ് ചെയ്യുന്ന പേജുകളുടെയോ ഡൌൺലോഡ് ചെയ്യുന്ന ഫയലുകളുടെയോ എണ്ണത്തിൽ നിരക്ക് പരിധിയില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Can I download images that require logging in?",
+      "translatedText": "ലോഗിൻ ചെയ്യേണ്ട ചിത്രങ്ങൾ എനിക്ക് ഡൌൺലോഡ് ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "This is usually due to Cross-Origin Resource Sharing (CORS) security headers set by the host website. If their server blocks third-party resource loading, our online proxy can't fetch them. To bypass this, simply install our browser extension, which downloads files locally from your browser tab, bypassing CORS policies.",
+      "translatedText": "ഇത് സാധാരണയായി ഹോസ്റ്റ് വെബ്സൈറ്റ് സജ്ജീകരിച്ച ക്രോസ്-ഒറിജിൻ റിസോഴ്സ് ഷെയറിംഗ് (കോർസ്) സുരക്ഷാ തലക്കെട്ടുകൾ മൂലമാണ്. അവരുടെ സെർവർ മൂന്നാം കക്ഷി റിസോഴ്സ് ലോഡിംഗ് തടയുകയാണെങ്കിൽ, ഞങ്ങളുടെ ഓൺലൈൻ പ്രോക്സിക്ക് അവ നേടാൻ കഴിയില്ല. ഇത് മറികടക്കാൻ, കോർസ് നയങ്ങൾ മറികടന്ന് നിങ്ങളുടെ ബ്രൌസർ ടാബിൽ നിന്ന് പ്രാദേശികമായി ഫയലുകൾ ഡൌൺലോഡ് ചെയ്യുന്ന ഞങ്ങളുടെ ബ്രൌസർ എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "An image downloader is a digital tool that scans a webpage's source code, identifies all visual assets, and lets users download them simultaneously in a single package instead of saving them one by one.",
+      "translatedText": "ഒരു വെബ്പേജിന്റെ സോഴ്സ് കോഡ് സ്കാൻ ചെയ്യുകയും എല്ലാ വിഷ്വൽ അസറ്റുകളും തിരിച്ചറിയുകയും ഓരോന്നായി സേവ് ചെയ്യുന്നതിനുപകരം ഒരേ പാക്കേജിൽ ഒരേസമയം ഡൌൺലോഡ് ചെയ്യാൻ ഉപയോക്താക്കളെ അനുവദിക്കുകയും ചെയ്യുന്ന ഒരു ഡിജിറ്റൽ ഉപകരണമാണ് ഇമേജ് ഡൌൺലോഡർ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "The online web tool cannot access pages that require password login, as it cannot authenticate sessions. However, our browser extensions run inside your active tab. This means if you are logged in and can see the images on your screen, the extension can extract and save them.",
+      "translatedText": "പാസ്വേഡ് ലോഗിൻ ആവശ്യമുള്ള പേജുകൾ ഓൺലൈൻ വെബ് ടൂളിന് ആക്സസ് ചെയ്യാൻ കഴിയില്ല, കാരണം ഇതിന് സെഷനുകൾ ആധികാരികമാക്കാൻ കഴിയില്ല. എന്നിരുന്നാലും, ഞങ്ങളുടെ ബ്രൌസർ എക്സ്റ്റെൻഷനുകൾ നിങ്ങളുടെ ആക്റ്റീവ് ടാബിനുള്ളിൽ പ്രവർത്തിക്കുന്നു. ഇതിനർത്ഥം നിങ്ങൾ ലോഗിൻ ചെയ്യുകയും നിങ്ങളുടെ സ്ക്രീനിൽ ചിത്രങ്ങൾ കാണുകയും ചെയ്താൽ, എക്സ്റ്റെൻഷന് അവ എക്സ്ട്രാക്റ്റ് ചെയ്യാനും സേവ് ചെയ്യാനും കഴിയും എന്നാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "How does the resolution filter work?",
+      "translatedText": "റെസല്യൂഷൻ ഫിൽട്ടർ എങ്ങനെ പ്രവർത്തിക്കുന്നു?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Paste the webpage URL into the input field above and click \"Extract Images\". Once the preview grid loads, select the images you want and click \"Download Selected ZIP\" to save them all to your device.",
+      "translatedText": "വെബ്പേജ് യുആർഎൽ മുകളിലുള്ള ഇൻപുട്ട് ഫീൽഡിൽ ഒട്ടിക്കുക, \"ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക\" ക്ലിക്കുചെയ്യുക. പ്രിവ്യൂ ഗ്രിഡ് ലോഡ് ചെയ്തുകഴിഞ്ഞാൽ, നിങ്ങൾക്ക് ആവശ്യമുള്ള ചിത്രങ്ങൾ തിരഞ്ഞെടുത്ത് \"തിരഞ്ഞെടുത്ത സിപ്പ് ഡൌൺലോഡ് ചെയ്യുക\" ക്ലിക്കുചെയ്ത് അവയെല്ലാം നിങ്ങളുടെ ഉപകരണത്തിൽ സേവ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "The width and height sliders allow you to filter out images smaller than a specific pixel threshold. For example, setting the width slider to 200px will instantly hide all tiny site icons, social media widgets, and tracking pixels from your gallery grid.",
+      "translatedText": "വീതിയും ഉയരവും സ്ലൈഡറുകൾ ഒരു നിർദ്ദിഷ്ട പിക്സൽ പരിധിയേക്കാൾ ചെറിയ ചിത്രങ്ങൾ ഫിൽട്ടർ ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുന്നു. ഉദാഹരണത്തിന്, വീതി സ്ലൈഡർ 200 പിഎക്സായി സജ്ജീകരിക്കുന്നത് നിങ്ങളുടെ ഗാലറി ഗ്രിഡിൽ നിന്ന് എല്ലാ ചെറിയ സൈറ്റ് ഐക്കണുകളും സോഷ്യൽ മീഡിയ വിഡ്ജറ്റുകളും ട്രാക്കിംഗ് പിക്സലുകളും തൽക്ഷണം മറയ്ക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Can I convert WebP images to JPG format?",
+      "translatedText": "എനിക്ക് വെബ്ബ് പി ചിത്രങ്ങൾ ജെപിജി ഫോർമാറ്റിലേക്ക് പരിവർത്തനം ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro Extension",
+      "translatedText": "ഇമേജ്മാസ്റ്റർ പ്രോ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Yes, but this requires our ",
+      "translatedText": "അതെ, എന്നാൽ ഇതിന് നമ്മുടേത് ആവശ്യമാണ്. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Is there a limit to the size of ZIP files I can create?",
+      "translatedText": "എനിക്ക് സൃഷ്ടിക്കാൻ കഴിയുന്ന സിപ്പ് ഫയലുകളുടെ വലുപ്പത്തിന് ഒരു പരിധിയുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": ". It features an integrated in-flight format converter that changes WebP files to standard JPG or PNG images on the fly during the download process.",
+      "translatedText": "ഡൌൺലോഡ് പ്രക്രിയയ്ക്കിടെ വെബ്പി ഫയലുകളെ സ്റ്റാൻഡേർഡ് ജെപിജി അല്ലെങ്കിൽ പിഎൻജി ചിത്രങ്ങളിലേക്ക് മാറ്റുന്ന ഒരു സംയോജിത ഇൻ-ഫ്ലൈറ്റ് ഫോർമാറ്റ് കൺവെർട്ടർ ഇതിൽ ഉൾക്കൊള്ളുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "No strict limit exists. However, compiling archives containing hundreds of high-resolution images can temporarily consume a significant amount of browser memory and take a few seconds to compile before the browser triggers the download dialog.",
+      "translatedText": "കർശനമായ പരിധിയൊന്നുമില്ല. എന്നിരുന്നാലും, നൂറുകണക്കിന് ഉയർന്ന റെസല്യൂഷനുള്ള ചിത്രങ്ങൾ അടങ്ങിയ ആർക്കൈവുകൾ കംപൈൽ ചെയ്യുന്നത് താൽക്കാലികമായി ബ്രൌസർ മെമ്മറിയുടെ ഗണ്യമായ അളവ് ഉപയോഗിക്കുകയും ബ്രൌസർ ഡൌൺലോഡ് ഡയലോഗ് പ്രവർത്തനക്ഷമമാക്കുന്നതിന് മുമ്പ് കംപൈൽ ചെയ്യാൻ കുറച്ച് സെക്കന്റുകൾ എടുക്കുകയും ചെയ്യും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader � a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "ഏതെങ്കിലും വെബ്സൈറ്റിൽ നിന്ന് ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യാൻ ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഉള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും ആയ ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ് imagedownloader.org. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ് ഇത്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

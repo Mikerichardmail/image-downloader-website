@@ -297,7 +297,7 @@
 
     <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">శ్రేణి A: మూలం నిల్వ &amp; నిర్వాహక API ఎగుమతులు</h3>
     <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
-      <li><strong>షాపిఫైః</strong> ప్రశ్న నిర్వాహకుడు గ్రాఫ్ క్యూఎల్ (<code>MediaImage.image.url</code> ఆర్గ్యుమెంట్లను మార్చకుండా) లేదా CDN ను తీసివేసి CSV ఎగుమతుల నుండి ఫ్లాగ్ల పరిమాణాన్ని మార్చండి <a href="/blog/shopify-image-backup-guide" style="color: #38bdf8;">షాపిఫై ఇమేజ్ బ్యాకప్ గైడ్</a>.</li>
+      <li><strong>షాపిఫైః</strong> ప్రశ్న నిర్వాహకుడు గ్రాఫ్ క్యూఎల్ (<code>MediaImage.image.url</code> ఆర్గ్యుమెంట్లను మార్చకుండా) లేదా CDN ను తీసివేసి CSV ఎగుమతుల నుండి ఫ్లాగ్ల పరిమాణాన్ని మార్చండి <a href="/te/blog/shopify-image-backup-guide" style="color: #38bdf8;">షాపిఫై ఇమేజ్ బ్యాకప్ గైడ్</a>.</li>
       <li><strong>వూ కామర్స్/వర్డ్ప్రెస్ః</strong> సమకాలీకరించండి <code>wp-content/uploads/</code> ద్వారా <code>rsync</code>ఉత్పత్తి చేయబడిన సూక్ష్మచిత్రాల సరిపోలికను మినహాయించి <code>-[0-9]+x[0-9]+\.(jpg|png|webp)$</code>. లో ముగిసే ఫైళ్ళ కోసం <code>-scaled.jpg</code> (వర్డ్ప్రెస్ యొక్క 2560పిఎక్స్ క్యాప్), డిస్క్లో ఉన్నప్పుడు సీలు చేయని తోబుట్టువుల ఫైలును తీసుకురండి.</li>
       <li><strong>మాగెంటో 2/ఓపెన్ కార్ట్ః</strong> ఆర్కైవ్ <code>pub/media/catalog/product/</code> మినహాయించినప్పుడు <code>pub/media/catalog/product/cache/</code>, ఇది పునఃపరిమాణం చేయబడిన మరియు వాటర్మార్క్ చేయబడిన ఉత్పన్నాలను కలిగి ఉంటుంది.</li>
     </ul>
@@ -449,7 +449,7 @@ add_filter('big_image_size_threshold', fn() =&gt; 4096);</code></pre>
   <section id="post-migration-qa-verification" style="margin-bottom: 40px;">
     <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. దశ 4: స్వయంచాలక ధృవీకరణ, దారి మళ్లింపు మరియు సిడిఎన్ కాష్ తనిఖీలు</h2>
     <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
-      కొన్ని పేజీలను స్పాట్-చెక్ చేయడం వల్ల లాంగ్-టెయిల్ SKUలపై సైలెంట్ డౌన్స్కేలింగ్ ఉండదు. స్టేజింగ్కు వ్యతిరేకంగా ఆటోమేటెడ్ పిక్సెల్-అండ్-హెడర్ ఆడిట్ను అమలు చేయండి మరియు మా పేజీలను పూర్తి చేయండి. <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">వెబ్సైట్ వలస చిత్రం క్యూఏ చెక్లిస్ట్</a> DNS ని తిప్పడానికి ముందు.
+      కొన్ని పేజీలను స్పాట్-చెక్ చేయడం వల్ల లాంగ్-టెయిల్ SKUలపై సైలెంట్ డౌన్స్కేలింగ్ ఉండదు. స్టేజింగ్కు వ్యతిరేకంగా ఆటోమేటెడ్ పిక్సెల్-అండ్-హెడర్ ఆడిట్ను అమలు చేయండి మరియు మా పేజీలను పూర్తి చేయండి. <a href="/te/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">వెబ్సైట్ వలస చిత్రం క్యూఏ చెక్లిస్ట్</a> DNS ని తిప్పడానికి ముందు.
     </p>
     <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>node -e "
 import('sharp').then(async ({ default: sharp }) =&gt; {

@@ -1,0 +1,1321 @@
+{
+  "routePath": "/firefox-extension",
+  "sourceFile": "firefox-extension.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "93035d617c5abf6852f09f32b8b6af26781f52a7554d7b5f6d4e2c8a122980a2",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-23",
+  "createdAt": "2026-12-23T06:35:53.355Z",
+  "updatedAt": "2026-12-23T06:49:45.938Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "സൌജന്യമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[0].name": {
+      "id": "jsonld:2.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[1].name": {
+      "id": "jsonld:2.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "വിപുലീകരണങ്ങൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "മൊബൈൽ ആപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "അതിനെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime ($9.99)",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം നേടുക ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "സൌജന്യ പതിപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "ശുപാർശ ചെയ്യപ്പെട്ടത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "പ്രോ അപ്ഗ്രേഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "എല്ലാം സൌജന്യ +",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "ഓട്ടോ സ്ക്രോൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "എച്ച്ഡി ഇമേജ് റിസോൾവറുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime — $9.99",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം നേടുക-$9,99",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "ഡിസൈനർമാർ, ഡവലപ്പർമാർ, ഗവേഷകർ എന്നിവർക്കായി സൌജന്യ ബൾക്ക് ഇമേജ് ഡൌൺലോഡ് ചെയ്യുന്ന വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader Firefox Addon | imagedownloader.org",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ ഫയർഫോക്സ് ആഡൺ | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Download the image downloader addon for Firefox. Bulk download images from any webpage. Filter, select, and save as ZIP. Free + Pro available.",
+      "translatedText": "ഫയർഫോക്സിനായി ഇമേജ് ഡൌൺലോഡർ ആഡ്ഓൺ ഡൌൺലോഡ് ചെയ്യുക. ഏത് വെബ്പേജിൽ നിന്നും ബൾക്ക് ഡൌൺലോഡ് ചിത്രങ്ങൾ. സിപ്പായി ഫിൽട്ടർ ചെയ്യുക, തിരഞ്ഞെടുക്കുക, സേവ് ചെയ്യുക. ഫ്രീ + പ്രോ ലഭ്യമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader firefox, firefox bulk image downloader, firefox image addon, download images firefox extension",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ ഫയർഫോക്സ്, ഫയർഫോക്സ് ബൾക്ക് ഇമേജ് ഡൌൺലോഡർ, ഫയർഫോക്സ് ഇമേജ് ആഡ്ഓൺ, ഫയർഫോക്സ് എക്സ്റ്റെൻഷൻ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon | imagedownloader.org",
+      "translatedText": "ഫയർഫോക്സിനുള്ള ഇമേജ് ഡൌൺലോഡർ-ഫ്രീ ആഡോൺ | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox. Detect, filter, and download all images from any webpage in one click.",
+      "translatedText": "ഫയർഫോക്സിനുള്ള ഏറ്റവും മികച്ച ബൾക്ക് ഇമേജ് ഡൌൺലോഡർ ആഡ്ഓൺ. ഏതെങ്കിലും വെബ്പേജിൽ നിന്നുള്ള എല്ലാ ചിത്രങ്ങളും ഒറ്റ ക്ലിക്കിലൂടെ കണ്ടെത്തുക, ഫിൽറ്റർ ചെയ്യുക, ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon",
+      "translatedText": "ഫയർഫോക്സിനുള്ള ഇമേജ് ഡൌൺലോഡർ-ഫ്രീ ആഡോൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader - Firefox Addon",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ-ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox.",
+      "translatedText": "ഫയർഫോക്സിനുള്ള ഏറ്റവും മികച്ച ബൾക്ക് ഇമേജ് ഡൌൺലോഡർ ആഡ്ഓൺ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].name": {
+      "id": "jsonld:1.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "ഫയർഫോക്സിൽ ഇമേജ് ഡൌൺലോഡർ ലഭ്യമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "The best Firefox addon to download images from any website. Bulk download, right-click save, and all image formats. Free from Firefox Add-ons.",
+      "translatedText": "ഏതൊരു വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള മികച്ച ഫയർഫോക്സ് ആഡ്-ഓൺ. ബൾക്ക് ഡൌൺലോഡ്, റൈറ്റ് ക്ലിക്ക് സേവ്, എല്ലാ ഇമേജ് ഫോർമാറ്റുകളും. ഫയർഫോക്സ് ആഡ്-ഓണുകളിൽ നിന്ന് സൌജന്യമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].name": {
+      "id": "jsonld:1.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "ഫയർഫോക്സ് ആഡ്ഓണിന് ക്രോമിന്റെ അതേ സവിശേഷതകൾ ഉണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes! ImageDownloader is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It works on all versions of Firefox including Firefox ESR.",
+      "translatedText": "അതെ! മോസില്ല ഫയർഫോക്സിൻറെ ഔദ്യോഗിക ആഡ്-ഓൺസ് സ്റ്റോറിൽ (addons.mozilla.org) ഒരു സൌജന്യ ആഡ്-ഓണായി ഇമേജ് ഡൌൺലോഡർ ലഭ്യമാണ്. ഫയർഫോക്സ് ESR ഉൾപ്പെടെ ഫയർഫോക്സിൻറെ എല്ലാ പതിപ്പുകളിലും ഇത് പ്രവർത്തിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].name": {
+      "id": "jsonld:1.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "ഫയർഫോക്സ് ആഡ് ഓൺ സുരക്ഷിതവും മോസില്ല അംഗീകരിച്ചതുമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same image grid view, bulk download, size filtering, ZIP export, and format support on Firefox.",
+      "translatedText": "അതെ, ഫയർഫോക്സ് ആഡ്ഓൺ ക്രോം എക്സ്റ്റെൻഷനുമായി സാമ്യമുള്ളതാണ്. നിങ്ങൾക്ക് അതേ ഇമേജ് ഗ്രിഡ് വ്യൂ, ബൾക്ക് ഡൌൺലോഡ്, സൈസ് ഫിൽട്ടറിംഗ്, സിപ്പ് എക്സ്പോർട്ട്, ഫയർഫോക്സിൽ ഫോർമാറ്റ് പിന്തുണ എന്നിവ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].name": {
+      "id": "jsonld:1.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "ഫയർഫോക്സിൽ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader has been reviewed and approved by Mozilla's addon review team. It collects no personal data and only activates when you click the icon. Your browsing history is never accessed or stored.",
+      "translatedText": "അതെ. മോസില്ലയുടെ ആഡ് ഓൺ റിവ്യൂ ടീം ഇമേജ് ഡൌൺലോഡർ അവലോകനം ചെയ്യുകയും അംഗീകരിക്കുകയും ചെയ്തിട്ടുണ്ട്. ഇത് വ്യക്തിഗത വിവരങ്ങളൊന്നും ശേഖരിക്കുന്നില്ല, നിങ്ങൾ ഐക്കണിൽ ക്ലിക്കുചെയ്യുമ്പോൾ മാത്രമേ സജീവമാകൂ. നിങ്ങളുടെ ബ്രൌസിംഗ് ചരിത്രം ഒരിക്കലും ആക്സസ് ചെയ്യുകയോ സംഭരിക്കുകയോ ചെയ്യില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].name": {
+      "id": "jsonld:1.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Does it work on Firefox for Android?",
+      "translatedText": "ആൻഡ്രോയിഡിനുള്ള ഫയർഫോക്സിൽ ഇത് പ്രവർത്തിക്കുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "ഈ പേജിലെ \"ഫയർഫോക്സിലേക്ക് ചേർക്കുക\" ബട്ടൺ ക്ലിക്കുചെയ്യുക അല്ലെങ്കിൽ ഫയർഫോക്സ് ആഡ്-ഓൺസ് സ്റ്റോർ സന്ദർശിക്കുക. \"ഫയർഫോക്സിലേക്ക് ചേർക്കുക\" ക്ലിക്കുചെയ്യുക, അനുമതികൾ അംഗീകരിക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ എക്സ്റ്റെൻഷൻ നിങ്ങളുടെ ടൂൾബാറിൽ ദൃശ്യമാകും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "\n          AMO Sandbox Approved Addon\n        ",
+      "translatedText": "\n          അമോ സാൻഡ്ബോക്സ് അംഗീകൃത ആഡോൺ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Firefox for Android supports a limited set of extensions. Check the Firefox Add-ons store page for ImageDownloader to see the latest Android compatibility status.",
+      "translatedText": "ആൻഡ്രോയിഡിനുള്ള ഫയർഫോക്സ് പരിമിതമായ വിപുലീകരണങ്ങളെ പിന്തുണയ്ക്കുന്നു. ഏറ്റവും പുതിയ ആൻഡ്രോയിഡ് അനുയോജ്യത നില കാണുന്നതിന് ഇമേജ് ഡൌൺലോഡറിനായുള്ള ഫയർഫോക്സ് ആഡ്-ഓൺസ് സ്റ്റോർ പേജ് പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Bulk Image Downloader for ",
+      "translatedText": "ബൾക്ക് ഇമേജ് ഡൌൺലോഡർ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "Firefox",
+      "translatedText": "ഫയർഫോക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "\n            Add to Firefox (Free)\n          ",
+      "translatedText": "\n            ഫയർഫോക്സിലേക്ക് ചേർക്കുക (സൌജന്യമായി)\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Firefox Gecko Optimized",
+      "translatedText": "ഫയർഫോക്സ് ഗെക്കോ ഒപ്റ്റിമൈസ് ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "A native Firefox extension built to scan active tabs for images. Grab assets from Pinterest, Instagram, e-commerce platforms, and blogs without any complex scripts.",
+      "translatedText": "ചിത്രങ്ങൾക്കായി സജീവമായ ടാബുകൾ സ്കാൻ ചെയ്യുന്നതിനായി നിർമ്മിച്ച ഒരു നേറ്റീവ് ഫയർഫോക്സ് എക്സ്റ്റെൻഷൻ. സങ്കീർണ്ണമായ സ്ക്രിപ്റ്റുകളൊന്നുമില്ലാതെ Pinterest, Instagram, ഇ-കൊമേഴ്സ് പ്ലാറ്റ്ഫോമുകൾ, ബ്ലോഗുകൾ എന്നിവയിൽ നിന്ന് ആസ്തികൾ നേടുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Mozilla Security Standards",
+      "translatedText": "മോസില്ല സുരക്ഷാ മാനദണ്ഡങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Our Firefox Addon is built from the ground up to integrate with Mozilla's Gecko layout engine. It consumes minimal RAM, launches instantly without slowing down your active tabs, and integrates with your native browser context menus, allowing you to bulk download images on any website in just one click.",
+      "translatedText": "മോസില്ലയുടെ ഗെക്കോ ലേഔട്ട് എഞ്ചിനുമായി സംയോജിപ്പിക്കുന്നതിനാണ് ഞങ്ങളുടെ ഫയർഫോക്സ് ആഡോൺ നിർമ്മിച്ചിരിക്കുന്നത്. ഇത് കുറഞ്ഞ റാം ഉപയോഗിക്കുന്നു, നിങ്ങളുടെ സജീവമായ ടാബുകൾ മന്ദഗതിയിലാക്കാതെ തൽക്ഷണം സമാരംഭിക്കുന്നു, കൂടാതെ നിങ്ങളുടെ നേറ്റീവ് ബ്രൌസർ സന്ദർഭ മെനുകളുമായി സംയോജിപ്പിക്കുകയും ചെയ്യുന്നു, ഇത് ഒരു ക്ലിക്കിലൂടെ ഏത് വെബ്സൈറ്റിലും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Intelligent Resolution Sorting",
+      "translatedText": "ഇന്റലിജന്റ് റെസല്യൂഷൻ സോർട്ടിംഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "We comply fully with Mozilla's strict addon policies. All image inspection, compilation, and compression functions execute locally inside your browser's client-side sandbox. We do not use remote telemetry, tracking trackers, or external servers, keeping your downloads 100% private.",
+      "translatedText": "മോസില്ലയുടെ കർശനമായ ആഡ്ഓൺ നയങ്ങൾ ഞങ്ങൾ പൂർണ്ണമായും പാലിക്കുന്നു. എല്ലാ ഇമേജ് പരിശോധന, കംപൈലേഷൻ, കംപ്രഷൻ ഫംഗ്ഷനുകളും നിങ്ങളുടെ ബ്രൌസറിന്റെ ക്ലയന്റ്-സൈഡ് സാൻഡ്ബോക്സിനുള്ളിൽ പ്രാദേശികമായി നടപ്പിലാക്കുന്നു. നിങ്ങളുടെ ഡൌൺലോഡുകൾ സ്വകാര്യമായി സൂക്ഷിക്കുന്ന റിമോട്ട് ടെലിമെട്രി, ട്രാക്കിംഗ് ട്രാക്കറുകൾ അല്ലെങ്കിൽ ബാഹ്യ സെർവറുകൾ എന്നിവ ഞങ്ങൾ ഉപയോഗിക്കുന്നില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Addon Capabilities",
+      "translatedText": "ആഡ്ഓൺ കഴിവുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Scrape images with our free utilities or level up with a Pro Upgrade.",
+      "translatedText": "ഞങ്ങളുടെ സൌജന്യ യൂട്ടിലിറ്റികൾ ഉപയോഗിച്ച് ചിത്രങ്ങൾ സ്ക്രാപ്പ് ചെയ്യുക അല്ലെങ്കിൽ ഒരു പ്രോ അപ്ഗ്രേഡ് ഉപയോഗിച്ച് ലെവൽ അപ്പ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": " Scrapes active page tabs for assets",
+      "translatedText": " ആസ്തികൾക്കായി സജീവ പേജ് ടാബുകൾ സ്ക്രാപ്പ് ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Gecko's rendering pipeline allows our addon to scan through both traditional page tags and background CSS rules with high precision. You can sort images by size, filter out tiny tracking files, and instantly identify the highest resolution assets available on the webpage.",
+      "translatedText": "പരമ്പരാഗത പേജ് ടാഗുകളിലൂടെയും പശ്ചാത്തല സിഎസ്എസ് നിയമങ്ങളിലൂടെയും ഉയർന്ന കൃത്യതയോടെ സ്കാൻ ചെയ്യാൻ ഗെക്കോയുടെ റെൻഡറിംഗ് പൈപ്പ്ലൈൻ ഞങ്ങളുടെ ആഡ്ഓണിനെ അനുവദിക്കുന്നു. നിങ്ങൾക്ക് വലുപ്പമനുസരിച്ച് ചിത്രങ്ങൾ അടുക്കാനും ചെറിയ ട്രാക്കിംഗ് ഫയലുകൾ ഫിൽട്ടർ ചെയ്യാനും വെബ്പേജിൽ ലഭ്യമായ ഏറ്റവും ഉയർന്ന റെസല്യൂഷൻ ആസ്തികൾ തൽക്ഷണം തിരിച്ചറിയാനും കഴിയും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": " Download up to 50 images per scan",
+      "translatedText": " ഓരോ സ്കാനിലും 50 ചിത്രങ്ങൾ വരെ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " Filter by dimensions (width & height threshold)",
+      "translatedText": " അളവുകൾ അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക (വീതിയും ഉയരവും പരിധി)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": " Support for JPEG, PNG, WEBP, SVG, and GIF",
+      "translatedText": " ജെപിഇജി, പിഎൻജി, ഡബ്ല്യുഇബിപി, എസ്വിജി, ജിഐഎഫ് എന്നിവയ്ക്കുള്ള പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " Clean popup user interface",
+      "translatedText": " പോപ്പ്അപ്പ് ഉപയോക്തൃ ഇന്റർഫേസ് വൃത്തിയാക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Install Free Addon",
+      "translatedText": "സൌജന്യ ആഡ് ഓൺ ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "No download limits",
+      "translatedText": "ഡൌൺലോഡ് പരിധികളില്ല",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " (Unlimited files)",
+      "translatedText": " (പരിധിയില്ലാത്ത ഫയലുകൾ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "ZIP export:",
+      "translatedText": "സിപ്പ് കയറ്റുമതിഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " Compile and pack images into ZIPs",
+      "translatedText": " ചിത്രങ്ങൾ സിപ്പുകളായി സമാഹരിക്കുകയും പായ്ക്ക് ചെയ്യുകയും ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " Automated scrolling for lazy images",
+      "translatedText": " അലസമായ ചിത്രങ്ങൾക്കായി ഓട്ടോമേറ്റഡ് സ്ക്രോളിംഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Format converters:",
+      "translatedText": "ഫോർമാറ്റ് കൺവെർട്ടറുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Instagram, Amazon, Pinterest, Shopify",
+      "translatedText": " ഇൻസ്റ്റാഗ്രാം, ആമസോൺ, പിന്ററെസ്റ്റ്, ഷോപ്പിഫൈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " Save WebP as JPG or PNG",
+      "translatedText": " വെബ്പി ജെപിജി അല്ലെങ്കിൽ പിഎൻജി ആയി സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " Lifetime license for both Firefox & Chrome",
+      "translatedText": " ഫയർഫോക്സ്, ക്രോം എന്നിവയ്ക്കുള്ള ആജീവനാന്ത ലൈസൻസ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "How to Setup & Configure ImageMaster on Firefox",
+      "translatedText": "ഫയർഫോക്സിൽ ഇമേജ് മാസ്റ്റർ എങ്ങനെ സജ്ജീകരിക്കുകയും ക്രമീകരിക്കുകയും ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Get started with the official Firefox Add-on in under 60 seconds with our setup guide.",
+      "translatedText": "ഞങ്ങളുടെ സജ്ജീകരണ ഗൈഡ് ഉപയോഗിച്ച് 60 സെക്കൻഡിനുള്ളിൽ ഔദ്യോഗിക ഫയർഫോക്സ് ആഡ്-ഓൺ ഉപയോഗിച്ച് ആരംഭിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Go to Firefox AMO",
+      "translatedText": "ഫയർഫോക്സ് എ. എം. ഒ. യിലേക്ക് പോകുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "Click our direct install link to visit the official ",
+      "translatedText": "ഔദ്യോഗിക വെബ്സൈറ്റ് സന്ദർശിക്കാൻ ഞങ്ങളുടെ നേരിട്ടുള്ള ഇൻസ്റ്റാൾ ലിങ്കിൽ ക്ലിക്കുചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Firefox Add-ons (AMO)",
+      "translatedText": "ഫയർഫോക്സ് ആഡ്-ഓണുകൾ (എ. എം. ഒ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " repository page for ImageMaster.",
+      "translatedText": " ഇമേജ്മാസ്റ്ററിന്റെ ശേഖര പേജ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "ഫയർഫോക്സിലേക്ക് ചേർക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "ഫയർഫോക്സിലേക്ക് ചേർക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Click the blue ",
+      "translatedText": "നീലയിൽ ക്ലിക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Scrape Images",
+      "translatedText": "സ്ക്രാപ്പ് ചിത്രങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " button. Review the permissions drop-down and click 'Add' on the browser's native setup prompt.",
+      "translatedText": " ബട്ടൺ. അനുമതികൾ ഡ്രോപ്പ്-ഡൌൺ അവലോകനം ചെയ്ത് ബ്രൌസറിന്റെ നേറ്റീവ് സെറ്റപ്പ് പ്രോംപ്റ്റിൽ'ആഡ്'ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Firefox Strict Tracking Protection Compatibility",
+      "translatedText": "ഫയർഫോക്സ് സ്ട്രിക്ട് ട്രാക്കിംഗ് പ്രൊട്ടക്ഷൻ കോംപാറ്റിബിളിറ്റി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Navigate to any webpage, click the puzzle extensions icon on your Firefox toolbar, select ImageMaster, and pin it to your toolbar for easy access.",
+      "translatedText": "ഏതെങ്കിലും വെബ്പേജിലേക്ക് നാവിഗേറ്റ് ചെയ്യുക, നിങ്ങളുടെ ഫയർഫോക്സ് ടൂൾബാറിലെ പസിൽ എക്സ്റ്റെൻഷൻ ഐക്കണിൽ ക്ലിക്കുചെയ്യുക, ഇമേജ്മാസ്റ്റർ തിരഞ്ഞെടുക്കുക, എളുപ്പത്തിൽ ആക്സസ് ചെയ്യുന്നതിനായി അത് നിങ്ങളുടെ ടൂൾബാറിലേക്ക് പിൻ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "\n          Mozilla Firefox includes powerful built-in security features known as **Enhanced Tracking Protection (ETP)**. When set to \"Strict,\" Firefox may block cross-site cookie exchanges or third-party image CDNs (such as Pinterest CDN or Instagram CDN), which can prevent standard web scrapers from resolving HD images.\n        ",
+      "translatedText": "\n          മോസില്ല ഫയർഫോക്സിൽ * * എൻഹാൻസ്ഡ് ട്രാക്കിംഗ് പ്രൊട്ടക്ഷൻ (ഇടിപി) * * എന്നറിയപ്പെടുന്ന ശക്തമായ അന്തർനിർമ്മിത സുരക്ഷാ സവിശേഷതകൾ ഉൾപ്പെടുന്നു. \"സ്ട്രിക്ട്\" എന്ന് സജ്ജീകരിക്കുമ്പോൾ, ഫയർഫോക്സ് ക്രോസ്-സൈറ്റ് കുക്കി എക്സ്ചേഞ്ചുകളെയോ മൂന്നാം കക്ഷി ഇമേജ് സിഡിഎൻകളെയോ (പിന്ററെസ്റ്റ് സിഡിഎൻ അല്ലെങ്കിൽ ഇൻസ്റ്റാഗ്രാം സിഡിഎൻ പോലുള്ളവ) തടഞ്ഞേക്കാം, ഇത് സ്റ്റാൻഡേർഡ് വെബ് സ്ക്രാപ്പറുകളെ എച്ച്ഡി ഇമേജുകൾ പരിഹരിക്കുന്നതിൽ നിന്ന് തടയാൻ കഴിയും.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Pro Tip: Prevent Firefox Download Prompt Spam",
+      "translatedText": "പ്രോ ടിപ്പ്ഃ ഫയർഫോക്സ് ഡൌൺലോഡ് പ്രോംപ്റ്റ് സ്പാം തടയുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "\n          Because our Firefox add-on runs client-side inside your active browser tab, it is fully compatible with ETP. However, if you experience blocked thumbnails or empty grid elements on complex platforms, you can click the shield icon located to the left of the Firefox address bar and temporarily toggle Enhanced Tracking Protection **OFF** for that specific website. This allows the extension to retrieve and resolve the files without any security blockages. Toggling it off for a trusted site is completely safe and won't affect your global security preferences.\n        ",
+      "translatedText": "\n          ഞങ്ങളുടെ ഫയർഫോക്സ് ആഡ്-ഓൺ നിങ്ങളുടെ സജീവ ബ്രൌസർ ടാബിനുള്ളിൽ ക്ലയന്റ് സൈഡ് പ്രവർത്തിപ്പിക്കുന്നതിനാൽ, ഇത് ഇടിപിയുമായി പൂർണ്ണമായും പൊരുത്തപ്പെടുന്നു. എന്നിരുന്നാലും, സങ്കീർണ്ണമായ പ്ലാറ്റ്ഫോമുകളിൽ ബ്ലോക്ക് ചെയ്ത ലഘുചിത്രങ്ങളോ ശൂന്യമായ ഗ്രിഡ് ഘടകങ്ങളോ നിങ്ങൾക്ക് അനുഭവപ്പെടുകയാണെങ്കിൽ, നിങ്ങൾക്ക് ഫയർഫോക്സ് അഡ്രസ് ബാറിന്റെ ഇടതുവശത്തുള്ള ഷീൽഡ് ഐക്കണിൽ ക്ലിക്കുചെയ്ത് ആ നിർദ്ദിഷ്ട വെബ്സൈറ്റിനായി എൻഹാൻസ്ഡ് ട്രാക്കിംഗ് പ്രൊട്ടക്ഷൻ * * ഓഫ് * * താൽക്കാലികമായി ടോഗിൾ ചെയ്യാം. ഇത് സുരക്ഷാ തടസ്സങ്ങളൊന്നുമില്ലാതെ ഫയലുകൾ വീണ്ടെടുക്കാനും പരിഹരിക്കാനും വിപുലീകരണത്തെ അനുവദിക്കുന്നു. വിശ്വസനീയമായ സൈറ്റിനായി ഇത് ടോഗിൾ ചെയ്യുന്നത് പൂർണ്ണമായും സുരക്ഷിതവും നിങ്ങളുടെ ആഗോള സുരക്ഷാ മുൻഗണനകളെ ബാധിക്കില്ല.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "\n          To allow seamless, silent bulk downloading on Firefox, adjust your browser preferences:\n        ",
+      "translatedText": "\n          ഫയർഫോക്സിൽ തടസ്സമില്ലാത്തതും നിശ്ശബ്ദവുമായ ബൾക്ക് ഡൌൺലോഡ് അനുവദിക്കുന്നതിന്, നിങ്ങളുടെ ബ്രൌസർ മുൻഗണനകൾ ക്രമീകരിക്കുകഃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "\n          By default, Firefox is configured to ask you \"What should Firefox do with this file?\" for every single file downloaded from an extension. If you attempt to download a batch of 50 images, this defaults to 50 individual prompt windows popping up on your screen.\n        ",
+      "translatedText": "\n          ഒരു എക്സ്റ്റെൻഷനിൽ നിന്ന് ഡൌൺലോഡ് ചെയ്ത ഓരോ ഫയലിനും \"ഫയർഫോക്സ് ഈ ഫയൽ ഉപയോഗിച്ച് എന്തുചെയ്യണം?\" എന്ന് ചോദിക്കാൻ ഫയർഫോക്സ് ക്രമീകരിച്ചിരിക്കുന്നു. നിങ്ങൾ 50 ചിത്രങ്ങളുടെ ഒരു ബാച്ച് ഡൌൺലോഡ് ചെയ്യാൻ ശ്രമിക്കുകയാണെങ്കിൽ, ഇത് നിങ്ങളുടെ സ്ക്രീനിൽ പ്രത്യക്ഷപ്പെടുന്ന 50 വ്യക്തിഗത പ്രോംപ്റ്റ് വിൻഡോകളിലേക്ക് സ്ഥിരസ്ഥിതിയായി മാറുന്നു.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Open your Firefox settings by typing ",
+      "translatedText": "ടൈപ്പ് ചെയ്തുകൊണ്ട് നിങ്ങളുടെ ഫയർഫോക്സ് ക്രമീകരണങ്ങൾ തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " in the address bar.",
+      "translatedText": " അഡ്രസ് ബാറിൽ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Scroll down to the ",
+      "translatedText": "താഴേക്ക് സ്ക്രോൾ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Files and Applications",
+      "translatedText": "ഫയലുകളും ആപ്ലിക്കേഷനുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": " section.",
+      "translatedText": " വിഭാഗം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Find the settings list for **Downloads**.",
+      "translatedText": "* * ഡൌൺലോഡുകൾ * *-നുള്ള ക്രമീകരണ പട്ടിക കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Ensure that the checkbox for **\"Always ask you where to save files\"** is **unchecked**.",
+      "translatedText": "\"എല്ലായ്പ്പോഴും ഫയലുകൾ എവിടെ സേവ് ചെയ്യണമെന്ന് നിങ്ങളോട് ചോദിക്കുക\" എന്നതിനായുള്ള ചെക്ക്ബോക്സ് * * അൺചെക്ക് ചെയ്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "\n          With this option disabled, Firefox will silently download all selected images directly into your primary Downloads directory in one clean batch operation.\n        ",
+      "translatedText": "\n          ഈ ഓപ്ഷൻ പ്രവർത്തനരഹിതമാക്കിയാൽ, ഫയർഫോക്സ് നിശബ്ദമായി തിരഞ്ഞെടുത്ത എല്ലാ ചിത്രങ്ങളും ഒരു ക്ലീൻ ബാച്ച് പ്രവർത്തനത്തിലൂടെ നിങ്ങളുടെ പ്രാഥമിക ഡൌൺലോഡുകൾ ഡയറക്ടറിയിലേക്ക് നേരിട്ട് ഡൌൺലോഡ് ചെയ്യും.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Optimized Workflows for Firefox Power Users",
+      "translatedText": "ഫയർഫോക്സ് പവർ ഉപയോക്താക്കൾക്കായി ഒപ്റ്റിമൈസ് ചെയ്ത വർക്ക്ഫ്ലോകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Support for Firefox Multi-Account Containers",
+      "translatedText": "ഫയർഫോക്സ് മൾട്ടി-അക്കൌണ്ട് കണ്ടെയ്നറുകൾക്കുള്ള പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "\n          Firefox has long been a favorite browser for developers, open-source advocates, and power users. The ImageMaster addon is tailored to support advanced browser features unique to the Firefox ecosystem:\n        ",
+      "translatedText": "\n          ഡവലപ്പർമാർക്കും ഓപ്പൺ സോഴ്സ് അഭിഭാഷകർക്കും പവർ ഉപയോക്താക്കൾക്കും വളരെക്കാലമായി പ്രിയപ്പെട്ട ബ്രൌസറാണ് ഫയർഫോക്സ്. ഫയർഫോക്സ് ഇക്കോസിസ്റ്റത്തിന് സവിശേഷമായ നൂതന ബ്രൌസർ സവിശേഷതകളെ പിന്തുണയ്ക്കുന്നതിന് രൂപകൽപ്പന ചെയ്തിട്ടുള്ളതാണ് ഇമേജ്മാസ്റ്റർ ആഡ്ഓൺഃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Gecko Page Inspector Integration",
+      "translatedText": "ഗെക്കോ പേജ് ഇൻസ്പെക്ടർ സംയോജനം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n              Firefox Container Tabs let you isolate your browsing activity into colored tabs (e.g., Work, Personal, Shopping). Our addon runs seamlessly inside container sessions. This allows you to scrape variants from multiple social profiles or client dashboards simultaneously without cookie cross-contamination, a key efficiency boost for digital marketing teams.\n            ",
+      "translatedText": "\n              ഫയർഫോക്സ് കണ്ടെയ്നർ ടാബുകൾ നിങ്ങളുടെ ബ്രൌസിംഗ് പ്രവർത്തനത്തെ നിറമുള്ള ടാബുകളിലേക്ക് (ഉദാഹരണത്തിന്, വർക്ക്, പേഴ്സണൽ, ഷോപ്പിംഗ്) വേർതിരിക്കാൻ നിങ്ങളെ അനുവദിക്കുന്നു. ഞങ്ങളുടെ ആഡ്ഓൺ കണ്ടെയ്നർ സെഷനുകൾക്കുള്ളിൽ തടസ്സമില്ലാതെ പ്രവർത്തിക്കുന്നു. ഇത് ഡിജിറ്റൽ മാർക്കറ്റിംഗ് ടീമുകളുടെ പ്രധാന കാര്യക്ഷമത വർദ്ധിപ്പിക്കുന്ന കുക്കി ക്രോസ്-മലിനീകരണമില്ലാതെ ഒന്നിലധികം സോഷ്യൽ പ്രൊഫൈലുകളിൽ നിന്നോ ക്ലയന്റ് ഡാഷ്ബോർഡുകളിൽ നിന്നോ ഉള്ള വകഭേദങ്ങൾ ഒരേസമയം സ്ക്രാപ്പ് ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുന്നു.\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Firefox Addon FAQ",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ പതിവുചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Commonly asked questions regarding browser compatibility and features.",
+      "translatedText": "ബ്രൌസർ അനുയോജ്യതയും സവിശേഷതകളും സംബന്ധിച്ച് സാധാരണയായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "ഫയർഫോക്സിൽ ഇമേജ് ഡൌൺലോഡർ ലഭ്യമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "\n              Firefox Developer Edition users can leverage ImageMaster in parallel with Firefox's advanced inspector tools. If a website embeds graphics inside dynamic styles or SVG markup, the addon scans the DOM nodes parsed by Gecko and returns them in a visual list, saving developers from manually copying raw code strings from the inspector console.\n            ",
+      "translatedText": "\n              ഫയർഫോക്സ് ഡെവലപ്പർ എഡിഷൻ ഉപയോക്താക്കൾക്ക് ഫയർഫോക്സിന്റെ നൂതന ഇൻസ്പെക്ടർ ടൂളുകൾക്ക് സമാന്തരമായി ഇമേജ്മാസ്റ്ററിനെ പ്രയോജനപ്പെടുത്താൻ കഴിയും. ഒരു വെബ്സൈറ്റ് ഡൈനാമിക് സ്റ്റൈലുകളിലോ എസ്വിജി മാർക്കപ്പിലോ ഗ്രാഫിക്സ് ഉൾപ്പെടുത്തുകയാണെങ്കിൽ, ആഡ്ഓൺ ഗെക്കോ പാഴ്സ് ചെയ്ത ഡിഒഎം നോഡുകൾ സ്കാൻ ചെയ്യുകയും അവ ഒരു വിഷ്വൽ ലിസ്റ്റിൽ തിരികെ നൽകുകയും ചെയ്യുന്നു, ഇത് ഇൻസ്പെക്ടർ കൺസോളിൽ നിന്ന് അസംസ്കൃത കോഡ് സ്ട്രിംഗുകൾ സ്വമേധയാ പകർത്തുന്നതിൽ നിന്ന് ഡെവലപ്പർമാരെ സംരക്ഷിക്കുന്നു.\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "ഫയർഫോക്സ് ആഡ്ഓണിന് ക്രോമിന്റെ അതേ സവിശേഷതകൾ ഉണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Yes! ImageMaster is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It is fully optimized for Firefox and receives regular updates to keep compatibility with the latest browser versions.",
+      "translatedText": "അതെ! ഔദ്യോഗിക മോസില്ല ഫയർഫോക്സ് ആഡ്-ഓൺസ് സ്റ്റോറിൽ (addons.mozilla.org) ഒരു സൌജന്യ ആഡ്ഓണായി ഇമേജ്മാസ്റ്റർ ലഭ്യമാണ്. ഇത് ഫയർഫോക്സിനായി പൂർണ്ണമായും ഒപ്റ്റിമൈസ് ചെയ്തിരിക്കുന്നു കൂടാതെ ഏറ്റവും പുതിയ ബ്രൌസർ പതിപ്പുകളുമായി പൊരുത്തപ്പെടുന്നതിന് പതിവായി അപ്ഡേറ്റുകൾ സ്വീകരിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "ഫയർഫോക്സ് ആഡ് ഓൺ സുരക്ഷിതവും മോസില്ല അംഗീകരിച്ചതുമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same responsive image grid preview, bulk zip download option, width/height resolution sliders, and format selectors on Firefox.",
+      "translatedText": "അതെ, ഫയർഫോക്സ് ആഡ്ഓൺ ക്രോം എക്സ്റ്റെൻഷനുമായി സാമ്യമുള്ളതാണ്. നിങ്ങൾക്ക് അതേ പ്രതികരിക്കുന്ന ഇമേജ് ഗ്രിഡ് പ്രിവ്യൂ, ബൾക്ക് സിപ്പ് ഡൌൺലോഡ് ഓപ്ഷൻ, വീതി/ഉയരം റെസല്യൂഷൻ സ്ലൈഡറുകൾ, ഫയർഫോക്സിൽ ഫോർമാറ്റ് സെലക്ടർമാർ എന്നിവ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "ഫയർഫോക്സിൽ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "ഈ പേജിലെ \"ഫയർഫോക്സിലേക്ക് ചേർക്കുക\" ബട്ടൺ ക്ലിക്കുചെയ്യുക അല്ലെങ്കിൽ ഫയർഫോക്സ് ആഡ്-ഓൺസ് സ്റ്റോർ സന്ദർശിക്കുക. \"ഫയർഫോക്സിലേക്ക് ചേർക്കുക\" ക്ലിക്കുചെയ്യുക, അനുമതികൾ അംഗീകരിക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ എക്സ്റ്റെൻഷൻ നിങ്ങളുടെ ടൂൾബാറിൽ ദൃശ്യമാകും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Can I use my Pro Lifetime license key on both Chrome and Firefox?",
+      "translatedText": "എനിക്ക് എൻ്റെ പ്രോ ലൈഫ് ടൈം ലൈസൻസ് കീ ക്രോം, ഫയർഫോക്സ് എന്നിവയിൽ ഉപയോഗിക്കാമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "Yes. ImageMaster undergoes review by Mozilla's security and policy teams before every release. It collects no personal data, runs entirely client-side, and only activates when you click the extension icon in your toolbar.",
+      "translatedText": "അതെ. ഇമേജ്മാസ്റ്റർ ഓരോ റിലീസിനും മുമ്പ് മോസില്ലയുടെ സെക്യൂരിറ്റി, പോളിസി ടീമുകൾ അവലോകനം ചെയ്യുന്നു. ഇത് വ്യക്തിഗത ഡാറ്റയൊന്നും ശേഖരിക്കുന്നില്ല, പൂർണ്ണമായും ക്ലയന്റ് സൈഡ് പ്രവർത്തിപ്പിക്കുന്നു, നിങ്ങളുടെ ടൂൾബാറിലെ എക്സ്റ്റെൻഷൻ ഐക്കണിൽ ക്ലിക്കുചെയ്യുമ്പോൾ മാത്രമേ സജീവമാകൂ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Does it work inside Firefox Private Windows?",
+      "translatedText": "ഫയർഫോക്സ് സ്വകാര്യ വിൻഡോസിനുള്ളിൽ ഇത് പ്രവർത്തിക്കുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Yes! Our Pro Lifetime license key is cross-platform. When you buy Pro, the license key sent to you can be used to activate Pro features on up to 5 concurrent browsers, regardless of whether they are Google Chrome, Mozilla Firefox, Microsoft Edge, or Brave.",
+      "translatedText": "അതെ! ഞങ്ങളുടെ പ്രോ ലൈഫ് ടൈം ലൈസൻസ് കീ ക്രോസ്-പ്ലാറ്റ്ഫോം ആണ്. നിങ്ങൾ പ്രോ വാങ്ങുമ്പോൾ, നിങ്ങൾക്ക് അയച്ച ലൈസൻസ് കീ ഗൂഗിൾ ക്രോം, മോസില്ല ഫയർഫോക്സ്, മൈക്രോസോഫ്റ്റ് എഡ്ജ്, ബ്രേവ് എന്നിവ പരിഗണിക്കാതെ തന്നെ 5 കൺകറന്റ് ബ്രൌസറുകളിൽ പ്രോ ഫീച്ചറുകൾ സജീവമാക്കാൻ ഉപയോഗിക്കാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "), select ImageMaster, and check the option labeled \"Allow in Private Windows.\"",
+      "translatedText": "), ഇമേജ് മാസ്റ്റർ തിരഞ്ഞെടുത്ത് \"സ്വകാര്യ വിൻഡോസിൽ അനുവദിക്കുക\" എന്ന് ലേബൽ ചെയ്തിരിക്കുന്ന ഓപ്ഷൻ പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Yes, but you must grant the extension permission to run in private windows. Open the Firefox menu, go to \"Add-ons and themes\" (or type ",
+      "translatedText": "അതെ, എന്നാൽ സ്വകാര്യ ജാലകങ്ങളിൽ പ്രവർത്തിപ്പിക്കാൻ നിങ്ങൾ വിപുലീകരണ അനുമതി നൽകണം. ഫയർഫോക്സ് മെനു തുറക്കുക, \"ആഡ്-ഓണുകളും തീമുകളും\" എന്നതിലേക്ക് പോകുക (അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യുക) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Can I set a keyboard shortcut to open the addon in Firefox?",
+      "translatedText": "ഫയർഫോക്സിൽ ആഡ്ഓൺ തുറക്കാൻ എനിക്ക് ഒരു കീബോർഡ് കുറുക്കുവഴി സജ്ജമാക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Yes, Firefox allows you to define custom key bindings for any addon. To configure this, open ",
+      "translatedText": "അതെ, ഏതെങ്കിലും ആഡ്ഓണിനായി ഇഷ്ടാനുസൃത കീ ബൈൻഡിംഗുകൾ നിർവചിക്കാൻ ഫയർഫോക്സ് നിങ്ങളെ അനുവദിക്കുന്നു. ഇത് ക്രമീകരിക്കാൻ, തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " in your address bar, click the gear icon in the top right of the extensions dashboard, and select \"Manage Extension Shortcuts.\" From there, locate ImageMaster and assign your preferred hotkey combination (e.g. Ctrl+Shift+I).",
+      "translatedText": " നിങ്ങളുടെ അഡ്രസ് ബാറിൽ, എക്സ്റ്റെൻഷൻ ഡാഷ്ബോർഡിന്റെ മുകളിൽ വലതുവശത്തുള്ള ഗിയർ ഐക്കണിൽ ക്ലിക്കുചെയ്ത് \"മാനേജ് എക്സ്റ്റെൻഷൻ കുറുക്കുവഴികൾ\" തിരഞ്ഞെടുക്കുക. അവിടെ നിന്ന്, ഇമേജ്മാസ്റ്റർ കണ്ടെത്തുകയും നിങ്ങൾക്ക് ഇഷ്ടമുള്ള ഹോട്ട് കീ കോമ്പിനേഷൻ നൽകുകയും ചെയ്യുക (ഉദാഹരണത്തിന്, സി. ടി. ആർ. എൽ + ഷിഫ്റ്റ് + ഐ).",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

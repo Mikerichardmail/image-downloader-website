@@ -1,0 +1,2212 @@
+{
+  "routePath": "/blog/download-images-from-infinite-scroll-galleries",
+  "sourceFile": "blog/download-images-from-infinite-scroll-galleries.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "5927d197bb80f7bfe07b0d1729f0d2bf932cf3562cbbe79d5ef62fd1bb8d07e5",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-23",
+  "createdAt": "2026-12-23T06:48:30.641Z",
+  "updatedAt": "2026-12-23T06:49:45.951Z",
+  "segments": {
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ടീം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 മിനിറ്റ് വായിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "ഉള്ളടക്ക പട്ടിക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Enable Deep Scan:",
+      "translatedText": "ആഴത്തിലുള്ള സ്കാൻ പ്രവർത്തനക്ഷമമാക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Network",
+      "translatedText": "നെറ്റ്വർക്ക്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Img",
+      "translatedText": "ഐ. എം. ജി.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Method",
+      "translatedText": "രീതി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "ഏറ്റവും മികച്ചത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide) | imagedownloader.org",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (പൂർണ്ണ ഗൈഡ്) | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "അലസമായി ലോഡുചെയ്തതോ വെർച്വലൈസ് ചെയ്തതോ ആയ ഫയലുകൾ നഷ്ടപ്പെടാതെ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ഓരോ ഫോട്ടോയും എടുക്കാൻ ഞങ്ങളുടെ എക്സ്റ്റൻഷനോ സ്ക്രിപ്റ്റുകളോ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (പൂർണ്ണ ഗൈഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "അലസമായി ലോഡുചെയ്തതോ വെർച്വലൈസ് ചെയ്തതോ ആയ ഫയലുകൾ നഷ്ടപ്പെടാതെ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ഓരോ ഫോട്ടോയും എടുക്കാൻ ഞങ്ങളുടെ എക്സ്റ്റൻഷനോ സ്ക്രിപ്റ്റുകളോ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (പൂർണ്ണ ഗൈഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "അലസമായി ലോഡുചെയ്തതോ വെർച്വലൈസ് ചെയ്തതോ ആയ ഫയലുകൾ നഷ്ടപ്പെടാതെ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ഓരോ ഫോട്ടോയും എടുക്കാൻ ഞങ്ങളുടെ എക്സ്റ്റൻഷനോ സ്ക്രിപ്റ്റുകളോ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "download images from infinite scroll galleries, infinite scroll image downloader, extract lazy loaded images, virtualized gallery scraper, bulk download infinite scroll images",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക, അനന്തമായ സ്ക്രോൾ ഇമേജ് ഡൌൺലോഡർ, അലസമായ ലോഡുചെയ്ത ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, വെർച്വലൈസ്ഡ് ഗാലറി സ്ക്രാപ്പർ, ബൾക്ക് ഡൌൺലോഡ് അനന്തമായ സ്ക്രോൾ ഇമേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Full Guide)",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (പൂർണ്ണ ഗൈഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "അലസമായി ലോഡുചെയ്തതോ വെർച്വലൈസ് ചെയ്തതോ ആയ ഫയലുകൾ നഷ്ടപ്പെടാതെ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ഓരോ ഫോട്ടോയും എടുക്കാൻ ഞങ്ങളുടെ എക്സ്റ്റൻഷനോ സ്ക്രിപ്റ്റുകളോ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "Download Images from Infinite Scroll Galleries",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to download images from infinite scroll galleries without missing lazy-loaded or virtualized files. Use our extension or scripts to grab every photo.",
+      "translatedText": "അലസമായി ലോഡുചെയ്തതോ വെർച്വലൈസ് ചെയ്തതോ ആയ ഫയലുകൾ നഷ്ടപ്പെടാതെ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ഓരോ ഫോട്ടോയും എടുക്കാൻ ഞങ്ങളുടെ എക്സ്റ്റൻഷനോ സ്ക്രിപ്റ്റുകളോ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Identify the gallery loading pattern",
+      "translatedText": "ഗാലറി ലോഡിംഗ് പാറ്റേൺ തിരിച്ചറിയുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Capture assets incrementally during scroll",
+      "translatedText": "സ്ക്രോൾ ചെയ്യുമ്പോൾ ആസ്തികൾ വർദ്ധിപ്പിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Check in Browser DevTools whether the infinite scroll gallery appends nodes permanently or uses DOM virtualization to unmount off-screen items.",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഗാലറി നോഡുകൾ സ്ഥിരമായി ചേർക്കുന്നുണ്ടോ അതോ ഓഫ്-സ്ക്രീൻ ഇനങ്ങൾ അൺമൌണ്ട് ചെയ്യുന്നതിന് ഡിഒഎം വെർച്വലൈസേഷൻ ഉപയോഗിക്കുന്നുണ്ടോ എന്ന് ബ്രൌസർ ഡെവ്ടൂൾസിൽ പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Resolve full-resolution URLs and filter noise",
+      "translatedText": "പൂർണ്ണ റെസല്യൂഷനുള്ള യു. ആർ. എല്ലുകൾ പരിഹരിക്കുകയും ശബ്ദം ഫിൽറ്റർ ചെയ്യുകയും ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Use an auto-scrolling browser extension or a MutationObserver console script that records src, largest srcset, and background-image URLs into a deduplicated Set.",
+      "translatedText": "ഒരു ഓട്ടോ-സ്ക്രോളിംഗ് ബ്രൌസർ എക്സ്റ്റെൻഷൻ അല്ലെങ്കിൽ ഒരു മ്യൂട്ടേഷൻ ഒബ്സർവർ കൺസോൾ സ്ക്രിപ്റ്റ് ഉപയോഗിക്കുക, അത് എസ്ആർസി, ഏറ്റവും വലിയ എസ്ആർസിസെറ്റ്, പശ്ചാത്തല-ഇമേജ് യുആർഎല്ലുകൾ എന്നിവ ഒരു ഡിഡുപ്ലിക്കേറ്റഡ് സെറ്റിലേക്ക് രേഖപ്പെടുത്തുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Export via extension ZIP or batch CLI downloader",
+      "translatedText": "എക്സ്റ്റെൻഷൻ സിപ്പ് അല്ലെങ്കിൽ ബാച്ച് സി. എൽ. ഐ ഡൌൺലോഡർ വഴി കയറ്റുമതി ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Skip low-quality image placeholders, tracking pixels, and UI icons by checking naturalWidth and selecting the highest-width srcset or raw CDN URL.",
+      "translatedText": "സ്വാഭാവിക വീതി പരിശോധിച്ച് ഏറ്റവും ഉയർന്ന വീതിയുള്ള srcset അല്ലെങ്കിൽ അസംസ്കൃത സിഡിഎൻ യുആർഎൽ തിരഞ്ഞെടുത്ത് കുറഞ്ഞ നിലവാരമുള്ള ഇമേജ് പ്ലേസ്ഹോൾഡറുകൾ, ട്രാക്കിംഗ് പിക്സലുകൾ, യുഐ ഐക്കണുകൾ എന്നിവ ഒഴിവാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Package the collected URLs into a ZIP archive with the extension or pipe the exported URL list into aria2c with rate-limiting enabled.",
+      "translatedText": "ശേഖരിച്ച യുആർഎല്ലുകൾ ഒരു സിപ് ആർക്കൈവിൽ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ച് പാക്കേജുചെയ്യുക അല്ലെങ്കിൽ കയറ്റുമതി ചെയ്ത യുആർഎൽ ലിസ്റ്റ് റേറ്റ്-ലിമിറ്റിംഗ് പ്രവർത്തനക്ഷമമാക്കി ഏരിയ 2 സിയിലേക്ക് പൈപ്പ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?",
+      "translatedText": "എന്തുകൊണ്ടാണ് സ്റ്റാൻഡേർഡ് എക്സ്ട്രാക്ടറുകൾ അനന്തമായ സ്ക്രോൾ ഗാലറിയിൽ നിന്ന് ആദ്യത്തെ 20 മുതൽ 50 വരെ ചിത്രങ്ങൾ മാത്രം എടുക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How do I download images from a virtualized gallery that removes off-screen elements?",
+      "translatedText": "ഓഫ്-സ്ക്രീൻ ഘടകങ്ങൾ നീക്കം ചെയ്യുന്ന ഒരു വെർച്വലൈസ്ഡ് ഗാലറിയിൽ നിന്ന് എനിക്ക് എങ്ങനെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup.",
+      "translatedText": "മിക്ക സെർവർ സൈഡ് എക്സ്ട്രാക്ടറുകൾക്കും പ്രാരംഭ എച്ച്ടിഎംഎൽ ഡോക്യുമെന്റ് മാത്രമേ ലഭിക്കൂ. അനന്തമായ സ്ക്രോൾ ഗാലറികൾ ആദ്യ ബാച്ച് ലോഡിൽ റെൻഡർ ചെയ്യുകയും നിങ്ങൾ സ്ക്രോൾ ചെയ്യുമ്പോൾ ഫെച്ച് അല്ലെങ്കിൽ ഗ്രാഫ് ക്യുഎൽ അഭ്യർത്ഥനകൾ വഴി പിന്നീടുള്ള ബാച്ചുകൾ നേടുകയും ചെയ്യുന്നു, അതിനാൽ സന്ദർശിക്കാത്ത ഇനങ്ങൾ ഒരിക്കലും പ്രാരംഭ മാർക്ക്അപ്പിൽ ഉണ്ടാകില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Is a web-based image downloader or a browser extension better for infinite scroll pages?",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ പേജുകൾക്ക് ഒരു വെബ് അധിഷ്ഠിത ഇമേജ് ഡൌൺലോഡറോ ബ്രൌസർ എക്സ്റ്റെൻഷനോ മികച്ചതാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling.",
+      "translatedText": "വെർച്വലൈസ്ഡ് ഗ്രിഡുകൾ മുകളിലെ ഡി. ഒ. എം നോഡുകൾ സ്ക്രോൾ ചെയ്തുകഴിഞ്ഞാൽ മെമ്മറി സേവ് ചെയ്യാൻ അവ അൺമൌണ്ട് ചെയ്യുന്നു. ഓരോ ഫയലും ഇൻക്രിമെന്റൽ ക്യാപ്ചർ ഉപയോഗിച്ച് ബ്രൌസർ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ചോ അല്ലെങ്കിൽ ഓട്ടോ സ്ക്രോൾ ചെയ്യുമ്പോൾ ഓരോ യുആർഎല്ലും ഒരു സെറ്റിൽ സംഭരിക്കുന്ന ഒരു ഡെവ്ടൂൾസ് മ്യൂട്ടേഷൻ ഒബ്സർവർ സ്ക്രിപ്റ്റ് ഉപയോഗിച്ചോ പിടിച്ചെടുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?",
+      "translatedText": "ഓട്ടോ സ്ക്രോൾ ചെയ്യുമ്പോൾ മങ്ങിയ പ്ലേസ്ഹോൾഡറുകളും ട്രാക്കിംഗ് പിക്സലുകളും ഡൌൺലോഡ് ചെയ്യുന്നത് ഞാൻ എങ്ങനെ ഒഴിവാക്കും?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response.",
+      "translatedText": "നിങ്ങൾ സ്ക്രോൾ ചെയ്യുമ്പോൾ നിങ്ങളുടെ ആക്റ്റീവ് ടാബിനുള്ളിൽ പ്രവർത്തിക്കുന്നതിനാൽ അനന്തമായ സ്ക്രോളിനും ലോഗിൻ ചെയ്ത ഫീഡുകൾക്കും ഒരു ബ്രൌസർ എക്സ്റ്റെൻഷൻ മികച്ചതാണ്. ആദ്യ എച്ച്ടിഎംഎൽ പ്രതികരണത്തിൽ എല്ലാ ഇമേജ് ടാഗുകളും ഉൾപ്പെടുന്ന സ്റ്റാറ്റിക് പേജുകൾക്ക് ഒരു വെബ് യുആർഎൽ എക്സ്ട്രാക്ടർ മികച്ച രീതിയിൽ പ്രവർത്തിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഫീഡുകളിൽ നിന്ന് വ്യൂപോർട്ട് ലഘുചിത്രങ്ങൾക്ക് പകരം എനിക്ക് യഥാർത്ഥ പൂർണ്ണ-റെസല്യൂഷൻ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths.",
+      "translatedText": "ഡാറ്റ ഒഴിവാക്കുകഃ ഇമേജ്/എസ്വിജി + എക്സ്എംഎൽ, ഇൻലൈൻ ബേസ് 64 പ്രിവ്യൂകൾ, ഓരോ ചിത്രവും ഡീകോഡ് ചെയ്യുന്നതിനായി കാത്തിരിക്കുക, അങ്ങനെ സ്വാഭാവിക വീതി മുഴുവൻ ഫയലിനെയും പ്രതിഫലിപ്പിക്കുന്നു, കൂടാതെ സാധാരണ ഐക്കൺ പാതകൾ ഫിൽറ്റർ ചെയ്യുമ്പോൾ കുറഞ്ഞത് പിക്സൽ വീതി (400 പിഎക്സ് പോലുള്ളവ) നടപ്പിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "What should I do if an auto-scroll script stops loading new images before the gallery ends?",
+      "translatedText": "ഗാലറി അവസാനിക്കുന്നതിന് മുമ്പ് ഒരു ഓട്ടോ-സ്ക്രോൾ സ്ക്രിപ്റ്റ് പുതിയ ചിത്രങ്ങൾ ലോഡുചെയ്യുന്നത് നിർത്തുകയാണെങ്കിൽ ഞാൻ എന്തുചെയ്യണം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP.",
+      "translatedText": "അതെ. എസ്ആർസിക്ക് പകരം ഏറ്റവും വിശാലമായ കാൻഡിഡേറ്റ് തിരഞ്ഞെടുക്കാൻ എസ്ആർസി സെറ്റ് പാഴ്സ് ചെയ്യുക, അസംസ്കൃത സിഡിഎൻ കീകൾക്കായി ഫെച്ച്/എക്സ്എച്ച്ആർ ജെഎസ്ഒഎൻ പേലോഡുകൾ പരിശോധിക്കുക, അല്ലെങ്കിൽ ഒരു സിപ്പ് എക്സ്പോർട്ട് ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങളുടെ എക്സ്റ്റെൻഷനിൽ എച്ച്ഡി റെസല്യൂഷൻ റീറൈറ്റിംഗ് പ്രവർത്തനക്ഷമമാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Web Extraction Guide &bull; imagedownloader.org",
+      "translatedText": "വെബ് എക്സ്ട്രാക്ഷൻ ഗൈഡ് imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination.",
+      "translatedText": "ജാലകത്തിനുപകരം ഒരു ആന്തരിക കണ്ടെയ്നറിനുള്ളിൽ സ്ക്രോളിംഗ് നടക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക, നെറ്റ്വർക്ക് അഭ്യർത്ഥനകൾ തീർപ്പാക്കുന്നതിനായി സ്ക്രോൾ ഘട്ടങ്ങൾക്കിടയിലുള്ള കാലതാമസം വർദ്ധിപ്പിക്കുക, കൂടുതൽ പേജിനേഷൻ നൽകുന്ന ഏതെങ്കിലും ലോഡ് മോർ ബട്ടൺ ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Download Images from Infinite Scroll Galleries (Complete Guide)",
+      "translatedText": "ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (പൂർണ്ണ ഗൈഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      To reliably ",
+      "translatedText": "\n      വിശ്വാസയോഗ്യമായി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Download Images from Infinite Scroll Galleries",
+      "translatedText": "പെട്ടെന്നുള്ള ഉത്തരംഃ അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "download images from infinite scroll galleries",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", you cannot rely on a static page fetch—you must capture assets ",
+      "translatedText": "നിങ്ങൾക്ക് ഒരു സ്റ്റാറ്റിക് പേജ് ഫെച്ചിനെ ആശ്രയിക്കാൻ കഴിയില്ല-നിങ്ങൾ ആസ്തികൾ പിടിച്ചെടുക്കണം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "while",
+      "translatedText": "അതേസമയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "browser extension",
+      "translatedText": "ബ്രൌസർ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": " or a DevTools ",
+      "translatedText": " അല്ലെങ്കിൽ ഒരു ദേവ്ടൂളുകൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " the feed paginates. Open the gallery in a desktop browser, run an incremental ",
+      "translatedText": " ഫീഡ് പേജിനറ്റുകൾ. ഒരു ഡെസ്ക്ടോപ്പ് ബ്രൌസറിൽ ഗാലറി തുറക്കുക, ഒരു ഇൻക്രിമെന്റൽ പ്രവർത്തിപ്പിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": " scroll script that records every decoded ",
+      "translatedText": " ഓരോ ഡീകോഡ് ചെയ്തതും രേഖപ്പെടുത്തുന്ന സ്ക്രിപ്റ്റ് സ്ക്രോൾ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "1. Why Infinite Scroll Galleries Break Standard Downloaders",
+      "translatedText": "1. എന്തുകൊണ്ടാണ് ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികൾ സ്റ്റാൻഡേർഡ് ഡൌൺലോഡറുകളെ തകർക്കുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": " URL into a deduplicated list, filter out small icons and blurry placeholders, and export the full-resolution batch as a ZIP or URL manifest.\n    ",
+      "translatedText": " ഒരു ഡിഡുപ്ലിക്കേറ്റഡ് ലിസ്റ്റിലേക്ക് യുആർഎൽ, ചെറിയ ഐക്കണുകളും മങ്ങിയ പ്ലേസ്ഹോൾഡറുകളും ഫിൽട്ടർ ചെയ്യുക, പൂർണ്ണ-റെസല്യൂഷൻ ബാച്ച് ഒരു സിപ്പ് അല്ലെങ്കിൽ യുആർഎൽ മാനിഫെസ്റ്റായി എക്സ്പോർട്ട് ചെയ്യുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "2. Method 1: Automated Scroll-and-Capture via Browser Extension",
+      "translatedText": "2. രീതി 1: ബ്രൌസർ എക്സ്റ്റെൻഷൻ വഴി ഓട്ടോമേറ്റഡ് സ്ക്രോൾ ആൻഡ് ക്യാപ്ചർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script",
+      "translatedText": "3. രീതി 2: ഒരു ഡെവ്ടൂൾസ് സ്ക്രോൾ സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് വെർച്വലൈസ്ഡ് ഗ്രിഡുകൾ പിടിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay",
+      "translatedText": "4. രീതി 3: നെറ്റ്വർക്ക് ടാബ്, ഹാർ എക്സ്പോർട്ട്, കർസർ-പേജിനേഷൻ റീപ്ലേ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "5. Comparing Infinite Scroll Extraction Workflows",
+      "translatedText": "5. അനന്തമായ സ്ക്രോൾ എക്സ്ട്രാക്ഷൻ വർക്ക്ഫ്ലോകൾ താരതമ്യം ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "1. Why Infinite Scroll Galleries Break Standard Downloaders",
+      "translatedText": "1. എന്തുകൊണ്ടാണ് ഇൻഫിനിറ്റ് സ്ക്രോൾ ഗാലറികൾ സ്റ്റാൻഡേർഡ് ഡൌൺലോഡറുകളെ തകർക്കുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "\n      Trying to ",
+      "translatedText": "\n      ശ്രമിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "download images from infinite scroll galleries",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits",
+      "translatedText": "6. പ്രശ്നപരിഹാരം, വെർച്വലൈസേഷൻ, എൽ. ക്യു. ഐ. പി. ബ്ലോബുകൾ, നിരക്ക് പരിധികൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Cursor-Based API Pagination and IntersectionObserver",
+      "translatedText": "കർസർ അടിസ്ഥാനമാക്കിയുള്ള എപിഐ പേജിനേഷനും ഇന്റർസെക്ഷൻ ഒബ്സർവറും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "\n      Infinite feeds place an invisible sentinel near the bottom of the viewport. When an ",
+      "translatedText": "\n      അനന്തമായ ഫീഡുകൾ വ്യൂപോർട്ടിന്റെ അടിയിൽ ഒരു അദൃശ്യ കാവൽക്കാരനെ സ്ഥാപിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " detects it, the app fires a background ",
+      "translatedText": " ഇത് കണ്ടെത്തുമ്പോൾ ആപ്ലിക്കേഷൻ ഒരു പശ്ചാത്തലം പ്രവർത്തനക്ഷമമാക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " with a standard save-page command or static scraper rarely works: a 1,200-image moodboard often yields only 24 thumbnails. Modern portfolios and lookbooks do not ship their catalog in a single HTML response; instead, three front-end patterns block naive extraction:\n    ",
+      "translatedText": " ഒരു സ്റ്റാൻഡേർഡ് സേവ്-പേജ് കമാൻഡ് അല്ലെങ്കിൽ സ്റ്റാറ്റിക് സ്ക്രാപ്പർ വളരെ അപൂർവമായി മാത്രമേ പ്രവർത്തിക്കൂഃ ഒരു 1,200-ഇമേജ് മൂഡ്ബോർഡ് പലപ്പോഴും 24 ലഘുചിത്രങ്ങൾ മാത്രമേ നൽകുന്നുള്ളൂ. ആധുനിക പോർട്ട്ഫോളിയോകളും ലുക്ക്ബുക്കുകളും അവരുടെ കാറ്റലോഗ് ഒരൊറ്റ എച്ച്ടിഎംഎൽ പ്രതികരണത്തിൽ അയയ്ക്കുന്നില്ല; പകരം, മൂന്ന് ഫ്രണ്ട്-എൻഡ് പാറ്റേണുകൾ നിഷ്കളങ്കമായ വേർതിരിച്ചെടുക്കലിനെ തടയുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " or GraphQL request with a cursor token (e.g., ",
+      "translatedText": " അല്ലെങ്കിൽ ഒരു കർസർ ടോക്കണുള്ള ഗ്രാഫ് ക്യു എൽ അഭ്യർത്ഥന (ഉദാ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "). A server-side URL tool like our ",
+      "translatedText": "). നമ്മുടേതുപോലുള്ള ഒരു സെർവർ സൈഡ് യു. ആർ. എൽ ടൂൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "online image downloader",
+      "translatedText": "ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "Lazy-Loaded Placeholders and Responsive Srcset Switching",
+      "translatedText": "അലസമായ-ലോഡ് ചെയ്ത പ്ലേസ്ഹോൾഡർമാരും പ്രതികരിക്കുന്ന Srcset സ്വിച്ചിംഗും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " inspects the initial HTML immediately, but cannot trigger scroll events inside a logged-in session.\n    ",
+      "translatedText": " പ്രാരംഭ എച്ച്ടിഎംഎൽ ഉടൻ പരിശോധിക്കുന്നു, പക്ഷേ ലോഗിൻ ചെയ്ത സെഷനിൽ സ്ക്രോൾ ഇവന്റുകൾ പ്രവർത്തനക്ഷമമാക്കാൻ കഴിയില്ല.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": ", a ",
+      "translatedText": ", എ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "\n      Off-screen cards often start with ",
+      "translatedText": "\n      ഓഫ്-സ്ക്രീൻ കാർഡുകൾ പലപ്പോഴും ആരംഭിക്കുന്നത് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " while hiding full masters inside ",
+      "translatedText": " പൂർണ്ണ യജമാനന്മാരെ ഉള്ളിൽ ഒളിപ്പിച്ചുകൊണ്ട് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " attribute, or a 20px base64 blur-up preview. Responsive grids also assign a cropped thumbnail to ",
+      "translatedText": " ആട്രിബ്യൂട്ട്, അല്ലെങ്കിൽ ഒരു 20പിഎക്സ് ബേസ്64 ബ്ലർ-അപ്പ് പ്രിവ്യൂ. പ്രതികരിക്കുന്ന ഗ്രിഡുകൾ ഒരു ക്രോപ്പ് ചെയ്ത ലഘുചിത്രവും നൽകുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": ". Learn how to resolve originals in our guide on how to ",
+      "translatedText": "ഒറിജിനലുകൾ എങ്ങനെ പരിഹരിക്കാമെന്ന് ഞങ്ങളുടെ ഗൈഡിൽ മനസിലാക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "find full-size images instead of thumbnails",
+      "translatedText": "ലഘുചിത്രങ്ങൾക്ക് പകരം പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രങ്ങൾ കണ്ടെത്തുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "DOM Virtualization (Windowing) Unmounts Earlier Images",
+      "translatedText": "ഡി. ഒ. എം. വെർച്വലൈസേഷൻ (വിൻഡോയിംഗ്) മുമ്പത്തെ ചിത്രങ്ങൾ അൺമൌണ്ട് ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "2. Method 1: Automated Scroll-and-Capture via Browser Extension",
+      "translatedText": "2. രീതി 1: ബ്രൌസർ എക്സ്റ്റെൻഷൻ വഴി ഓട്ടോമേറ്റഡ് സ്ക്രോൾ ആൻഡ് ക്യാപ്ചർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "\n      Running an extension inside your live browser tab is the quickest no-code way to download images from infinite scroll galleries. It inherits your login cookies, ignores right-click blockers, and indexes assets continuously as the feed expands:\n    ",
+      "translatedText": "\n      നിങ്ങളുടെ ലൈവ് ബ്രൌസർ ടാബിനുള്ളിൽ ഒരു എക്സ്റ്റെൻഷൻ പ്രവർത്തിപ്പിക്കുന്നത് അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഏറ്റവും വേഗതയേറിയ നോ-കോഡ് മാർഗമാണ്. ഇത് നിങ്ങളുടെ ലോഗിൻ കുക്കികൾ അനന്തരാവകാശമായി നൽകുന്നു, റൈറ്റ് ക്ലിക്ക് ബ്ലോക്കറുകൾ അവഗണിക്കുന്നു, ഫീഡ് വികസിക്കുമ്പോൾ ആസ്തികൾ തുടർച്ചയായി സൂചികയിലാക്കുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "\n      Libraries like React Virtualized and TanStack Virtual keep only 30–60 visible cards in the DOM. Once you scroll to item #400, items #1–#340 are unmounted and replaced with spacer divs, so a single scan at the bottom captures only the final viewport.\n    ",
+      "translatedText": "\n      റിയാക്ട് വെർച്വലൈസ്ഡ്, ടാൻസ്റ്റാക്ക് വെർച്വൽ തുടങ്ങിയ ലൈബ്രറികൾ ഡോമിൽ 30-60 ദൃശ്യമായ കാർഡുകൾ മാത്രം സൂക്ഷിക്കുന്നു. നിങ്ങൾ #400 ഇനത്തിലേക്ക് സ്ക്രോൾ ചെയ്തുകഴിഞ്ഞാൽ, ഇനങ്ങൾ #1-#340 അൺമൌണ്ട് ചെയ്യുകയും സ്പെയ്സർ ഡിവുകൾ ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കുകയും ചെയ്യുന്നു, അതിനാൽ ചുവടെയുള്ള ഒരൊറ്റ സ്കാൻ അവസാന വ്യൂപോർട്ട് മാത്രമേ പിടിച്ചെടുക്കൂ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Open the Gallery Tab:",
+      "translatedText": "ഗാലറി ടാബ് തുറക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " Install our ",
+      "translatedText": " ഞങ്ങളെ ഇൻസ്റ്റാൾ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": ", then load and log into the gallery.",
+      "translatedText": "തുടർന്ന് ലോഡ് ചെയ്ത് ഗാലറിയിലേക്ക് ലോഗിൻ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": " (works on Edge and Brave) or ",
+      "translatedText": " (എഡ്ജിലും ബ്രേവിലും പ്രവർത്തിക്കുന്നു) അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " tiles, ",
+      "translatedText": " ടൈലുകൾ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": " Open the extension before scrolling and toggle dynamic scanning so CSS ",
+      "translatedText": " സ്ക്രോളിംഗിന് മുമ്പ് എക്സ്റ്റെൻഷൻ തുറന്ന് ഡൈനാമിക് സ്കാനിംഗ് ടോഗിൾ ചെയ്യുക, അങ്ങനെ CSS ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " sources, and newly mounted nodes are captured.",
+      "translatedText": " ഉറവിടങ്ങളും പുതുതായി ഘടിപ്പിച്ച നോഡുകളും പിടിച്ചെടുക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Pace Your Scroll:",
+      "translatedText": "നിങ്ങളുടെ സ്ക്രോൾ വേഗത്തിലാക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " Scroll smoothly, pausing briefly per screen so lazy-loaded cards swap placeholder ",
+      "translatedText": " സുഗമമായി സ്ക്രോൾ ചെയ്യുക, ഓരോ സ്ക്രീനിലും ഹ്രസ്വമായി താൽക്കാലികമായി നിർത്തുക, അതിനാൽ അലസമായ ലോഡുചെയ്ത കാർഡുകൾ പ്ലേസ്ഹോൾഡർ മാറ്റുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " URIs for full CDN URLs before virtualization recycles them.",
+      "translatedText": " വെർച്വലൈസേഷന് മുമ്പ് പൂർണ്ണ സിഡിഎൻ യുആർഎല്ലുകൾക്കുള്ള യുആർഐകൾ അവയെ റീസൈക്കിൾ ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Filter Noise:",
+      "translatedText": "ശബ്ദം ഫിൽട്ടർ ചെയ്യുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " Set a minimum width (",
+      "translatedText": " ഏറ്റവും കുറഞ്ഞ വീതി സജ്ജമാക്കുക (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": ") to drop avatars and badges. See our guide on ",
+      "translatedText": ") അവതാരങ്ങളും ബാഡ്ജുകളും ഇറക്കാൻ. ഞങ്ങളുടെ ഗൈഡ് കാണുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "filtering icons and tracking pixels",
+      "translatedText": "ഫിൽട്ടറിംഗ് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " for exact rules.",
+      "translatedText": " കൃത്യമായ നിയമങ്ങൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Export as ZIP:",
+      "translatedText": "സിപ് ആയി കയറ്റുമതി ചെയ്യുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Pro pricing page",
+      "translatedText": "പ്രോ വിലനിർണ്ണയ പേജ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Pro Tip: Watch Your Scroll Speed",
+      "translatedText": "പ്രോ ടിപ്പ്ഃ നിങ്ങളുടെ സ്ക്രോൾ വേഗത നിരീക്ഷിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": " Select the verified assets and click Download All. For multi-thousand-image ZIP exports, compare batch limits on our ",
+      "translatedText": " പരിശോധിച്ചുറപ്പിച്ച ആസ്തികൾ തിരഞ്ഞെടുത്ത് ഡൌൺലോഡ് ഓൾ ക്ലിക്കുചെയ്യുക. മൾട്ടി-തൌസൻഡ്-ഇമേജ് സിപ്പ് എക്സ്പോർട്ടുകൾക്കായി, ഞങ്ങളുടെ ബാച്ച് പരിധികൾ താരതമ്യം ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "\n        Jumping straight to ",
+      "translatedText": "\n        നേരെ ചാടുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "3. Method 2: Capturing Virtualized Grids with a DevTools Scroll Script",
+      "translatedText": "3. രീതി 2: ഒരു ഡെവ്ടൂൾസ് സ്ക്രോൾ സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് വെർച്വലൈസ്ഡ് ഗ്രിഡുകൾ പിടിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " often skips observer thresholds. Scrolling in 70% viewport steps gives every lazy-loader time to decode.\n      ",
+      "translatedText": " പലപ്പോഴും നിരീക്ഷകരുടെ പരിധി ഒഴിവാക്കുന്നു. 70 ശതമാനം വ്യൂപോർട്ട് ഘട്ടങ്ങളിൽ സ്ക്രോൾ ചെയ്യുന്നത് ഓരോ അലസമായ ലോഡറിനും ഡീകോഡ് ചെയ്യാൻ സമയം നൽകുന്നു.\n      ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n      When a site uses aggressive DOM virtualization—deleting nodes from the top of the page as new ones load at the bottom—even a post-scroll DOM scan misses 80% of the gallery. The clean technical solution is to attach a ",
+      "translatedText": "\n      ഒരു സൈറ്റ് ആക്രമണാത്മക ഡിഒഎം വെർച്വലൈസേഷൻ ഉപയോഗിക്കുമ്പോൾ-പേജിന്റെ മുകളിൽ നിന്ന് ഡിലീറ്റ് ചെയ്യുന്ന നോഡുകൾ താഴെ പുതിയവ ലോഡ് ചെയ്യുമ്പോൾ-ഒരു പോസ്റ്റ്-സ്ക്രോൾ ഡിഒഎം സ്കാൻ പോലും ഗാലറിയുടെ 80 ശതമാനം നഷ്ടപ്പെടുത്തുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " combined with a periodic sweep inside Chrome or Firefox DevTools Console ",
+      "translatedText": " ക്രോം അല്ലെങ്കിൽ ഫയർഫോക്സ് ഡെവ്ടൂൾസ് കൺസോളിനുള്ളിലെ ആനുകാലിക സ്വീപ്പുമായി സംയോജിപ്പിച്ചിരിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "before",
+      "translatedText": "അതിനുമുമ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " keyed by normalized asset path.\n    ",
+      "translatedText": " നോർമലൈസ്ഡ് അസറ്റ് പാത്ത് വഴി കീ ചെയ്തു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": " auto-scrolling, storing every discovered full-resolution URL in a JavaScript ",
+      "translatedText": " ഓട്ടോ-സ്ക്രോളിംഗ്, കണ്ടെത്തിയ എല്ലാ ഫുൾ-റെസല്യൂഷൻ യുആർഎല്ലുകളും ഒരു ജാവാസ്ക്രിപ്റ്റിൽ സംഭരിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "\n      Open DevTools (",
+      "translatedText": "\n      DevTools തുറക്കുക (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Step-by-Step: Incremental Auto-Scroll Collector Script",
+      "translatedText": "ഘട്ടം ഘട്ടമായിഃ ഇൻക്രിമെന്റൽ ഓട്ടോ-സ്ക്രോൾ കളക്ടർ സ്ക്രിപ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "), switch to the ",
+      "translatedText": "), അതിലേക്ക് മാറുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Console",
+      "translatedText": "കൺസോൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " tab, and run the script below. It parses ",
+      "translatedText": " ടാബ് ചെയ്ത് താഴെ സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക. ഇത് പാഴ്സ് ചെയ്യുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Why Keying by Base Path Avoids Duplicate Variants",
+      "translatedText": "എന്തുകൊണ്ടാണ് ബേസ് പാത്ത് വഴി കീ ചെയ്യുന്നത് ഡ്യൂപ്ലിക്കേറ്റ് വകഭേദങ്ങൾ ഒഴിവാക്കുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "\n      Many CDNs append viewport-dependent query tokens like ",
+      "translatedText": "\n      പല സിഡിഎൻ-കളും വ്യൂപോർട്ട്-ആശ്രിത അന്വേഷണ ടോക്കണുകൾ ചേർക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " when scrolled initially, then swap to ",
+      "translatedText": " തുടക്കത്തിൽ സ്ക്രോൾ ചെയ്യുമ്പോൾ, അതിലേക്ക് മാറുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": " width descriptors to select the largest image candidate, checks CSS backgrounds, paces scrolling smoothly, stops automatically when the page height stops growing for five consecutive checks, and copies the deduplicated URL list to your clipboard (in Chromium DevTools via ",
+      "translatedText": " ഏറ്റവും വലിയ ഇമേജ് കാൻഡിഡേറ്റ് തിരഞ്ഞെടുക്കുന്നതിനുള്ള വിഡ്ത് ഡിസ്ക്രിപ്റ്ററുകൾ, സിഎസ്എസ് പശ്ചാത്തലങ്ങൾ പരിശോധിക്കുന്നു, സുഗമമായി സ്ക്രോളിംഗ് നടത്തുന്നു, തുടർച്ചയായ അഞ്ച് പരിശോധനകൾക്കായി പേജ് ഉയരം വർദ്ധിക്കുന്നത് നിർത്തുമ്പോൾ യാന്ത്രികമായി നിർത്തുന്നു, കൂടാതെ നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിലേക്ക് (ക്രോമിയം ഡെവ്ടൂളുകളിൽ) ഡിഡുപ്ലിക്കേറ്റഡ് യുആർഎൽ ലിസ്റ്റ് പകർത്തുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": ") or ID queries (",
+      "translatedText": ") അല്ലെങ്കിൽ ഐഡി ചോദ്യങ്ങൾ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "), change the map key to ",
+      "translatedText": "), മാപ്പ് കീ മാറ്റുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " directly so distinct photos are not collapsed together.\n    ",
+      "translatedText": " വളരെ വ്യത്യസ്തമായ ഫോട്ടോകൾ ഒരുമിച്ച് തകർക്കപ്പെടുന്നില്ല.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "4. Method 3: Network Tab, HAR Export, and Cursor-Pagination Replay",
+      "translatedText": "4. രീതി 3: നെറ്റ്വർക്ക് ടാബ്, ഹാർ എക്സ്പോർട്ട്, കർസർ-പേജിനേഷൻ റീപ്ലേ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " once visible. Note that stripping query strings for deduplication works well for standard path-based assets, though if a gallery uses signed presigned URLs (",
+      "translatedText": " ഒരിക്കൽ ദൃശ്യമായിക്കഴിഞ്ഞാൽ. ഒരു ഗാലറി ഒപ്പിട്ട മുൻകൂട്ടി നിശ്ചയിച്ചിട്ടുള്ള യു. ആർ. എല്ലുകൾ ഉപയോഗിക്കുകയാണെങ്കിൽപ്പോലും, ഡിഡുപ്ലിക്കേഷനായുള്ള അന്വേഷണ സ്ട്രിംഗുകൾ സ്ട്രിപ്പിംഗ് ചെയ്യുന്നത് സ്റ്റാൻഡേർഡ് പാത്ത് അധിഷ്ഠിത ആസ്തികൾക്ക് നന്നായി പ്രവർത്തിക്കുന്നുവെന്ന് ശ്രദ്ധിക്കുക (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "\n      DOM scraping is not always the cleanest path. When a gallery renders images inside a ",
+      "translatedText": "\n      ഡി. ഒ. എം. സ്ക്രാപ്പിംഗ് എല്ലായ്പ്പോഴും ഏറ്റവും വൃത്തിയുള്ള പാതയല്ല. ഒരു ഗാലറിയിൽ ചിത്രങ്ങൾ റെൻഡർ ചെയ്യുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " element, obfuscates element attributes, or stalls after 100 scroll cycles, inspecting the network transport layer reveals the raw JSON data feeding the UI.\n    ",
+      "translatedText": " 100 സ്ക്രോൾ സൈക്കിളുകൾക്ക് ശേഷം, നെറ്റ്വർക്ക് ട്രാൻസ്പോർട്ട് ലെയർ പരിശോധിക്കുന്നത് യുഐയ്ക്ക് നൽകുന്ന അസംസ്കൃത ജെഎസ്ഒഎൻ ഡാറ്റ വെളിപ്പെടുത്തുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Exporting a HAR Archive to Extract Every Raw Asset URL",
+      "translatedText": "ഓരോ അസംസ്കൃത ആസ്തിയുടെ യു. ആർ. എല്ലും വേർതിരിച്ചെടുക്കാൻ ഒരു എച്ച്. എ. ആർ. ആർക്കൈവ് കയറ്റുമതി ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\n      In DevTools, open the ",
+      "translatedText": "\n      ദേവ്ടൂൾസിൽ, തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " tab, check ",
+      "translatedText": " ടാബ്, ചെക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Preserve log",
+      "translatedText": "ലോഗ് സൂക്ഷിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": ", filter by ",
+      "translatedText": ", ഫിൽട്ടർ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Fetch/XHR",
+      "translatedText": "Fetch/XHR",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "Save all as HAR with content",
+      "translatedText": "ഉള്ളടക്കത്തോടൊപ്പം എല്ലാം ഹാർ ആയി സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": ", and scroll through the gallery. Once loaded, right-click any entry and choose ",
+      "translatedText": ", എന്നിട്ട് ഗാലറിയിലൂടെ സ്ക്രോൾ ചെയ്യുക. ലോഡ് ചെയ്തുകഴിഞ്ഞാൽ, ഏതെങ്കിലും എൻട്രിയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Batch Downloading the Extracted Manifest with aria2c",
+      "translatedText": "ഏരിയ2സി ഉപയോഗിച്ച് എക്സ്ട്രാക്റ്റഡ് മാനിഫെസ്റ്റ് ഡൌൺലോഡ് ചെയ്യുന്ന ബാച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "\n      Once you have ",
+      "translatedText": "\n      ഒരിക്കൽ നിങ്ങൾക്ക് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": ". A HAR file is plain JSON containing every requested image URL and API response body. You can extract every unique image URL locally in seconds with a short Node.js script:\n    ",
+      "translatedText": "ഒരു എച്ച്എആർ ഫയൽ ആവശ്യപ്പെടുന്ന ഓരോ ഇമേജ് യുആർഎല്ലും എപിഐ പ്രതികരണ ബോഡിയും അടങ്ങിയ പ്ലെയിൻ ജെഎസ്ഒഎൻ ആണ്. നിങ്ങൾക്ക് ഓരോ അദ്വിതീയ ഇമേജ് യുആർഎല്ലും പ്രാദേശികമായി സെക്കന്റുകൾക്കുള്ളിൽ ഒരു ചെറിയ Node.js സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് വേർതിരിച്ചെടുക്കാൻ കഴിയുംഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": " with polite concurrency limits, automatic retries, and resume support:\n    ",
+      "translatedText": " മാന്യമായ കൺകറൻസി പരിധികളോടെ, ഓട്ടോമാറ്റിക് റീട്രൈകൾ, പിന്തുണ പുനരാരംഭിക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " from either the DevTools console script or the HAR parser, avoid triggering 500 concurrent browser downloads that freeze your tab. Use a resilient CLI downloader like ",
+      "translatedText": " ഡെവ്ടൂൾസ് കൺസോൾ സ്ക്രിപ്റ്റിൽ നിന്നോ ഹാർ പാഴ്സറിൽ നിന്നോ, നിങ്ങളുടെ ടാബ് മരവിപ്പിക്കുന്ന 500 കൺകറന്റ് ബ്രൌസർ ഡൌൺലോഡുകൾ പ്രവർത്തനക്ഷമമാക്കുന്നത് ഒഴിവാക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " header, pass ",
+      "translatedText": " തലക്കെട്ട്, പാസ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "\n      If the CDN validates hotlinking via the ",
+      "translatedText": "\n      സിഡിഎൻ വഴി ഹോട്ട്ലിങ്കിംഗ് സാധൂകരിക്കുകയാണെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "5. Comparing Infinite Scroll Extraction Workflows",
+      "translatedText": "5. അനന്തമായ സ്ക്രോൾ എക്സ്ട്രാക്ഷൻ വർക്ക്ഫ്ലോകൾ താരതമ്യം ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " so every asset request mirrors a legitimate gallery page load.\n    ",
+      "translatedText": " അതിനാൽ ഓരോ അസറ്റ് അഭ്യർത്ഥനയും നിയമാനുസൃതമായ ഗാലറി പേജ് ലോഡിനെ പ്രതിഫലിപ്പിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Handles Virtualized DOM",
+      "translatedText": "വെർച്വലൈസ്ഡ് ഡി. ഒ. എം കൈകാര്യം ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Uses Logged-In Session",
+      "translatedText": "ലോഗ്-ഇൻ സെഷൻ ഉപയോഗിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "\n      Choosing the right method depends on whether the gallery requires authentication, unmounts off-screen DOM cards, or hides high-resolution URLs inside API responses. Use the comparison matrix below to pick the fastest reliable workflow:\n    ",
+      "translatedText": "\n      ശരിയായ രീതി തിരഞ്ഞെടുക്കുന്നത് ഗാലറിക്ക് ആധികാരികത ആവശ്യമാണോ, ഓഫ്-സ്ക്രീൻ ഡിഒഎം കാർഡുകൾ അൺമൌണ്ട് ചെയ്യുന്നുണ്ടോ, അല്ലെങ്കിൽ എപിഐ പ്രതികരണങ്ങൾക്കുള്ളിൽ ഉയർന്ന റെസല്യൂഷനുള്ള യുആർഎല്ലുകൾ മറയ്ക്കുന്നുണ്ടോ എന്നതിനെ ആശ്രയിച്ചിരിക്കുന്നു. ഏറ്റവും വേഗതയേറിയ വിശ്വസനീയമായ വർക്ക്ഫ്ലോ തിരഞ്ഞെടുക്കാൻ ചുവടെയുള്ള താരതമ്യ മാട്രിക്സ് ഉപയോഗിക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Captures Full-Res Srcset",
+      "translatedText": "ഫുൾ-റെസ് സർസെറ്റിനെ പിടിച്ചെടുക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Web Tool",
+      "translatedText": "imagedownloader.org വെബ് ഉപകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "No (initial HTML only)",
+      "translatedText": "ഇല്ല (പ്രാരംഭ എച്ച്ടിഎംഎൽ മാത്രം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "അതെ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "Public URLs only",
+      "translatedText": "പൊതു യു. ആർ. എല്ലുകൾ മാത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Static galleries &amp; quick checks",
+      "translatedText": "സ്റ്റാറ്റിക് ഗാലറികളും പെട്ടെന്നുള്ള പരിശോധനകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Browser Extension (Chrome/Firefox)",
+      "translatedText": "ബ്രൌസർ എക്സ്റ്റെൻഷൻ (ക്രോം/ഫയർഫോക്സ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "അതെ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Yes (with scroll scan)",
+      "translatedText": "അതെ (സ്ക്രോൾ സ്കാൻ ഉപയോഗിച്ച്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Yes (HD resolver + filters)",
+      "translatedText": "അതെ (എച്ച്ഡി റിസോൾവർ + ഫിൽട്ടറുകൾ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Visual filtering &amp; 1-click ZIP",
+      "translatedText": "വിഷ്വൽ ഫിൽട്ടറിംഗ് & 1-ക്ലിക്ക് സിപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Yes (real-time Set)",
+      "translatedText": "അതെ (തത്സമയ ക്രമീകരണം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "അതെ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "DevTools MutationObserver Script",
+      "translatedText": "DevTools മ്യൂട്ടേഷൻ ഒബ്സർവർ സ്ക്രിപ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "Yes (custom parser)",
+      "translatedText": "അതെ (ഇഷ്ടാനുസൃത പാഴ്സർ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "Windowed React/Vue feeds",
+      "translatedText": "വിൻഡോഡ് റിയാക്ട്/വ്യൂ ഫീഡുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Network HAR + aria2c",
+      "translatedText": "നെറ്റ്വർക്ക് HAR + aria2c",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Yes",
+      "translatedText": "അതെ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Yes (network layer)",
+      "translatedText": "അതെ (നെറ്റ്വർക്ക് ലെയർ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Raw transferred bytes",
+      "translatedText": "റോ ട്രാൻസ്ഫർ ചെയ്ത ബൈറ്റുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Virtualization, LQIP Blobs, and Rate Limits",
+      "translatedText": "6. പ്രശ്നപരിഹാരം, വെർച്വലൈസേഷൻ, എൽ. ക്യു. ഐ. പി. ബ്ലോബുകൾ, നിരക്ക് പരിധികൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Large 1,000+ item archives",
+      "translatedText": "വലിയ 1,000 + ഐറ്റം ആർക്കൈവുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Inner Scroll Containers Instead of Window",
+      "translatedText": "വിൻഡോയ്ക്ക് പകരം ഇന്നർ സ്ക്രോൾ കണ്ടെയ്നറുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "\n      Production galleries introduce subtle quirks. Fix the most common blockers below when you download images from infinite scroll galleries:\n    ",
+      "translatedText": "\n      നിർമ്മാണ ഗാലറികൾ സൂക്ഷ്മമായ വിചിത്രതകൾ അവതരിപ്പിക്കുന്നു. അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ചുവടെയുള്ള ഏറ്റവും സാധാരണമായ ബ്ലോക്കറുകൾ ശരിയാക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "\n      In app-shell layouts, ",
+      "translatedText": "\n      ആപ്പ്-ഷെൽ ലേഔട്ടുകളിൽ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": " stays at ",
+      "translatedText": " നിൽക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": ". Locate the element where ",
+      "translatedText": "ഘടകം എവിടെയാണെന്ന് കണ്ടെത്തുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": " because scrolling happens inside a nested container with ",
+      "translatedText": " കാരണം സ്ക്രോളിംഗ് ഒരു നെസ്റ്റഡ് കണ്ടെയ്നറിനുള്ളിൽ സംഭവിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": " and replace ",
+      "translatedText": " പകരം വയ്ക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": " with ",
+      "translatedText": " കൂടെ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "\n      Some galleries render temporary ",
+      "translatedText": "\n      ചില ഗാലറികൾ താൽക്കാലികമാണ്. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Blob URLs, Data URIs, and Expiring Presigned Links",
+      "translatedText": "ബ്ലോബ് യുആർഎല്ലുകൾ, ഡാറ്റ യുആർഐകൾ, കാലഹരണപ്പെടുന്ന നിർദ്ദിഷ്ട ലിങ്കുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": ") that return HTTP ",
+      "translatedText": ") അത് HTTP തിരികെ നൽകുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": " handles that only resolve inside the active tab, or S3 links with short-lived signatures (",
+      "translatedText": " സജീവമായ ടാബിനുള്ളിൽ മാത്രം പരിഹരിക്കപ്പെടുന്ന ഹാൻഡിലുകൾ, അല്ലെങ്കിൽ ഹ്രസ്വകാല ഒപ്പുകളുള്ള എസ് 3 ലിങ്കുകൾ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": " later. See our guide on ",
+      "translatedText": " പിന്നീട് ഞങ്ങളുടെ ഗൈഡ് കാണുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": ", or run ",
+      "translatedText": ", അല്ലെങ്കിൽ ഓടുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "how to download blob and data URL images",
+      "translatedText": "ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": " immediately after extraction.\n    ",
+      "translatedText": " വേർതിരിച്ചെടുത്ത ഉടൻ തന്നെ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "HTTP 429 Throttling and Stalled Load-More Gates",
+      "translatedText": "എച്ച്ടിടിപി 429 ത്രോട്ട്ലിംഗും സ്റ്റോൾഡ് ലോഡ്-മോർ ഗേറ്റുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "\n      Many sites pause auto-loading after 3–5 batches behind a ",
+      "translatedText": "\n      പല സൈറ്റുകളും 3 മുതൽ 5 ബാച്ചുകൾക്ക് ശേഷം ഓട്ടോ-ലോഡിംഗ് താൽക്കാലികമായി നിർത്തുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Show more",
+      "translatedText": "കൂടുതൽ കാണിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " button, or return ",
+      "translatedText": " ബട്ടൺ, അല്ലെങ്കിൽ റിട്ടേൺ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": " if polled too fast. Keep scroll pauses at ",
+      "translatedText": " വോട്ട് വളരെ വേഗത്തിൽ പോൾ ചെയ്താൽ. സ്ക്രോൾ താൽക്കാലികമായി നിർത്തുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": ", cap CLI threads at ",
+      "translatedText": ", ക്യാപ് സി. എൽ. ഐ ത്രെഡുകൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Why do standard extractors only grab the first 20 to 50 images from an infinite scroll gallery?",
+      "translatedText": "എന്തുകൊണ്ടാണ് സ്റ്റാൻഡേർഡ് എക്സ്ട്രാക്ടറുകൾ അനന്തമായ സ്ക്രോൾ ഗാലറിയിൽ നിന്ന് ആദ്യത്തെ 20 മുതൽ 50 വരെ ചിത്രങ്ങൾ മാത്രം എടുക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "Most server-side extractors fetch only the initial HTML document. Infinite scroll galleries render the first batch on load and fetch later batches via Fetch or GraphQL requests as you scroll, so unvisited items never exist in the initial markup.",
+      "translatedText": "മിക്ക സെർവർ സൈഡ് എക്സ്ട്രാക്ടറുകൾക്കും പ്രാരംഭ എച്ച്ടിഎംഎൽ ഡോക്യുമെന്റ് മാത്രമേ ലഭിക്കൂ. അനന്തമായ സ്ക്രോൾ ഗാലറികൾ ആദ്യ ബാച്ച് ലോഡിൽ റെൻഡർ ചെയ്യുകയും നിങ്ങൾ സ്ക്രോൾ ചെയ്യുമ്പോൾ ഫെച്ച് അല്ലെങ്കിൽ ഗ്രാഫ് ക്യുഎൽ അഭ്യർത്ഥനകൾ വഴി പിന്നീടുള്ള ബാച്ചുകൾ നേടുകയും ചെയ്യുന്നു, അതിനാൽ സന്ദർശിക്കാത്ത ഇനങ്ങൾ ഒരിക്കലും പ്രാരംഭ മാർക്ക്അപ്പിൽ ഉണ്ടാകില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "How do I download images from a virtualized gallery that removes off-screen elements?",
+      "translatedText": "ഓഫ്-സ്ക്രീൻ ഘടകങ്ങൾ നീക്കം ചെയ്യുന്ന ഒരു വെർച്വലൈസ്ഡ് ഗാലറിയിൽ നിന്ന് എനിക്ക് എങ്ങനെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "Virtualized grids unmount top DOM nodes once you scroll past them to save memory. Capture every file using a browser extension with incremental capture or a DevTools MutationObserver script that stores each URL in a Set while auto-scrolling.",
+      "translatedText": "വെർച്വലൈസ്ഡ് ഗ്രിഡുകൾ മുകളിലെ ഡി. ഒ. എം നോഡുകൾ സ്ക്രോൾ ചെയ്തുകഴിഞ്ഞാൽ മെമ്മറി സേവ് ചെയ്യാൻ അവ അൺമൌണ്ട് ചെയ്യുന്നു. ഓരോ ഫയലും ഇൻക്രിമെന്റൽ ക്യാപ്ചർ ഉപയോഗിച്ച് ബ്രൌസർ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ചോ അല്ലെങ്കിൽ ഓട്ടോ സ്ക്രോൾ ചെയ്യുമ്പോൾ ഓരോ യുആർഎല്ലും ഒരു സെറ്റിൽ സംഭരിക്കുന്ന ഒരു ഡെവ്ടൂൾസ് മ്യൂട്ടേഷൻ ഒബ്സർവർ സ്ക്രിപ്റ്റ് ഉപയോഗിച്ചോ പിടിച്ചെടുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Is a web-based image downloader or a browser extension better for infinite scroll pages?",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ പേജുകൾക്ക് ഒരു വെബ് അധിഷ്ഠിത ഇമേജ് ഡൌൺലോഡറോ ബ്രൌസർ എക്സ്റ്റെൻഷനോ മികച്ചതാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "A browser extension is better for infinite scroll and logged-in feeds because it runs inside your active tab as you scroll. A web URL extractor works best for static pages that include all image tags in the first HTML response.",
+      "translatedText": "നിങ്ങൾ സ്ക്രോൾ ചെയ്യുമ്പോൾ നിങ്ങളുടെ ആക്റ്റീവ് ടാബിനുള്ളിൽ പ്രവർത്തിക്കുന്നതിനാൽ അനന്തമായ സ്ക്രോളിനും ലോഗിൻ ചെയ്ത ഫീഡുകൾക്കും ഒരു ബ്രൌസർ എക്സ്റ്റെൻഷൻ മികച്ചതാണ്. ആദ്യ എച്ച്ടിഎംഎൽ പ്രതികരണത്തിൽ എല്ലാ ഇമേജ് ടാഗുകളും ഉൾപ്പെടുന്ന സ്റ്റാറ്റിക് പേജുകൾക്ക് ഒരു വെബ് യുആർഎൽ എക്സ്ട്രാക്ടർ മികച്ച രീതിയിൽ പ്രവർത്തിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "How do I avoid downloading blurry placeholders and tracking pixels during auto-scroll?",
+      "translatedText": "ഓട്ടോ സ്ക്രോൾ ചെയ്യുമ്പോൾ മങ്ങിയ പ്ലേസ്ഹോൾഡറുകളും ട്രാക്കിംഗ് പിക്സലുകളും ഡൌൺലോഡ് ചെയ്യുന്നത് ഞാൻ എങ്ങനെ ഒഴിവാക്കും?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Skip data:image/svg+xml and inline base64 previews, wait for each image to decode so naturalWidth reflects the full file, and enforce a minimum pixel width (such as 400px) while filtering common icon paths.",
+      "translatedText": "ഡാറ്റ ഒഴിവാക്കുകഃ ഇമേജ്/എസ്വിജി + എക്സ്എംഎൽ, ഇൻലൈൻ ബേസ് 64 പ്രിവ്യൂകൾ, ഓരോ ചിത്രവും ഡീകോഡ് ചെയ്യുന്നതിനായി കാത്തിരിക്കുക, അങ്ങനെ സ്വാഭാവിക വീതി മുഴുവൻ ഫയലിനെയും പ്രതിഫലിപ്പിക്കുന്നു, കൂടാതെ സാധാരണ ഐക്കൺ പാതകൾ ഫിൽറ്റർ ചെയ്യുമ്പോൾ കുറഞ്ഞത് പിക്സൽ വീതി (400 പിഎക്സ് പോലുള്ളവ) നടപ്പിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "Can I download original full-resolution images instead of viewport thumbnails from infinite scroll feeds?",
+      "translatedText": "അനന്തമായ സ്ക്രോൾ ഫീഡുകളിൽ നിന്ന് വ്യൂപോർട്ട് ലഘുചിത്രങ്ങൾക്ക് പകരം എനിക്ക് യഥാർത്ഥ പൂർണ്ണ-റെസല്യൂഷൻ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Yes. Parse srcset to pick the widest candidate instead of src, inspect Fetch/XHR JSON payloads for raw CDN keys, or enable HD resolution rewriting in your extension before exporting a ZIP.",
+      "translatedText": "അതെ. എസ്ആർസിക്ക് പകരം ഏറ്റവും വിശാലമായ കാൻഡിഡേറ്റ് തിരഞ്ഞെടുക്കാൻ എസ്ആർസി സെറ്റ് പാഴ്സ് ചെയ്യുക, അസംസ്കൃത സിഡിഎൻ കീകൾക്കായി ഫെച്ച്/എക്സ്എച്ച്ആർ ജെഎസ്ഒഎൻ പേലോഡുകൾ പരിശോധിക്കുക, അല്ലെങ്കിൽ ഒരു സിപ്പ് എക്സ്പോർട്ട് ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങളുടെ എക്സ്റ്റെൻഷനിൽ എച്ച്ഡി റെസല്യൂഷൻ റീറൈറ്റിംഗ് പ്രവർത്തനക്ഷമമാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "What should I do if an auto-scroll script stops loading new images before the gallery ends?",
+      "translatedText": "ഗാലറി അവസാനിക്കുന്നതിന് മുമ്പ് ഒരു ഓട്ടോ-സ്ക്രോൾ സ്ക്രിപ്റ്റ് പുതിയ ചിത്രങ്ങൾ ലോഡുചെയ്യുന്നത് നിർത്തുകയാണെങ്കിൽ ഞാൻ എന്തുചെയ്യണം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Verify whether scrolling occurs inside an inner container instead of window, increase the delay between scroll steps so network requests settle, and click any Load More button gating further pagination.",
+      "translatedText": "ജാലകത്തിനുപകരം ഒരു ആന്തരിക കണ്ടെയ്നറിനുള്ളിൽ സ്ക്രോളിംഗ് നടക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക, നെറ്റ്വർക്ക് അഭ്യർത്ഥനകൾ തീർപ്പാക്കുന്നതിനായി സ്ക്രോൾ ഘട്ടങ്ങൾക്കിടയിലുള്ള കാലതാമസം വർദ്ധിപ്പിക്കുക, കൂടുതൽ പേജിനേഷൻ നൽകുന്ന ഏതെങ്കിലും ലോഡ് മോർ ബട്ടൺ ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": ", and click any visible load-more button inside your loop.\n    ",
+      "translatedText": ", എന്നിട്ട് നിങ്ങളുടെ ലൂപ്പിനുള്ളിൽ ദൃശ്യമാകുന്ന ഏതെങ്കിലും ലോഡ്-മോർ ബട്ടൺ ക്ലിക്കുചെയ്യുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

@@ -1,0 +1,1303 @@
+{
+  "routePath": "/opera-extension",
+  "sourceFile": "opera-extension.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "4d92ccae4a8ef32151a2c06aae576c17c641ac94c67bd5eb4e911716a0fd874f",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-23",
+  "createdAt": "2026-12-23T06:38:21.101Z",
+  "updatedAt": "2026-12-23T06:49:45.940Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "സൌജന്യമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[0].name": {
+      "id": "jsonld:2.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[1].name": {
+      "id": "jsonld:2.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "വിപുലീകരണങ്ങൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "മൊബൈൽ ആപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "അതിനെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "അതിനെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "The Best Image Downloader for ",
+      "translatedText": "മികച്ച ഇമേജ് ഡൌൺലോഡർ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Opera",
+      "translatedText": "Opera",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Upgrade to Pro ($9.99)",
+      "translatedText": "പ്രോയിലേക്ക് അപ്ഗ്രേഡ് ചെയ്യുക ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "Extension Features",
+      "translatedText": "വിപുലീകരണ സവിശേഷതകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "Get started for free or unlock the full power of ImageMaster Pro.",
+      "translatedText": "സൌജന്യമായി ആരംഭിക്കുക അല്ലെങ്കിൽ ഇമേജ്മാസ്റ്റർ പ്രോയുടെ മുഴുവൻ ശക്തിയും അൺലോക്ക് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "സൌജന്യ പതിപ്പ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " One-click bulk download from active tab",
+      "translatedText": " സജീവമായ ടാബിൽ നിന്ന് ഒറ്റ ക്ലിക്കിൽ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " Scan up to 50 images per page",
+      "translatedText": " ഒരു പേജിൽ 50 ചിത്രങ്ങൾ വരെ സ്കാൻ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": " Filter by size dimensions (width/height)",
+      "translatedText": " വലിപ്പ അളവുകൾ അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക (വീതി/ഉയരം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " Filter by file formats (PNG, JPG, SVG, GIF)",
+      "translatedText": " ഫയൽ ഫോർമാറ്റുകൾ അനുസരിച്ച് ഫിൽറ്റർ ചെയ്യുക (പി. എൻ. ജി, ജെ. പി. ജി, എസ്. വി. ജി, ജി. ഐ. എഫ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": " Responsive visual image gallery preview",
+      "translatedText": " പ്രതികരിക്കുന്ന വിഷ്വൽ ഇമേജ് ഗാലറി പ്രിവ്യൂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " Drag-and-drop format converter (WebP to JPG/PNG)",
+      "translatedText": " ഡ്രാഗ്-ആൻഡ്-ഡ്രോപ്പ് ഫോർമാറ്റ് കൺവെർട്ടർ (ജെപിജി/പിഎൻജിയിലേക്ക് വെബ്പി)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "Install Free Extension",
+      "translatedText": "സൌജന്യ വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "ശുപാർശ ചെയ്യപ്പെട്ടത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "പ്രോ അപ്ഗ്രേഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "എല്ലാം സൌജന്യ +",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Unlimited scans & downloads",
+      "translatedText": "പരിധിയില്ലാത്ത സ്കാനുകളും ഡൌൺലോഡുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " (no caps)",
+      "translatedText": " (തൊപ്പികളില്ല)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "എച്ച്ഡി ഇമേജ് റിസോൾവറുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Amazon, Twitter/X, Instagram, Pinterest, Shopify, AliExpress",
+      "translatedText": " ആമസോൺ, ട്വിറ്റർ/എക്സ്, ഇൻസ്റ്റാഗ്രാം, പിന്ററെസ്റ്റ്, ഷോപ്പിഫൈ, അലിഎക്സ്പ്രസ്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Download all as ZIP archive",
+      "translatedText": "എല്ലാം സിപ് ആർക്കൈവ് ആയി ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "ഓട്ടോ സ്ക്രോൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " Trigger auto-scrolling to capture lazy-loaded assets",
+      "translatedText": " അലസമായ വസ്തുക്കൾ പിടിച്ചെടുക്കാൻ ഓട്ടോ സ്ക്രോളിംഗ് ട്രിഗർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Bulk format converter",
+      "translatedText": "ബൾക്ക് ഫോർമാറ്റ് കൺവെർട്ടർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": " (PNG, JPG, WEBP)",
+      "translatedText": " (പിഎൻജി, ജെപിജി, ഡബ്ല്യുഇബിപി)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " Priority updates and support",
+      "translatedText": " മുൻഗണനാ അപ്ഡേറ്റുകളും പിന്തുണയും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime — $9.99",
+      "translatedText": "പ്രോ ലൈഫ് ടൈം നേടുക-$9,99",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "Open the Chrome Web Store",
+      "translatedText": "ക്രോം വെബ് സ്റ്റോർ തുറക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Click our direct install link to open the Chrome Web Store page for ",
+      "translatedText": "ക്രോം വെബ് സ്റ്റോർ പേജ് തുറക്കാൻ ഞങ്ങളുടെ നേരിട്ടുള്ള ഇൻസ്റ്റാൾ ലിങ്കിൽ ക്ലിക്കുചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "ImageMaster",
+      "translatedText": "ImageMaster",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Pin the Extension",
+      "translatedText": "വിപുലീകരണം പിൻ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "\"Ask where to save each file before downloading\"",
+      "translatedText": "\"ഡൌൺലോഡ് ചെയ്യുന്നതിന് മുമ്പ് ഓരോ ഫയലും എവിടെ സേവ് ചെയ്യണമെന്ന് ചോദിക്കുക\"",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Answers to common privacy and setup questions.",
+      "translatedText": "പൊതുവായ സ്വകാര്യതയ്ക്കും സെറ്റപ്പ് ചോദ്യങ്ങൾക്കുമുള്ള ഉത്തരങ്ങൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "Yes. Pro version users can package all selected image assets into a compressed ZIP folder. This saves disk clutter and avoids organizing hundreds of individual files in your Downloads folder.",
+      "translatedText": "അതെ. പ്രോ പതിപ്പ് ഉപയോക്താക്കൾക്ക് തിരഞ്ഞെടുത്ത എല്ലാ ഇമേജ് അസറ്റുകളും കംപ്രസ് ചെയ്ത സിപ്പ് ഫോൾഡറിലേക്ക് പാക്കേജ് ചെയ്യാൻ കഴിയും. ഇത് ഡിസ്ക് ക്ലട്ടർ സംരക്ഷിക്കുകയും നിങ്ങളുടെ ഡൌൺലോഡുകൾ ഫോൾഡറിൽ നൂറുകണക്കിന് വ്യക്തിഗത ഫയലുകൾ ക്രമീകരിക്കുന്നത് ഒഴിവാക്കുകയും ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "ഡിസൈനർമാർ, ഡവലപ്പർമാർ, ഗവേഷകർ എന്നിവർക്കായി സൌജന്യ ബൾക്ക് ഇമേജ് ഡൌൺലോഡ് ചെയ്യുന്ന വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader Opera Extension | imagedownloader.org",
+      "translatedText": "ചിത്രം ഡൌൺലോഡർ ഓപ്പറ എക്സ്റ്റൻഷൻ | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Image downloader for Opera browser. Extract and download images from any website in one click. Free browser extension with Pro upgrade.",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിനായുള്ള ഇമേജ് ഡൌൺലോഡർ. ഏതെങ്കിലും വെബ്സൈറ്റിൽ നിന്ന് ഒറ്റ ക്ലിക്കിൽ ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്ത് ഡൌൺലോഡ് ചെയ്യുക. പ്രോ അപ്ഗ്രേഡിനൊപ്പം ബ്രൌസർ എക്സ്റ്റെൻഷൻ സൌജന്യമാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader opera extension, bulk image downloader opera, ImageMaster opera, download images opera extension, opera image scraper",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ ഓപ്പറ എക്സ്റ്റൻഷൻ, ബൾക്ക് ഇമേജ് ഡൌൺലോഡർ ഓപ്പറ, ഇമേജ്മാസ്റ്റർ ഓപ്പറ, ഡൌൺലോഡ് ഇമേജുകൾ ഓപ്പറ എക്സ്റ്റൻഷൻ, ഓപ്പറ ഇമേജ് സ്ക്രാപ്പർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Opera — Free Extension | imagedownloader.org",
+      "translatedText": "ഓപ്പറയ്ക്കായുള്ള ഇമേജ് ഡൌൺലോഡർ-സൌജന്യ വിപുലീകരണം | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Opera — Free Extension",
+      "translatedText": "ഓപ്പറയ്ക്കായുള്ള ചിത്ര ഡൌൺലോഡർ-സൌജന്യ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Install ImageMaster — the best bulk image downloader for Opera Browser. Download all images from any tab in one click. Filter by size and type.",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിനുള്ള ഏറ്റവും മികച്ച ബൾക്ക് ഇമേജ് ഡൌൺലോഡറായ ഇമേജ്മാസ്റ്റർ ഇൻസ്റ്റാൾ ചെയ്യുക. ഏത് ടാബിൽ നിന്നും എല്ലാ ചിത്രങ്ങളും ഒറ്റ ക്ലിക്കിലൂടെ ഡൌൺലോഡ് ചെയ്യുക. വലിപ്പം അനുസരിച്ച് ഫിൽട്ടർ ചെയ്ത് ടൈപ്പ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Install ImageMaster — the best bulk image downloader for Opera Browser.",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിനുള്ള ഏറ്റവും മികച്ച ബൾക്ക് ഇമേജ് ഡൌൺലോഡറായ ഇമേജ്മാസ്റ്റർ ഇൻസ്റ്റാൾ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader for Opera Browser",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിനായുള്ള ഇമേജ് ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].name": {
+      "id": "jsonld:1.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader free for Opera Browser?",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിന് ഇമേജ് ഡൌൺലോഡർ സൌജന്യമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Download any image from any website with our free Opera extension. Save single or bulk images in one click. Fully compatible with Opera sidebars.",
+      "translatedText": "ഞങ്ങളുടെ സൌജന്യ ഓപ്പറ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ച് ഏത് വെബ്സൈറ്റിൽ നിന്നും ഏത് ചിത്രവും ഡൌൺലോഡ് ചെയ്യുക. ഒറ്റ ക്ലിക്കിലൂടെ ഒറ്റ അല്ലെങ്കിൽ ബൾക്ക് ചിത്രങ്ങൾ സംരക്ഷിക്കുക. ഓപ്പറ സൈഡ്ബാറുകളുമായി പൂർണ്ണമായും പൊരുത്തപ്പെടുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].name": {
+      "id": "jsonld:1.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Can I install Chrome Web Store extensions in Opera?",
+      "translatedText": "എനിക്ക് ഓപ്പറയിൽ ക്രോം വെബ് സ്റ്റോർ എക്സ്റ്റെൻഷനുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, ImageDownloader is completely free to install and use on Opera. There is no premium tier, no subscription, and no account required. Simply install it from the Chrome Web Store and start downloading images immediately.",
+      "translatedText": "അതെ, ഇമേജ് ഡൌൺലോഡർ ഓപ്പറയിൽ ഇൻസ്റ്റാൾ ചെയ്യാനും ഉപയോഗിക്കാനും പൂർണ്ണമായും സൌജന്യമാണ്. പ്രീമിയം ടയർ ഇല്ല, സബ്സ്ക്രിപ്ഷൻ ഇല്ല, അക്കൌണ്ട് ആവശ്യമില്ല. ഇത് ക്രോം വെബ് സ്റ്റോറിൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്ത് ഉടൻ തന്നെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാൻ ആരംഭിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].name": {
+      "id": "jsonld:1.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "How do I install ImageDownloader on Opera Browser?",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിൽ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Modern versions of the Opera Browser natively support extensions from the Google Chrome Web Store. Simply visit the extension page and click the install button.",
+      "translatedText": "അതെ. ഓപ്പറ ബ്രൌസറിന്റെ ആധുനിക പതിപ്പുകൾ ഗൂഗിൾ ക്രോം വെബ് സ്റ്റോറിൽ നിന്നുള്ള എക്സ്റ്റെൻഷനുകളെ പ്രാദേശികമായി പിന്തുണയ്ക്കുന്നു. എക്സ്റ്റെൻഷൻ പേജ് സന്ദർശിച്ച് ഇൻസ്റ്റാൾ ബട്ടൺ ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].name": {
+      "id": "jsonld:1.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader safe to use on Opera?",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ ഓപ്പറയിൽ ഉപയോഗിക്കുന്നത് സുരക്ഷിതമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Visit the Chrome Web Store, search for \"ImageDownloader,\" and click \"Add to Opera\" (or \"Add to Chrome\"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.",
+      "translatedText": "ക്രോം വെബ് സ്റ്റോർ സന്ദർശിക്കുക, \"ഇമേജ് ഡൌൺലോഡർ\" എന്ന് തിരയുക, \"ആഡ് ടു ഓപ്പറ\" (അല്ലെങ്കിൽ \"ആഡ് ടു ക്രോം\") ക്ലിക്കുചെയ്യുക. എക്സ്റ്റെൻഷൻ 60 സെക്കൻഡിനുള്ളിൽ ഇൻസ്റ്റാൾ ചെയ്യുകയും ഉടൻ തന്നെ നിങ്ങളുടെ ബ്രൌസർ ടൂൾബാറിൽ പ്രത്യക്ഷപ്പെടുകയും ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "\n          Opera Sidebar & Flow Compatible\n        ",
+      "translatedText": "\n          ഓപ്പറ സൈഡ്ബാർ & ഫ്ലോ അനുയോജ്യമാണ്\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Following Opera's strict safety standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.",
+      "translatedText": "അതെ. ഓപ്പറയുടെ കർശനമായ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിച്ചുകൊണ്ട്, എല്ലാ ഇമേജ് സ്ക്രാപ്പിംഗും പാക്കേജിംഗ് പ്രവർത്തനങ്ങളും പൂർണ്ണമായും നിങ്ങളുടെ പ്രാദേശിക ബ്രൌസർ സാൻഡ്ബോക്സിലാണ് പ്രവർത്തിക്കുന്നത്. ടെലിമെട്രി, തേർഡ്-പാർട്ടി അനലിറ്റിക്സ്, ട്രാക്കിംഗ് സ്ക്രിപ്റ്റുകൾ എന്നിവ എക്സ്റ്റെൻഷനിൽ ഉൾപ്പെടുത്തിയിട്ടില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "\n            Add to Opera (Free via Web Store)\n          ",
+      "translatedText": "\n            ഓപ്പറയിലേക്ക് ചേർക്കുക (വെബ് സ്റ്റോർ വഴി സൌജന്യമായി)\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "What is ImageMaster Opera?",
+      "translatedText": "എന്താണ് ഇമേജ്മാസ്റ്റർ ഓപ്പറ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Browse, inspect, and bulk download every image on any active Opera tab. Filter by width, height, and format, or convert files instantly. Native integration with Opera's fast architecture.",
+      "translatedText": "ഏതെങ്കിലും സജീവമായ ഓപ്പറ ടാബിൽ ഓരോ ചിത്രവും ബ്രൌസ് ചെയ്യുക, പരിശോധിക്കുക, ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുക. വീതി, ഉയരം, ഫോർമാറ്റ് എന്നിവ അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക അല്ലെങ്കിൽ ഫയലുകൾ തൽക്ഷണം പരിവർത്തനം ചെയ്യുക. ഓപ്പറയുടെ വേഗതയേറിയ വാസ്തുവിദ്യയുമായി നേറ്റീവ് സംയോജനം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Opera Integration & Performance",
+      "translatedText": "ഓപ്പറ സംയോജനവും പ്രകടനവും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "ImageMaster is a powerful, lightweight browser extension fully compatible with the Opera Browser. It scans active tabs for all embedded, lazy-loaded, and background CSS image files, presenting them in a beautiful visual grid for easy collection. This enables creators to avoid digging through Opera Developer Tools or copying resource elements manually.",
+      "translatedText": "ഓപ്പറ ബ്രൌസറുമായി പൂർണ്ണമായും പൊരുത്തപ്പെടുന്ന ശക്തവും ഭാരം കുറഞ്ഞതുമായ ബ്രൌസർ എക്സ്റ്റെൻഷനാണ് ഇമേജ്മാസ്റ്റർ. ഇത് എല്ലാ ഉൾച്ചേർത്തതും അലസമായതും പശ്ചാത്തലത്തിലുള്ളതുമായ സിഎസ്എസ് ഇമേജ് ഫയലുകൾക്കായി സജീവമായ ടാബുകൾ സ്കാൻ ചെയ്യുന്നു, അവ എളുപ്പത്തിൽ ശേഖരിക്കുന്നതിനായി മനോഹരമായ വിഷ്വൽ ഗ്രിഡിൽ അവതരിപ്പിക്കുന്നു. ഇത് ഓപ്പറ ഡെവലപ്പർ ടൂളുകളിലൂടെ കുഴിക്കുകയോ റിസോഴ്സ് ഘടകങ്ങൾ സ്വമേധയാ പകർത്തുകയോ ചെയ്യുന്നത് ഒഴിവാക്കാൻ സ്രഷ്ടാക്കളെ പ്രാപ്തരാക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Opera Workspaces Compatibility",
+      "translatedText": "ഓപ്പറ വർക്ക്സ്പേസ് അനുയോജ്യത",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Opera runs on the Chromium rendering engine, allowing you to install ImageMaster directly from the Chrome Web Store. The extension works perfectly alongside Opera's unique workspace organization and native ad block features, running fully offline for maximum privacy. By running directly within your client session, the extension allows you to bypass typical scraper blockages, delivering a smooth asset collection experience.",
+      "translatedText": "ക്രോം വെബ് സ്റ്റോറിൽ നിന്ന് നേരിട്ട് ഇമേജ്മാസ്റ്റർ ഇൻസ്റ്റാൾ ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുന്ന ക്രോമിയം റെൻഡറിംഗ് എഞ്ചിനിലാണ് ഓപ്പറ പ്രവർത്തിക്കുന്നത്. പരമാവധി സ്വകാര്യതയ്ക്കായി പൂർണ്ണമായും ഓഫ്ലൈനിൽ പ്രവർത്തിക്കുന്ന ഓപ്പറയുടെ അതുല്യമായ വർക്ക്സ്പേസ് ഓർഗനൈസേഷനും നേറ്റീവ് പരസ്യ ബ്ലോക്ക് സവിശേഷതകൾക്കുമൊപ്പം എക്സ്റ്റൻഷൻ തികച്ചും പ്രവർത്തിക്കുന്നു. നിങ്ങളുടെ ക്ലയന്റ് സെഷനിൽ നേരിട്ട് പ്രവർത്തിക്കുന്നതിലൂടെ, സാധാരണ സ്ക്രാപ്പർ തടസ്സങ്ങൾ മറികടക്കാൻ എക്സ്റ്റൻഷൻ നിങ്ങളെ അനുവദിക്കുന്നു, ഇത് സുഗമമായ അസറ്റ് ശേഖരണ അനുഭവം നൽകുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "How to Install & Configure ImageMaster on Opera Browser",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിൽ ഇമേജ്മാസ്റ്റർ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യുകയും ക്രമീകരിക്കുകയും ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Opera features unique Workspaces that let you organize tabs for work, hobbies, or shopping. ImageMaster is fully compatible with workspaces. It scans only the active tab in your current focus workspace, preventing any background memory leak or cross-tab cookie clutter, giving you a clean, compartmentalized scraping workflow.",
+      "translatedText": "ജോലി, ഹോബികൾ അല്ലെങ്കിൽ ഷോപ്പിംഗ് എന്നിവയ്ക്കായി ടാബുകൾ ക്രമീകരിക്കാൻ നിങ്ങളെ അനുവദിക്കുന്ന സവിശേഷമായ വർക്ക്സ്പെയ്സുകൾ ഓപ്പറ അവതരിപ്പിക്കുന്നു. ഇമേജ്മാസ്റ്റർ വർക്ക്സ്പെയ്സുകളുമായി പൂർണ്ണമായും പൊരുത്തപ്പെടുന്നു. ഇത് നിങ്ങളുടെ നിലവിലെ ഫോക്കസ് വർക്ക്സ്പെയ്സിലെ ആക്റ്റീവ് ടാബ് മാത്രം സ്കാൻ ചെയ്യുന്നു, പശ്ചാത്തല മെമ്മറി ചോർച്ചയോ ക്രോസ്-ടാബ് കുക്കി ക്ലട്ടറോ തടയുന്നു, ഇത് നിങ്ങൾക്ക് വൃത്തിയുള്ളതും കമ്പാർട്ട്മെന്റലൈസ് ചെയ്തതുമായ സ്ക്രാപ്പിംഗ് വർക്ക്ഫ്ലോ നൽകുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Get set up and start downloading images in under a minute with our Opera browser configuration guide.",
+      "translatedText": "ഞങ്ങളുടെ ഓപ്പറ ബ്രൌസർ കോൺഫിഗറേഷൻ ഗൈഡ് ഉപയോഗിച്ച് ഒരു മിനിറ്റിനുള്ളിൽ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാൻ ആരംഭിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": ". Modern Opera natively supports all Chromium-based extensions.",
+      "translatedText": "ആധുനിക ഓപ്പറ ക്രോമിയം അടിസ്ഥാനമാക്കിയുള്ള എല്ലാ വിപുലീകരണങ്ങളെയും തദ്ദേശീയമായി പിന്തുണയ്ക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Add to Opera",
+      "translatedText": "ഓപ്പറയിലേക്ക് ചേർക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Add to Opera",
+      "translatedText": "ഓപ്പറയിലേക്ക് ചേർക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Click the prominent ",
+      "translatedText": "പ്രധാനപ്പെട്ടതിൽ ക്ലിക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " (or **Add to Chrome**) button. Confirm the browser setup prompt to approve the extension installation.",
+      "translatedText": " (അല്ലെങ്കിൽ * * ക്രോമിൽ ചേർക്കുക * *) ബട്ടൺ. എക്സ്റ്റെൻഷൻ ഇൻസ്റ്റാളേഷൻ അംഗീകരിക്കുന്നതിന് ബ്രൌസർ സെറ്റപ്പ് പ്രോംപ്റ്റ് സ്ഥിരീകരിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Opera Battery Saver & Engine Compatibility",
+      "translatedText": "ഓപ്പറ ബാറ്ററി സേവറും എഞ്ചിൻ അനുയോജ്യതയും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Click the cube-shaped extensions menu icon in Opera's top-right toolbar, locate ImageMaster, and pin it for quick one-click accessibility.",
+      "translatedText": "ഓപ്പറയുടെ മുകളിൽ-വലത് ടൂൾബാറിലെ ക്യൂബ് ആകൃതിയിലുള്ള എക്സ്റ്റെൻഷൻ മെനു ഐക്കണിൽ ക്ലിക്കുചെയ്യുക, ഇമേജ്മാസ്റ്റർ കണ്ടെത്തുക, ഒറ്റ ക്ലിക്കിൽ വേഗത്തിൽ ആക്സസ് ചെയ്യുന്നതിനായി അത് പിൻ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "\n          For heavy bulk download tasks, we recommend temporarily toggling Opera's Battery Saver mode **OFF** to allow the extension to use maximum network threads. Because modern Opera is built on the Google Chromium base engine, the extension executes client-side with native speed, delivering identical performance to the Chrome version.\n        ",
+      "translatedText": "\n          ബൾക്ക് ഡൌൺലോഡ് ജോലികൾക്കായി, എക്സ്റ്റെൻഷൻ പരമാവധി നെറ്റ്വർക്ക് ത്രെഡുകൾ ഉപയോഗിക്കാൻ അനുവദിക്കുന്നതിന് ഓപ്പറയുടെ ബാറ്ററി സേവർ മോഡ് * * ഓഫ് * * താൽക്കാലികമായി ടോഗിൾ ചെയ്യാൻ ഞങ്ങൾ ശുപാർശ ചെയ്യുന്നു. ആധുനിക ഓപ്പറ ഗൂഗിൾ ക്രോമിയം ബേസ് എഞ്ചിനിലാണ് നിർമ്മിച്ചിരിക്കുന്നത് എന്നതിനാൽ, എക്സ്റ്റെൻഷൻ ക്ലയന്റ്-സൈഡ് നേറ്റീവ് വേഗതയിൽ എക്സിക്യൂട്ട് ചെയ്യുന്നു, ഇത് ക്രോം പതിപ്പിന് സമാനമായ പ്രകടനം നൽകുന്നു.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "\n          The Opera Browser includes a native **Battery Saver** feature designed to extend laptop battery life by capping background CPU cycles and throttling inactive processes. If you are scraping a massive page list with hundreds of image items in infinite scroll and have Opera Battery Saver turned on, the scraper script might experience sluggish loading or rendering delays.\n        ",
+      "translatedText": "\n          പശ്ചാത്തല സിപിയു സൈക്കിളുകൾ പരിമിതപ്പെടുത്തുകയും നിഷ്ക്രിയമായ പ്രക്രിയകൾ തടയുകയും ചെയ്തുകൊണ്ട് ലാപ്ടോപ്പ് ബാറ്ററി ആയുസ്സ് വർദ്ധിപ്പിക്കുന്നതിന് രൂപകൽപ്പന ചെയ്തിട്ടുള്ള ഒരു നേറ്റീവ് ബാറ്ററി സേവർ സവിശേഷത ഓപ്പറ ബ്രൌസറിൽ ഉൾപ്പെടുന്നു. നിങ്ങൾ അനന്തമായ സ്ക്രോളിൽ നൂറുകണക്കിന് ഇമേജ് ഇനങ്ങളുള്ള ഒരു വലിയ പേജ് ലിസ്റ്റ് സ്ക്രാപ്പ് ചെയ്യുകയും ഓപ്പറ ബാറ്ററി സേവർ ഓണാക്കുകയും ചെയ്യുന്നുവെങ്കിൽ, സ്ക്രാപ്പർ സ്ക്രിപ്റ്റിന് മന്ദഗതിയിലുള്ള ലോഡിംഗ് അല്ലെങ്കിൽ റെൻഡറിംഗ് കാലതാമസം അനുഭവപ്പെടാം.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Pro Tip: Prevent Save Dialog Popups on Opera",
+      "translatedText": "പ്രോ ടിപ്പ്ഃ ഓപ്പറയിൽ ഡയലോഗ് പോപ്പ്അപ്പുകൾ സംരക്ഷിക്കുന്നത് തടയുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "\n          To prevent Opera from asking you where to save every individual image in a bulk download, you must adjust your download preferences:\n        ",
+      "translatedText": "\n          ബൾക്ക് ഡൌൺലോഡിലെ ഓരോ ചിത്രവും എവിടെ സേവ് ചെയ്യണമെന്ന് ഓപ്പറ നിങ്ങളോട് ചോദിക്കുന്നത് തടയാൻ, നിങ്ങളുടെ ഡൌൺലോഡ് മുൻഗണനകൾ നിങ്ങൾ ക്രമീകരിക്കണംഃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Open your Opera settings (click the Opera logo in the top-left and select Settings, or press ",
+      "translatedText": "നിങ്ങളുടെ ഓപ്പറ ക്രമീകരണങ്ങൾ തുറക്കുക (മുകളിൽ ഇടതുവശത്തുള്ള ഓപ്പറ ലോഗോയിൽ ക്ലിക്കുചെയ്ത് ക്രമീകരണങ്ങൾ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ അമർത്തുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Scroll down and expand the **Advanced** settings section.",
+      "translatedText": "താഴേക്ക് സ്ക്രോൾ ചെയ്ത് * * അഡ്വാൻസ്ഡ് * * ക്രമീകരണ വിഭാഗം വിപുലീകരിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Locate the **Downloads** category.",
+      "translatedText": "* * ഡൌൺലോഡുകൾ * * വിഭാഗം കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Disable the setting labeled: ",
+      "translatedText": "ലേബൽ ചെയ്ത ക്രമീകരണം അപ്രാപ്തമാക്കുകഃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Optimized Workflows for Opera Users",
+      "translatedText": "ഓപ്പറ ഉപയോക്താക്കൾക്കായി ഒപ്റ്റിമൈസ് ചെയ്ത വർക്ക്ഫ്ലോകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "\n          Once disabled, Opera will silently save your scraped collections directly to your default Downloads folder, ensuring a smooth, single-click scraping workflow.\n        ",
+      "translatedText": "\n          പ്രവർത്തനരഹിതമാക്കിക്കഴിഞ്ഞാൽ, നിങ്ങളുടെ സ്ക്രാപ്പ് ചെയ്ത ശേഖരങ്ങൾ ഓപ്പറ നിശബ്ദമായി നിങ്ങളുടെ സ്ഥിര ഡൌൺലോഡുകൾ ഫോൾഡറിലേക്ക് നേരിട്ട് സേവ് ചെയ്യും, ഇത് സുഗമവും ഒറ്റ ക്ലിക്കുള്ളതുമായ സ്ക്രാപ്പിംഗ് വർക്ക്ഫ്ലോ ഉറപ്പാക്കുന്നു.\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Full Opera GX Gaming Edition Compatibility",
+      "translatedText": "പൂർണ്ണ ഓപ്പറ ജിഎക്സ് ഗെയിമിംഗ് എഡിഷൻ അനുയോജ്യത",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "\n          Opera is known for introducing innovative features like Workspaces, integrated sidebar messengers, and specialized gaming setups. The ImageMaster extension is built to coordinate with these workflows:\n        ",
+      "translatedText": "\n          വർക്ക്സ്പെയ്സുകൾ, ഇന്റഗ്രേറ്റഡ് സൈഡ്ബാർ മെസഞ്ചറുകൾ, പ്രത്യേക ഗെയിമിംഗ് സജ്ജീകരണങ്ങൾ എന്നിവ പോലുള്ള നൂതന സവിശേഷതകൾ അവതരിപ്പിക്കുന്നതിൽ ഓപ്പറ പ്രശസ്തമാണ്. ഈ വർക്ക്ഫ്ലോകളുമായി ഏകോപിപ്പിക്കുന്നതിനാണ് ഇമേജ്മാസ്റ്റർ എക്സ്റ്റെൻഷൻ നിർമ്മിച്ചിരിക്കുന്നത്ഃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Workspace-Isolated Asset Boards",
+      "translatedText": "വർക്ക്സ്പേസ്-ഐസൊലേറ്റഡ് അസറ്റ് ബോർഡുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n              For gaming content creators, streamer designers, and wiki writers using **Opera GX**, memory management is critical. Opera GX lets you restrict RAM and CPU utilization. ImageMaster is optimized to execute scraping tasks within these constraints. You can gather high-quality gaming wallpapers, concept art, and database sprites without triggering performance warnings or browser freezes. It runs incredibly light on system threads, respecting whatever hardware cap you have set in your GX Control panel.\n            ",
+      "translatedText": "\n              * * ഓപ്പറ ജിഎക്സ് * * ഉപയോഗിക്കുന്ന ഗെയിമിംഗ് ഉള്ളടക്ക സ്രഷ്ടാക്കൾക്കും സ്ട്രീമർ ഡിസൈനർമാർക്കും വിക്കി എഴുത്തുകാർക്കും മെമ്മറി മാനേജ്മെന്റ് നിർണായകമാണ്. റാമും സിപിയു ഉപയോഗവും നിയന്ത്രിക്കാൻ ഓപ്പറ ജിഎക്സ് നിങ്ങളെ അനുവദിക്കുന്നു. ഈ പരിമിതികൾക്കുള്ളിൽ സ്ക്രാപ്പിംഗ് ജോലികൾ നടപ്പിലാക്കാൻ ഇമേജ്മാസ്റ്റർ ഒപ്റ്റിമൈസ് ചെയ്തിരിക്കുന്നു. പ്രകടന മുന്നറിയിപ്പുകൾ അല്ലെങ്കിൽ ബ്രൌസർ മരവിപ്പിക്കാതെ ഉയർന്ന നിലവാരമുള്ള ഗെയിമിംഗ് വാൾപേപ്പറുകൾ, കൺസെപ്റ്റ് ആർട്ട്, ഡാറ്റാബേസ് സ്പ്രിറ്റുകൾ എന്നിവ നിങ്ങൾക്ക് ശേഖരിക്കാം. നിങ്ങളുടെ ജിഎക്സ് കൺട്രോൾ പാനലിൽ നിങ്ങൾ സജ്ജീകരിച്ചിരിക്കുന്ന ഏത് ഹാർഡ്വെയർ ക്യാപ്പിനും അനുസൃതമായി ഇത് സിസ്റ്റം ത്രെഡുകളിൽ അവിശ്വസനീയമാംവിധം വെളിച്ചത്തിൽ പ്രവർത്തിക്കുന്നു.\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "\n              By separating client projects, research, and personal browsing into distinct Opera Workspaces, you keep your browser tabs uncluttered. ImageMaster runs locally on a per-tab basis, meaning it only scans the active tab within your currently selected workspace context. This isolates your visual research and ensures variant lists remain clean and focused on your active project, helping you organize files with ease.\n            ",
+      "translatedText": "\n              ക്ലയന്റ് പ്രോജക്ടുകൾ, ഗവേഷണം, വ്യക്തിഗത ബ്രൌസിംഗ് എന്നിവ വ്യത്യസ്ത ഓപ്പറ വർക്ക്സ്പെയ്സുകളിലേക്ക് വേർതിരിക്കുന്നതിലൂടെ, നിങ്ങളുടെ ബ്രൌസർ ടാബുകൾ ക്രമരഹിതമായി സൂക്ഷിക്കുന്നു. ഇമേജ്മാസ്റ്റർ ഓരോ ടാബിന്റെയും അടിസ്ഥാനത്തിൽ പ്രാദേശികമായി പ്രവർത്തിക്കുന്നു, അതായത് ഇത് നിങ്ങൾ ഇപ്പോൾ തിരഞ്ഞെടുത്ത വർക്ക്സ്പേസ് സന്ദർഭത്തിനുള്ളിൽ സജീവമായ ടാബ് മാത്രമേ സ്കാൻ ചെയ്യുന്നുള്ളൂ. ഇത് നിങ്ങളുടെ വിഷ്വൽ ഗവേഷണത്തെ ഒറ്റപ്പെടുത്തുകയും വേരിയന്റ് ലിസ്റ്റുകൾ വൃത്തിയായി സൂക്ഷിക്കുകയും നിങ്ങളുടെ സജീവമായ പ്രോജക്റ്റിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുകയും ചെയ്യുന്നുവെന്ന് ഉറപ്പാക്കുകയും ചെയ്യുന്നു, ഇത് ഫയലുകൾ എളുപ്പത്തിൽ ക്രമീകരിക്കാൻ നിങ്ങളെ സഹായിക്കുന്നു.\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader free for Opera Browser?",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിന് ഇമേജ് ഡൌൺലോഡർ സൌജന്യമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Opera Extension FAQ",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ പതിവുചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Can I install Chrome Web Store extensions in Opera?",
+      "translatedText": "എനിക്ക് ഓപ്പറയിൽ ക്രോം വെബ് സ്റ്റോർ എക്സ്റ്റെൻഷനുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Yes. Modern versions of the Opera Browser natively support extensions from the Google Chrome Web Store. Simply visit the extension page and click the install button.",
+      "translatedText": "അതെ. ഓപ്പറ ബ്രൌസറിന്റെ ആധുനിക പതിപ്പുകൾ ഗൂഗിൾ ക്രോം വെബ് സ്റ്റോറിൽ നിന്നുള്ള എക്സ്റ്റെൻഷനുകളെ പ്രാദേശികമായി പിന്തുണയ്ക്കുന്നു. എക്സ്റ്റെൻഷൻ പേജ് സന്ദർശിച്ച് ഇൻസ്റ്റാൾ ബട്ടൺ ക്ലിക്കുചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "How do I install ImageDownloader on Opera Browser?",
+      "translatedText": "ഓപ്പറ ബ്രൌസറിൽ ഇമേജ് ഡൌൺലോഡർ എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Yes, the standard version of ImageMaster is completely free to install and use on Opera. There are no subscriptions, daily scan limits, or hidden fees. Simply install it from the Chrome Web Store and start downloading images immediately.",
+      "translatedText": "അതെ, ഇമേജ് മാസ്റ്ററിന്റെ സ്റ്റാൻഡേർഡ് പതിപ്പ് ഓപ്പറയിൽ ഇൻസ്റ്റാൾ ചെയ്യാനും ഉപയോഗിക്കാനും പൂർണ്ണമായും സൌജന്യമാണ്. സബ്സ്ക്രിപ്ഷനുകളോ ദൈനംദിന സ്കാൻ പരിധികളോ മറഞ്ഞിരിക്കുന്ന ഫീസുകളോ ഇല്ല. ക്രോം വെബ് സ്റ്റോറിൽ നിന്ന് ഇത് ഇൻസ്റ്റാൾ ചെയ്ത് ഉടൻ തന്നെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാൻ ആരംഭിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader safe to use on Opera?",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ ഓപ്പറയിൽ ഉപയോഗിക്കുന്നത് സുരക്ഷിതമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Yes. Following Opera's strict safety standards, all image scraping and packaging functions run entirely in your local browser sandbox. No telemetry, third-party analytics, or tracking scripts are embedded in the extension.",
+      "translatedText": "അതെ. ഓപ്പറയുടെ കർശനമായ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിച്ചുകൊണ്ട്, എല്ലാ ഇമേജ് സ്ക്രാപ്പിംഗും പാക്കേജിംഗ് പ്രവർത്തനങ്ങളും പൂർണ്ണമായും നിങ്ങളുടെ പ്രാദേശിക ബ്രൌസർ സാൻഡ്ബോക്സിലാണ് പ്രവർത്തിക്കുന്നത്. ടെലിമെട്രി, തേർഡ്-പാർട്ടി അനലിറ്റിക്സ്, ട്രാക്കിംഗ് സ്ക്രിപ്റ്റുകൾ എന്നിവ എക്സ്റ്റെൻഷനിൽ ഉൾപ്പെടുത്തിയിട്ടില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Does it work inside Opera's Private Windows?",
+      "translatedText": "ഇത് ഓപ്പറയുടെ സ്വകാര്യ വിൻഡോസിനുള്ളിൽ പ്രവർത്തിക്കുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "Visit the Chrome Web Store, search for \"ImageMaster,\" and click \"Add to Opera\" (or \"Add to Chrome\"). The extension installs in under 60 seconds and appears in your browser toolbar immediately.",
+      "translatedText": "ക്രോം വെബ് സ്റ്റോർ സന്ദർശിക്കുക, \"ഇമേജ്മാസ്റ്റർ\" എന്ന് തിരയുക, \"ആഡ് ടു ഓപ്പറ\" (അല്ലെങ്കിൽ \"ആഡ് ടു ക്രോം\") ക്ലിക്കുചെയ്യുക. എക്സ്റ്റെൻഷൻ 60 സെക്കൻഡിനുള്ളിൽ ഇൻസ്റ്റാൾ ചെയ്യുകയും ഉടൻ തന്നെ നിങ്ങളുടെ ബ്രൌസർ ടൂൾബാറിൽ പ്രത്യക്ഷപ്പെടുകയും ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Yes, but you must enable it in the extension settings page. Open ",
+      "translatedText": "അതെ, എന്നാൽ എക്സ്റ്റെൻഷൻ ക്രമീകരണങ്ങളുടെ പേജിൽ നിങ്ങൾ ഇത് പ്രവർത്തനക്ഷമമാക്കണം. തുറക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": ", find ImageMaster, click \"Details,\" and check the option labeled \"Allow in private mode.\" This allows you to scrape images inside private tabs.",
+      "translatedText": "ഇമേജ് മാസ്റ്റർ കണ്ടെത്തുക, \"വിശദാംശങ്ങൾ\" ക്ലിക്കുചെയ്യുക, \"സ്വകാര്യ മോഡിൽ അനുവദിക്കുക\" എന്ന് ലേബൽ ചെയ്തിരിക്കുന്ന ഓപ്ഷൻ പരിശോധിക്കുക. ഇത് സ്വകാര്യ ടാബുകൾക്കുള്ളിൽ ചിത്രങ്ങൾ സ്ക്രാപ്പ് ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Can I export all images as a compressed ZIP file on Opera?",
+      "translatedText": "എനിക്ക് എല്ലാ ചിത്രങ്ങളും ഓപ്പറയിൽ കംപ്രസ് ചെയ്ത സിപ്പ് ഫയലായി എക്സ്പോർട്ട് ചെയ്യാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Can I set a keyboard shortcut to open the extension in Opera?",
+      "translatedText": "ഓപ്പറയിലെ എക്സ്റ്റെൻഷൻ തുറക്കാൻ എനിക്ക് ഒരു കീബോർഡ് കുറുക്കുവഴി സജ്ജമാക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Yes, absolutely. Opera allows you to define custom keyboard shortcuts for all installed extensions. To configure this, open ",
+      "translatedText": "അതെ, തീർച്ചയായും. ഇൻസ്റ്റാൾ ചെയ്ത എല്ലാ എക്സ്റ്റെൻഷനുകൾക്കും ഇഷ്ടാനുസൃത കീബോർഡ് കുറുക്കുവഴികൾ നിർവചിക്കാൻ ഓപ്പറ നിങ്ങളെ അനുവദിക്കുന്നു. ഇത് ക്രമീകരിക്കാൻ, തുറക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " in your address bar, locate ImageMaster in the list, and type your desired hotkey combination (e.g. Ctrl+Shift+I) to assign it.",
+      "translatedText": " നിങ്ങളുടെ അഡ്രസ് ബാറിൽ, ലിസ്റ്റിൽ ഇമേജ് മാസ്റ്റർ കണ്ടെത്തുക, അത് അസൈൻ ചെയ്യുന്നതിന് നിങ്ങൾക്ക് ആവശ്യമുള്ള ഹോട്ട് കീ കോമ്പിനേഷൻ (ഉദാഃ സി. ടി. ആർ. എൽ + ഷിഫ്റ്റ് + ഐ) ടൈപ്പ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}
