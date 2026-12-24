@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (ഡെവ്ടൂൾസ്, ജെഎസ് &amp; എക്സ്റ്റൻഷൻ ഗൈഡ്) | imagedownloader.org</title>
+  <meta name="description" content="ഡെവ്ടൂൾസ്, ജാവാസ്ക്രിപ്റ്റ്, പ്ലേരൈറ്റ് അല്ലെങ്കിൽ എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ബേസ്64, ബ്ലോബ്ഃ അസറ്റ്സ് എന്നിവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക." />
+  <meta name="keywords" content="എങ്ങനെ ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ ഡൌൺലോഡ് ചെയ്യാം, ബ്ലോബ് ഇമേജ് ഡൌൺലോഡ് ചെയ്യാം, ഡാറ്റ യുആർഎൽ ഇമേജ് സേവ് ചെയ്യാം, ബേസ് 64 ഇമേജ് എക്സ്ട്രാക്റ്റ് ചെയ്യാം, ബ്ലോബ് യുആർഎൽ ഇമേജ് ഡൌൺലോഡർ, ക്യാൻവാസ് ബ്ലോബ് എക്സ്ട്രാക്ഷൻ" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (ഡെവ്ടൂൾസ്, ജെഎസ് &amp; എക്സ്റ്റൻഷൻ ഗൈഡ്)" />
+  <meta property="og:description" content="ഡെവ്ടൂൾസ്, ജാവാസ്ക്രിപ്റ്റ്, പ്ലേരൈറ്റ് അല്ലെങ്കിൽ എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ബേസ്64, ബ്ലോബ്ഃ അസറ്റ്സ് എന്നിവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (ഡെവ്ടൂൾസ്, ജെഎസ് &amp; എക്സ്റ്റൻഷൻ ഗൈഡ്)" />
+  <meta name="twitter:description" content="ഡെവ്ടൂൾസ്, ജാവാസ്ക്രിപ്റ്റ്, പ്ലേരൈറ്റ് അല്ലെങ്കിൽ എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ബേസ്64, ബ്ലോബ്ഃ അസറ്റ്സ് എന്നിവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം (ഡെവ്ടൂൾസ്, ജെഎസ് & എക്സ്റ്റൻഷൻ ഗൈഡ്)",
+    "description": "ഡെവ്ടൂൾസ്, ജാവാസ്ക്രിപ്റ്റ്, പ്ലേരൈറ്റ് അല്ലെങ്കിൽ എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ബേസ്64, ബ്ലോബ്ഃ അസറ്റ്സ് എന്നിവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക.",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+    "description": "ഡെവ്ടൂൾസ്, ജാവാസ്ക്രിപ്റ്റ്, പ്ലേരൈറ്റ് അല്ലെങ്കിൽ എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാമെന്ന് അറിയുക. ബേസ്64, ബ്ലോബ്ഃ അസറ്റ്സ് എന്നിവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ഇമേജ് സോഴ്സ് സ്കീം പരിശോധിക്കുക",
+        "text": "ബ്രൌസർ DevTools തുറന്ന് ടാർഗെറ്റ് ഇമേജ് src അല്ലെങ്കിൽ CSS പശ്ചാത്തലം ഒരു ഇൻ-മെമ്മറി ബ്ലോബ്ഃ പോയിന്റർ അല്ലെങ്കിൽ ഇൻലൈൻ ഡാറ്റഃ ഇമേജ്/* പേലോഡ് ഉപയോഗിക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "നെറ്റ്വർക്ക് ടാബിൽ അപ്സ്ട്രീം പേലോഡുകൾ പിടിച്ചെടുക്കുക",
+        "text": "ഡെവ്ടൂൾസ് നെറ്റ്വർക്ക് ടാബിൽ പ്രിസർവ് ലോഗ് പ്രവർത്തനക്ഷമമാക്കുക, പേജ് വീണ്ടും ലോഡ് ചെയ്യുക, ബ്ലോബ് സൃഷ്ടിക്കുന്നതിന് മുമ്പ് സോഴ്സ് ബൈറ്റുകൾ കണ്ടെത്തുന്നതിന് ഇമ്ഗ് അല്ലെങ്കിൽ ഫെച്ച്/എക്സ്എച്ച്ആർ പ്രതികരണങ്ങൾ പരിശോധിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ഒരു ഇൻ-പേജ് എക്സ്ട്രാക്ഷൻ സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ എക്സ്റ്റൻഷൻ പ്രവർത്തിപ്പിക്കുക",
+        "text": "സജീവ ബ്ലോബ് നേടുകഃ യുആർഎല്ലുകൾ അല്ലെങ്കിൽ ഡാറ്റ ഡീകോഡ് ചെയ്യുകഃ ഡെവ്ടൂൾസ് കൺസോൾ അല്ലെങ്കിൽ imagedownloader.org ബ്രൌസർ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ച് അതേ ഉത്ഭവ സന്ദർഭത്തിനുള്ളിലെ സ്ട്രിംഗുകൾ."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "റിവോക്ക്ഡ് ബ്ലോബുകൾക്കായി ഹുക്ക് ക്രിയേറ്റ് ഒബ്ജക്റ്റ് യുആർഎൽ",
+        "text": "റെൻഡറിംഗ് ചെയ്ത ഉടൻ തന്നെ സൈറ്റ് ബ്ലോബ് യുആർഎല്ലുകൾ പിൻവലിക്കുകയാണെങ്കിൽ, ഗാലറി ലോഡുചെയ്യുന്നതിന് മുമ്പ് URL.createObjectURL പൊതിയുക, അങ്ങനെ അന്തർലീനമായ ബ്ലോബ് ആക്സസ് ചെയ്യാവുന്നതാണ്."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ശരിയായ മൈം എക്സ്റ്റൻഷനുകൾ ഉപയോഗിച്ച് ഡീകോഡ് ചെയ്ത ആസ്തികൾ സംരക്ഷിക്കുക",
+        "text": "ഓരോ ബ്ലോബ് മൈം തരവും അതിന്റെ പൊരുത്തപ്പെടുന്ന എക്സ്റ്റെൻഷനിലേക്ക് (. png,. jpg,. webp,. svg,. avif) മാപ്പ് ചെയ്യുകയും വ്യക്തിഗതമായി ഡൌൺലോഡ് ചെയ്യുകയോ അല്ലെങ്കിൽ ഒരൊറ്റ സിപ്പ് ഫയലായി പാക്കേജ് ചെയ്യുകയോ ചെയ്യുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "കേൾ അല്ലെങ്കിൽ ഒരു പുതിയ ബ്രൌസർ ടാബ് ഉപയോഗിച്ച് എനിക്ക് ഒരു ബ്ലോബ്ഃ ഇമേജ് യുആർഎൽ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയാത്തത് എന്തുകൊണ്ട്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "സജീവമായ ടാബിന്റെ മെമ്മറിയിലെ ബൈനറി ഡാറ്റയെ പരാമർശിക്കുന്ന URL.createObjectURL () സൃഷ്ടിച്ച ഒറിജിൻ-സ്കോപ്ഡ് പോയിന്ററാണ് ബ്ലോബ്ഃ യുആർഎൽ. കൃത്യമായ ബ്രൌസർ സെഷനും ഉത്ഭവത്തിനും പുറത്ത്, പോയിന്റർ ഒന്നുമില്ല എന്ന് തീരുമാനിക്കുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഒരു ബ്ലോബ്ഃ യുആർഎല്ലും ഡാറ്റഃ യുആർഎൽ ചിത്രവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഡാറ്റഃ യുആർഎൽ ഇമേജ് പേലോഡ് നേരിട്ട് എച്ച്ടിഎംഎൽ അല്ലെങ്കിൽ സിഎസ്എസ് (സാധാരണയായി ബേസ് 64 അല്ലെങ്കിൽ യുടിഎഫ്-8 എസ്വിജി ടെക്സ്റ്റ്) ഉള്ളിൽ ഉൾച്ചേർക്കുന്നു. ഒരു ബ്ലോബ്ഃ യുആർഎൽ എന്നത് നിലവിലെ ഡോക്യുമെന്റിന്റെ ഉടമസ്ഥതയിലുള്ള ഇൻ-മെമ്മറി ബ്ലോബ് അല്ലെങ്കിൽ ഫയൽ ഒബ്ജക്റ്റിനെ പരാമർശിക്കുന്ന ഒരു ഹ്രസ്വ പോയിന്ററാണ്."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഒരു ബ്ലോബ്ഃ യു. ആർ. എൽ. എടുക്കുമ്പോൾ നെറ്റ് എങ്ങനെ ശരിയാക്കാംഃ: ERR _ FILE _ NOT _ FOUND?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ആ പിശക് അർത്ഥമാക്കുന്നത് റെൻഡറിംഗിന് ശേഷം URL.revokeObjectURL () എന്ന് വിളിക്കുന്ന പേജ് എന്നാണ്. ഇമേജ് ലോഡ് പ്രവർത്തനക്ഷമമാക്കുന്നതിന് മുമ്പ് ഡെവ്ടൂൾസ് നെറ്റ്വർക്ക് ടാബിൽ അല്ലെങ്കിൽ ഹുക്ക് URL.createObjectURL ൽ യഥാർത്ഥ പ്രതികരണം പിടിച്ചെടുക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ബ്രൌസർ എക്സ്റ്റെൻഷനുകൾക്ക് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ മൊത്തത്തിൽ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയുമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ. ഉള്ളടക്ക സ്ക്രിപ്റ്റുകൾ സജീവമായ ടാബിന്റെ ഉത്ഭവത്തിനുള്ളിൽ പ്രവർത്തിക്കുന്നു, ഇത് എക്സ്റ്റെൻഷനുകളെ ഡാറ്റ വായിക്കാൻ അനുവദിക്കുന്നുഃ യുആർഐകൾ, സജീവ ബ്ലോബ്ഃ യുആർഎല്ലുകൾ ബഫറുകളിലേക്ക് കൊണ്ടുവരിക, വേർതിരിച്ചെടുത്ത ഫയലുകൾ ഒരു സിപ്പ് ആർക്കൈവിലേക്ക് പാക്കേജ് ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എന്തുകൊണ്ടാണ് canvas.toBlob () ചില വെബ്സൈറ്റുകളിൽ സെക്യൂരിറ്റി എറർ ഉണ്ടാക്കുന്നത്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "കോർസ് തലക്കെട്ടുകൾ ഇല്ലാതെ ഒരു ക്രോസ്-ഒറിജിൻ ചിത്രം വരയ്ക്കുന്നത് എച്ച്. ടി. എം. എൽ. 5 ക്യാൻവാസിനെ കളങ്കപ്പെടുത്തുന്നു. ബ്ലോബ് (), ടുഡേറ്റാ യു. ആർ. എൽ () പിക്സൽ റീഡുകൾക്ക് ഒരേ-ഒറിജിൻ പോളിസി ബ്ലോക്ക് ചെയ്യുന്നു, അതിനാൽ പകരം നെറ്റ്വർക്ക് ടാബിൽ നിന്ന് യഥാർത്ഥ അസറ്റ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "സ്റ്റാൻഡേർഡ് ഇമേജ് ഫയലുകളുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ ബേസ് 64 ഡാറ്റ യുആർഎൽ ഇമേജുകൾ നഷ്ടപ്പെടാത്തതാണോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ. ബേസ്64 ഒരു ബൈനറി-ടു-ടെക്സ്റ്റ് എൻകോഡിംഗ് സ്കീം ആണ്, ലോസി കംപ്രഷൻ അല്ല. ഒരു ബേസ്64 ഡാറ്റ ഡീകോഡ് ചെയ്യുന്നത്ഃ ഇമേജ്/പിഎൻജി അല്ലെങ്കിൽ ഡാറ്റഃ ഇമേജ്/വെബ്ബ് സ്ട്രിംഗ് കൃത്യമായ യഥാർത്ഥ ബൈറ്റുകൾ പുനഃസ്ഥാപിക്കുന്നു."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-blob-and-data-url-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-download-blob-and-data-url-images" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">സാങ്കേതിക വേർതിരിച്ചെടുക്കൽ • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാംഃ സമ്പൂർണ്ണ സാങ്കേതിക ഗൈഡ്</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      പരിഹരിക്കാൻ <strong>ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</strong>ഒരു ബാഹ്യ ഫെച്ചറിലേക്ക് യുആർഎൽ കൈമാറുന്നതിനുപകരം അവ സജീവമായ ടാബിൻറെ ഉത്ഭവത്തിനുള്ളിൽ നിന്ന് വേർതിരിച്ചെടുക്കുക. DevTools തുറക്കുക (<code>F12</code>) പരിശോധിക്കാൻ <code>data:</code> ഘടകങ്ങളിലെ പേലോഡുകൾ അല്ലെങ്കിൽ നെറ്റ്വർക്കിലെ അപ്സ്ട്രീം ബൈറ്റുകൾ, പ്രവർത്തിപ്പിക്കുക <code>fetch(blobUrl)</code> കൺസോളിൽ, അല്ലെങ്കിൽ ഉപയോഗിക്കുക <a href="/ml/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ക്രോം എക്സ്റ്റെൻഷൻ</a> ബേസ് 64 ഡീകോഡ് ചെയ്യാനും തത്സമയം പിടിച്ചെടുക്കാനും <code>blob:</code> ആസ്തികൾ വൻതോതിൽ.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. എന്തുകൊണ്ടാണ് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ സ്റ്റാൻഡേർഡ് ഡൌൺലോഡറുകളെ തകർക്കുന്നത്</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. രീതി 1: ബ്രൌസർ ഡെവ്ടൂളുകൾ ഉപയോഗിച്ച് ബ്ലോബുകളും ഡാറ്റ യു. ആർ. എല്ലുകളും വേർതിരിച്ചെടുക്കുക</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. രീതി 2: ബൾക്ക് എക്സ്ട്രാക്ഷനുള്ള ഇൻ-പേജ് ജാവാസ്ക്രിപ്റ്റ് കൺസോൾ സ്ക്രിപ്റ്റുകൾ</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. രീതി 3: ബ്രൌസർ എക്സ്റ്റൻഷനുകൾ ഉപയോഗിച്ച് ഓട്ടോമേറ്റഡ് എക്സ്ട്രാക്ഷൻ</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. രീതി 4: Node.js, പൈത്തൺ, പ്ലേറൈറ്റ് ഓട്ടോമേഷൻ</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. താരതമ്യംഃ ശരിയായ എക്സ്ട്രാക്ഷൻ വർക്ക്ഫ്ലോ തിരഞ്ഞെടുക്കുക.</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. റിവോക്ക്ഡ് ബ്ലോബുകൾ, കളങ്കിത ക്യാൻവാസുകൾ, ബാച്ച് പരിധികൾ എന്നിവയുടെ പ്രശ്നപരിഹാരം</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. എന്തുകൊണ്ടാണ് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ സ്റ്റാൻഡേർഡ് ഡൌൺലോഡറുകളെ തകർക്കുന്നത്</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      AI ജനറേറ്ററുകൾ, ക്ലൌഡ് ഫോട്ടോ എഡിറ്റർമാർ, റിയാക്ട് ഗാലറികൾ എന്നിവയുൾപ്പെടെ ആധുനിക വെബ് ആപ്ലിക്കേഷനുകൾ പലപ്പോഴും റെൻഡർ ചെയ്യുന്നു. <code>src="blob:https://example.com/9f8c2a1b-..."</code> അല്ലെങ്കിൽ <code>src="data:image/webp;base64,UklGR..."</code> സ്റ്റാറ്റിക് HTTPS ലിങ്കുകൾക്ക് പകരം. <strong>ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</strong> എന്തുകൊണ്ടാണെന്ന് അറിയാൻ തുടങ്ങുന്നു <code>curl</code> രണ്ട് സ്കീമുകളിലും സെർവർ സൈഡ് സ്ക്രാപ്പറുകൾ പരാജയപ്പെടുന്നു.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      എ. <code>blob:</code> യുആർഎൽ (ഡബ്ല്യു3സി ഫയൽ എപിഐ) ഒരു നെറ്റ്വർക്ക് എൻഡ് പോയിന്റല്ല. എൻക്രിപ്റ്റ് ചെയ്ത ബൈറ്റുകൾ കൊണ്ടുവന്നതിന് ശേഷമോ അല്ലെങ്കിൽ എൻക്രിപ്റ്റ് ചെയ്ത ബൈറ്റുകൾ എക്സ്പോർട്ട് ചെയ്തതിന് ശേഷമോ. <code>&lt;canvas&gt;</code>, ജാവാസ്ക്രിപ്റ്റ് കോളുകൾ <code>URL.createObjectURL(blob)</code> ഒറിജിൻ-ബൌണ്ട് മെമ്മറി പോയിന്റർ സൃഷ്ടിക്കാൻ. ടാബ് അടയ്ക്കുക അല്ലെങ്കിൽ വിളിക്കുക <code>URL.revokeObjectURL()</code> അത് നശിപ്പിക്കുന്നു, അതിനാൽ ആ ബ്രൌസർ സെഷന് പുറത്തുള്ള ബാഹ്യ ഉപകരണങ്ങൾക്ക് പ്രോട്ടോക്കോൾ പിശകുകൾ ലഭിക്കും.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      എ. <code>data:</code> യുആർഎൽ (ആർഎഫ്സി 2397) വഴി മുഴുവൻ പേലോഡും ഇൻലൈനിൽ ഉൾച്ചേർക്കുന്നു. <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>വലിയ ബേസ് 64 സ്ട്രിംഗുകൾക്ക് നൂറുകണക്കിന് കിലോബൈറ്റുകൾ നീളാം, ഇത് നിഷ്കളങ്കമായ സ്ക്രാപ്പറുകൾ യുആർഎല്ലുകൾ വെട്ടിമാറ്റുന്നതിനോ യുടിഎഫ്-8 ഇൻലൈൻ എസ്വിജികൾ ഒഴിവാക്കുന്നതിനോ കാരണമാകുന്നു. വിശാലമായ ആന്റി-സ്ക്രാപ്പിംഗ് പ്രതിരോധങ്ങൾക്കായി, ഞങ്ങളുടെ ഗൈഡ് കാണുക <a href="/ml/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">സംരക്ഷിത വെബ്സൈറ്റുകളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നു</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. രീതി 1: ബ്രൌസർ ഡെവ്ടൂളുകൾ ഉപയോഗിച്ച് ബ്ലോബുകളും ഡാറ്റ യു. ആർ. എല്ലുകളും വേർതിരിച്ചെടുക്കുക</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങൾക്ക് കുറച്ച് നിർദ്ദിഷ്ട ആസ്തികൾ മാത്രം ആവശ്യമുള്ളപ്പോൾ സീറോ തേർഡ്-പാർട്ടി ടൂളുകൾ ആവശ്യമുള്ളപ്പോൾ, ക്രോമിയം ഡെവ്ടൂൾസ് അല്ലെങ്കിൽ ഫയർഫോക്സ് ഡെവലപ്പർ ടൂളുകൾക്ക് റോ മെമ്മറിയും നെറ്റ്വർക്ക് പേലോഡുകളും നേരിട്ട് പരിശോധിക്കാൻ കഴിയും.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ഒരു ബ്ലോബ് യു. ആർ. എല്ലിന് പിന്നിലുള്ള സോഴ്സ് പേലോഡ് പിടിച്ചെടുക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കാരണം ഓരോരുത്തരും <code>blob:</code> ചിത്രം എവിടെയെങ്കിലും നിന്ന് ഉത്ഭവിച്ചിരിക്കണം-ഒരു എപിഐ പ്രതികരണം, ഒരു വെബ്സോക്കറ്റ് ഫ്രെയിം അല്ലെങ്കിൽ ക്ലയന്റ് സൈഡ് റെൻഡറിംഗ്-ഡെവ്ടൂൾസ് നെറ്റ്വർക്ക് പാനൽ സാധാരണയായി ഒരു ഒബ്ജക്റ്റ് യുആർഎൽ ആകുന്നതിന് മുമ്പ് അപ്സ്ട്രീം ബൈനറി സ്ട്രീം പിടിച്ചെടുക്കുന്നുഃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>പ്രസ്സ് <strong>എഫ്12</strong> (വിൻഡോസ്/ലിനക്സ്) അല്ലെങ്കിൽ <strong>CMD + ഓപ്ഷൻ + I</strong> (macOS) ഡെവ്ടൂൾസ് തുറക്കാൻ, തുടർന്ന് തിരഞ്ഞെടുക്കുക <strong>നെറ്റ്വർക്ക്</strong> ടാബ്.</li>
+      <li>പരിശോധിക്കുക <strong>ലോഗ് സൂക്ഷിക്കുക</strong> കാഷെ താൽക്കാലികമായി പ്രവർത്തനരഹിതമാക്കുന്നതിനാൽ ബ്രൌസർ വീണ്ടും ലോഡുചെയ്യുമ്പോൾ പുതിയ പേലോഡുകൾ അഭ്യർത്ഥിക്കുന്നു.</li>
+      <li>പേജ് റീലോഡ് ചെയ്യുകയോ ഗാലറി പ്രവർത്തനം ആരംഭിക്കുകയോ ചെയ്യുക (ഉയർന്ന റെസല്യൂഷനുള്ള പ്രിവ്യൂവിലേക്ക് സൂം ചെയ്യുക പോലുള്ളവ).</li>
+      <li>ഇതിനാൽ ഫിൽട്ടർ ചെയ്യുക <strong>ഐ. എം. ജി.</strong> ആദ്യം; ഒരു ബ്ലോബ് കൂട്ടിച്ചേർക്കുന്നതിന് മുമ്പ് സൈറ്റ് എൻക്രിപ്റ്റ് ചെയ്തതോ ബൈനറി ഭാഗങ്ങളോ ഡൌൺലോഡ് ചെയ്യുകയാണെങ്കിൽ, ഫിൽട്ടർ ഇതിലേക്ക് മാറ്റുക <strong>Fetch/XHR</strong> അല്ലെങ്കിൽ <strong>എല്ലാം</strong> ക്രമീകരിക്കുകയും ചെയ്യുക <strong>വലിപ്പം.</strong>.</li>
+      <li>ഒരു വലിയ എൻട്രിയിൽ ക്ലിക്ക് ചെയ്യുക, തുറക്കുക <strong>പ്രിവ്യൂ</strong> അല്ലെങ്കിൽ <strong>പ്രതികരണം</strong> ഇത് നിങ്ങളുടെ ചിത്രമാണെന്ന് പരിശോധിക്കാൻ ടാബ് ചെയ്യുക, തുടർന്ന് അഭ്യർത്ഥനയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക <strong>പുതിയ ടാബിൽ തുറക്കുക</strong> അല്ലെങ്കിൽ <strong>എല്ലാം ഹാർ ആയി സേവ് ചെയ്യുക</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">മൂലകങ്ങളുടെ പാനലിൽ നിന്ന് ഇൻലൈൻ ഡാറ്റ യു. ആർ. എൽ ചിത്രങ്ങൾ സൂക്ഷിക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      അതിനു വേണ്ടി <code>data:image/*</code> എച്ച്ടിഎംഎൽ ടാഗുകളിലോ സിഎസ്എസിലോ ഉൾച്ചേർത്ത ആസ്തികൾ <code>background-image</code> നിയമങ്ങൾ, തുറക്കുക <strong>ഘടകങ്ങൾ</strong> (അല്ലെങ്കിൽ <strong>ഇൻസ്പെക്ടർ</strong>) ടാബ് ചെയ്ത് വിഷ്വൽ ഇമേജിൽ ക്ലിക്കുചെയ്യാൻ എലമെന്റ് പിക്കർ ഉപയോഗിക്കുക. റൈറ്റ് ക്ലിക്ക് ചെയ്യുക <code>data:...</code> ആട്രിബ്യൂട്ട് മൂല്യം, തിരഞ്ഞെടുക്കുക <strong>പുതിയ ടാബിൽ തുറക്കുക</strong>, എന്നിട്ട് അമർത്തുക <strong>സി. ടി. ആർ. എൽ + എസ്</strong> (അല്ലെങ്കിൽ <strong>സി. എം. ഡി + എസ്</strong>) ഡീകോഡ് ചെയ്ത ഫയൽ അതിന്റെ ശരിയായ എക്സ്റ്റെൻഷൻ ഉപയോഗിച്ച് സേവ് ചെയ്യാൻ.
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. രീതി 2: ബൾക്ക് എക്സ്ട്രാക്ഷനുള്ള ഇൻ-പേജ് ജാവാസ്ക്രിപ്റ്റ് കൺസോൾ സ്ക്രിപ്റ്റുകൾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡസൻ കണക്കിന് നാണയങ്ങൾ അടങ്ങിയ ഗാലറികളിൽ മാനുവൽ സേവിംഗ്സ് വേഗത്തിൽ തകരാറിലാകുന്നു. <code>blob:</code> ലഘുചിത്രങ്ങൾ അല്ലെങ്കിൽ ബേസ്64 പ്രിവ്യൂകൾ. DevTools-ൽ ഒരു ഹ്രസ്വ സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുന്നു. <strong>കൺസോൾ</strong> സജീവമായ ഒബ്ജക്റ്റ് യുആർഎല്ലുകൾ പരിഹരിക്കുന്നതിനും ബേസ് 64 സ്ട്രിംഗുകൾ ബൈനറിയിലേക്ക് ഡീകോഡ് ചെയ്യുന്നതിനും ജാവാസ്ക്രിപ്റ്റിന് പൂർണ്ണ അനുമതി നൽകിക്കൊണ്ട് പേജിന്റെ അതേ ഉത്ഭവ സന്ദർഭത്തിനുള്ളിൽ എക്സിക്യൂട്ട് ചെയ്യുന്നു. <code>Blob</code> ഡൌൺലോഡ് ചെയ്യുക.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ബ്ലോബ്, ഡാറ്റ യുആർഎൽ, കാൻവാസ് ഇമേജുകൾ എന്നിവയ്ക്കായുള്ള ഏകീകൃത കൺസോൾ സ്ക്രിപ്റ്റ്</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      താഴെപ്പറയുന്ന ES6 സ്നിപ്പെറ്റ് സ്കാനുകൾ ദൃശ്യമാണ് <code>&lt;img&gt;</code> ഘടകങ്ങളും സി. എസ്. എസും <code>background-image</code> ഇരുവർക്കുമുള്ള മൂല്യങ്ങൾ <code>blob:</code> ഒപ്പം <code>data:</code> സ്കീമുകൾ, കണ്ടെത്തിയ മൈം തരം കൃത്യമായ ഫയൽ എക്സ്റ്റെൻഷനിലേക്ക് മാപ്പ് ചെയ്യുന്നു, ബ്രൌസർ ഒരേസമയം തുഴയാതിരിക്കാൻ ക്യൂ ഡൌൺലോഡുകൾ സ്തംഭിപ്പിക്കുന്നുഃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ബ്ലോബ് പിൻവലിക്കുന്നതിന് മുമ്പ് ഹുക്കിംഗ് URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      സ്വകാര്യത കേന്ദ്രീകരിച്ചുള്ള കാഴ്ചക്കാർ ചിലപ്പോൾ വിളിക്കുന്നു <code>URL.revokeObjectURL(url)</code> ഉടൻ തന്നെ അകത്ത് <code>img.onload</code> ഹാൻഡ്ലർ. അത് സംഭവിക്കുമ്പോൾ, ഓടുക <code>fetch(blobUrl)</code> പിന്നീട് പരാജയപ്പെടുന്നു <code>ERR_FILE_NOT_FOUND</code>കനംകുറഞ്ഞ ഈ ഹുക്ക് കൺസോളിൽ (അല്ലെങ്കിൽ ഒരു യൂസർസ്ക്രിപ്റ്റ്) ഒട്ടിച്ചുകൊണ്ട് നിങ്ങൾക്ക് സൃഷ്ടിക്കുന്ന സമയത്ത് ബ്ലോബുകളെ തടയാം. <em>അതിനുമുമ്പ്</em> ഗാലറിയിലൂടെ സ്ക്രോൾ ചെയ്യുകയോ ക്ലിക്ക് ചെയ്യുകയോ ചെയ്യുകഃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">പ്രോ ടിപ്പ്ഃ ഹുക്കിംഗിന് ശേഷം ക്യാപ്ചർ ചെയ്ത ബ്ലോബുകൾ എക്സ്പോർട്ട് ചെയ്യുന്നു</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        കാരണം <code>window.__capturedBlobs</code> അന്തർലീനമായ ഒരു നേരിട്ടുള്ള പരാമർശം നിലനിർത്തുന്നു <code>Blob</code> മെമ്മറിയിലുള്ള ഒബ്ജക്റ്റ്, യു. ആർ. എൽ സ്ട്രിംഗ് പിൻവലിക്കുന്നത് ഇമേജ് ബൈറ്റുകളെ നശിപ്പിക്കില്ല. ബ്രൌസിംഗ് പൂർത്തിയാക്കിക്കഴിഞ്ഞാൽ, വീണ്ടും ആവർത്തിക്കുക. <code>window.__capturedBlobs</code> ഓരോന്നും കടന്നുപോകുക <code>item.blob</code> ഒരു പുതുമയിലേക്ക് <code>URL.createObjectURL(item.blob)</code> അത് വൃത്തിയായി സൂക്ഷിക്കാൻ വിളിക്കുക.
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. രീതി 3: ബ്രൌസർ എക്സ്റ്റൻഷനുകൾ ഉപയോഗിച്ച് ഓട്ടോമേറ്റഡ് എക്സ്ട്രാക്ഷൻ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡെവ്ടൂളുകളിൽ സ്ക്രിപ്റ്റുകൾ ഒട്ടിക്കുന്നത് സ്വയം-എക്സ്എസ്എസ് മുന്നറിയിപ്പുകൾ നൽകുകയും മൾട്ടി-പേജ് ജോലികൾ മന്ദഗതിയിലാക്കുകയും ചെയ്യുന്നു. സമർപ്പിത വിപുലീകരണങ്ങൾ പരിഹാരമാക്കുന്നു <strong>ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</strong> എംഐഎംഇ മാപ്പിംഗ്, ഡൈമെൻഷൻ ഫിൽട്ടറുകൾ, സിപ്പ് പാക്കേജിംഗ് എന്നിവ യാന്ത്രികമായി കൈകാര്യം ചെയ്യുന്നതിന് ആക്റ്റീവ് ടാബിൽ ഒരു ഒറ്റപ്പെട്ട ഉള്ളടക്ക സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കൂടെ <a href="/ml/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ക്രോം എക്സ്റ്റെൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8; text-decoration: underline;">ഫയർഫോക്സ് ആഡ്-ഓൺ</a>നിങ്ങൾക്ക് 1x1 ഒഴിവാക്കാം. <code>data:image/gif</code> ട്രാക്കറുകളും തത്സമയ ആസ്തികളും ഒരു സിപ്പായി കയറ്റുമതി ചെയ്യുക. സാധാരണ പൊതു യു. ആർ. എല്ലുകൾക്കായി, ഞങ്ങളുടെ വെബ്സൈറ്റ് പരീക്ഷിക്കുക. <a href="/ml/" style="color: #38bdf8; text-decoration: underline;">സൌജന്യ ഓൺലൈൻ എക്സ്ട്രാക്ടർ</a> അല്ലെങ്കിൽ <a href="/ml/image-downloader" style="color: #38bdf8; text-decoration: underline;">ഇമേജ് ഡൌൺലോഡർ ടൂൾകിറ്റ്</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡൈനാമിക് ഫീഡുകളിൽ, എക്സ്റ്റെൻഷൻ സ്കാനുകൾ ഞങ്ങളുടെ ഗൈഡുമായി സംയോജിപ്പിക്കുക <a href="/ml/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">അനന്തമായ സ്ക്രോൾ ഗാലറികളിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നു</a>, അല്ലെങ്കിൽ കാണുക <a href="/ml/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org പ്രോ പ്ലാനുകൾ</a> ഉയർന്ന വോളിയം ബാച്ച് ഓട്ടോമേഷനായി.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. രീതി 4: Node.js, പൈത്തൺ, പ്ലേറൈറ്റ് ഓട്ടോമേഷൻ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ആർക്കൈവൽ പൈപ്പ്ലൈനുകൾ അല്ലെങ്കിൽ ക്യുഎ വിഷ്വൽ-റിഗ്രഷൻ സ്ക്രാപ്പറുകൾ നിർമ്മിക്കുന്ന എഞ്ചിനീയർമാർക്ക് മാനുവൽ ക്ലിക്കുകൾക്ക് പകരം ആവർത്തിക്കാവുന്ന കമാൻഡ്-ലൈൻ വർക്ക്ഫ്ലോകൾ ആവശ്യമാണ്. പേജ് ഇൻലൈൻ ഉപയോഗിക്കുന്നുണ്ടോ എന്നതിനെ ആശ്രയിച്ച് <code>data:</code> യുആർഐകൾ അല്ലെങ്കിൽ റൺടൈം <code>blob:</code> യുആർഎല്ലുകൾ, നിങ്ങളുടെ ടൂളിംഗ് ചോയ്സ് എന്നിവ പ്രധാനമാണ്.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js ൽ ബേസ്64, SVG ഡാറ്റ യുആർഎല്ലുകൾ ഡീകോഡ് ചെയ്യുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങളുടെ എച്ച്ടിഎംഎൽ സ്ക്രാപ്പർ ഇതിനകം അസംസ്കൃതമായി വേർതിരിച്ചെടുത്തിട്ടുണ്ടെങ്കിൽ <code>data:</code> സ്ട്രിങ്ങുകൾ, നിങ്ങൾക്ക് ഒരു ബ്രൌസർ ആവശ്യമില്ല. മൈമിന്റെ തരവും എൻകോഡിംഗ് ഫ്ലാഗും പേലോഡിൽ നിന്ന് വേർതിരിക്കാൻ ഹെഡ്ഡർ പാഴ്സ് ചെയ്യുക, തുടർന്ന് ബേസ് 64 ബൈറ്റുകൾ അല്ലെങ്കിൽ ശതമാനം-എൻകോഡ് ചെയ്ത യുടിഎഫ്-8 എസ്വിജി മാർക്ക്അപ്പ് ഡീകോഡ് ചെയ്യുകഃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">പ്ലേരൈറ്റ് ഉപയോഗിച്ച് ലൈവ് ബ്ലോബ് യു. ആർ. എല്ലുകൾ പിടിച്ചെടുക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കാരണം <code>blob:</code> യുആർഎല്ലുകൾ ഒരു ജാവാസ്ക്രിപ്റ്റ് റൺടൈം ഉള്ളിൽ മാത്രമേ നിലനിൽക്കൂ, പ്ലേരൈറ്റ് പോലുള്ള ഹെഡ്ലെസ്സ് ടൂളുകൾ ബ്രൌസർ സന്ദർഭത്തിനുള്ളിൽ ഒരു പരിവർത്തന പ്രവർത്തനം വിലയിരുത്തുകയും തത്ഫലമായുണ്ടാകുന്ന ബൈറ്റുകളെ Node.js (അല്ലെങ്കിൽ പൈത്തൺ) ലേക്ക് സീരിയലൈസ് ചെയ്യുകയും വേണംഃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ചിത്രങ്ങളോടൊപ്പം ഫോണ്ടുകൾ, സ്റ്റൈൽഷീറ്റുകൾ, മാധ്യമങ്ങൾ എന്നിവ ഉൾക്കൊള്ളുന്ന വിശാലമായ അസറ്റ് ഹാർവെസ്റ്റിംഗ് വർക്ക്ഫ്ലോകൾക്കായി, ഞങ്ങളുടെ സാങ്കേതിക വാക്ക് ത്രൂ കാണുക <a href="/ml/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">വെബ്സൈറ്റുകളിൽ നിന്ന് ആസ്തികൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. താരതമ്യംഃ ശരിയായ എക്സ്ട്രാക്ഷൻ വർക്ക്ഫ്ലോ തിരഞ്ഞെടുക്കുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      വ്യത്യസ്ത പേജുകൾക്ക് വ്യത്യസ്ത എക്സ്ട്രാക്ഷൻ പാളികൾ ആവശ്യമാണ്. നിങ്ങളുടെ സാഹചര്യത്തെ ഏറ്റവും വേഗതയേറിയ വിശ്വസനീയമായ രീതിയുമായി പൊരുത്തപ്പെടുത്തുന്നതിന് ചുവടെയുള്ള മാട്രിക്സ് ഉപയോഗിക്കുകഃ
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">രീതി</th>
+            <th style="padding: 14px 16px;">കൈകാര്യങ്ങൾ <code>blob:</code></th>
+            <th style="padding: 14px 16px;">കൈകാര്യങ്ങൾ <code>data:</code></th>
+            <th style="padding: 14px 16px;">റിവോക്ക്ഡ് ബ്ലോബ് ഫിക്സ്</th>
+            <th style="padding: 14px 16px;">ഏറ്റവും മികച്ചത്</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools നെറ്റ്വർക്ക്/ഘടകങ്ങൾ</td>
+            <td style="padding: 12px 16px;">അപ്സ്ട്രീം പ്രതികരണത്തിലൂടെ</td>
+            <td style="padding: 12px 16px;">അതെ (മാനുവൽ)</td>
+            <td style="padding: 12px 16px;">അതെ (ലോഗ് ചെയ്തിട്ടുണ്ടെങ്കിൽ)</td>
+            <td style="padding: 12px 16px;">1-5 സംരക്ഷിത അല്ലെങ്കിൽ ചലനാത്മക ഫയലുകൾ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools കൺസോൾ JS</td>
+            <td style="padding: 12px 16px;">അതെ (സജീവമായ യു. ആർ. എല്ലുകൾ)</td>
+            <td style="padding: 12px 16px;">അതെ (ബാച്ച്)</td>
+            <td style="padding: 12px 16px;">കൂടെ <code>createObjectURL</code> ഹുക്ക്</td>
+            <td style="padding: 12px 16px;">ഡെവലപ്പർമാർക്ക് പൂജ്യം ഇൻസ്റ്റാളുകൾ ആവശ്യമാണ്</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ബ്രൌസർ വിപുലീകരണം</td>
+            <td style="padding: 12px 16px;">അതെ (ഇൻ-ടാബ് സന്ദർഭം)</td>
+            <td style="padding: 12px 16px;">അതെ (ഫിൽട്ടർ ചെയ്തിരിക്കുന്നു)</td>
+            <td style="padding: 12px 16px;">ഭാഗിക (ക്യാൻവാസ്/നെറ്റ്വർക്ക്)</td>
+            <td style="padding: 12px 16px;">ബൾക്ക് സിപ്പ് ഡൌൺലോഡുകളും ഫിൽട്ടറിംഗും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">നാടകകൃത്ത്/പാവക്കൂത്ത്</td>
+            <td style="padding: 12px 16px;">അതെ (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">അതെ.</td>
+            <td style="padding: 12px 16px;">അതെ (<code>addInitScript</code> ഹുക്ക്)</td>
+            <td style="padding: 12px 16px;">ഓട്ടോമേറ്റഡ് പൈപ്പ്ലൈനുകളും സിഐയും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/പ്ലെയിൻ HTTP സ്ക്രാപ്പർ</td>
+            <td style="padding: 12px 16px;">ഇല്ല.</td>
+            <td style="padding: 12px 16px;">അതെ (എച്ച്. ടി. എം. എൽ. പാഴ്സ്)</td>
+            <td style="padding: 12px 16px;">ഇല്ല.</td>
+            <td style="padding: 12px 16px;">സ്റ്റാറ്റിക് എച്ച്ടിഎംഎൽ ബേസ് 64 ആസ്തികൾ മാത്രം</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. റിവോക്ക്ഡ് ബ്ലോബുകൾ, കളങ്കിത ക്യാൻവാസുകൾ, ബാച്ച് പരിധികൾ എന്നിവയുടെ പ്രശ്നപരിഹാരം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ബ്ലോബ്, ബേസ് 64 എക്സ്ട്രാക്ഷൻ സമയത്ത് ഏറ്റവും സാധാരണമായ നാല് പരാജയ രീതികൾ എങ്ങനെ പരിഹരിക്കാമെന്നത് ഇതാഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> അതിൽ <code>fetch(blobUrl)</code>:</strong> സൈറ്റ് വിളിക്കുന്നു <code>URL.revokeObjectURL()</code> റെൻഡർ ചെയ്തതിനുശേഷം. കുത്തിവയ്ക്കുക <code>createObjectURL</code> ഡെവ്ടൂൾസ് അല്ലെങ്കിൽ പ്ലേരൈറ്റ്സ് വഴി ഹുക്ക് ചെയ്യുക <code>page.addInitScript()</code> അടിസ്ഥാനം നിലനിർത്താൻ ലോഡ് ചെയ്യുന്നതിന് മുമ്പ് <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> കോർസ് തലക്കെട്ടുകളില്ലാത്ത ക്രോസ്-ഒറിജിൻ ചിത്രങ്ങൾ കളങ്കപ്പെടുത്തുന്നു <code>&lt;canvas&gt;</code> ബ്ലോക്ക് ചെയ്യുക <code>toBlob()</code>നെറ്റ്വർക്ക് ടാബിൽ നിന്നോ പകരം ഒരു എക്സ്റ്റെൻഷനിൽ നിന്നോ അപ്സ്ട്രീം പ്രതികരണം വലിക്കുക.</li>
+      <li><strong>10 ഫയലുകൾക്ക് ശേഷം ഡൌൺലോഡുകൾ ക്രോം തടയുന്നുഃ</strong> ഇതിനിടയിൽ 250 മില്ലിമീറ്റർ കാലതാമസം ചേർക്കുക. <code>a.click()</code> സേവ് ചെയ്യുന്നതിനുമുമ്പ് ഒരൊറ്റ സിപ്പിലേക്ക് ബ്ലോബുകൾ ട്രിഗർ ചെയ്യുകയോ ബണ്ടിൽ ചെയ്യുകയോ ചെയ്യുന്നു.</li>
+      <li><strong>അഴിമതിക്കാരൻ. <code>data:image/svg+xml</code> ചരടുകൾഃ</strong> എൻകോഡ് ചെയ്യാത്ത യുടിഎഫ്-8 എസ്വിജികൾ <code>#</code> വഴി ഡീകോഡ് ചെയ്യാതെ നിറങ്ങൾ പരാജയപ്പെടുന്നു <code>decodeURIComponent()</code> എപ്പോൾ <code>;base64,</code> അസാന്നിധ്യമാണ്.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ഉത്തരവാദിത്തമുള്ള വേർതിരിച്ചെടുക്കൽ കുറിപ്പ്</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        വേർതിരിച്ചെടുത്ത ആസ്തികൾ പുനർവിതരണം ചെയ്യുന്നതിന് മുമ്പ് പകർപ്പവകാശം, ലൈസൻസിംഗ്, സൈറ്റ് നിബന്ധനകൾ എന്നിവ പരിശോധിക്കുക. നിങ്ങളുടെ സ്വന്തം മാധ്യമങ്ങൾ, ക്യുഎ ഓഡിറ്റുകൾ, ലൈസൻസുള്ള ദൃശ്യങ്ങൾ എന്നിവയ്ക്കായി ഈ വർക്ക്ഫ്ലോകൾ ഉപയോഗിക്കുക.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>കേൾ അല്ലെങ്കിൽ ഒരു പുതിയ ബ്രൌസർ ടാബ് ഉപയോഗിച്ച് എനിക്ക് ഒരു ബ്ലോബ്ഃ ഇമേജ് യുആർഎൽ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയാത്തത് എന്തുകൊണ്ട്?</summary>
+        <p>സജീവമായ ടാബിന്റെ മെമ്മറിയിലെ ബൈനറി ഡാറ്റയെ പരാമർശിക്കുന്ന URL.createObjectURL () സൃഷ്ടിച്ച ഒറിജിൻ-സ്കോപ്ഡ് പോയിന്ററാണ് ബ്ലോബ്ഃ യുആർഎൽ. കൃത്യമായ ബ്രൌസർ സെഷനും ഉത്ഭവത്തിനും പുറത്ത്, പോയിന്റർ ഒന്നുമില്ല എന്ന് തീരുമാനിക്കുന്നു.</p>
+      </details>
+      <details>
+        <summary>ഒരു ബ്ലോബ്ഃ യുആർഎല്ലും ഡാറ്റഃ യുആർഎൽ ചിത്രവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?</summary>
+        <p>ഡാറ്റഃ യുആർഎൽ ഇമേജ് പേലോഡ് നേരിട്ട് എച്ച്ടിഎംഎൽ അല്ലെങ്കിൽ സിഎസ്എസ് (സാധാരണയായി ബേസ് 64 അല്ലെങ്കിൽ യുടിഎഫ്-8 എസ്വിജി ടെക്സ്റ്റ്) ഉള്ളിൽ ഉൾച്ചേർക്കുന്നു. ഒരു ബ്ലോബ്ഃ യുആർഎൽ എന്നത് നിലവിലെ ഡോക്യുമെന്റിന്റെ ഉടമസ്ഥതയിലുള്ള ഇൻ-മെമ്മറി ബ്ലോബ് അല്ലെങ്കിൽ ഫയൽ ഒബ്ജക്റ്റിനെ പരാമർശിക്കുന്ന ഒരു ഹ്രസ്വ പോയിന്ററാണ്.</p>
+      </details>
+      <details>
+        <summary>ഒരു ബ്ലോബ്ഃ യു. ആർ. എൽ. എടുക്കുമ്പോൾ നെറ്റ് എങ്ങനെ ശരിയാക്കാംഃ: ERR _ FILE _ NOT _ FOUND?</summary>
+        <p>ആ പിശക് അർത്ഥമാക്കുന്നത് റെൻഡറിംഗിന് ശേഷം URL.revokeObjectURL () എന്ന് വിളിക്കുന്ന പേജ് എന്നാണ്. ഇമേജ് ലോഡ് പ്രവർത്തനക്ഷമമാക്കുന്നതിന് മുമ്പ് ഡെവ്ടൂൾസ് നെറ്റ്വർക്ക് ടാബിൽ അല്ലെങ്കിൽ ഹുക്ക് URL.createObjectURL ൽ യഥാർത്ഥ പ്രതികരണം പിടിച്ചെടുക്കുക.</p>
+      </details>
+      <details>
+        <summary>ബ്രൌസർ എക്സ്റ്റെൻഷനുകൾക്ക് ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ഇമേജുകൾ മൊത്തത്തിൽ ഡൌൺലോഡ് ചെയ്യാൻ കഴിയുമോ?</summary>
+        <p>അതെ. ഉള്ളടക്ക സ്ക്രിപ്റ്റുകൾ സജീവമായ ടാബിന്റെ ഉത്ഭവത്തിനുള്ളിൽ പ്രവർത്തിക്കുന്നു, ഇത് എക്സ്റ്റെൻഷനുകളെ ഡാറ്റ വായിക്കാൻ അനുവദിക്കുന്നുഃ യുആർഐകൾ, സജീവ ബ്ലോബ്ഃ യുആർഎല്ലുകൾ ബഫറുകളിലേക്ക് കൊണ്ടുവരിക, വേർതിരിച്ചെടുത്ത ഫയലുകൾ ഒരു സിപ്പ് ആർക്കൈവിലേക്ക് പാക്കേജ് ചെയ്യുക.</p>
+      </details>
+      <details>
+        <summary>എന്തുകൊണ്ടാണ് canvas.toBlob () ചില വെബ്സൈറ്റുകളിൽ സെക്യൂരിറ്റി എറർ ഉണ്ടാക്കുന്നത്?</summary>
+        <p>കോർസ് തലക്കെട്ടുകൾ ഇല്ലാതെ ഒരു ക്രോസ്-ഒറിജിൻ ചിത്രം വരയ്ക്കുന്നത് എച്ച്. ടി. എം. എൽ. 5 ക്യാൻവാസിനെ കളങ്കപ്പെടുത്തുന്നു. ബ്ലോബ് (), ടുഡേറ്റാ യു. ആർ. എൽ () പിക്സൽ റീഡുകൾക്ക് ഒരേ-ഒറിജിൻ പോളിസി ബ്ലോക്ക് ചെയ്യുന്നു, അതിനാൽ പകരം നെറ്റ്വർക്ക് ടാബിൽ നിന്ന് യഥാർത്ഥ അസറ്റ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക.</p>
+      </details>
+      <details>
+        <summary>സ്റ്റാൻഡേർഡ് ഇമേജ് ഫയലുകളുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ ബേസ് 64 ഡാറ്റ യുആർഎൽ ഇമേജുകൾ നഷ്ടപ്പെടാത്തതാണോ?</summary>
+        <p>അതെ. ബേസ്64 ഒരു ബൈനറി-ടു-ടെക്സ്റ്റ് എൻകോഡിംഗ് സ്കീം ആണ്, ലോസി കംപ്രഷൻ അല്ല. ഒരു ബേസ്64 ഡാറ്റ ഡീകോഡ് ചെയ്യുന്നത്ഃ ഇമേജ്/പിഎൻജി അല്ലെങ്കിൽ ഡാറ്റഃ ഇമേജ്/വെബ്ബ് സ്ട്രിംഗ് കൃത്യമായ യഥാർത്ഥ ബൈറ്റുകൾ പുനഃസ്ഥാപിക്കുന്നു.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

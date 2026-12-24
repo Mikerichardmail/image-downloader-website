@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം | imagedownloader.org</title>
+  <meta name="description" content="എച്ച്. ടി. എം. എൽ. എക്സ്പോർട്ട്, ഡോക്സ്, ആപ്സ് സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ബ്രൌസർ ടൂളുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് പൂർണ്ണ റെസല്യൂഷനിൽ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക. ഞങ്ങളുടെ ഉപകരണം വേഗത്തിൽ പരീക്ഷിക്കുക!" />
+  <meta name="keywords" content="ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ എക്സ്ട്രാക്റ്റ് ചെയ്യാം, ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ സേവ് ചെയ്യാം, ഗൂഗിൾ ഡോക്സിൽ നിന്ന് പൂർണ്ണ റെസല്യൂഷനിൽ നിന്ന് ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാം, ഗൂഗിൾ ഡോക്സ് എച്ച്. ടി. എം. എൽ ചിത്രങ്ങൾ എക്സ്പോർട്ട് ചെയ്യാം, ഗൂഗിൾ ഡോക്സ് ഡ്രോയിംഗുകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യാം" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/how-to-extract-images-from-google-docs" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം" />
+  <meta property="og:description" content="എച്ച്. ടി. എം. എൽ. എക്സ്പോർട്ട്, ഡോക്സ്, ആപ്സ് സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ബ്രൌസർ ടൂളുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് പൂർണ്ണ റെസല്യൂഷനിൽ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക. ഞങ്ങളുടെ ഉപകരണം വേഗത്തിൽ പരീക്ഷിക്കുക!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-images-from-google-docs.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/how-to-extract-images-from-google-docs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം" />
+  <meta name="twitter:description" content="എച്ച്. ടി. എം. എൽ. എക്സ്പോർട്ട്, ഡോക്സ്, ആപ്സ് സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ബ്രൌസർ ടൂളുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് പൂർണ്ണ റെസല്യൂഷനിൽ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക. ഞങ്ങളുടെ ഉപകരണം വേഗത്തിൽ പരീക്ഷിക്കുക!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-images-from-google-docs.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+        "item": "https://imagedownloader.org/blog/how-to-extract-images-from-google-docs"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+    "description": "എച്ച്. ടി. എം. എൽ. എക്സ്പോർട്ട്, ഡോക്സ്, ആപ്സ് സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ബ്രൌസർ ടൂളുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് പൂർണ്ണ റെസല്യൂഷനിൽ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക. ഞങ്ങളുടെ ഉപകരണം വേഗത്തിൽ പരീക്ഷിക്കുക!",
+    "image": "https://imagedownloader.org/og/how-to-extract-images-from-google-docs.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+    "description": "വെബ് പേജ് എക്സ്പോർട്ടുകൾ, ഡോക്സ് മീഡിയ ആർക്കൈവുകൾ, ആപ്സ് സ്ക്രിപ്റ്റ്, ബ്രൌസർ ടൂളുകൾ എന്നിവ ഉപയോഗിച്ച് ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ഫുൾ റെസല്യൂഷൻ ഇമേജുകൾ, ഡ്രോയിംഗുകൾ, ചാർട്ടുകൾ എന്നിവ വേർതിരിച്ചെടുക്കുന്നതിനുള്ള ഘട്ടം ഘട്ടമായുള്ള സാങ്കേതിക ഗൈഡ്.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ദ്രുത ബൾക്ക് എക്സ്ട്രാക്ഷനായി വെബ് പേജായി (. എച്ച്. ടി. എം. എൽ, സിപ്പ് ചെയ്ത) കയറ്റുമതി ചെയ്യുക",
+        "text": "ഗൂഗിൾ ഡോക്സിൽ, ഫയൽ> ഡൌൺലോഡ്> വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ് ചെയ്ത) തുറക്കുക, ആർക്കൈവ് സേവ് ചെയ്യുക, ജനറേറ്റുചെയ്ത ഇമേജുകൾ/ഡയറക്ടറിക്കുള്ളിലെ എല്ലാ ഉൾച്ചേർത്ത ചിത്രങ്ങളും ആക്സസ് ചെയ്യുന്നതിന് അത് അൺസിപ്പ് ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ഉയർന്ന നേറ്റീവ് റെസല്യൂഷനായി മൈക്രോസോഫ്റ്റ് വേഡ് (. docx) എക്സ്പോർട്ട് ഉപയോഗിക്കുക",
+        "text": "ഫയൽ> ഡൌൺലോഡ്> മൈക്രോസോഫ്റ്റ് വേഡ് (. docx) വഴി ഫയൽ ഡൌൺലോഡ് ചെയ്യുക,. docx ആർക്കൈവ് ഒരു സിപ്പ് ഫയലായി പുനർനാമകരണം ചെയ്യുകയോ എക്സ്ട്രാക്റ്റ് ചെയ്യുകയോ ചെയ്യുക, കൂടാതെ വാക്ക്/മീഡിയ/ഫോൾഡറിൽ നിന്ന് യഥാർത്ഥ ആസ്തികൾ പകർത്തുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "വെബിൽ പ്രസിദ്ധീകരിക്കുക അല്ലെങ്കിൽ ബ്രൌസർ എക്സ്ട്രാക്ഷൻ ടൂളുകളിൽ ലോക്കൽ എച്ച്ടിഎംഎൽ തുറക്കുക",
+        "text": "ഫയൽ> ഷെയർ> പബ്ലിഷ് ടു വെബ് ഉപയോഗിക്കുക (അല്ലെങ്കിൽ കയറ്റുമതി ചെയ്ത എച്ച്. ടി. എം. എൽ പ്രാദേശികമായി തുറക്കുക) കൂടാതെ ചിത്രങ്ങൾ സിപ്പായി ഫിൽറ്റർ ചെയ്യാനും ഡൌൺലോഡ് ചെയ്യാനും പേജ് <ഐ. ഡി. 1> അല്ലെങ്കിൽ ക്രോം എക്സ്റ്റൻഷൻ ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് ഡയറക്ട് ബ്ലോബ് എക്സ്ട്രാക്ഷൻ ഓട്ടോമേറ്റ് ചെയ്യുക",
+        "text": "എക്സ്റ്റെൻഷനുകൾ> ആപ്സ് സ്ക്രിപ്റ്റ് തുറന്ന് ഒരു ഗൂഗിൾ ഡ്രൈവ് ഫോൾഡറിലേക്ക് റോ ഇമേജ് ഫയലുകൾ നേരിട്ട് സേവ് ചെയ്യുന്നതിന് ഗെറ്റ്ബ്ലോബ് () ഉപയോഗിച്ച് body.getImages (), paragraph.getPositionedImages () എന്നിവയിൽ ആവർത്തിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ഗൂഗിൾ ഡ്രോയിംഗുകളും ലിങ്ക് ചെയ്ത ചാർട്ടുകളും വെക്ടർ എസ്വിജികളായി കയറ്റുമതി ചെയ്യുക",
+        "text": "ഉൾച്ചേർത്ത ഗൂഗിൾ ഡ്രോയിംഗിൽ ഡബിൾ ക്ലിക്ക് ചെയ്ത് ആക്ഷൻസ്> ഡൌൺലോഡ്> സ്കെയിലബിൾ വെക്ടർ ഗ്രാഫിക്സ് (. എസ്. വി. ജി) തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ നഷ്ടമില്ലാത്ത വെക്ടർ ഗ്രാഫിക്സ് എക്സ്പോർട്ട് ചെയ്യുന്നതിന് ലിങ്ക് ചെയ്ത ഷീറ്റുകൾ തുറക്കുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "എന്തുകൊണ്ടാണ് എനിക്ക് ഗൂഗിൾ ഡോക്സിൽ നിന്ന് നേരിട്ട് ഒരു ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് സേവ് ചെയ്യാൻ കഴിയാത്തത്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഗൂഗിൾ ഡോക്സ് പ്രമാണ പേജുകൾ സ്റ്റാൻഡേർഡ് എച്ച്ടിഎംഎൽ ഐഎംജി ഘടകങ്ങളേക്കാൾ ഒരു എച്ച്ടിഎംഎൽ5 ക്യാൻവാസിനുള്ളിൽ റെൻഡർ ചെയ്യുകയും ബ്രൌസർ സന്ദർഭ മെനുവിനെ അതിന്റേതായ ജാവാസ്ക്രിപ്റ്റ് മെനു ഉപയോഗിച്ച് ഓവർറൈഡ് ചെയ്യുകയും ചെയ്യുന്നു. എഡിറ്റർ ഡോമിൽ എക്സ്പോഷ്ഡ് ഇമേജ് ഫയൽ നോഡ് ഇല്ലാത്തതിനാൽ ബ്രൌസറുകൾക്ക് സേവ് ഇമേജ് നേരിട്ട് കാണിക്കാൻ കഴിയില്ല."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഏറ്റവും ഉയർന്ന റെസല്യൂഷനിൽ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്ന രീതി ഏതാണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഡോക്യുമെന്റ് മൈക്രോസോഫ്റ്റ് വേഡ് (. docx) ആയി ഡൌൺലോഡ് ചെയ്യുക, വേഡ്/മീഡിയ/ഫോൾഡർ അൺസിപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ ഗെറ്റ്ബ്ലോബ് () ഉപയോഗിച്ച് ഒരു ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക, സാധാരണയായി ഏറ്റവും ഉയർന്ന നേറ്റീവ് റെസല്യൂഷൻ സംരക്ഷിക്കുന്നു. ഒരു സിപ്പ് ചെയ്ത വെബ് പേജായി (. എച്ച്. ടി. എം. എൽ) കയറ്റുമതി ചെയ്യുന്നത് ബാച്ചുകൾക്ക് വേഗതയുള്ളതാണ്, എന്നിരുന്നാലും വളരെ വലിയ ഫോട്ടോകൾ ചെറുതായി ഡൌൺസ്കെയിൽ ചെയ്തേക്കാം."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "സോഫ്റ്റ്വെയർ ഇൻസ്റ്റാൾ ചെയ്യാതെ ഒരു ഗൂഗിൾ ഡോക്കിൽ നിന്ന് എല്ലാ ചിത്രങ്ങളും ഒരേസമയം എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നത് എങ്ങനെ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഗൂഗിൾ ഡോക്സിൽ ഫയൽ> ഡൌൺലോഡ്> വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ് ചെയ്ത) തുറന്ന് ഡൌൺലോഡ് ചെയ്ത ആർക്കൈവ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക. ഓരോ ഉൾച്ചേർത്ത ഫോട്ടോയും രേഖാചിത്രവും ഒരു ഇമേജുകൾ/സബ്ഫോൾഡറിനുള്ളിൽ യാന്ത്രികമായി സ്ഥാപിക്കുന്നു, അല്ലെങ്കിൽ നിങ്ങൾക്ക് ഡോക്യുമെന്റ് വെബിലേക്ക് പ്രസിദ്ധീകരിക്കാനും പേജ് ബൾക്ക്-ഡൌൺലോഡ് ചെയ്യാനും കഴിയും."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എനിക്ക് ഗൂഗിൾ ഡ്രോയിംഗുകളും ഉൾച്ചേർത്ത ചാർട്ടുകളും വെക്റ്റർ എസ്വിജി ഫയലുകളായി വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ. എച്ച്ടിഎംഎല്ലും ഡോക്സും ഗൂഗിൾ ഡ്രോയിംഗുകളെ പിഎൻജി ഫയലുകളിലേക്ക് റാസ്റ്ററൈസ് ചെയ്യുന്നു, എന്നാൽ ഗൂഗിൾ ഡോക്സിലെ ഒരു ഡ്രോയിംഗിൽ ഇരട്ട ക്ലിക്കുചെയ്യുന്നത് ഡ്രോയിംഗ് എഡിറ്റർ തുറക്കുന്നു, അവിടെ ആക്ഷൻസ്> ഡൌൺലോഡ്> സ്കെയിലബിൾ വെക്റ്റർ ഗ്രാഫിക്സ് (. എസ്. വി. ജി) മികച്ച വെക്റ്ററുകൾ കയറ്റുമതി ചെയ്യുന്നു. ലിങ്ക് ചെയ്ത ഗൂഗിൾ ഷീറ്റ് ചാർട്ടുകൾ ഷീറ്റുകളിൽ നിന്ന് എസ്. വി. ജി അല്ലെങ്കിൽ പി. ഡി. എഫ് ആയി ഡൌൺലോഡ് ചെയ്യാനും കഴിയും."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "വേഡ് (. docx) വഴി ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് ഒരു ഫോട്ടോയുടെ ക്രോപ്പ് ചെയ്ത ഭാഗങ്ങൾ നിലനിർത്തുന്നുണ്ടോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പലപ്പോഴും അതെ. നിങ്ങൾ ഗൂഗിൾ ഡോക്സിനുള്ളിൽ ഒരു ചിത്രം ക്രോപ്പ് ചെയ്യുകയും ഡോക്സിലേക്ക് എക്സ്പോർട്ട് ചെയ്യുകയും ചെയ്യുമ്പോൾ, എക്സ്എംഎല്ലിൽ ക്രോപ്പ് കോർഡിനേറ്റുകൾ സംഭരിക്കുമ്പോൾ വാക്ക്/മീഡിയ/ആർക്കൈവ് പലപ്പോഴും യഥാർത്ഥ അൺക്രോപ്പ് ചെയ്ത ബിറ്റ്മാപ്പ് നിലനിർത്തുന്നു. ഇതിനു വിപരീതമായി, വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ) എക്സ്പോർട്ട് ക്രോപ്പ് ചെയ്ത റെൻഡർ എഴുതുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഡൌൺലോഡ് പ്രവർത്തനരഹിതമാകുമ്പോൾ വ്യൂ-ഒൺലി ഗൂഗിൾ ഡോക്കിൽ നിന്ന് എനിക്ക് എങ്ങനെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാം?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഡൌൺലോഡ്, പ്രിന്റിംഗ്, കോപ്പി ചെയ്യൽ എന്നിവ ഉടമ നിർജ്ജീവമാക്കുകയാണെങ്കിൽ, അവരുടെ അനുമതികൾ പാലിക്കുകയോ അല്ലെങ്കിൽ ഡൌൺലോഡുകൾ പ്രവർത്തനക്ഷമമാക്കി സാധാരണ കാഴ്ച ആക്സസ് ഉള്ളപ്പോൾ വ്യൂവർ എക്സ്പോർട്ട് ആക്സസ് അഭ്യർത്ഥിക്കുകയോ ചെയ്യുക. ഫയൽ> ഡൌൺലോഡ്> വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ്ഡ്) അല്ലെങ്കിൽ പ്രിന്റ് പ്രിവ്യൂ എഡിറ്റ് അനുമതിയില്ലാതെ ഉടൻ പ്രവർത്തിക്കുന്നു."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-extract-images-from-google-docs" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-extract-images-from-google-docs" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-extract-images-from-google-docs" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-extract-images-from-google-docs" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-extract-images-from-google-docs" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-extract-images-from-google-docs" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-extract-images-from-google-docs" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-extract-images-from-google-docs" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ഡോക്യുമെൻ്റ് എക്സ്ട്രാക്ഷൻ • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ഗുണനിലവാരം നഷ്ടപ്പെടാതെ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      പരിഹരിക്കാനുള്ള ഏറ്റവും വേഗതയേറിയ മാർഗം <strong>ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> മൊത്തത്തിൽ തിരഞ്ഞെടുക്കുന്നു <strong>ഫയൽ → ഡൌൺലോഡ് → വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ്ഡ്)</strong> കൂടാതെ അൺസിപ്പിംഗ് <code>images/</code> ഫോൾഡർ. പരമാവധി യഥാർത്ഥ റെസല്യൂഷനായി, ഇങ്ങനെ എക്സ്പോർട്ട് ചെയ്യുക <strong>മൈക്രോസോഫ്റ്റ് വേഡ് (. docx)</strong> കൂടാതെ വേർതിരിച്ചെടുക്കുക <code>word/media/</code>, ഒരു ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് കോളിംഗ് നടത്തുക <code>getBlob()</code>, അല്ലെങ്കിൽ വെബിൽ പ്രസിദ്ധീകരിക്കുകയും അതിലൂടെ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുകയും ചെയ്യുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-right-click-fails" style="color: #06b6d4; text-decoration: none;">1. "ചിത്രം സംരക്ഷിക്കുക" എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഗൂഗിൾ ഡോക്സിൽ പരാജയപ്പെടുന്നത് എന്തുകൊണ്ട്?</a></li>
+      <li><a href="#html-zip-and-docx-exports" style="color: #06b6d4; text-decoration: none;">2. എച്ച്. ടി. എം. എൽ. &amp; ഡി. ഒ. സി. എക്സ്. എക്സ്പോർട്ടുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം?</a></li>
+      <li><a href="#browser-tools-and-keep" style="color: #06b6d4; text-decoration: none;">3. ബ്രൌസർ എക്സ്ട്രാക്ഷൻ, വെബിലേക്കും ഗൂഗിളിലേക്കും പ്രസിദ്ധീകരിക്കുക, വർക്ക്ഫ്ലോ നിലനിർത്തുക</a></li>
+      <li><a href="#apps-script-automation" style="color: #06b6d4; text-decoration: none;">4. ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് ഓട്ടോമേറ്റഡ് ഫുൾ റെസല്യൂഷൻ എക്സ്ട്രാക്ഷൻ</a></li>
+      <li><a href="#drawings-charts-and-blobs" style="color: #06b6d4; text-decoration: none;">5. ഗൂഗിൾ ഡ്രോയിംഗുകൾ, ചാർട്ടുകൾ, വെക്റ്റർ ആസ്തികൾ എന്നിവ വേർതിരിച്ചെടുക്കുക.</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">6. ഗൂഗിൾ ഡോക്സ് ഇമേജ് എക്സ്ട്രാക്ഷൻ രീതികൾ താരതമ്യം ചെയ്തു</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. പ്രശ്നപരിഹാര പരിഹാര ഡ്രോപ്പുകൾ, വിളകൾ, ഹെഡർ ആസ്തികൾ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="why-right-click-fails" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. "ചിത്രം സംരക്ഷിക്കുക" എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഗൂഗിൾ ഡോക്സിൽ പരാജയപ്പെടുന്നത് എന്തുകൊണ്ട്?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങൾ എപ്പോഴെങ്കിലും ഗൂഗിൾ ഡോക്സിനുള്ളിൽ ഒരു ബ്രൌസറിനായി കാത്തിരിക്കുന്ന ഒരു ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ <em>ചിത്രം ഇങ്ങനെ സേവ് ചെയ്യുക...</em> ഓപ്ഷൻ, എന്തുകൊണ്ടാണ് പഠിക്കുന്നതെന്ന് നിങ്ങൾ ഇതിനകം കണ്ടു <strong>ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> അത്യാവശ്യമാണ്. സാധാരണ വെബ് പേജുകളിൽ നിന്ന് വ്യത്യസ്തമായി അർത്ഥത്തിൽ നിന്ന് നിർമ്മിച്ചതാണ് <code>&lt;img&gt;</code> നോഡുകൾ, ഗൂഗിൾ ഡോക്സ് അതിന്റെ എഡിറ്റർ ഒരു എച്ച്. ടി. എം. എൽ5-നുള്ളിൽ റെൻഡർ ചെയ്യുന്നു <code>&lt;canvas&gt;</code> ഇഷ്ടാനുസൃത ജാവാസ്ക്രിപ്റ്റ് സന്ദർഭ മെനു ഉള്ള പൈപ്പ്ലൈൻ.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ആ ആർക്കിടെക്ചർ ബ്രൌസറുകളിലുടനീളം സ്ഥിരമായ പേജിനേഷൻ ഉറപ്പാക്കുന്നു, പക്ഷേ അത് ഡോമിൽ നിന്ന് അടിസ്ഥാന ഇമേജ് ബൈറ്റുകൾ മറയ്ക്കുന്നു. സ്ക്രീൻഷോട്ടുകൾ എടുക്കുന്നത് ഒരുപോലെ വിനാശകരമാണ്ഃ 3 ഇഞ്ച് നിരയിലേക്ക് സ്കെയിൽ ചെയ്ത 3200x2400 ഫോട്ടോ ഒരു സ്റ്റാൻഡേർഡ് ഡിസ്പ്ലേയിൽ ഏകദേശം 288 സിഎസ്എസ് പിക്സലുകൾ വീതിയിൽ റെൻഡർ ചെയ്യുന്നു, അതിന്റെ സംഭരിച്ച റെസല്യൂഷന്റെ 90 ശതമാനത്തിലധികം ഉപേക്ഷിക്കുകയും പിഎൻജി സുതാര്യത പരത്തുകയും ചെയ്യുന്നു. ഗൂഗിളിന്റെ എക്സ്പോർട്ട് പൈപ്പ്ലൈനിൽ നിന്നോ ഡോക്യുമെന്റ് മോഡലിൽ നിന്നോ വേർതിരിച്ചെടുക്കുന്നത് യഥാർത്ഥ സ്വത്ത് സംരക്ഷിക്കുന്നു.
+    </p>
+  </section>
+
+  <section id="html-zip-and-docx-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. എച്ച്. ടി. എം. എൽ. &amp; ഡി. ഒ. സി. എക്സ്. എക്സ്പോർട്ടുകൾ വഴി ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഗൂഗിൾ ഡോക്സിൽ അതിന്റെ ആന്തരിക ഡോക്യുമെന്റ് മോഡൽ പ്രാദേശിക ഫോർമാറ്റുകളിലേക്ക് അൺപാക്ക് ചെയ്യുന്ന ബിൽറ്റ്-ഇൻ കൺവെർട്ടറുകൾ ഉൾപ്പെടുന്നു. തൽക്ഷണ ബാച്ച് ഫോൾഡറുകൾക്കായി സിപ്പ് ചെയ്ത എച്ച്ടിഎംഎൽ അല്ലെങ്കിൽ മൈക്രോസോഫ്റ്റ് വേഡ് (<code>.docx</code>) പരമാവധി പിക്സൽ നിലനിർത്തലിന്.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി എഃ തൽക്ഷണ ബൾക്ക് ഫോൾഡറുകൾക്കുള്ള വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ് ചെയ്ത)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      എല്ലാ വിഷ്വൽ അസറ്റുകളും ഒരേസമയം വലിക്കുന്നതിനുള്ള ഏറ്റവും വേഗതയേറിയ സീറോ-ടൂൾ വർക്ക്ഫ്ലോയാണ് സിപ്പ് ചെയ്ത എച്ച്ടിഎംഎൽ എക്സ്പോർട്ട്ഃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li>ക്ലിക്ക് ചെയ്യുക <strong>ഫയൽ → ഡൌൺലോഡ് → വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ്ഡ്)</strong> ആർക്കൈവ് സേവ് ചെയ്യുക.</li>
+      <li>ഫയൽ അൺസിപ്പ് ചെയ്ത് തുറക്കുക <code>images/</code> അതിനടുത്തുള്ള ഫോൾഡർ <code>.html</code> രേഖ.</li>
+      <li>തുടർച്ചയായി പേരുള്ള ആസ്തികൾ പകർത്തുക (<code>image1.png</code>, <code>image2.jpg</code>, മുതലായവ) നേരിട്ട് ഡിസ്കിൽ നിന്ന്.</li>
+    </ol>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># macOS / Linux: extract only images/ and inspect file types
+unzip -j "project-brief.zip" "images/*" -d ./gdoc_images && file ./gdoc_images/*
+
+# Windows PowerShell: expand archive and inspect extracted file sizes
+Expand-Archive ".project-brief.zip" ".gdoc_export" -Force
+Get-ChildItem ".gdoc_exportimages" | Select-Object Name, Length</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>സാങ്കേതിക മുന്നറിയിപ്പ്ഃ</strong> ഗൂഗിളിൻറെ എച്ച്. ടി. എം. എൽ. കയറ്റുമതിക്കാരൻ ഡോക്യുമെൻ്റ് ക്രോപ്പുകളും ഭ്രമണങ്ങളും പ്രയോഗിക്കുന്നു, കൂടാതെ പലപ്പോഴും അൾട്രാ-ഹൈ-റെസല്യൂഷൻ ചിത്രങ്ങൾ 1,600-2, 000 പിക്സലുകൾക്ക് ചുറ്റും നീളമുള്ള അറ്റത്ത് ഒതുക്കുന്നു. പ്രിൻ്റ്-ഗ്രേഡ് ഒറിജിനലുകൾക്കായി, ഉപയോഗിക്കുക <code>.docx</code> താഴെ.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി ബിഃ മൈക്രോസോഫ്റ്റ് വേഡ് (. docx) പൂർണ്ണ നേറ്റീവ് റെസല്യൂഷനായി കയറ്റുമതി ചെയ്യുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കാരണം <code>.docx</code> ഫയലുകൾ സിപ് കണ്ടെയ്നറുകളാണ്, അവ തിരഞ്ഞെടുക്കുന്നു <strong>ഫയൽ → ഡൌൺലോഡ് → മൈക്രോസോഫ്റ്റ് വേഡ് (. docx)</strong> പാക്കേജുകൾ ഉള്ളിൽ ഉൾച്ചേർത്ത റാസ്റ്റർ മീഡിയ <code>word/media/</code>- പലപ്പോഴും എച്ച്ടിഎംഎൽ കയറ്റുമതിയെക്കാൾ ഉയർന്ന നേറ്റീവ് റെസല്യൂഷനും അൺക്രോപ്പ് ചെയ്ത യഥാർത്ഥ ഫ്രെയിമുകളും സംരക്ഷിക്കുക.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>unzip -j "project-brief.docx" "word/media/*" -d ./docx_media</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      മിക്സഡ് ഓഫീസ് വർക്ക്ഫ്ലോകൾക്കായി, ഞങ്ങളുടെ ഗൈഡ് കാണുക <a href="/ml/blog/how-to-extract-images-from-word" style="color: #38bdf8;">വാക്കിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a>ഒരു സഹകാരി ഡോക്സിൽ നിന്ന് ഒരു പിഡിഎഫ് എക്സ്പോർട്ട് മാത്രമേ പങ്കിട്ടിട്ടുള്ളൂവെങ്കിൽ, പിന്തുടരുക <a href="/ml/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">പി. ഡി. എഫിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a> പോപ്ലർ ഉപയോഗിക്കുന്നു <code>pdfimages</code>.
+    </p>
+  </section>
+
+  <section id="browser-tools-and-keep" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ബ്രൌസർ എക്സ്ട്രാക്ഷൻ, വെബിലേക്കും ഗൂഗിളിലേക്കും പ്രസിദ്ധീകരിക്കുക, വർക്ക്ഫ്ലോ നിലനിർത്തുക</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങൾക്ക് വിഷ്വൽ ഡൈമെൻഷൻ ഫിൽട്ടറിംഗ് ആവശ്യമുള്ളപ്പോൾ അല്ലെങ്കിൽ ആർക്കൈവുകൾ അൺസിപ്പ് ചെയ്യാതെ നിർദ്ദിഷ്ട ആസ്തികൾ മാത്രം ആവശ്യമുള്ളപ്പോൾ, രണ്ട് ബ്രൌസർ-നേറ്റീവ് വർക്ക്ഫ്ലോകൾ എക്സ്ട്രാക്ഷൻ വൃത്തിയായി കൈകാര്യം ചെയ്യുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">വെബിലേക്ക് പ്രസിദ്ധീകരിക്കുക + imagedownloader.org</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ക്യാൻവാസ് എഡിറ്ററിൽ നിന്ന് വ്യത്യസ്തമായി, ഗൂഗിളിന്റെ പ്രസിദ്ധീകരിച്ച വെബ് എൻഡ്പോയിന്റ് സ്റ്റാൻഡേർഡ് എച്ച്ടിഎംഎൽ നൽകുന്നു. <code>&lt;img&gt;</code> പിന്തുണയ്ക്കുന്ന ടാഗുകൾ <code>lh3.googleusercontent.com</code>:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li>തുറക്കുക. <strong>ഫയൽ → പങ്കിടുക → വെബിലേക്ക് പ്രസിദ്ധീകരിക്കുക</strong>, ക്ലിക്ക് ചെയ്യുക <strong>പ്രസിദ്ധീകരിക്കുക</strong>, എന്നിട്ട് പകർത്തുക <code>/pub</code> യു. ആർ. എൽ.</li>
+      <li>ലിങ്ക് അതിലേക്ക് ഒട്ടിക്കുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org വെബ് എക്സ്ട്രാക്ടർ</a> (അല്ലെങ്കിൽ പരിശോധിക്കുക. <a href="/ml/image-downloader" style="color: #38bdf8;">ഇമേജ് ഡൌൺലോഡറിന്റെ സവിശേഷതകൾ</a>) റെസല്യൂഷൻ അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യാനും ഒരു സിപ്പ് ആർക്കൈവ് ഡൌൺലോഡ് ചെയ്യാനും.</li>
+      <li>ക്ലിക്ക് ചെയ്യുക <strong>പ്രസിദ്ധീകരണം നിർത്തുക</strong> അതിനുശേഷം രേഖ ആന്തരികമായി തുടരേണ്ടതുണ്ടെങ്കിൽ.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>സ്വകാര്യത-ആദ്യ ഓപ്ഷൻഃ</strong> രഹസ്യാത്മക ഫയലുകൾ ഒരിക്കലും പൊതുജനങ്ങൾക്ക് പ്രസിദ്ധീകരിക്കരുത്. <code>/pub</code> യു. ആർ. എൽ.. പകരം, നിങ്ങളുടെ പ്രാദേശികമായി അൺസിപ്പ് ചെയ്തവ തുറക്കുക. <code>.html</code> ഒരു ബ്രൌസർ ടാബിൽ കയറ്റുമതി ചെയ്ത് ഞങ്ങളുടെ ബ്രൌസർ പ്രവർത്തിപ്പിക്കുക <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ</a> ക്ലയന്റ്-സൈഡ്. ഉയർന്ന വോളിയം ടീമുകൾക്ക് ഞങ്ങളുടെ ബാച്ച് കഴിവുകൾ താരതമ്യം ചെയ്യാൻ കഴിയും <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയ പേജ്</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ഗൂഗിൾ കീപ്പ് സൈഡ്ബാർ ട്രിക്ക് (ഒറ്റ ചിത്രങ്ങൾ)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഒന്നോ രണ്ടോ ചിത്രങ്ങൾ വേഗത്തിൽ എടുക്കാൻഃ ഡോക്സിലെ ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുക, തിരഞ്ഞെടുക്കുക <strong>കൂടുതൽ പ്രവർത്തനങ്ങൾ കാണുക → സൂക്ഷിക്കാൻ സൂക്ഷിക്കുക</strong>തുടർന്ന് കീപ്പ് സൈഡ്ബാറിനുള്ളിലെ ലഘുചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക <strong>ചിത്രം ഇങ്ങനെ സേവ് ചെയ്യുക...</strong>വലിയ പ്രമാണങ്ങൾക്കായി ഇത് ഒഴിവാക്കുക, കാരണം കീപ്പ് മാനുവൽ ആണ്, കൂടാതെ പുനർരൂപകൽപ്പന ചെയ്ത പ്രിവ്യൂകൾ നൽകിയേക്കാം.
+    </p>
+  </section>
+
+  <section id="apps-script-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് ഉപയോഗിച്ച് ഓട്ടോമേറ്റഡ് ഫുൾ റെസല്യൂഷൻ എക്സ്ട്രാക്ഷൻ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ആവർത്തിക്കാവുന്ന വർക്ക്സ്പേസ് ഓട്ടോമേഷനായി, <strong>ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ്</strong> വായിക്കുന്നു. <code>InlineImage</code> ഒപ്പം <code>PositionedImage</code> വഴി നേരിട്ട് വസ്തുക്കൾ <code>getBlob()</code>- സീറോ ക്യാൻവാസ് റീ കംപ്രഷൻ ഉപയോഗിച്ച് അസംസ്കൃത ബൈനറി ആസ്തികൾ ഗൂഗിൾ ഡ്രൈവിലേക്ക് എഴുതുക.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      തുറക്കുക. <strong>വിപുലീകരണങ്ങൾ → ആപ്ലിക്കേഷനുകളുടെ സ്ക്രിപ്റ്റ്</strong>, ഈ സ്ക്രിപ്റ്റ് ഒട്ടിക്കുക, പ്രവർത്തിപ്പിക്കുക <code>extractAllDocImages()</code>ഇത് ശരീരം സ്കാൻ ചെയ്യുകയും ഫ്ലോട്ടിംഗ് ഇമേജുകൾ, ഹെഡ്ഡറുകൾ, ഫൂട്ടറുകൾ എന്നിവ സ്ഥാപിക്കുകയും എംഡി 5 ഹാഷുകൾ കുറയ്ക്കുകയും ചെയ്യുന്നുഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>function extractAllDocImages() {
+  const doc = DocumentApp.getActiveDocument();
+  const folder = DriveApp.createFolder(`${doc.getName()} - Extracted Images`);
+  const mimeMap = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif', 'image/webp': 'webp', 'image/svg+xml': 'svg' };
+  const seen = new Set();
+  let count = 0;
+
+  function saveBlob(blob, tag) {
+    if (!blob) return;
+    const hash = Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, blob.getBytes())
+      .map(b =&gt; ('0' + (b &amp; 0xff).toString(16)).slice(-2)).join('');
+    if (seen.has(hash)) return;
+    seen.add(hash);
+    const ext = mimeMap[blob.getContentType()] || 'png';
+    folder.createFile(blob.copyBlob().setName(`img_${String(++count).padStart(3, '0')}_${tag}.${ext}`));
+  }
+
+  function scan(container, tag) {
+    if (!container) return;
+    container.getImages().forEach(img =&gt; saveBlob(img.getBlob(), tag));
+    container.getParagraphs().forEach(p =&gt; p.getPositionedImages().forEach(pi =&gt; saveBlob(pi.getBlob(), `${tag}_pos`)));
+  }
+
+  scan(doc.getBody(), 'body');
+  scan(doc.getHeader(), 'header');
+  scan(doc.getFooter(), 'footer');
+  Logger.log(`Saved ${count} unique images: ${folder.getUrl()}`);
+}</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      എക്സിക്യൂഷൻ ലോഗിൽ അച്ചടിച്ച ഫോൾഡർ യുആർഎൽ തുറന്ന് ഡ്രൈവിൽ നിന്ന് ഒരൊറ്റ സിപ്പായി ഡൌൺലോഡ് ചെയ്യുക. <strong>ഗൂഗിൾ ഡോക്സ് റെസ്റ്റ് എപിഐ</strong> (<code>documents.get</code>) സമാനമായി ഒപ്പിട്ട യുആർഎല്ലുകൾ ഇതിൽ നിന്ന് വലിക്കാൻ കഴിയും <code>inlineObjects[id].inlineObjectProperties.embeddedObject.imageProperties.contentUri</code>.
+    </p>
+  </section>
+
+  <section id="drawings-charts-and-blobs" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ഗൂഗിൾ ഡ്രോയിംഗുകൾ, ചാർട്ടുകൾ, വെക്റ്റർ ആസ്തികൾ എന്നിവ വേർതിരിച്ചെടുക്കുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഒരു ഗൂഗിൾ ഡോക്കിനുള്ളിലെ എല്ലാ ദൃശ്യങ്ങളും ഒരു ലളിതമായ റാസ്റ്റർ ഫോട്ടോ അല്ല. <strong>ചേർക്കുക → വരയ്ക്കൽ</strong> അതിൽ നിന്ന് ചാർട്ടുകൾ ഒട്ടിച്ചു <strong>ഗൂഗിൾ ഷീറ്റുകൾ</strong> കയറ്റുമതി സമയത്ത് വ്യത്യസ്തമായി പെരുമാറുകയും തെറ്റായ പൈപ്പ്ലൈനിലൂടെ അവ വേർതിരിച്ചെടുക്കുകയും ചെയ്യുന്നത് മിനുസമാർന്ന ലൈനുകളെ മങ്ങിയ പിഎൻജികളാക്കി മാറ്റുന്നു.
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ഗൂഗിൾ ഡ്രോയിംഗ്സ് (വെക്ടർ എസ്. വി. ജി):</strong> എച്ച്ടിഎംഎല്ലും ഡിഒസിഎക്സും ഡ്രോയിംഗുകളെ റാസ്റ്റർ പിഎൻജികളിലേക്കും (ആപ്സ് സ്ക്രിപ്റ്റിലേക്കും) കയറ്റുമതി ചെയ്യുന്നു. <code>getImages()</code> ഡ്രോയിംഗ് ഒബ്ജക്റ്റുകൾ മൊത്തത്തിൽ ഒഴിവാക്കുന്നു). ഒരു യഥാർത്ഥ വെക്റ്റർ ഫയൽ വേർതിരിച്ചെടുക്കാൻ, ഡ്രോയിംഗ് ക്യാൻവാസ് സമാരംഭിക്കുന്നതിന് ഗൂഗിൾ ഡോക്സിനുള്ളിലെ ഡ്രോയിംഗിൽ ഇരട്ട ക്ലിക്കുചെയ്യുക, ക്ലിക്കുചെയ്യുക <strong>പ്രവർത്തനങ്ങൾ → ഡൌൺലോഡ് → സ്കെയിലബിൾ വെക്ടർ ഗ്രാഫിക്സ് (. എസ്. വി. ജി)</strong>അല്ലെങ്കിൽ ഉയർന്ന-ഡിപിഐ പ്രിന്റ് ഉപയോഗത്തിനായി പിഎൻജി/പിഡിഎഫ് തിരഞ്ഞെടുക്കുക.</li>
+      <li><strong>ലിങ്ക് ചെയ്ത ഗൂഗിൾ ഷീറ്റ് ചാർട്ടുകൾഃ</strong> ഡോക്സിനുള്ളിലെ ചാർട്ടിൽ ക്ലിക്ക് ചെയ്യുക, മുകളിൽ-വലത് ലിങ്ക് മെനു തുറന്ന് ക്ലിക്ക് ചെയ്യുക. <strong>ഓപ്പൺ സോഴ്സ്</strong>ഗൂഗിൾ ഷീറ്റുകൾക്കുള്ളിൽ, ചാർട്ടിൻറെ മൂന്ന്-ഡോട്ട് മെനു ഉപയോഗിക്കുക (<strong>ഡൌൺലോഡ് ചെയ്യുക → പി. എൻ. ജി ചിത്രം/പി. ഡി. എഫ് ഡോക്യുമെന്റ്/സ്കെയിലബിൾ വെക്ടർ ഗ്രാഫിക്സ് (.</strong>) നഷ്ടമില്ലാത്ത പരിഹാരം നേടുന്നതിന്.</li>
+      <li><strong>ഡാറ്റാ യു. ആർ. എല്ലുകളും ലോക്കൽ ബ്ലോബ് പ്രിവ്യൂകളുംഃ</strong> കയറ്റുമതി ചെയ്ത എച്ച്ടിഎംഎൽ റിപ്പോർട്ടുകൾ അല്ലെങ്കിൽ ബ്രൌസർ റെൻഡർ ചെയ്ത ഡോക്യുമെന്റ് വ്യൂവറുകൾ പരിശോധിക്കുമ്പോൾ ഇൻലൈൻ പുറപ്പെടുവിക്കുന്നു <code>data:image/*</code> ചരടുകൾ അല്ലെങ്കിൽ താൽക്കാലികം <code>blob:</code> ഒബ്ജക്റ്റ് യുആർഎല്ലുകൾ, ഞങ്ങളുടെ സാങ്കേതിക ഗൈഡ് പരിശോധിക്കുക <a href="/ml/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">ബ്ലോബ്, ഡാറ്റ യുആർഎൽ ചിത്രങ്ങൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</a>പാഠ്യപദ്ധതി സാമഗ്രികൾ പുനർനിർമ്മിക്കുന്ന അധ്യാപകർക്ക് എങ്ങനെ ചെയ്യാമെന്ന് കാണാനും കഴിയും. <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">ഒരു പുതിയ ക്വിസിനായി പഴയ വർക്ക്ഷീറ്റുകളിൽ നിന്നുള്ള ചിത്രങ്ങൾ വീണ്ടും ഉപയോഗിക്കുക</a> അപചയമില്ലാതെ.</li>
+    </ul>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ഗൂഗിൾ ഡോക്സ് ഇമേജ് എക്സ്ട്രാക്ഷൻ രീതികൾ താരതമ്യം ചെയ്തു</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ശരിയായ സമീപനം തിരഞ്ഞെടുക്കുക <strong>ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> ആസ്തികളുടെ എണ്ണം, പരിഹാര ആവശ്യകതകൾ, രേഖകളുടെ സ്വകാര്യത എന്നിവയുടെ അടിസ്ഥാനത്തിൽഃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">രീതി</th>
+            <th style="padding: 14px 16px;">പരിഹാരം</th>
+            <th style="padding: 14px 16px;">ബാച്ച് വേഗത</th>
+            <th style="padding: 14px 16px;">ഡ്രോയിംഗുകളും വെക്ടറുകളും</th>
+            <th style="padding: 14px 16px;">ഏറ്റവും മികച്ചത്</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">വെബ് പേജ് (<code>.html</code>, സിപ്പ്ഡ്)</td>
+            <td style="padding: 12px 16px;">ഉയർന്ന (ക്യാപ് ~ 1600-2000 px ആകാം)</td>
+            <td style="padding: 12px 16px;">തൽക്ഷണം (എല്ലാ ആസ്തികളും)</td>
+            <td style="padding: 12px 16px;">റാസ്റ്ററൈസ്ഡ് പിഎൻജി</td>
+            <td style="padding: 12px 16px;">ഏറ്റവും വേഗതയേറിയ സീറോ-കോഡ് ബൾക്ക് എക്സ്ട്രാക്ഷൻ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">വാക്ക് (<code>.docx</code>) &rarr; <code>word/media/</code></td>
+            <td style="padding: 12px 16px;">നേറ്റീവ്/അൺക്രോപ്പ്ഡ് ഒറിജിനൽ</td>
+            <td style="padding: 12px 16px;">വേഗത്തിൽ (ഒരു അൺസിപ്പ്)</td>
+            <td style="padding: 12px 16px;">റാസ്റ്ററൈസ്ഡ് പി. എൻ. ജി/ഇ. എം. എഫ്</td>
+            <td style="padding: 12px 16px;">പ്രിന്റ്-ക്വാളിറ്റിയും അൺക്രോപ്പ് ചെയ്ത ബാക്കപ്പുകളും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">വെബ് + imagedownloader.org ലേക്ക് പ്രസിദ്ധീകരിക്കുക</td>
+            <td style="padding: 12px 16px;">ഉയർന്ന സിഡിഎൻ ആസ്തി</td>
+            <td style="padding: 12px 16px;">വേഗത്തിൽ (ഫിൽറ്റർ &amp; സിപ്പ്)</td>
+            <td style="padding: 12px 16px;">റാസ്റ്ററൈസ്ഡ്/ഇൻലൈൻ എസ്. വി. ജി</td>
+            <td style="padding: 12px 16px;">ഡൈമെൻഷൻ ഫിൽട്ടറിംഗും വെബ് സെലക്ഷനും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ആപ്ലിക്കേഷൻ സ്ക്രിപ്റ്റ് (<code>getBlob()</code>)</td>
+            <td style="padding: 12px 16px;">ബിറ്റ്-കൃത്യമായി സംഭരിച്ച ബ്ലോബ്</td>
+            <td style="padding: 12px 16px;">ഡ്രൈവിലേക്ക് ഓട്ടോമേറ്റ് ചെയ്തിരിക്കുന്നു</td>
+            <td style="padding: 12px 16px;">വരയ്ക്കുന്ന വസ്തുക്കൾ ഒഴിവാക്കുക</td>
+            <td style="padding: 12px 16px;">ആവർത്തിക്കാവുന്ന വർക്ക്സ്പേസ് പൈപ്പ്ലൈനുകൾ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഗൂഗിൾ കീപ്പിലേക്ക് സേവ് ചെയ്യുക</td>
+            <td style="padding: 12px 16px;">ഇടത്തരം-ഉയർന്ന പ്രിവ്യൂ</td>
+            <td style="padding: 12px 16px;">മാനുവൽ (1 ബൈ 1)</td>
+            <td style="padding: 12px 16px;">ഇല്ല.</td>
+            <td style="padding: 12px 16px;">1-2 പെട്ടെന്നുള്ള സ്ക്രീൻഷോട്ടുകൾ എടുക്കുന്നു</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഡ്രോയിംഗ് എഡിറ്റർ എസ്വിജി എക്സ്പോർട്ട്</td>
+            <td style="padding: 12px 16px;">അനന്തമായ വെക്റ്റർ റെസല്യൂഷൻ</td>
+            <td style="padding: 12px 16px;">ഓരോ ഡ്രോയിംഗിനും മാനുവൽ</td>
+            <td style="padding: 12px 16px;">അതെ (നാടൻ <code>.svg</code>)</td>
+            <td style="padding: 12px 16px;">ഫ്ലോചാർട്ടുകൾ, വയർഫ്രെയിമുകൾ, രേഖാചിത്രങ്ങൾ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. പ്രശ്നപരിഹാര പരിഹാര ഡ്രോപ്പുകൾ, വിളകൾ, ഹെഡർ ആസ്തികൾ</h2>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ക്രോപ്പ്ഡ് വേഴ്സസ് അൺക്രോപ്പ്ഡ് ഔട്ട്പുട്ടുകൾഃ</strong> ഉപയോഗിക്കുക. <strong>വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ്ഡ്)</strong> നിങ്ങളുടെ ഡോക്സ് വിള സംരക്ഷിക്കപ്പെടണമെന്നോ കയറ്റുമതി ചെയ്യണമെന്നോ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെങ്കിൽ <strong>. ഡോക്സ്</strong> (അല്ലെങ്കിൽ ക്ലിക്ക് ചെയ്യുക. <strong>ചിത്രം പുനഃക്രമീകരിക്കുക</strong> ആദ്യം) ക്രോപ്പ് ചെയ്യാത്ത ഒറിജിനൽ വീണ്ടെടുക്കാൻ.</li>
+      <li><strong>കാണാതായ തലക്കെട്ട് അല്ലെങ്കിൽ പൊങ്ങിക്കിടക്കുന്ന ചിത്രങ്ങൾഃ</strong> അടിസ്ഥാന സ്ക്രിപ്റ്റുകൾ മാത്രം വിളിക്കുന്നു <code>doc.getBody().getImages()</code> മിസ്സ് പൊതിഞ്ഞിരിക്കുന്നു <code>PositionedImage</code> ഇനങ്ങളും ഹെഡ്ഡർ/ഫൂട്ടർ ലോഗോകളും മൂന്ന് കണ്ടെയ്നറുകളും സ്കാൻ ചെയ്യുക അല്ലെങ്കിൽ ഉപയോഗിക്കുക <code>.docx</code> വേർതിരിച്ചെടുക്കൽ.</li>
+      <li><strong>വ്യൂ-ഒൺലി ഡോക്സിലെ ഡൌൺലോഡുകൾ പ്രവർത്തനരഹിതമാക്കിഃ</strong> ഒരു ഉടമ ഡൌൺലോഡ്, പ്രിന്റിംഗ്, കോപ്പി എന്നിവ നിർജ്ജീവമാക്കുമ്പോൾ, എക്സ്പോർട്ട് ഓപ്ഷനുകൾ ഡിസൈൻ വഴി തടയുന്നു; ക്യാൻവാസ് ടൈലുകൾ സ്ക്രാപ്പ് ചെയ്യുന്നതിനുപകരം വ്യൂവർ എക്സ്പോർട്ട് ആക്സസ് അഭ്യർത്ഥിക്കുക.</li>
+      <li><strong>വെബ്ബ് പി ട്രാൻസ്കോഡിംഗ്ഃ</strong> പേസ്റ്റ് ചെയ്ത വെബ്പി ആസ്തികൾ അകത്ത് നഷ്ടമില്ലാത്ത പിഎൻജിയിലേക്ക് പരിവർത്തനം ചെയ്തേക്കാം <code>.docx</code> ഓഫീസ് അനുയോജ്യതയ്ക്കുള്ള ആർക്കൈവുകൾ.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">പ്രോ ടിപ്പ്ഃ വീണ്ടും പ്രസിദ്ധീകരിക്കുന്നതിനുമുമ്പ് പിക്സൽ അളവുകൾ പരിശോധിക്കുക</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">നിങ്ങളുടെ ഫയൽ വലുപ്പങ്ങൾ തമ്മിൽ താരതമ്യം ചെയ്യുക <code>.html</code> സിപ്പും <code>.docx</code> <code>word/media/</code> ഫോൾഡർ -<code>.docx</code> ഫോട്ടോഗ്രാഫി-ഹെവി ഡോക്സുകളിൽ പതിവായി 2x മുതൽ 4x വരെ ഉയർന്ന റെസല്യൂഷൻ സൂക്ഷിക്കുന്നു.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>എന്തുകൊണ്ടാണ് എനിക്ക് ഗൂഗിൾ ഡോക്സിൽ നിന്ന് നേരിട്ട് ഒരു ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് സേവ് ചെയ്യാൻ കഴിയാത്തത്?</summary>
+        <p>ഗൂഗിൾ ഡോക്സ് പ്രമാണ പേജുകൾ സ്റ്റാൻഡേർഡ് എച്ച്ടിഎംഎൽ ഐഎംജി ഘടകങ്ങളേക്കാൾ ഒരു എച്ച്ടിഎംഎൽ5 ക്യാൻവാസിനുള്ളിൽ റെൻഡർ ചെയ്യുകയും ബ്രൌസർ സന്ദർഭ മെനുവിനെ അതിന്റേതായ ജാവാസ്ക്രിപ്റ്റ് മെനു ഉപയോഗിച്ച് ഓവർറൈഡ് ചെയ്യുകയും ചെയ്യുന്നു. എഡിറ്റർ ഡോമിൽ എക്സ്പോഷ്ഡ് ഇമേജ് ഫയൽ നോഡ് ഇല്ലാത്തതിനാൽ ബ്രൌസറുകൾക്ക് സേവ് ഇമേജ് നേരിട്ട് കാണിക്കാൻ കഴിയില്ല.</p>
+      </details>
+      <details>
+        <summary>ഏറ്റവും ഉയർന്ന റെസല്യൂഷനിൽ ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്ന രീതി ഏതാണ്?</summary>
+        <p>ഡോക്യുമെന്റ് മൈക്രോസോഫ്റ്റ് വേഡ് (. docx) ആയി ഡൌൺലോഡ് ചെയ്യുക, വേഡ്/മീഡിയ/ഫോൾഡർ അൺസിപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ ഗെറ്റ്ബ്ലോബ് () ഉപയോഗിച്ച് ഒരു ഗൂഗിൾ ആപ്സ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക, സാധാരണയായി ഏറ്റവും ഉയർന്ന നേറ്റീവ് റെസല്യൂഷൻ സംരക്ഷിക്കുന്നു. ഒരു സിപ്പ് ചെയ്ത വെബ് പേജായി (. എച്ച്. ടി. എം. എൽ) കയറ്റുമതി ചെയ്യുന്നത് ബാച്ചുകൾക്ക് വേഗതയുള്ളതാണ്, എന്നിരുന്നാലും വളരെ വലിയ ഫോട്ടോകൾ ചെറുതായി ഡൌൺസ്കെയിൽ ചെയ്തേക്കാം.</p>
+      </details>
+      <details>
+        <summary>സോഫ്റ്റ്വെയർ ഇൻസ്റ്റാൾ ചെയ്യാതെ ഒരു ഗൂഗിൾ ഡോക്കിൽ നിന്ന് എല്ലാ ചിത്രങ്ങളും ഒരേസമയം എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നത് എങ്ങനെ?</summary>
+        <p>ഗൂഗിൾ ഡോക്സിൽ ഫയൽ&gt; ഡൌൺലോഡ്&gt; വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ് ചെയ്ത) തുറന്ന് ഡൌൺലോഡ് ചെയ്ത ആർക്കൈവ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക. ഓരോ ഉൾച്ചേർത്ത ഫോട്ടോയും രേഖാചിത്രവും ഒരു ഇമേജുകൾ/സബ്ഫോൾഡറിനുള്ളിൽ യാന്ത്രികമായി സ്ഥാപിക്കുന്നു, അല്ലെങ്കിൽ നിങ്ങൾക്ക് ഡോക്യുമെന്റ് വെബിലേക്ക് പ്രസിദ്ധീകരിക്കാനും പേജ് ബൾക്ക്-ഡൌൺലോഡ് ചെയ്യാനും കഴിയും.</p>
+      </details>
+      <details>
+        <summary>എനിക്ക് ഗൂഗിൾ ഡ്രോയിംഗുകളും ഉൾച്ചേർത്ത ചാർട്ടുകളും വെക്റ്റർ എസ്വിജി ഫയലുകളായി വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?</summary>
+        <p>അതെ. എച്ച്ടിഎംഎല്ലും ഡോക്സും ഗൂഗിൾ ഡ്രോയിംഗുകളെ പിഎൻജി ഫയലുകളിലേക്ക് റാസ്റ്ററൈസ് ചെയ്യുന്നു, എന്നാൽ ഗൂഗിൾ ഡോക്സിലെ ഒരു ഡ്രോയിംഗിൽ ഇരട്ട ക്ലിക്കുചെയ്യുന്നത് ഡ്രോയിംഗ് എഡിറ്റർ തുറക്കുന്നു, അവിടെ ആക്ഷൻസ്&gt; ഡൌൺലോഡ്&gt; സ്കെയിലബിൾ വെക്റ്റർ ഗ്രാഫിക്സ് (. എസ്. വി. ജി) മികച്ച വെക്റ്ററുകൾ കയറ്റുമതി ചെയ്യുന്നു. ലിങ്ക് ചെയ്ത ഗൂഗിൾ ഷീറ്റ് ചാർട്ടുകൾ ഷീറ്റുകളിൽ നിന്ന് എസ്. വി. ജി അല്ലെങ്കിൽ പി. ഡി. എഫ് ആയി ഡൌൺലോഡ് ചെയ്യാനും കഴിയും.</p>
+      </details>
+      <details>
+        <summary>വേഡ് (. docx) വഴി ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് ഒരു ഫോട്ടോയുടെ ക്രോപ്പ് ചെയ്ത ഭാഗങ്ങൾ നിലനിർത്തുന്നുണ്ടോ?</summary>
+        <p>പലപ്പോഴും അതെ. നിങ്ങൾ ഗൂഗിൾ ഡോക്സിനുള്ളിൽ ഒരു ചിത്രം ക്രോപ്പ് ചെയ്യുകയും ഡോക്സിലേക്ക് എക്സ്പോർട്ട് ചെയ്യുകയും ചെയ്യുമ്പോൾ, എക്സ്എംഎല്ലിൽ ക്രോപ്പ് കോർഡിനേറ്റുകൾ സംഭരിക്കുമ്പോൾ വാക്ക്/മീഡിയ/ആർക്കൈവ് പലപ്പോഴും യഥാർത്ഥ അൺക്രോപ്പ് ചെയ്ത ബിറ്റ്മാപ്പ് നിലനിർത്തുന്നു. ഇതിനു വിപരീതമായി, വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ) എക്സ്പോർട്ട് ക്രോപ്പ് ചെയ്ത റെൻഡർ എഴുതുന്നു.</p>
+      </details>
+      <details>
+        <summary>ഡൌൺലോഡ് പ്രവർത്തനരഹിതമാകുമ്പോൾ വ്യൂ-ഒൺലി ഗൂഗിൾ ഡോക്കിൽ നിന്ന് എനിക്ക് എങ്ങനെ ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യാം?</summary>
+        <p>ഡൌൺലോഡ്, പ്രിന്റിംഗ്, കോപ്പി ചെയ്യൽ എന്നിവ ഉടമ നിർജ്ജീവമാക്കുകയാണെങ്കിൽ, അവരുടെ അനുമതികൾ പാലിക്കുകയോ അല്ലെങ്കിൽ ഡൌൺലോഡുകൾ പ്രവർത്തനക്ഷമമാക്കി സാധാരണ കാഴ്ച ആക്സസ് ഉള്ളപ്പോൾ വ്യൂവർ എക്സ്പോർട്ട് ആക്സസ് അഭ്യർത്ഥിക്കുകയോ ചെയ്യുക. ഫയൽ&gt; ഡൌൺലോഡ്&gt; വെബ് പേജ് (. എച്ച്. ടി. എം. എൽ, സിപ്പ്ഡ്) അല്ലെങ്കിൽ പ്രിന്റ് പ്രിവ്യൂ എഡിറ്റ് അനുമതിയില്ലാതെ ഉടൻ പ്രവർത്തിക്കുന്നു.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

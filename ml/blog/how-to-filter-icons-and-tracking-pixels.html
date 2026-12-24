@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ബൾക്ക് എക്സ്ട്രാക്ഷൻ സമയത്ത് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം | imagedownloader.org</title>
+  <meta name="description" content="ഡൈമെൻഷൻ നിയമങ്ങൾ, മൈം ഫിൽട്ടറുകൾ, ഡെവ്ടൂളുകൾ, സിഎൽഐ സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് വെബ്സൈറ്റ് ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാമെന്ന് അറിയുക. സൌജന്യമായി ശ്രമിക്കുക!" />
+  <meta name="keywords" content="ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം, ട്രാക്കിംഗ് പിക്സലുകൾ ബൾക്ക് ഡൌൺലോഡ് ഫിൽട്ടർ ചെയ്യുക, വെബ്സൈറ്റ് ഐക്കണുകൾ ഇമേജ് ഡൌൺലോഡർ ഒഴിവാക്കുക, 1x1 ട്രാക്കിംഗ് പിക്സലുകൾ നീക്കം ചെയ്യുക, ഇമേജ് എക്സ്ട്രാക്ഷൻ വൃത്തിയാക്കുക" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/how-to-filter-icons-and-tracking-pixels" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ബൾക്ക് എക്സ്ട്രാക്ഷൻ സമയത്ത് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം" />
+  <meta property="og:description" content="ഡൈമെൻഷൻ നിയമങ്ങൾ, മൈം ഫിൽട്ടറുകൾ, ഡെവ്ടൂളുകൾ, സിഎൽഐ സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് വെബ്സൈറ്റ് ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാമെന്ന് അറിയുക. സൌജന്യമായി ശ്രമിക്കുക!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/how-to-filter-icons-and-tracking-pixels" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ബൾക്ക് എക്സ്ട്രാക്ഷൻ സമയത്ത് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം" />
+  <meta name="twitter:description" content="ഡൈമെൻഷൻ നിയമങ്ങൾ, മൈം ഫിൽട്ടറുകൾ, ഡെവ്ടൂളുകൾ, സിഎൽഐ സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് വെബ്സൈറ്റ് ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാമെന്ന് അറിയുക. സൌജന്യമായി ശ്രമിക്കുക!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം",
+        "item": "https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ബൾക്ക് എക്സ്ട്രാക്ഷൻ സമയത്ത് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം",
+    "description": "ഡൈമെൻഷൻ നിയമങ്ങൾ, മൈം ഫിൽട്ടറുകൾ, ഡെവ്ടൂളുകൾ, സിഎൽഐ സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് വെബ്സൈറ്റ് ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാമെന്ന് അറിയുക. സൌജന്യമായി ശ്രമിക്കുക!",
+    "image": "https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ബൾക്ക് ഇമേജ് എക്സ്ട്രാക്ഷൻ സമയത്ത് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം",
+    "description": "ഡൈമെൻഷൻ നിയമങ്ങൾ, മൈം ഫിൽട്ടറുകൾ, ദേവ്ടൂളുകൾ, സിഎൽഐ സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് വെബ്സൈറ്റ് ഇമേജുകൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുമ്പോൾ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാമെന്ന് അറിയുക.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "അലസമായി ലോഡുചെയ്ത ഇമേജ് പ്ലേസ്ഹോൾഡറുകൾ പരിഹരിക്കുന്നതിന് സ്ക്രോൾ ചെയ്യുക",
+        "text": "പേജ് സ്ക്രോൾ ചെയ്യുക, അതിനാൽ 1x1 ബേസ്64 അലസമായ-ലോഡ് സ്റ്റബുകൾ ഏതെങ്കിലും വലുപ്പത്തിലുള്ള ഫിൽട്ടർ പ്രവർത്തിക്കുന്നതിന് മുമ്പ് പൂർണ്ണ-റെസല്യൂഷൻ യുആർഎല്ലുകളിലേക്ക് മാറുന്നു."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "കുറഞ്ഞ ആന്തരിക വീതിയും ഉയരവും നിയമങ്ങൾ പ്രയോഗിക്കുക",
+        "text": "1x1 ബീക്കണുകളും 16x-64x നാവിഗേഷൻ ഐക്കണുകളും നീക്കം ചെയ്യുന്നതിന് സ്വാഭാവിക വീതിയും സ്വാഭാവിക ഉയരവും കുറഞ്ഞത് 150 പിക്സൽ മുതൽ 200 പിക്സൽ വരെ സജ്ജമാക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ഒരു ഫയൽ-സൈസ് ഫ്ലോറും ആസ്പെക്ട്-റേഷ്യോ ക്യാപ്പും നിർബന്ധമാക്കുക",
+        "text": "റെറ്റിന യുഐ ബാഡ്ജുകളും 1 പിഎക്സ് ഡിവൈഡർ സ്ട്രിപ്പുകളും ഡ്രോപ്പ് ചെയ്യുന്നതിന് ഒരു ചിത്രത്തിന് കുറഞ്ഞത് 10 കെബിയെങ്കിലും ആവശ്യമായി വരികയും 8:1 ന് മുകളിലുള്ള അങ്ങേയറ്റത്തെ വീക്ഷണ അനുപാതങ്ങൾ നിരസിക്കുകയും ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "മൈം തരം, ഫയൽ എക്സ്റ്റൻഷൻ, ട്രാക്കർ ബ്ലോക്ക്ലിസ്റ്റ് എന്നിവ ഉപയോഗിച്ച് ഫിൽട്ടർ ചെയ്യുക",
+        "text": "ഐക്കോ ഫയലുകൾ, 1x1 ജിഐഎഫുകൾ, ചെറിയ ഇൻലൈൻ എസ്വിജികൾ, അനലിറ്റിക്സ് ഹോസ്റ്റ്നാമങ്ങളായ google-analytics.com, doubleclick.net, facebook.com/tr എന്നിവ ഒഴിവാക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ഡെവ്ടൂൾസ്, പ്ലേറൈറ്റ് അല്ലെങ്കിൽ പൈത്തൺ എന്നിവയിൽ ഓട്ടോമേറ്റ് ക്ലീൻഅപ്പ് ചെയ്യുക",
+        "text": "ഒരു ശുദ്ധമായ ഇമേജ് ആർക്കൈവ് എക്സ്പോർട്ട് ചെയ്യുന്നതിന് 10കെ ഫിൽട്ടറുകളേക്കാൾ വലിയ ക്രോം ഡെവ്ടൂളുകൾ, പ്ലേരൈറ്റ് റിക്വസ്റ്റ് ഇന്റർസെപ്ഷൻ അല്ലെങ്കിൽ പില്ലോ പോസ്റ്റ്-പ്രോസസ്സിംഗ് സ്ക്രിപ്റ്റ് എന്നിവ ഉപയോഗിക്കുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "വെബ്സൈറ്റ് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും ഫിൽട്ടർ ചെയ്യുന്ന ഏറ്റവും കുറഞ്ഞ ഇമേജ് അളവുകൾ ഏതാണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "എഡിറ്റോറിയൽ ലഘുചിത്രങ്ങളും ഉൽപ്പന്ന ഫോട്ടോഗ്രാഫിയും കേടുകൂടാതെ സൂക്ഷിക്കുമ്പോൾ ഏറ്റവും കുറഞ്ഞ സ്വാഭാവിക വീതിയും ഏറ്റവും കുറഞ്ഞ സ്വാഭാവിക ഉയരവും 150പിഎക്സ്-200പിഎക്സ് ആയി സജ്ജീകരിക്കുന്നത് എല്ലാ 1x1 ട്രാക്കിംഗ് പിക്സലുകളും 16പിഎക്സ്-48പിഎക്സ് നാവിഗേഷൻ ഐക്കണുകളും ചെറിയ റേറ്റിംഗ് ബാഡ്ജുകളും നീക്കം ചെയ്യുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിന് മുമ്പ് ഒരു 1x1 ട്രാക്കിംഗ് പിക്സൽ എനിക്ക് എങ്ങനെ തിരിച്ചറിയാൻ കഴിയും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഡോമിൽ ചിത്രത്തിന്റെ സ്വാഭാവിക വീതിയും സ്വാഭാവിക ഉയരവും പരിശോധിക്കുക (രണ്ടും 1 അല്ലെങ്കിൽ 0 ന് തുല്യമാണ്), ഡെവ്ടൂൾസ് നെറ്റ്വർക്കിലെ പ്രതികരണ വലുപ്പം പരിശോധിക്കുക (സാധാരണയായി 1 കെബിയിൽ താഴെ), കൂടാതെ അനലിറ്റിക്സ് എൻഡ് പോയിന്റുകളായ/ട്രാ,/ശേഖരിക്കുക, doubleclick.net, അല്ലെങ്കിൽ google-analytics.com എന്നിവ കാണുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "അലസമായ വെബ്സൈറ്റുകൾക്ക് 1x1 പ്ലേസ്ഹോൾഡർ ജിഐഎഫുകൾ മാത്രമേ ഉള്ളൂ എന്ന് തോന്നുന്നത് എന്തുകൊണ്ടാണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പല സൈറ്റുകളും എസ്ആർസി ആട്രിബ്യൂട്ടിൽ 1x1 ബേസ്64 ജിഐഎഫ് സ്റ്റബ് സ്ഥാപിക്കുകയും ഡാറ്റ-എസ്ആർസി അല്ലെങ്കിൽ ഇന്റർസെക്ഷൻ ഒബ്സർവർ കോൾബാക്കിനുള്ളിൽ യഥാർത്ഥ ഉയർന്ന റെസല്യൂഷൻ യുആർഎൽ മാറ്റിവയ്ക്കുകയും ചെയ്യുന്നു. നിങ്ങളുടെ ഡൈമെൻഷൻ ഫിൽട്ടർ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് എല്ലായ്പ്പോഴും പേജിലൂടെ സ്ക്രോൾ ചെയ്യുക അല്ലെങ്കിൽ അലസമായ ആട്രിബ്യൂട്ടുകൾ ഹൈഡ്രേറ്റ് ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "വലിയ എസ്വിജി ചിത്രീകരണങ്ങളോ ലോഗോകളോ സൂക്ഷിക്കുമ്പോൾ എനിക്ക് ഐക്കണുകൾ ഫിൽട്ടർ ചെയ്യാൻ കഴിയുമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ. റെൻഡർ ചെയ്ത ബൌണ്ടിംഗ് ബോക്സ് അളവുകൾ ഉപയോഗിച്ച് ഇൻലൈൻ, എക്സ്റ്റേണൽ എസ്. വി. ജികൾ അളക്കുക (ഉദാഹരണത്തിന്, എസ്. വി. ജികൾ> = 200 പിഎക്സ് വീതി നിലനിർത്തുക) കൂടാതെ ബട്ടൺ, നാവ് അല്ലെങ്കിൽ ഏരിയ-ഹിഡൻ യുഐ കണ്ടെയ്നറുകൾക്കുള്ളിൽ സ്ഥിതിചെയ്യുന്ന വെക്റ്ററുകൾ ഒഴിവാക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഒരു എക്സ്റ്റെൻഷൻ ഇല്ലാതെ ക്രോം ഡെവ്ടൂൾസ് നെറ്റ്വർക്കിലെ ട്രാക്കിംഗ് പിക്സലുകൾ ഞാൻ എങ്ങനെ ഒഴിവാക്കും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "നെറ്റ്വർക്ക് പാനൽ തുറക്കുക, ഐഎംജി ഫിൽട്ടറിൽ ക്ലിക്കുചെയ്യുക, ചെറിയ ബീക്കണുകളും ടെലിമെട്രി അഭ്യർത്ഥനകളും മറയ്ക്കാൻ-ഡൊമെയ്ൻഃ *. ഗൂഗിൾ-analytics.com-ഡൊമെയ്ൻഃ www.facebook.com പോലുള്ള നെഗറ്റീവ് ഡൊമെയ്ൻ ഫിൽട്ടറുകൾക്കൊപ്പം വലിയ-10കെ എന്ന് ടൈപ്പ് ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഫയൽ വലിപ്പം അനുസരിച്ച് മാത്രം ഫിൽട്ടർ ചെയ്യുന്നത് എല്ലാ യുഐ ഐക്കണുകളും നീക്കം ചെയ്യുന്നുണ്ടോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "സാധാരണയായി, ചെറിയ 1 കെബി-4 കെബി ഐക്കണുകൾക്ക് അതെ, എന്നാൽ ഉയർന്ന റെസല്യൂഷനുള്ള പിഎൻജി സ്പ്രൈറ്റ് ഷീറ്റുകളോ അമർത്തപ്പെടാത്ത 3x റെറ്റിന ബാഡ്ജുകളോ 15 കെബിയിൽ കവിയാൻ കഴിയും."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-filter-icons-and-tracking-pixels" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-filter-icons-and-tracking-pixels" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-filter-icons-and-tracking-pixels" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-filter-icons-and-tracking-pixels" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">വർക്ക്ഫ്ലോ ഒപ്റ്റിമൈസേഷൻ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാംഃ ബൾക്ക് ഇമേജ് എക്സ്ട്രാക്ഷൻ ഗൈഡ് വൃത്തിയാക്കുക</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      പഠിക്കുക. <strong>ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</strong> മൂന്ന് ലേയേർഡ് നിയമങ്ങളിലേക്ക് വരുന്നുഃ മിനിമം സ്വാഭാവിക അളവുകൾ നടപ്പിലാക്കുക (<code>&gt;= 150&times;150px</code> അല്ലെങ്കിൽ <code>200&times;200px</code>), ഒരു ഫയൽ വലിപ്പത്തിലുള്ള തറ സജ്ജമാക്കുക (<code>&gt;= 10 KB</code>), ബ്ലോക്ക് ചെയ്യുക <code>.ico</code> ഫയലുകൾ, <code>1&times;1</code> ബേസ്64 ജിഐഎഫുകളും അനലിറ്റിക്സ് ഡൊമെയ്നുകളും. ഈ ഫിൽട്ടറുകൾ ഓട്ടോമേറ്റ് ചെയ്യുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>, ഞങ്ങളുടെ <a href="/ml/image-downloader" style="color: #38bdf8;">ഇമേജ് ഡൌൺലോഡർ വർക്ക്സ്പേസ്</a>, ദേവ്ടൂൾസ്, അല്ലെങ്കിൽ പ്ലേരൈറ്റ്.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-noise-pollutes-exports" style="color: #06b6d4; text-decoration: none;">1. എന്തുകൊണ്ടാണ് യുഐ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും ബൾക്ക് ഡൌൺലോഡുകളെ മലിനമാക്കുന്നത്</a></li>
+      <li><a href="#extension-and-online-filtering" style="color: #06b6d4; text-decoration: none;">2. എക്സ്റ്റൻഷനുകളും ഓൺലൈൻ ഉപകരണങ്ങളും ഉപയോഗിച്ച് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</a></li>
+      <li><a href="#devtools-console-filter-script" style="color: #06b6d4; text-decoration: none;">3. ക്രോം ഡെവ്ടൂൾസ് വഴി ലൈവ് ഡോമും നെറ്റ്വർക്ക് ലെയറും ഫിൽട്ടർ ചെയ്യുക</a></li>
+      <li><a href="#cli-and-playwright-filtering" style="color: #06b6d4; text-decoration: none;">4. സിഎൽഐ പൈപ്പ്ലൈനുകളിലെ ഓട്ടോമേറ്റഡ് ഫിൽട്ടറിംഗ്ഃ പ്ലേറൈറ്റ് &amp; പൈത്തൺ</a></li>
+      <li><a href="#filtering-rules-comparison" style="color: #06b6d4; text-decoration: none;">5. ഫിൽട്ടറിംഗ് നിയമങ്ങളും രീതികളും താരതമ്യം മാട്രിക്സ്</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. എഡ്ജ് കേസുകളും പ്രശ്നപരിഹാരവും തെറ്റായ പോസിറ്റീവുകൾ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="why-noise-pollutes-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. എന്തുകൊണ്ടാണ് യുഐ ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും ബൾക്ക് ഡൌൺലോഡുകളെ മലിനമാക്കുന്നത്</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഇ-കൊമേഴ്സ് കാറ്റലോഗുകൾ, സാസ് ലാൻഡിംഗ് പേജുകൾ, വാർത്താ സൈറ്റുകൾ എന്നിവയിൽ, യഥാർത്ഥ ഉള്ളടക്ക ഫോട്ടോഗ്രാഫി പലപ്പോഴും ലോഡ് ചെയ്ത ഇമേജ് അഭ്യർത്ഥനകളുടെ 25 ശതമാനത്തിൽ താഴെയാണ്. പ്രീ-എക്സ്പോർട്ട് നിയമങ്ങളില്ലാതെ, ഒരു ബൾക്ക് സിപ്പ് ആർക്കൈവ് ബീക്കണുകൾ, നാവിഗേഷൻ ക്രോം, പ്ലേസ്ഹോൾഡർ സ്റ്റബുകൾ എന്നിവ കൊണ്ട് നിറയുന്നു.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      നാല് വിഭാഗത്തിലുള്ള ദൃശ്യശബ്ദം മിക്കവാറും എല്ലാ വേർതിരിച്ചെടുക്കൽ കുഴപ്പങ്ങൾക്കും കാരണമാകുന്നുഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>1x1 ട്രാക്കിംഗ് പിക്സലുകളും ബീക്കണുകളുംഃ</strong> മെറ്റാ പിക്സൽ, ഗൂഗിൾ അനലിറ്റിക്സ്, ലിങ്ക്ഡ്ഇൻ ഇൻസൈറ്റ് ടാഗ്, പരസ്യ നെറ്റ്വർക്കുകൾ എന്നിവ അദൃശ്യമായി പ്രവർത്തിക്കുന്നു. <code>1&times;1</code> ജിഐഎഫ് അല്ലെങ്കിൽ പിഎൻജി അഭ്യർത്ഥനകൾ (ഉദാ. <code>/tr?id=...</code> അല്ലെങ്കിൽ <code>/collect</code>) ഇംപ്രഷനുകൾ ലോഗ് ചെയ്യാൻ.</li>
+      <li><strong>യുഐ മൈക്രോ ഐക്കണുകളും ക്രോംഃ</strong> ഷെവ്രോണുകൾ, സ്റ്റാർ റേറ്റിംഗുകൾ, സോഷ്യൽ ഷെയർ ബട്ടണുകൾ, പേയ്മെന്റ് ബാഡ്ജുകൾ എന്നിവ സാധാരണയായി വ്യാപിക്കുന്നു. <code>12&times;12px</code> എന്നതിലേക്ക് <code>48&times;48px</code>, അല്ലെങ്കിൽ വരെ <code>128&times;128px</code> റെറ്റിന വകഭേദങ്ങൾക്ക്.</li>
+      <li><strong>അലസമായ-ലോഡ് ഷിമ്മറുകളും സ്പെയ്സറുകളുംഃ</strong> ചട്ടക്കൂടുകൾ പലപ്പോഴും 1x1 ബേസ്64 ജി. ഐ. എഫ് സ്ഥാപിക്കുന്നു (<code>R0lGODlhAQABAIAAAAAAAP...</code>) അല്ലെങ്കിൽ അകത്ത് ചെറിയ മങ്ങിയ എസ്. വി. ജി. <code>src</code> യഥാർത്ഥ യു. ആർ. എല്ലിൽ സ്ക്രോളിംഗ് സ്വാപ്പുകൾ ചെയ്യുന്നതിന് മുമ്പ്.</li>
+      <li><strong>പ്രിയപ്പെട്ടവയും സ്പ്രൈറ്റുകളുംഃ</strong> ബ്രൌസർ <code>.ico</code> ഫയലുകൾ, ആപ്പിൾ ടച്ച് ഐക്കണുകൾ, സിഎസ്എസ് സ്പ്രൈറ്റ് ഷീറ്റുകൾ എന്നിവ മെറ്റാഡാറ്റയിലും സ്റ്റൈൽഷീറ്റുകളിലും ഇരിക്കുന്നു. പകരം നിങ്ങൾക്ക് മനപ്പൂർവ്വം ബ്രാൻഡ് ഐക്കണുകൾ വേണമെങ്കിൽ, ഞങ്ങളുടെ ഗൈഡ് വായിക്കുക <a href="/ml/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">വെബ്സൈറ്റ് ലോഗോകൾ, ഫേവിക്കണുകൾ, സാമൂഹിക ചിത്രങ്ങൾ എന്നിവ ഡൌൺലോഡ് ചെയ്യുക</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കാരണം ബ്രൌസറുകൾ ഒരു <code>1&times;1</code> ബീക്കൺ ആൻഡ് എ <code>4000&times;3000</code> അറിയുന്ന അതേ ഇമേജ് പൈപ്പ്ലൈനിലൂടെ ഹീറോ ഫോട്ടോ <strong>ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</strong> കുഴപ്പമില്ലാത്ത കയറ്റുമതിയെ മുൻകൂട്ടി തടയുന്നു.
+    </p>
+  </section>
+
+  <section id="extension-and-online-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. എക്സ്റ്റൻഷനുകളും ഓൺലൈൻ ഉപകരണങ്ങളും ഉപയോഗിച്ച് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡൌൺലോഡ് ചെയ്ത നൂറുകണക്കിന് ലഘുചിത്രങ്ങൾ ക്രമീകരിക്കുന്നത് സമയം പാഴാക്കുന്നു. ഒരു സ്മാർട്ട് എക്സ്ട്രാക്ടർ ഉപയോഗിക്കുന്നത് നിങ്ങളുടെ സിപ്പ് നിർമ്മിക്കുന്നതിന് മുമ്പ് മെമ്മറിയിലെ യുഐ ക്രോം, ബീക്കണുകൾ എന്നിവ നിരസിക്കാൻ നിങ്ങളെ അനുവദിക്കുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ഘട്ടം 1: സ്വാഭാവിക അളവുകളും ഫയൽ-സൈസ് ത്രെഷോൾഡുകളും നടപ്പിലാക്കുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഞങ്ങളുടെ പേജ് ഉപയോഗിച്ച് ടാർഗെറ്റ് പേജ് തുറക്കുക. <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ</a>, അല്ലെങ്കിൽ ഒരു പൊതു യു. ആർ. എൽ അതിൽ ഒട്ടിക്കുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>മൂന്ന് ഫിൽട്ടറുകൾ പ്രയോഗിക്കുകഃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>കുറഞ്ഞ വീതിയും ഉയരവും (150പിഎക്സ്-200പിഎക്സ്):</strong> ആന്തരികമായി ഫിൽട്ടർ ചെയ്യുക <code>naturalWidth</code> ഒപ്പം <code>naturalHeight</code>സി. എസ്. എസ്. വലിപ്പമല്ല. എ. <code>200&times;200px</code> ഫ്ലോർ 1x1 പിക്സലുകൾ, 16x16 ഗ്ലിഫുകൾ, ചെറിയ അവതാരങ്ങൾ എന്നിവ ഇല്ലാതാക്കുന്നു.</li>
+      <li><strong>10 കെ. ബി. ഫയൽ-സൈസ് മിനിമംഃ</strong> റെറ്റിന <code>2x</code> ഐക്കണുകൾ പലപ്പോഴും അയയ്ക്കുന്നു <code>128&times;128px</code> അല്ലെങ്കിൽ <code>192&times;192px</code>കുറഞ്ഞ പിക്സൽ കട്ട്ഓഫുകളെ മറികടക്കുന്നു. ഫ്ലാറ്റ് യുഐ ഐക്കണുകൾ ദൃഡമായി അമർത്തുന്നതിനാൽ, a <code>10 KB</code> ബൈറ്റ് മിനിമം ഫോട്ടോകളിൽ സ്പർശിക്കാതെ അവയെ മുറിക്കുന്നു.</li>
+      <li><strong>വശം-അനുപാതം പരിധിഃ</strong> മേൽപ്പറഞ്ഞ അനുപാതങ്ങൾ നിരസിക്കുന്നു <code>8:1</code> 1 പിഎക്സ് തിരശ്ചീന ഡിവൈഡറുകളും നേർത്ത ഗ്രേഡിയന്റ് ബാറുകളും ഇടുന്നു.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ഘട്ടം 2: മൈം തരം, ഫോർമാറ്റ്, യുആർഎൽ പാത്ത് എന്നിവ ഉപയോഗിച്ച് ഫിൽട്ടർ ചെയ്യുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      അടുത്തതായി, അകത്ത് ഫോർമാറ്റ് ടോഗിളുകൾ പരിഷ്ക്കരിക്കുക <a href="/ml/image-downloader" style="color: #38bdf8;">ഇമേജ് ഡൌൺലോഡർ വർക്ക്സ്പേസ്</a>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ICO &amp; ചെറിയ GIFകൾ പ്രവർത്തനരഹിതമാക്കുകഃ</strong> ഒഴിവാക്കുക <code>.ico</code> ഫേവിക്കോണുകൾ നിരുപാധികമായും അൺചെക്ക് ചെയ്തും <code>.gif</code> ആനിമേഷനുകൾ പിടിച്ചെടുക്കുന്നില്ലെങ്കിൽ, ലെഗസി ട്രാക്കറുകൾ ഇപ്പോഴും 1x1 ജിഐഎഫുകൾ നൽകുന്നു.</li>
+      <li><strong>എസ്വിജി വേർതിരിച്ചെടുക്കൽ നിയന്ത്രിക്കുകഃ</strong> ടോഗിൾ ഓഫ് ചെയ്യുക <code>SVG</code> ഫോട്ടോ മാത്രമുള്ള കയറ്റുമതിക്ക്, അല്ലെങ്കിൽ ചെറിയ ബട്ടൺ ഐക്കണുകൾ ഇടുമ്പോൾ വലിയ രേഖാചിത്രങ്ങൾ സൂക്ഷിക്കാൻ ബൌണ്ടിംഗ് ബോക്സ് ഉപയോഗിച്ച് എസ്. വി. ജികൾ ഫിൽട്ടർ ചെയ്യുക.</li>
+      <li><strong>യുഐ പാത്ത് കീവേഡുകൾ തടയുകഃ</strong> അടങ്ങിയിരിക്കുന്ന യു. ആർ. എല്ലുകൾ ഒഴിവാക്കുക <code>/icons/</code>, <code>/favicon</code>, <code>/sprites/</code>, <code>/pixel</code>, അല്ലെങ്കിൽ <code>/analytics</code>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ബാച്ച് നുറുങ്ങ്ഃ മൾട്ടി-യുആർഎൽ ജോലികളിലുടനീളം ശുദ്ധമായ ഫിൽട്ടറുകൾ സംരക്ഷിക്കുന്നു</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">വലിയ കാറ്റലോഗുകൾ വേർതിരിച്ചെടുക്കുന്ന ടീമുകൾക്ക് ഞങ്ങളുടെ പട്ടിക അവലോകനം ചെയ്യാൻ കഴിയും. <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയ പദ്ധതികൾ</a> ബാച്ച് യു. ആർ. എല്ലുകളിലുടനീളം സേവ് ചെയ്ത ഫിൽട്ടർ പ്രീസെറ്റുകൾക്കായി-അല്ലെങ്കിൽ ഞങ്ങളുടെ വിശാലമായ ഗൈഡ് വായിക്കുക <a href="/ml/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">വെബ്സൈറ്റുകളിൽ നിന്ന് ആസ്തികൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം</a>.</span>
+    </div>
+  </section>
+
+  <section id="devtools-console-filter-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ക്രോം ഡെവ്ടൂൾസ് വഴി ലൈവ് ഡോമും നെറ്റ്വർക്ക് ലെയറും ഫിൽട്ടർ ചെയ്യുക</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ധാർഷ്ട്യമുള്ള സിംഗിൾ-പേജ് ആപ്ലിക്കേഷനുകൾ ഡീബഗ് ചെയ്യുമ്പോഴോ മൂന്നാം കക്ഷി ട്രാക്കറുകൾ സ്വമേധയാ ഓഡിറ്റ് ചെയ്യുമ്പോഴോ, നെറ്റ്വർക്കിലും ഡിഒഎം അതിരുകളിലും ഇമേജ് പേലോഡുകൾ പരിശോധിക്കാനും ഫിൽട്ടർ ചെയ്യാനും ബ്രൌസർ ഡെവലപ്പർ ടൂളുകൾ നിങ്ങളെ അനുവദിക്കുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി എഃ നെറ്റ്വർക്ക് പാനലിലെ നെഗറ്റീവ് ഡൊമെയ്ൻ &amp; സൈസ് ഓപ്പറേറ്റർമാർ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      പ്രസ്സ് <code>F12</code> (<code>Cmd+Option+I</code> മാക്ഓഎസിൽ), തുറക്കുക <strong>നെറ്റ്വർക്ക്</strong> ടാബ് പ്രവർത്തനക്ഷമമാക്കുക <strong>കാഷെ അപ്രാപ്തമാക്കുക</strong>, തിരഞ്ഞെടുക്കുക <strong>ഐ. എം. ജി.</strong> ഗുളിക ഫിൽറ്റർ ചെയ്ത് പേജ് വീണ്ടും ലോഡ് ചെയ്യുക. താഴെപ്പറയുന്ന ഫിൽട്ടർ എക്സ്പ്രഷൻ നെറ്റ്വർക്ക് സെർച്ച് ബാറിൽ നേരിട്ട് ഒട്ടിക്കുകഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>larger-than:10k -domain:*.google-analytics.com -domain:*.doubleclick.net -domain:www.facebook.com -domain:px.ads.linkedin.com -.ico -.svg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ക്രോം ഡെവ്ടൂൾസ് തദ്ദേശീയമായി വിലയിരുത്തുന്നു <code>larger-than:10k</code> കൈമാറ്റം ചെയ്യപ്പെട്ട പ്രതികരണ ബൈറ്റുകൾക്കെതിരെ, 43-ബൈറ്റ് ട്രാക്കിംഗ് ജിഐഎഫുകൾ, 1 × 1 പിഎൻജി പിക്സലുകൾ, ചെറിയ യുഐ സ്പ്രിറ്റുകൾ എന്നിവ തൽക്ഷണം മറയ്ക്കുന്നു. <code>-domain:</code> ഒഴിവാക്കലുകൾ പരസ്യ-നെറ്റ്വർക്ക് ബീക്കണുകൾ വീർത്ത ട്രാക്കിംഗ് പേലോഡുകൾ തിരികെ നൽകിയാലും അവ കാഴ്ചയിൽ നിന്ന് അകറ്റി നിർത്തുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി ബിഃ ക്ലീൻ ഇമേജ് കണ്ടെത്തലിനായി ഡെവ്ടൂൾസ് കൺസോൾ സ്ക്രിപ്റ്റ്</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ഐക്കണുകൾ, ഇൻലൈൻ ബേസ്64 സ്പെയ്സറുകൾ, ട്രാക്കർ എൻഡ് പോയിന്റുകൾ എന്നിവ നീക്കം ചെയ്യുമ്പോൾ റെൻഡർ ചെയ്ത ഡിഒഎമ്മിൽ നിന്ന് ഉള്ളടക്ക ചിത്രങ്ങളുടെ വൃത്തിയുള്ളതും അനുമാനിക്കപ്പെട്ടതുമായ ഒരു ലിസ്റ്റ് വേർതിരിച്ചെടുക്കാൻ, ഈ സ്നിപ്പെറ്റ് പ്രവർത്തിപ്പിക്കുക <strong>കൺസോൾ</strong>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const MIN_WIDTH = 180;
+  const MIN_HEIGHT = 180;
+  const MIN_BYTES = 8192; // 8 KB when Timing-Allow-Origin exposes size
+  const TRACKER_RE = /(google-analytics|doubleclick|facebook.com/tr|linkedin.com/px|bat.bing|analytics|beacon|pixel|1x1)/i;
+  const ICON_PATH_RE = /(/icons?/|/sprites?/|favicon|apple-touch-icon|.ico($|?))/i;
+
+  const sizeMap = new Map(
+    performance.getEntriesByType('resource').map((r) =&gt; [r.name, r.decodedBodySize || r.encodedBodySize || 0])
+  );
+
+  const clean = new Map();
+
+  for (const img of document.querySelectorAll('img')) {
+    const src = img.currentSrc || img.src;
+    if (!src || src.startsWith('data:')) continue;
+    if (TRACKER_RE.test(src) || ICON_PATH_RE.test(src)) continue;
+
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    if (w &lt; MIN_WIDTH || h &lt; MIN_HEIGHT) continue;
+
+    const ratio = w / h;
+    if (ratio &gt; 8 || ratio &lt; 0.125) continue;
+
+    const bytes = sizeMap.get(src) || 0;
+    if (bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES) continue;
+
+    clean.set(src, { width: w, height: h, kb: bytes ? (bytes / 1024).toFixed(1) : 'CORS-hidden' });
+  }
+
+  console.table([...clean.entries()].map(([url, meta]) =&gt; ({ url, ...meta })));
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പരിശോധിക്കുന്നു. <code>bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES</code> നിർണായകമാണ്ഃ ക്രോസ്-ഒറിജിൻ സിഡിഎൻകൾ <code>Timing-Allow-Origin</code> ഹെഡ്ഡർ റിട്ടേൺ <code>0</code> അതിനു വേണ്ടി <code>decodedBodySize</code>അതിനാൽ പൂജ്യം മൂല്യങ്ങൾ ഒഴിവാക്കുന്നത് സാധുവായ മൂന്നാം കക്ഷി ഫോട്ടോകളെ സംരക്ഷിക്കുന്നു.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. സിഎൽഐ പൈപ്പ്ലൈനുകളിലെ ഓട്ടോമേറ്റഡ് ഫിൽട്ടറിംഗ്ഃ പ്ലേറൈറ്റ് &amp; പൈത്തൺ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഷെഡ്യൂൾ ചെയ്ത അസറ്റ് ബാക്കപ്പുകൾ പ്രവർത്തിപ്പിക്കുന്ന അല്ലെങ്കിൽ ശുദ്ധമായ വിഷ്വൽ ഡാറ്റാസെറ്റുകൾ നിർമ്മിക്കുന്ന എഞ്ചിനീയറിംഗ് ടീമുകൾക്ക്, എച്ച്ടിടിപി പ്രതികരണത്തിലും ബൈനറി-ഹെഡർ ലെയറുകളിലും ഫിൽട്ടറിംഗ് ചെയ്യുന്നത് സീറോ യുഐ ക്ലട്ടർ ഡിസ്കിൽ എത്തുമെന്ന് ഉറപ്പുനൽകുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ട്രാക്കറുകൾ നിർത്തലാക്കുകയും പ്ലേരൈറ്റിൽ പ്രതികരണങ്ങൾ ഫിൽട്ടർ ചെയ്യുകയും ചെയ്യുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ഹെഡ്ലെസ്സ് പ്ലേരൈറ്റിൽ, ഔട്ട്ഗോയിംഗ് അഭ്യർത്ഥനകൾ ഇന്റർസെപ്റ്റ് ചെയ്യുക <code>page.route()</code> ബാൻഡ്വിഡ്ത്ത് ഉപയോഗിക്കുന്നതിന് മുമ്പ് അറിയപ്പെടുന്ന ടെലിമെട്രി ഡൊമെയ്നുകൾ നിർത്തലാക്കുക, തുടർന്ന് ഇമേജ് മൈം തരങ്ങളും പേലോഡ് ബൈറ്റ് നീളവും സാധൂകരിക്കുക. <code>response</code> ശ്രോതാക്കൾഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const BLOCKED_HOSTS = ['google-analytics.com', 'doubleclick.net', 'facebook.com', 'ads.linkedin.com', 'clarity.ms'];
+const MIN_BYTES = 10240; // 10 KB minimum
+const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+
+const outDir = './clean-images';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+await page.route('**/*', (route) =&gt; {
+  const url = route.request().url();
+  if (BLOCKED_HOSTS.some((host) =&gt; url.includes(host))) {
+    return route.abort();
+  }
+  return route.continue();
+});
+
+page.on('response', async (res) =&gt; {
+  if (res.status() !== 200 || res.request().resourceType() !== 'image') return;
+  const mime = (res.headers()['content-type'] || '').split(';')[0].trim().toLowerCase();
+  if (!ALLOWED_MIME.has(mime)) return;
+
+  const body = await res.body();
+  if (body.length &lt; MIN_BYTES) return; // Drops 1x1 pixels and tiny UI icons
+
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  const base = path.basename(new URL(res.url()).pathname).replace(/[^a-zA-Z0-9._-]/g, '_') || 'image';
+  const filename = base.endsWith('.' + ext) ? base : `${base}.${ext}`;
+  fs.writeFileSync(path.join(outDir, filename), body);
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">പോസ്റ്റ്-ഡൌൺലോഡ് പൈത്തണും തലയിണയും ഉപയോഗിച്ച് വൃത്തിയാക്കുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      നിങ്ങൾ ഇതിനകം ഒരു ഡയറക്ടറി മിറർ ചെയ്തിട്ടുണ്ടെങ്കിൽ <code>wget</code> അല്ലെങ്കിൽ ഫിൽറ്റർ ചെയ്യാത്ത ഒരു സ്ക്രാപ്പ് പാരമ്പര്യമായി ലഭിക്കുന്നു, ഇത് ഉപയോഗിച്ച് ഒരു ഹ്രസ്വ പൈത്തൺ സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക <code>Pillow</code> ഡൌൺലോഡ് ചെയ്തതിനേക്കാൾ ചെറിയ ഏതെങ്കിലും ഫയൽ ക്വാറന്റൈൻ ചെയ്യാൻ <code>200&times;200px</code> അല്ലെങ്കിൽ <code>10 KB</code>- കൂടാതെ ഒരു സൃഷ്ടിക്കുന്നതിനുള്ള ഞങ്ങളുടെ ഗൈഡ് പരിശോധിക്കുക <a href="/blog/website-image-inventory" style="color: #38bdf8;">വെബ്സൈറ്റ് ഇമേജ് ഇൻവെന്ററി</a> അവശേഷിക്കുന്നത് ഓഡിറ്റ് ചെയ്യാൻഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, UnidentifiedImageError
+
+src_dir = Path('./raw-images')
+junk_dir = Path('./filtered-junk')
+junk_dir.mkdir(exist_ok=True)
+
+for file in src_dir.iterdir():
+    if not file.is_file():
+        continue
+    if file.suffix.lower() in {'.ico', '.cur'} or file.stat().st_size &lt; 10240:
+        file.rename(junk_dir / file.name)
+        continue
+    try:
+        with Image.open(file) as img:
+            w, h = img.size
+            if w &lt; 200 or h &lt; 200 or max(w / h, h / w) &gt; 8:
+                file.rename(junk_dir / file.name)
+    except UnidentifiedImageError:
+        file.rename(junk_dir / file.name)</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ചവറ്റുകുട്ടകൾ ക്വാറന്റൈൻ ചെയ്യുന്നു <code>./filtered-junk</code> ഉടൻ ഇല്ലാതാക്കുന്നതിനുപകരം ആവശ്യമെങ്കിൽ നിയമാനുസൃതമായ ഏതെങ്കിലും ചെറിയ ബാഡ്ജ് വീണ്ടെടുക്കാൻ നിങ്ങളെ അനുവദിക്കുന്നു.
+    </p>
+  </section>
+
+  <section id="filtering-rules-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ഫിൽട്ടറിംഗ് നിയമങ്ങളും രീതികളും താരതമ്യം മാട്രിക്സ്</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഓരോ ഐക്കണും, സ്പ്രൈറ്റ്, ട്രാക്കിംഗ് ബീക്കൺ എന്നിവയും ഒരൊറ്റ ഹ്യൂറിസ്റ്റിക് ക്യാച്ച് ചെയ്യുന്നില്ല. ഓരോ ഫിൽട്ടറിംഗ് ലെയറും എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്ന് താരതമ്യം ചെയ്യുക, അങ്ങനെ നിങ്ങളുടെ സ്റ്റാക്കിന് ശരിയായ നിയമങ്ങൾ സംയോജിപ്പിക്കാൻ കഴിയുംഃ
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ഫിൽട്ടറിംഗ് നിയമം</th>
+            <th style="padding: 14px 16px;">ശബ്ദം ഇല്ലാതാക്കി</th>
+            <th style="padding: 14px 16px;">തെറ്റായ പോസിറ്റീവ് റിസ്ക്</th>
+            <th style="padding: 14px 16px;">ഇൻലൈൻ എസ്. വി. ജികൾ പിടിക്കുന്നുണ്ടോ?</th>
+            <th style="padding: 14px 16px;">മികച്ച പാളി</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ആന്തരിക അളവുകൾ (<code>&gt;= 200px</code>)</td>
+            <td style="padding: 12px 16px;">1 × 1 പിക്സലുകൾ, 16-64 px UI ഐക്കണുകൾ, ഫാവിക്കണുകൾ</td>
+            <td style="padding: 12px 16px;">താഴ്ന്നത് (ചെറിയ അവതാരങ്ങൾ ഒഴിവാക്കാം)</td>
+            <td style="padding: 12px 16px;">വഴി <code>getBoundingClientRect()</code></td>
+            <td style="padding: 12px 16px;">എക്സ്റ്റൻഷൻ/ഡി. ഒ. എം</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഫയൽ വലിപ്പത്തിലുള്ള നിലം (<code>&gt;= 10 KB</code>)</td>
+            <td style="padding: 12px 16px;">റെറ്റിന 2x ഐക്കണുകൾ, 43-ബൈറ്റ് GIF ബീക്കണുകൾ</td>
+            <td style="padding: 12px 16px;">കുറഞ്ഞ ഇടത്തരം (ചെറിയ വെബ്പി ലോഗോകൾ)</td>
+            <td style="padding: 12px 16px;">ഇല്ല (സീരിയലൈസ്ഡ് ദൈർഘ്യം ഉപയോഗിക്കുക)</td>
+            <td style="padding: 12px 16px;">നെറ്റ്വർക്ക്/സിഎൽഐ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഡൊമെയ്ൻ &amp; പാത്ത് ബ്ലോക്ക്ലിസ്റ്റ്</td>
+            <td style="padding: 12px 16px;">പരസ്യ പിക്സലുകൾ, <code>/icons/</code>, <code>/sprites/</code></td>
+            <td style="padding: 12px 16px;">വളരെ താഴ്ന്നത്.</td>
+            <td style="padding: 12px 16px;">ഇല്ല.</td>
+            <td style="padding: 12px 16px;">നാടകകൃത്ത്/നെറ്റ്വർക്ക്</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">എം. ഐ. എം. ഇ &amp; ഫോർമാറ്റ് അലോവ്ലിസ്റ്റ്</td>
+            <td style="padding: 12px 16px;"><code>.ico</code>, <code>.cur</code>, ട്രാക്കിംഗ് ജിഐഎഫുകൾ, എസ്വിജികൾ</td>
+            <td style="padding: 12px 16px;">താഴ്ന്നത് (ഒഴിവാക്കിയാൽ ഡ്രോപ്പ്സ് വെക്റ്റർ ആർട്ട്)</td>
+            <td style="padding: 12px 16px;">അതെ (ബ്ലോക്കുകൾ <code>svg+xml</code>)</td>
+            <td style="padding: 12px 16px;">വിപുലീകരണം/സി. എൽ. ഐ</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">വീക്ഷണ അനുപാതം &amp; ഡി. ഒ. എം സന്ദർഭം</td>
+            <td style="padding: 12px 16px;">1 പിഎക്സ് ഡിവൈഡറുകൾ, <code>&lt;button&gt;</code> &amp; <code>&lt;nav&gt;</code> ഐക്കണുകൾ</td>
+            <td style="padding: 12px 16px;">താഴ്ന്നത് (പനോരമകൾക്കായി ക്രമീകരിക്കുക)</td>
+            <td style="padding: 12px 16px;">അതെ.</td>
+            <td style="padding: 12px 16px;">ഡോം/കൺസോൾ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. എഡ്ജ് കേസുകളും പ്രശ്നപരിഹാരവും തെറ്റായ പോസിറ്റീവുകൾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഐക്കണും പിക്സൽ ഫിൽട്ടറുകളും ട്യൂൺ ചെയ്യുമ്പോൾ ഈ നാല് ഉൽപാദന അപകടങ്ങൾ ശ്രദ്ധിക്കുകഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>അലസമായി-ലോഡ് ചെയ്തിരിക്കുന്നു <code>1&times;1</code> സ്റ്റാബുകൾഃ</strong> ഒരു ചിത്രം ഒരു ബേസ്64 ജി. ഐ. എഫ് ഇടുകയാണെങ്കിൽ <code>src</code> യഥാർത്ഥ യുആർഎൽ മാറ്റിവയ്ക്കുന്നു <code>data-src</code>സ്ക്രോളിംഗിന് മുമ്പ് ഫിൽട്ടർ ചെയ്യുന്നത് യഥാർത്ഥ ഫോട്ടോകൾ ഡ്രോപ്പ് ചെയ്യുന്നു. ആദ്യം സ്ക്രോൾ ചെയ്യുക അല്ലെങ്കിൽ ഉപയോഗിക്കുക <a href="/ml/chrome-extension" style="color: #38bdf8;">ഞങ്ങളുടെ ബ്രൌസർ എക്സ്റ്റെൻഷൻ</a> കാലതാമസം വരുത്തിയ യു. ആർ. എല്ലുകൾ പരിഹരിക്കാൻ.</li>
+      <li><strong>വലിയ സിഎസ്എസ് സ്പ്രൈറ്റ് ഷീറ്റുകൾഃ</strong> മൾട്ടി-ഐക്കൺ സ്പ്രൈറ്റ് പിഎൻജികൾക്ക് അളക്കാൻ കഴിയും <code>480&times;240px</code> തൂക്കം <code>35 KB</code>ഇതിന് ഫയൽനാമം ഒഴിവാക്കലുകൾ ചേർക്കുക <code>sprite</code> ഒപ്പം <code>icon-set</code>.</li>
+      <li><strong>ആന്തരിക വലിപ്പമില്ലാത്ത ഇൻലൈൻ എസ്. വി. ജികൾഃ</strong> ഇൻലൈൻ അളക്കുക <code>&lt;svg&gt;</code> ഉള്ള ഘടകങ്ങൾ <code>getBoundingClientRect()</code> വെക്റ്ററുകൾ അകത്തേക്ക് ഒഴിവാക്കുക <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code>, അല്ലെങ്കിൽ <code>aria-hidden="true"</code>.</li>
+      <li><strong>അൾട്രാ വൈഡ് ഹീറോ ബാനറുകൾഃ</strong> പനോരമിക് ഹെഡറുകൾക്ക് ഒരു പരിധി കവിയാൻ കഴിയും <code>6:1</code> അനുപാതം; നിങ്ങളുടെ വീക്ഷണ അനുപാത പരിധി ഉയർത്തുക <code>8:1</code> അല്ലെങ്കിൽ <code>10:1</code> പൂർണ്ണ രക്തമുള്ള ബാനറുകൾ ആർക്കൈവ് ചെയ്യുമ്പോൾ.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ശുപാർശ ചെയ്ത സ്ഥിരസ്ഥിതി മുൻകൂർ സെറ്റ്</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">സംയോജിപ്പിക്കുക. <code>minWidth &gt;= 200px</code>, <code>minHeight &gt;= 200px</code>, കൂടാതെ <code>minFileSize &gt;= 10 KB</code>, തടയുമ്പോൾ <code>.ico</code>, <code>data:</code> യുആർഐകളും അനലിറ്റിക്സ് ഹോസ്റ്റുകളും. ഇത് 98 ശതമാനത്തിലധികം യുഐ ക്രോം, ട്രാക്കിംഗ് പിക്സലുകൾ എന്നിവ വൃത്തിയായി നീക്കംചെയ്യുന്നു.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>വെബ്സൈറ്റ് ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും ഫിൽട്ടർ ചെയ്യുന്ന ഏറ്റവും കുറഞ്ഞ ഇമേജ് അളവുകൾ ഏതാണ്?</summary>
+        <p>എഡിറ്റോറിയൽ ലഘുചിത്രങ്ങളും ഉൽപ്പന്ന ഫോട്ടോഗ്രാഫിയും കേടുകൂടാതെ സൂക്ഷിക്കുമ്പോൾ ഏറ്റവും കുറഞ്ഞ സ്വാഭാവിക വീതിയും ഏറ്റവും കുറഞ്ഞ സ്വാഭാവിക ഉയരവും 150പിഎക്സ്-200പിഎക്സ് ആയി സജ്ജീകരിക്കുന്നത് എല്ലാ 1x1 ട്രാക്കിംഗ് പിക്സലുകളും 16പിഎക്സ്-48പിഎക്സ് നാവിഗേഷൻ ഐക്കണുകളും ചെറിയ റേറ്റിംഗ് ബാഡ്ജുകളും നീക്കം ചെയ്യുന്നു.</p>
+      </details>
+      <details>
+        <summary>ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുന്നതിന് മുമ്പ് ഒരു 1x1 ട്രാക്കിംഗ് പിക്സൽ എനിക്ക് എങ്ങനെ തിരിച്ചറിയാൻ കഴിയും?</summary>
+        <p>ഡോമിൽ ചിത്രത്തിന്റെ സ്വാഭാവിക വീതിയും സ്വാഭാവിക ഉയരവും പരിശോധിക്കുക (രണ്ടും 1 അല്ലെങ്കിൽ 0 ന് തുല്യമാണ്), ഡെവ്ടൂൾസ് നെറ്റ്വർക്കിലെ പ്രതികരണ വലുപ്പം പരിശോധിക്കുക (സാധാരണയായി 1 കെബിയിൽ താഴെ), കൂടാതെ അനലിറ്റിക്സ് എൻഡ് പോയിന്റുകളായ/ട്രാ,/ശേഖരിക്കുക, doubleclick.net, അല്ലെങ്കിൽ google-analytics.com എന്നിവ കാണുക.</p>
+      </details>
+      <details>
+        <summary>അലസമായ വെബ്സൈറ്റുകൾക്ക് 1x1 പ്ലേസ്ഹോൾഡർ ജിഐഎഫുകൾ മാത്രമേ ഉള്ളൂ എന്ന് തോന്നുന്നത് എന്തുകൊണ്ടാണ്?</summary>
+        <p>പല സൈറ്റുകളും എസ്ആർസി ആട്രിബ്യൂട്ടിൽ 1x1 ബേസ്64 ജിഐഎഫ് സ്റ്റബ് സ്ഥാപിക്കുകയും ഡാറ്റ-എസ്ആർസി അല്ലെങ്കിൽ ഇന്റർസെക്ഷൻ ഒബ്സർവർ കോൾബാക്കിനുള്ളിൽ യഥാർത്ഥ ഉയർന്ന റെസല്യൂഷൻ യുആർഎൽ മാറ്റിവയ്ക്കുകയും ചെയ്യുന്നു. നിങ്ങളുടെ ഡൈമെൻഷൻ ഫിൽട്ടർ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് എല്ലായ്പ്പോഴും പേജിലൂടെ സ്ക്രോൾ ചെയ്യുക അല്ലെങ്കിൽ അലസമായ ആട്രിബ്യൂട്ടുകൾ ഹൈഡ്രേറ്റ് ചെയ്യുക.</p>
+      </details>
+      <details>
+        <summary>വലിയ എസ്വിജി ചിത്രീകരണങ്ങളോ ലോഗോകളോ സൂക്ഷിക്കുമ്പോൾ എനിക്ക് ഐക്കണുകൾ ഫിൽട്ടർ ചെയ്യാൻ കഴിയുമോ?</summary>
+        <p>അതെ. റെൻഡർ ചെയ്ത ബൌണ്ടിംഗ് ബോക്സ് അളവുകൾ ഉപയോഗിച്ച് ഇൻലൈൻ, എക്സ്റ്റേണൽ എസ്. വി. ജികൾ അളക്കുക (ഉദാഹരണത്തിന്, എസ്. വി. ജികൾ&gt; = 200 പിഎക്സ് വീതി നിലനിർത്തുക) കൂടാതെ ബട്ടൺ, നാവ് അല്ലെങ്കിൽ ഏരിയ-ഹിഡൻ യുഐ കണ്ടെയ്നറുകൾക്കുള്ളിൽ സ്ഥിതിചെയ്യുന്ന വെക്റ്ററുകൾ ഒഴിവാക്കുക.</p>
+      </details>
+      <details>
+        <summary>ഒരു എക്സ്റ്റെൻഷൻ ഇല്ലാതെ ക്രോം ഡെവ്ടൂൾസ് നെറ്റ്വർക്കിലെ ട്രാക്കിംഗ് പിക്സലുകൾ ഞാൻ എങ്ങനെ ഒഴിവാക്കും?</summary>
+        <p>നെറ്റ്വർക്ക് പാനൽ തുറക്കുക, ഐഎംജി ഫിൽട്ടറിൽ ക്ലിക്കുചെയ്യുക, ചെറിയ ബീക്കണുകളും ടെലിമെട്രി അഭ്യർത്ഥനകളും മറയ്ക്കാൻ-ഡൊമെയ്ൻഃ *. ഗൂഗിൾ-analytics.com-ഡൊമെയ്ൻഃ www.facebook.com പോലുള്ള നെഗറ്റീവ് ഡൊമെയ്ൻ ഫിൽട്ടറുകൾക്കൊപ്പം വലിയ-10കെ എന്ന് ടൈപ്പ് ചെയ്യുക.</p>
+      </details>
+      <details>
+        <summary>ഫയൽ വലിപ്പം അനുസരിച്ച് മാത്രം ഫിൽട്ടർ ചെയ്യുന്നത് എല്ലാ യുഐ ഐക്കണുകളും നീക്കം ചെയ്യുന്നുണ്ടോ?</summary>
+        <p>സാധാരണയായി, ചെറിയ 1 കെബി-4 കെബി ഐക്കണുകൾക്ക് അതെ, എന്നാൽ ഉയർന്ന റെസല്യൂഷനുള്ള പിഎൻജി സ്പ്രൈറ്റ് ഷീറ്റുകളോ അമർത്തപ്പെടാത്ത 3x റെറ്റിന ബാഡ്ജുകളോ 15 കെബിയിൽ കവിയാൻ കഴിയും.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

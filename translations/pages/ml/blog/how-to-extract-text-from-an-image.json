@@ -1,0 +1,2248 @@
+{
+  "routePath": "/blog/how-to-extract-text-from-an-image",
+  "sourceFile": "blog/how-to-extract-text-from-an-image.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "2a3b93239cb53b0093da4b617f20ad875ae1a7c751a9607b2eb768dccce74be2",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-24",
+  "createdAt": "2026-12-24T06:56:25.473Z",
+  "updatedAt": "2026-12-24T06:59:10.911Z",
+  "segments": {
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ടീം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 മിനിറ്റ് വായിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "how to extract text from an image",
+      "translatedText": "ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "ഉള്ളടക്ക പട്ടിക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " into ",
+      "translatedText": " അകത്തേക്ക് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "\n      Understanding ",
+      "translatedText": "\n      മനസ്സിലാക്കൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "how to extract text from an image",
+      "translatedText": "ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Click the ",
+      "translatedText": "ക്ലിക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Preview",
+      "translatedText": "പ്രിവ്യൂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": ", or ",
+      "translatedText": ", അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "ImageMaster Chrome Extension",
+      "translatedText": "ഇമേജ്മാസ്റ്റർ ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "reuse images from old worksheets for a new quiz",
+      "translatedText": "ഒരു പുതിയ ക്വിസിനായി പഴയ വർക്ക്ഷീറ്റുകളിൽ നിന്നുള്ള ചിത്രങ്ങൾ വീണ്ടും ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "ഏറ്റവും മികച്ചത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Extract Text from an Image Using Free OCR Tools (2026) | imagedownloader.org",
+      "translatedText": "സൌജന്യ ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം (2026) | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Discover how to extract text from an image accurately using free OCR tools, browser workflows, and Python Tesseract scripts for scans and screenshots.",
+      "translatedText": "സ്കാനുകൾക്കും സ്ക്രീൻഷോട്ടുകൾക്കുമായി സൌജന്യ ഒസിആർ ടൂളുകൾ, ബ്രൌസർ വർക്ക്ഫ്ലോകൾ, പൈത്തൺ ടെസ്സെറാക്റ്റ് സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ കൃത്യമായി വേർതിരിച്ചെടുക്കാമെന്ന് കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Extract Text from an Image Using Free OCR Tools (2026)",
+      "translatedText": "സൌജന്യ ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Discover how to extract text from an image accurately using free OCR tools, browser workflows, and Python Tesseract scripts for scans and screenshots.",
+      "translatedText": "സ്കാനുകൾക്കും സ്ക്രീൻഷോട്ടുകൾക്കുമായി സൌജന്യ ഒസിആർ ടൂളുകൾ, ബ്രൌസർ വർക്ക്ഫ്ലോകൾ, പൈത്തൺ ടെസ്സെറാക്റ്റ് സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ കൃത്യമായി വേർതിരിച്ചെടുക്കാമെന്ന് കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Extract Text from an Image Using Free OCR Tools (2026)",
+      "translatedText": "സൌജന്യ ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Discover how to extract text from an image accurately using free OCR tools, browser workflows, and Python Tesseract scripts for scans and screenshots.",
+      "translatedText": "സ്കാനുകൾക്കും സ്ക്രീൻഷോട്ടുകൾക്കുമായി സൌജന്യ ഒസിആർ ടൂളുകൾ, ബ്രൌസർ വർക്ക്ഫ്ലോകൾ, പൈത്തൺ ടെസ്സെറാക്റ്റ് സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ കൃത്യമായി വേർതിരിച്ചെടുക്കാമെന്ന് കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "how to extract text from an image, image to text ocr, copy text from screenshot, extract text from jpg png, python tesseract ocr, convert photo to editable text",
+      "translatedText": "ഒരു ഇമേജിൽ നിന്ന് ടെക്സ്റ്റ് എങ്ങനെ എക്സ്ട്രാക്റ്റ് ചെയ്യാം, ഇമേജിലേക്ക് ടെക്സ്റ്റ് ഒസിആർ, സ്ക്രീൻഷോട്ടിൽ നിന്ന് ടെക്സ്റ്റ് കോപ്പി ചെയ്യുക, ജെപിജി പിഎൻജിയിൽ നിന്ന് ടെക്സ്റ്റ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക, പൈത്തൺ ടെസെറാക്റ്റ് ഒസിആർ, ഫോട്ടോയെ എഡിറ്റബിൾ ടെക്സ്റ്റിലേക്ക് പരിവർത്തനം ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Text from an Image Using Free OCR Tools (2026)",
+      "translatedText": "സൌജന്യ ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Discover how to extract text from an image accurately using free OCR tools, browser workflows, and Python Tesseract scripts for scans and screenshots.",
+      "translatedText": "സ്കാനുകൾക്കും സ്ക്രീൻഷോട്ടുകൾക്കുമായി സൌജന്യ ഒസിആർ ടൂളുകൾ, ബ്രൌസർ വർക്ക്ഫ്ലോകൾ, പൈത്തൺ ടെസ്സെറാക്റ്റ് സ്ക്രിപ്റ്റുകൾ എന്നിവ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ കൃത്യമായി വേർതിരിച്ചെടുക്കാമെന്ന് കണ്ടെത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Text from an Image",
+      "translatedText": "ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Extract Text from an Image Using OCR",
+      "translatedText": "ഒസിആർ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Download the Highest-Resolution Image Available",
+      "translatedText": "ലഭ്യമായ ഏറ്റവും ഉയർന്ന റെസല്യൂഷനുള്ള ചിത്രം ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step workflows to convert screenshots, scanned worksheets, receipts, and web graphics into clean editable text.",
+      "translatedText": "സ്ക്രീൻഷോട്ടുകൾ, സ്കാൻ ചെയ്ത വർക്ക്ഷീറ്റുകൾ, രസീതുകൾ, വെബ് ഗ്രാഫിക്സ് എന്നിവ ശുദ്ധമായ എഡിറ്റബിൾ ടെക്സ്റ്റായി പരിവർത്തനം ചെയ്യുന്നതിനുള്ള ഘട്ടം ഘട്ടമായുള്ള വർക്ക്ഫ്ലോകൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pre-Process Contrast and Orientation",
+      "translatedText": "പ്രീ-പ്രോസസ്സ് കോൺട്രാസ്റ്റും ഓറിയന്റേഷനും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Extract the crispest source image rather than a compressed thumbnail so character edges stay sharp for OCR recognition.",
+      "translatedText": "ഒസിആർ തിരിച്ചറിയലിനായി പ്രതീകങ്ങളുടെ അരികുകൾ മൂർച്ചയുള്ളതായിരിക്കാൻ കംപ്രസ് ചെയ്ത ലഘുചിത്രത്തേക്കാൾ മികച്ച ഉറവിട ചിത്രം വേർതിരിച്ചെടുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Rotate skewed scans upright, crop out noisy borders, and boost text-to-background contrast if the photo was taken in dim lighting.",
+      "translatedText": "സ്ക്യൂഡ് സ്കാനുകൾ നേരെ തിരിക്കുക, ശബ്ദമുള്ള ബോർഡറുകൾ ക്രോപ്പ് ചെയ്യുക, മങ്ങിയ വെളിച്ചത്തിലാണ് ഫോട്ടോ എടുത്തതെങ്കിൽ ടെക്സ്റ്റ്-ടു-ബാക്ക്ഗ്രൌണ്ട് കോൺട്രാസ്റ്റ് വർദ്ധിപ്പിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Run Built-In OS OCR or Batch Tesseract",
+      "translatedText": "ബിൽറ്റ്-ഇൻ ഒഎസ് ഒസിആർ അല്ലെങ്കിൽ ബാച്ച് ടെസ്സെറാക്റ്റ് പ്രവർത്തിപ്പിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Proofread Symbols and Formatting",
+      "translatedText": "പ്രൂഫ് റീഡ് ചിഹ്നങ്ങളും ഫോർമാറ്റിംഗും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Use Live Text on macOS/iOS, Snipping Tool Text Actions on Windows, Google Drive OCR, or Tesseract for multi-image folders.",
+      "translatedText": "മാക്ഒഎസ്/ഐഒഎസ് എന്നിവയിൽ ലൈവ് ടെക്സ്റ്റ്, വിൻഡോസിൽ സ്നിപ്പിംഗ് ടൂൾ ടെക്സ്റ്റ് ആക്ഷൻസ്, മൾട്ടി-ഇമേജ് ഫോൾഡറുകൾക്കായി ഗൂഗിൾ ഡ്രൈവ് ഒസിആർ അല്ലെങ്കിൽ ടെസ്സെറാക്റ്റ് എന്നിവ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Verify numbers, punctuation, and columns before pasting the extracted text into documents, quizzes, or spreadsheets.",
+      "translatedText": "വേർതിരിച്ചെടുത്ത വാചകം പ്രമാണങ്ങളിലോ ക്വിസുകളിലോ സ്പ്രെഡ്ഷീറ്റുകളിലോ ഒട്ടിക്കുന്നതിന് മുമ്പ് സംഖ്യകൾ, വിരാമചിഹ്നങ്ങൾ, നിരകൾ എന്നിവ പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is the easiest free way to extract text from an image?",
+      "translatedText": "ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം വേർതിരിച്ചെടുക്കാനുള്ള ഏറ്റവും എളുപ്പമാർഗ്ഗം ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Why does OCR misread letters or numbers in downloaded web images?",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഒസിആർ ഡൌൺലോഡ് ചെയ്ത വെബ് ചിത്രങ്ങളിലെ അക്ഷരങ്ങളോ അക്കങ്ങളോ തെറ്റായി വായിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "On Windows 11 use Snipping Tool Text Actions, on macOS or iPhone select text directly inside Preview or Photos with Live Text, or upload the image to Google Drive and open it with Google Docs to convert it automatically.",
+      "translatedText": "വിൻഡോസ് 11-ൽ സ്നിപ്പിംഗ് ടൂൾ ടെക്സ്റ്റ് ആക്ഷൻസ് ഉപയോഗിക്കുക, മാക്ഒഎസ് അല്ലെങ്കിൽ ഐഫോണിൽ ലൈവ് ടെക്സ്റ്റിനൊപ്പം പ്രിവ്യൂ അല്ലെങ്കിൽ ഫോട്ടോകൾക്കുള്ളിൽ നേരിട്ട് ടെക്സ്റ്റ് തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ചിത്രം ഗൂഗിൾ ഡ്രൈവിലേക്ക് അപ്ലോഡ് ചെയ്യുക, അത് യാന്ത്രികമായി പരിവർത്തനം ചെയ്യുന്നതിന് ഗൂഗിൾ ഡോക്സ് ഉപയോഗിച്ച് തുറക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Can I extract text from hundreds of images at once?",
+      "translatedText": "എനിക്ക് ഒരേസമയം നൂറുകണക്കിന് ചിത്രങ്ങളിൽ നിന്ന് വാചകം വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Low-resolution thumbnails, heavy JPEG compression artifacts around letters, rotated pages, and low-contrast backgrounds confuse character segmentation. Downloading the full-size original image dramatically improves accuracy.",
+      "translatedText": "കുറഞ്ഞ റെസല്യൂഷനുള്ള ലഘുചിത്രങ്ങൾ, അക്ഷരങ്ങൾക്ക് ചുറ്റുമുള്ള കനത്ത ജെപിഇജി കംപ്രഷൻ ആർട്ടിഫാക്റ്റുകൾ, തിരിഞ്ഞ പേജുകൾ, കുറഞ്ഞ വൈരുദ്ധ്യമുള്ള പശ്ചാത്തലങ്ങൾ എന്നിവ അക്ഷര വിഭജനത്തെ ആശയക്കുഴപ്പത്തിലാക്കുന്നു. പൂർണ്ണ വലുപ്പത്തിലുള്ള യഥാർത്ഥ ചിത്രം ഡൌൺലോഡ് ചെയ്യുന്നത് കൃത്യത ഗണ്യമായി മെച്ചപ്പെടുത്തുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Does OCR work on handwritten notes and old scanned worksheets?",
+      "translatedText": "കൈയ്യെഴുത്ത് കുറിപ്പുകളിലും പഴയ സ്കാൻ ചെയ്ത വർക്ക്ഷീറ്റുകളിലും ഒസിആർ പ്രവർത്തിക്കുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. You can bulk-download all images from a webpage or PDF into a folder first, then loop over the folder with Tesseract OCR in Python or CLI to export every image into text or CSV files.",
+      "translatedText": "അതെ. നിങ്ങൾക്ക് ഒരു വെബ്പേജിൽ നിന്നോ പിഡിഎഫിൽ നിന്നോ എല്ലാ ചിത്രങ്ങളും ആദ്യം ഒരു ഫോൾഡറിലേക്ക് ബൾക്ക്-ഡൌൺലോഡ് ചെയ്യാം, തുടർന്ന് എല്ലാ ചിത്രങ്ങളും ടെക്സ്റ്റിലേക്കോ സിഎസ്വി ഫയലുകളിലേക്കോ എക്സ്പോർട്ട് ചെയ്യുന്നതിന് പൈത്തണിലോ സിഎൽഐയിലോ ടെസെറാക്റ്റ് ഒസിആർ ഉപയോഗിച്ച് ഫോൾഡറിലൂടെ ലൂപ്പ് ചെയ്യാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Modern vision OCR models read clear print and neat handwriting well, though cursive or faint pencil marks still require manual proofreading. Printed worksheets and screenshots achieve over 98% accuracy when crisp.",
+      "translatedText": "ആധുനിക വിഷൻ ഒസിആർ മോഡലുകൾ വ്യക്തമായ പ്രിന്റും വൃത്തിയുള്ള കൈയക്ഷരവും നന്നായി വായിക്കുന്നു, എന്നിരുന്നാലും കർസീവ് അല്ലെങ്കിൽ മങ്ങിയ പെൻസിൽ അടയാളങ്ങൾക്ക് ഇപ്പോഴും മാനുവൽ പ്രൂഫ് റീഡിംഗ് ആവശ്യമാണ്. അച്ചടിച്ച വർക്ക്ഷീറ്റുകളും സ്ക്രീൻഷോട്ടുകളും വ്യക്തമാകുമ്പോൾ 98 ശതമാനത്തിലധികം കൃത്യത കൈവരിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Is image-to-text OCR helpful for website accessibility audits?",
+      "translatedText": "വെബ്സൈറ്റ് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്ക് ഇമേജ്-ടു-ടെക്സ്റ്റ് ഒസിആർ സഹായകരമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "How can I extract text from confidential images without cloud uploads?",
+      "translatedText": "ക്ലൌഡ് അപ്ലോഡുകളില്ലാതെ രഹസ്യാത്മക ചിത്രങ്ങളിൽ നിന്ന് എനിക്ക് എങ്ങനെ വാചകം വേർതിരിച്ചെടുക്കാൻ കഴിയും?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Auditing infographics or banners that contain baked-in text helps teams write accurate alt attributes and replace text-in-images with semantic HTML.",
+      "translatedText": "അതെ. ബേക്ക്ഡ്-ഇൻ ടെക്സ്റ്റ് അടങ്ങിയ ഇൻഫോഗ്രാഫിക്സ് അല്ലെങ്കിൽ ബാനറുകൾ ഓഡിറ്റ് ചെയ്യുന്നത് ടീമുകളെ കൃത്യമായ ആൾട്ട് ആട്രിബ്യൂട്ടുകൾ എഴുതാനും ടെക്സ്റ്റ്-ഇൻ-ഇമേജുകൾ സെമാന്റിക് എച്ച്ടിഎംഎൽ ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കാനും സഹായിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "OCR &amp; Productivity &bull; imagedownloader.org",
+      "translatedText": "ഒസിആറും ഉൽപ്പാദനക്ഷമതയും imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Extract Text from an Image Using Free OCR Tools (2026)",
+      "translatedText": "സൌജന്യ ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: How to Extract Text from an Image",
+      "translatedText": "പെട്ടെന്നുള്ള ഉത്തരംഃ ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Use offline on-device OCR tools such as Windows 11 Snipping Tool, Apple Live Text on macOS, Microsoft PowerToys Text Extractor, or local Python Tesseract scripts so files never leave your device.",
+      "translatedText": "വിൻഡോസ് 11 സ്നിപ്പിംഗ് ടൂൾ, മാക്ഒഎസിലെ ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ്, മൈക്രോസോഫ്റ്റ് പവർടോയ്സ് ടെക്സ്റ്റ് എക്സ്ട്രാക്ടർ അല്ലെങ്കിൽ ലോക്കൽ പൈത്തൺ ടെസെറാക്ട് സ്ക്രിപ്റ്റുകൾ പോലുള്ള ഓഫ്ലൈൻ ഓൺ-ഡിവൈസ് ഒസിആർ ടൂളുകൾ ഉപയോഗിക്കുക, അങ്ങനെ ഫയലുകൾ ഒരിക്കലും നിങ്ങളുടെ ഉപകരണത്തിൽ നിന്ന് പുറത്തുപോകില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      The fastest way to learn ",
+      "translatedText": "\n      പഠിക്കാനുള്ള ഏറ്റവും വേഗതയേറിയ മാർഗം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": " depends on volume: for single screenshots, use ",
+      "translatedText": " വോള്യത്തെ ആശ്രയിച്ചിരിക്കുന്നുഃ ഒറ്റ സ്ക്രീൻഷോട്ടുകൾക്ക്, ഉപയോഗിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Windows Snipping Tool (Text Actions)",
+      "translatedText": "വിൻഡോസ് സ്നിപ്പിംഗ് ടൂൾ (ടെക്സ്റ്റ് പ്രവർത്തനങ്ങൾ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Apple Live Text",
+      "translatedText": "ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": " in Preview/Photos, or ",
+      "translatedText": " പ്രിവ്യൂ/ഫോട്ടോകളിൽ, അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Google Lens",
+      "translatedText": "ഗൂഗിൾ ലെൻസ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": " first, then run batch OCR with ",
+      "translatedText": " ആദ്യം ബാച്ച് ഒ. സി. ആർ. ഉപയോഗിച്ച് പ്രവർത്തിപ്പിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Google Docs",
+      "translatedText": "ഗൂഗിൾ ഡോക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": ". For dozens of web graphics, diagrams, or scanned worksheets, bulk download the sharp full-resolution files using ",
+      "translatedText": "ഡസൻ കണക്കിന് വെബ് ഗ്രാഫിക്സ്, ഡയഗ്രമുകൾ, അല്ലെങ്കിൽ സ്കാൻ ചെയ്ത വർക്ക്ഷീറ്റുകൾ എന്നിവയ്ക്കായി, മൂർച്ചയുള്ള ഫുൾ റെസല്യൂഷൻ ഫയലുകൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Tesseract OCR",
+      "translatedText": "ടെസെറാക്റ്റ് ഒസിആർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "1. Why Source Image Quality Decides OCR Accuracy",
+      "translatedText": "1. എന്തുകൊണ്ടാണ് സ്രോതസ്സുകളിൽ നിന്നുള്ള ചിത്രങ്ങളുടെ ഗുണനിലവാരം ഒസിആർ കൃത്യത നിർണ്ണയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "2. Method 1: Built-In OS Tools (Windows, Mac, iPhone &amp; Android)",
+      "translatedText": "2. രീതി 1: അന്തർനിർമ്മിത ഒഎസ് ഉപകരണങ്ങൾ (വിൻഡോസ്, മാക്, ഐഫോൺ, ആൻഡ്രോയിഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "3. Method 2: Google Docs &amp; Google Lens (Multi-Column &amp; Foreign Languages)",
+      "translatedText": "3. രീതി 2: ഗൂഗിൾ ഡോക്സും ഗൂഗിൾ ലെൻസും (ഒന്നിലധികം നിരകളും വിദേശ ഭാഷകളും)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "5. Method 4: Batch Image-to-Text Automation with Python &amp; Tesseract",
+      "translatedText": "5. രീതി 4: പൈത്തണും ടെസ്സെറാക്ടും ഉപയോഗിച്ച് ബാച്ച് ഇമേജ്-ടു-ടെക്സ്റ്റ് ഓട്ടോമേഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "4. Method 3: Extracting Text from Webpage Infographics &amp; PDFs",
+      "translatedText": "4. രീതി 3: വെബ്പേജ് ഇൻഫോഗ്രാഫിക്സിൽ നിന്നും പിഡിഎഫുകളിൽ നിന്നും വാചകം വേർതിരിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "6. OCR Tool Comparison Matrix",
+      "translatedText": "6. ഒസിആർ ടൂൾ കംപാരിസൺ മാട്രിക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "1. Why Source Image Quality Decides OCR Accuracy",
+      "translatedText": "1. എന്തുകൊണ്ടാണ് സ്രോതസ്സുകളിൽ നിന്നുള്ള ചിത്രങ്ങളുടെ ഗുണനിലവാരം ഒസിആർ കൃത്യത നിർണ്ണയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "7. Five Preprocessing Tricks to Push OCR Accuracy Above 99%",
+      "translatedText": "7. ഒ. സി. ആറിൻറെ കൃത്യത 99 ശതമാനത്തിന് മുകളിൽ എത്തിക്കുന്നതിനുള്ള അഞ്ച് പ്രീപ്രോസസ്സിംഗ് തന്ത്രങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": ", misread ",
+      "translatedText": ", തെറ്റായി വായിച്ചു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " as ",
+      "translatedText": " എന്ന നിലയിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "\n      Optical Character Recognition (OCR) works by locating lines of contrast, segmenting individual glyphs, and predicting characters against trained language models. Whenever people complain that an OCR tool turned ",
+      "translatedText": "\n      ഒപ്റ്റിക്കൽ ക്യാരക്ടർ റെക്കഗ്നിഷൻ (ഒസിആർ) കോൺട്രാസ്റ്റ് ലൈനുകൾ കണ്ടെത്തുന്നതിലൂടെയും വ്യക്തിഗത ഗ്ലിഫുകൾ വിഭജിക്കുന്നതിലൂടെയും പരിശീലനം ലഭിച്ച ഭാഷാ മോഡലുകൾക്കെതിരെ പ്രതീകങ്ങൾ പ്രവചിക്കുന്നതിലൂടെയും പ്രവർത്തിക്കുന്നു. ഒരു ഒസിആർ ഉപകരണം മാറിയെന്ന് ആളുകൾ പരാതിപ്പെടുമ്പോഴെല്ലാം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": ", or output garbled symbols, the bottleneck is almost always the input file rather than the OCR software itself.\n    ",
+      "translatedText": ", അല്ലെങ്കിൽ ഔട്ട്പുട്ട് ഗാർബിൾഡ് ചിഹ്നങ്ങൾ, തടസ്സം മിക്കവാറും എല്ലായ്പ്പോഴും ഒസിആർ സോഫ്റ്റ്വെയറിനേക്കാൾ ഇൻപുട്ട് ഫയലാണ്.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "\n      Three visual artifacts destroy accuracy before OCR even begins:\n    ",
+      "translatedText": "\n      ഒസിആർ ആരംഭിക്കുന്നതിന് മുമ്പ് മൂന്ന് ദൃശ്യ കരകൌശല വസ്തുക്കൾ കൃത്യത നശിപ്പിക്കുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Saving thumbnails instead of originals:",
+      "translatedText": "ഒറിജിനലുകൾക്ക് പകരം ലഘുചിത്രങ്ങൾ സൂക്ഷിക്കുന്നുഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " before running OCR.",
+      "translatedText": " ഒസിആർ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Small 350px previews reduce letter height below 12 pixels, leaving too few samples to distinguish punctuation or serifs. Review our guide on ",
+      "translatedText": " ചെറിയ 350പിഎക്സ് പ്രിവ്യൂകൾ അക്ഷരങ്ങളുടെ ഉയരം 12 പിക്സലിൽ താഴെയാക്കുന്നു, ഇത് വിരാമചിഹ്നങ്ങളോ സെരിഫുകളോ വേർതിരിച്ചറിയാൻ വളരെ കുറച്ച് സാമ്പിളുകൾ അവശേഷിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "JPEG mosquito noise:",
+      "translatedText": "ജെ. പി. ഇ. ജി കൊതുകിൻറെ ശബ്ദംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "Skewed angles and shadows:",
+      "translatedText": "വളഞ്ഞ കോണുകളും നിഴലുകളുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": " Aggressive JPG compression adds speckled halos around sharp black text on white paper. Always prefer PNG or full-resolution originals when capturing text graphics.",
+      "translatedText": " ആക്രമണാത്മക ജെപിജി കംപ്രഷൻ വെളുത്ത പേപ്പറിൽ മൂർച്ചയുള്ള കറുത്ത വാചകത്തിന് ചുറ്റും സ്പെക്ക്ഡ് ഹാലോസ് ചേർക്കുന്നു. ടെക്സ്റ്റ് ഗ്രാഫിക്സ് പിടിച്ചെടുക്കുമ്പോൾ എല്ലായ്പ്പോഴും പിഎൻജി അല്ലെങ്കിൽ ഫുൾ റെസല്യൂഷൻ ഒറിജിനലുകൾ തിരഞ്ഞെടുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " Smartphone photos of printed pages curved over a book spine confuse line-detection algorithms unless straightened first.",
+      "translatedText": " അച്ചടിച്ച പേജുകളുടെ സ്മാർട്ട്ഫോൺ ഫോട്ടോകൾ ഒരു പുസ്തകത്തിന്റെ നട്ടെല്ലിനു മുകളിൽ വളഞ്ഞിരിക്കുന്നത് ആദ്യം നേരെയാക്കിയില്ലെങ്കിൽ ലൈൻ ഡിറ്റക്ഷൻ അൽഗോരിതങ്ങളെ ആശയക്കുഴപ്പത്തിലാക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "2. Method 1: Built-In OS Tools (Windows, Mac, iPhone &amp; Android)",
+      "translatedText": "2. രീതി 1: അന്തർനിർമ്മിത ഒഎസ് ഉപകരണങ്ങൾ (വിൻഡോസ്, മാക്, ഐഫോൺ, ആൻഡ്രോയിഡ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": " reliably therefore starts with grabbing the crispest original image asset available.\n    ",
+      "translatedText": " അതിനാൽ ലഭ്യമായ ഏറ്റവും മികച്ച യഥാർത്ഥ ഇമേജ് അസറ്റ് പിടിച്ചെടുക്കുന്നതിലൂടെയാണ് വിശ്വസനീയമായി ആരംഭിക്കുന്നത്.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Windows 11: Snipping Tool &amp; PowerToys Text Extractor",
+      "translatedText": "വിൻഡോസ് 11: സ്നിപ്പിംഗ് ടൂളും പവർടോയിസ് ടെക്സ്റ്റ് എക്സ്ട്രാക്ടറും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Open any saved image or capture a screen region with ",
+      "translatedText": "സംരക്ഷിച്ച ഏതെങ്കിലും ചിത്രം തുറക്കുക അല്ലെങ്കിൽ ഒരു സ്ക്രീൻ പ്രദേശം പിടിച്ചെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "\n      You no longer need sketchy ad-filled converter websites for everyday screenshots or saved photos. Modern operating systems run fast, private, on-device OCR natively:\n    ",
+      "translatedText": "\n      ദൈനംദിന സ്ക്രീൻഷോട്ടുകൾക്കോ സേവ് ചെയ്ത ഫോട്ടോകൾക്കോ നിങ്ങൾക്ക് സ്കെച്ചി പരസ്യം നിറച്ച കൺവെർട്ടർ വെബ്സൈറ്റുകൾ ആവശ്യമില്ല. ആധുനിക ഓപ്പറേറ്റിംഗ് സിസ്റ്റങ്ങൾ വേഗത്തിലും സ്വകാര്യമായും ഓൺ-ഡിവൈസ് ഒസിആർ പ്രാദേശികമായി പ്രവർത്തിപ്പിക്കുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Snipping Tool",
+      "translatedText": "സ്നിപ്പിംഗ് ടൂൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Text Actions",
+      "translatedText": "വാചകപ്രവർത്തനങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Copy all text",
+      "translatedText": "എല്ലാ വാചകവും പകർത്തുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " icon in the toolbar. Snipping Tool highlights every recognized line and lets you click ",
+      "translatedText": " ടൂൾബാറിലെ ഐക്കൺ. സ്നിപ്പിംഗ് ടൂൾ എല്ലാ അംഗീകൃത വരികളും ഹൈലൈറ്റ് ചെയ്യുകയും ക്ലിക്ക് ചെയ്യാൻ നിങ്ങളെ അനുവദിക്കുകയും ചെയ്യുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " or drag-select specific paragraphs.",
+      "translatedText": " അല്ലെങ്കിൽ നിർദ്ദിഷ്ട ഖണ്ഡികകൾ വലിച്ചിടുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " using Microsoft PowerToys ",
+      "translatedText": " മൈക്രോസോഫ്റ്റ് പവർടോയ്സ് ഉപയോഗിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Need instant OCR over any paused video, PDF viewer, or web app? Press ",
+      "translatedText": "താൽക്കാലികമായി നിർത്തിയ ഏതെങ്കിലും വീഡിയോ, പിഡിഎഫ് വ്യൂവർ, അല്ലെങ്കിൽ വെബ് ആപ്പ് എന്നിവയിൽ തൽക്ഷണ ഒസിആർ ആവശ്യമുണ്ടോ? അമർത്തുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Text Extractor",
+      "translatedText": "ടെക്സ്റ്റ് എക്സ്ട്രാക്ടർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": ", drag a rectangle over the text, and it copies straight to your clipboard.",
+      "translatedText": "ടെക്സ്റ്റിന് മുകളിലൂടെ ഒരു ദീർഘചതുരം വലിച്ചിടുക, അത് നേരിട്ട് നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "macOS &amp; iOS: Apple Live Text",
+      "translatedText": "മാക്ഒഎസ് & ഐഒഎസ്ഃ ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Photos",
+      "translatedText": "ചിത്രങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Open the downloaded image in ",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത ചിത്രം തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Safari",
+      "translatedText": "സഫാരി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Highlight and press ",
+      "translatedText": "ഹൈലൈറ്റ് ചെയ്യുകയും അമർത്തുകയും ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Hover your cursor directly over any paragraph in the image—it turns into a standard text I-beam cursor automatically.",
+      "translatedText": "നിങ്ങളുടെ കർസർ ചിത്രത്തിലെ ഏതെങ്കിലും ഖണ്ഡികയ്ക്ക് നേരെ നേരിട്ട് തിരിക്കുക-ഇത് യാന്ത്രികമായി ഒരു സ്റ്റാൻഡേർഡ് ടെക്സ്റ്റ് ഐ-ബീം കർസറായി മാറുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Android: Google Photos &amp; Circle to Search",
+      "translatedText": "ആൻഡ്രോയിഡ്ഃ ഗൂഗിൾ ഫോട്ടോസ് & സർക്കിൾ ടു സെർച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " to copy clean text, or click the Live Text icon in the bottom-right corner on iPhone/iPad to select all text in one tap.",
+      "translatedText": " ശുദ്ധമായ വാചകം പകർത്താൻ, അല്ലെങ്കിൽ ഐഫോൺ/ഐപാഡിൽ ചുവടെ വലത് കോണിലുള്ള ലൈവ് ടെക്സ്റ്റ് ഐക്കണിൽ ക്ലിക്കുചെയ്ത് എല്ലാ വാചകവും ഒറ്റ ടാപ്പിൽ തിരഞ്ഞെടുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n      Open the picture in ",
+      "translatedText": "\n      ചിത്രം തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": ", tap ",
+      "translatedText": ", ടാപ്പ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Google Photos",
+      "translatedText": "ഗൂഗിൾ ഫോട്ടോകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Lens",
+      "translatedText": "ലെൻസ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " at the bottom, and choose ",
+      "translatedText": " താഴെ, എന്നിട്ട് തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Text &rarr; Select all",
+      "translatedText": "ടെക്സ്റ്റ് → എല്ലാം തിരഞ്ഞെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "3. Method 2: Google Docs &amp; Google Lens (Multi-Column &amp; Foreign Languages)",
+      "translatedText": "3. രീതി 2: ഗൂഗിൾ ഡോക്സും ഗൂഗിൾ ലെൻസും (ഒന്നിലധികം നിരകളും വിദേശ ഭാഷകളും)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": ". On supported Android phones, long-pressing the navigation bar triggers Circle to Search, allowing instant text copying from any app screen.\n    ",
+      "translatedText": "പിന്തുണയ്ക്കുന്ന ആൻഡ്രോയിഡ് ഫോണുകളിൽ, നാവിഗേഷൻ ബാർ ദീർഘനേരം അമർത്തുന്നത് സർക്കിൾ ടു സെർച്ച് ട്രിഗർ ചെയ്യുന്നു, ഇത് ഏത് ആപ്പ് സ്ക്രീനിൽ നിന്നും തൽക്ഷണം ടെക്സ്റ്റ് പകർത്താൻ അനുവദിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "\n      When you have scanned textbook pages, multi-language brochures, or complex worksheets with headings and bullet points, Google Drive includes one of the strongest free cloud OCR engines available—hidden inside a simple right-click menu.\n    ",
+      "translatedText": "\n      നിങ്ങൾ പാഠപുസ്തക പേജുകൾ, മൾട്ടി-ലാംഗ്വേജ് ബ്രോഷറുകൾ അല്ലെങ്കിൽ തലക്കെട്ടുകളും ബുള്ളറ്റ് പോയിന്റുകളും ഉള്ള സങ്കീർണ്ണമായ വർക്ക്ഷീറ്റുകൾ സ്കാൻ ചെയ്യുമ്പോൾ, ലളിതമായ റൈറ്റ് ക്ലിക്ക് മെനുവിൽ മറഞ്ഞിരിക്കുന്ന ഏറ്റവും ശക്തമായ സൌജന്യ ക്ലൌഡ് ഒസിആർ എഞ്ചിനുകളിലൊന്ന് ഗൂഗിൾ ഡ്രൈവിൽ ഉൾപ്പെടുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Upload your JPG, PNG, or scanned PDF image to ",
+      "translatedText": "നിങ്ങളുടെ ജെപിജി, പിഎൻജി അല്ലെങ്കിൽ സ്കാൻ ചെയ്ത പിഡിഎഫ് ചിത്രം അപ്ലോഡ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "Google Drive",
+      "translatedText": "ഗൂഗിൾ ഡ്രൈവ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "Right-click the uploaded file and select ",
+      "translatedText": "അപ്ലോഡ് ചെയ്ത ഫയലിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Open with &rarr; Google Docs",
+      "translatedText": "ഗൂഗിൾ ഡോക്സ് ഉപയോഗിച്ച് തുറക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Copy or export the text cleanly as ",
+      "translatedText": "വാചകം വൃത്തിയായി പകർത്തുകയോ കയറ്റുമതി ചെയ്യുകയോ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": ", Markdown, or plain text.",
+      "translatedText": "മാർക്ക്ഡൌൺ അല്ലെങ്കിൽ പ്ലെയിൻ ടെക്സ്റ്റ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Wait a few seconds for Drive to convert the file. Google Docs opens a new document placing the original image at the top followed by all extracted, formatted text directly underneath.",
+      "translatedText": "ഡ്രൈവ് ഫയൽ പരിവർത്തനം ചെയ്യുന്നതിന് കുറച്ച് നിമിഷങ്ങൾ കാത്തിരിക്കുക. ഗൂഗിൾ ഡോക്സ് ഒരു പുതിയ ഡോക്യുമെന്റ് തുറക്കുന്നു, യഥാർത്ഥ ചിത്രം മുകളിൽ വയ്ക്കുന്നു, തുടർന്ന് എല്ലാ വേർതിരിച്ചെടുത്ത, ഫോർമാറ്റ് ചെയ്ത വാചകവും നേരിട്ട് താഴെ വയ്ക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Bonus tip for Chrome desktop users:",
+      "translatedText": "ക്രോം ഡെസ്ക്ടോപ്പ് ഉപയോക്താക്കൾക്കുള്ള ബോണസ് ടിപ്പ്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " Right-click any image directly on a webpage and choose ",
+      "translatedText": " ഒരു വെബ്പേജിലെ ഏതെങ്കിലും ചിത്രത്തിൽ നേരിട്ട് റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Search with Google Lens",
+      "translatedText": "ഗൂഗിൾ ലെൻസ് ഉപയോഗിച്ച് തിരയുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": ", then click ",
+      "translatedText": ", എന്നിട്ട് ക്ലിക്ക് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Text",
+      "translatedText": "വാചകം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "4. Method 3: Extracting Text from Webpage Infographics &amp; PDFs",
+      "translatedText": "4. രീതി 3: വെബ്പേജ് ഇൻഫോഗ്രാഫിക്സിൽ നിന്നും പിഡിഎഫുകളിൽ നിന്നും വാചകം വേർതിരിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " in the side panel to copy text out of infographics without even saving the file locally first.\n    ",
+      "translatedText": " ആദ്യം ഫയൽ പ്രാദേശികമായി സേവ് ചെയ്യാതെ തന്നെ ഇൻഫോഗ്രാഫിക്സിൽ നിന്ന് വാചകം പകർത്താൻ സൈഡ് പാനലിൽ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "If the images live on a webpage, paste the page URL into the ",
+      "translatedText": "ചിത്രങ്ങൾ ഒരു വെബ്പേജിൽ ലൈവ് ആണെങ്കിൽ, പേജിന്റെ യു. ആർ. എൽ അതിൽ ഒട്ടിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "imagedownloader.org extractor",
+      "translatedText": "imagedownloader.org എക്സ്ട്രാക്ടർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\n      In content research, accessibility auditing, and education workflows, text is often locked inside dozens of images on a single page—such as slide decks, scanned PDFs, or long blog infographics. Instead of screenshotting each image manually, combine bulk extraction with OCR:\n    ",
+      "translatedText": "\n      ഉള്ളടക്ക ഗവേഷണം, പ്രവേശനക്ഷമത ഓഡിറ്റിംഗ്, വിദ്യാഭ്യാസ വർക്ക്ഫ്ലോകൾ എന്നിവയിൽ, സ്ലൈഡ് ഡെക്കുകൾ, സ്കാൻ ചെയ്ത പി. ഡി. എഫുകൾ അല്ലെങ്കിൽ നീളമുള്ള ബ്ലോഗ് ഇൻഫോഗ്രാഫിക്സ് പോലുള്ള ഒരു പേജിലെ ഡസൻ കണക്കിന് ചിത്രങ്ങൾക്കുള്ളിൽ ടെക്സ്റ്റ് പലപ്പോഴും ലോക്ക് ചെയ്യപ്പെടുന്നു. ഓരോ ചിത്രവും സ്വമേധയാ സ്ക്രീൻഷോട്ട് ചെയ്യുന്നതിനുപകരം, ബൾക്ക് എക്സ്ട്രാക്ഷൻ ഒ. സി. ആറുമായി സംയോജിപ്പിക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": " (or use the ",
+      "translatedText": " (അല്ലെങ്കിൽ ഉപയോഗിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Download all relevant graphics together as a ZIP archive.",
+      "translatedText": "പ്രസക്തമായ എല്ലാ ഗ്രാഫിക്സും ഒരു സിപ്പ് ആർക്കൈവ് ആയി ഒരുമിച്ച് ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " for authenticated pages) and filter by width &ge; 500px to skip UI icons.",
+      "translatedText": " ആധികാരിക പേജുകൾക്കായി) കൂടാതെ യുഐ ഐക്കണുകൾ ഒഴിവാക്കാൻ വീതി & ജിഇ; 500പിഎക്സ് ഉപയോഗിച്ച് ഫിൽട്ടർ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "how to extract images from a PDF",
+      "translatedText": "ഒരു പി. ഡി. എഫിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "If your source is a scanned PDF or old teacher handout, inspect whether the file contains crisp embedded figures using our guide on ",
+      "translatedText": "നിങ്ങളുടെ ഉറവിടം സ്കാൻ ചെയ്ത പിഡിഎഫ് അല്ലെങ്കിൽ പഴയ ടീച്ചർ ഹാൻഡ്ഔട്ട് ആണെങ്കിൽ, ഞങ്ങളുടെ ഗൈഡ് ഉപയോഗിച്ച് ഫയലിൽ മികച്ച ഉൾച്ചേർത്ത കണക്കുകൾ ഉണ്ടോ എന്ന് പരിശോധിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": ", or see how educators ",
+      "translatedText": ", അല്ലെങ്കിൽ അധ്യാപകർ എങ്ങനെയാണെന്ന് കാണുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "image alt-text accessibility audit guide",
+      "translatedText": "ഇമേജ് ആൾട്ട്-ടെക്സ്റ്റ് ആക്സസിബിലിറ്റി ഓഡിറ്റ് ഗൈഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Run OCR over the extracted folder to convert charts, labels, and captions into searchable notes—or turn findings into clean image alt descriptions by pairing with our ",
+      "translatedText": "ചാർട്ടുകൾ, ലേബലുകൾ, അടിക്കുറിപ്പുകൾ എന്നിവ തിരയാൻ കഴിയുന്ന കുറിപ്പുകളായി പരിവർത്തനം ചെയ്യുന്നതിന് വേർതിരിച്ചെടുത്ത ഫോൾഡറിലൂടെ ഒസിആർ പ്രവർത്തിപ്പിക്കുക-അല്ലെങ്കിൽ കണ്ടെത്തലുകളെ ശുദ്ധമായ ഇമേജ് ആൾട്ട് വിവരണങ്ങളാക്കി മാറ്റുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "5. Method 4: Batch Image-to-Text Automation with Python &amp; Tesseract",
+      "translatedText": "5. രീതി 4: പൈത്തണും ടെസ്സെറാക്ടും ഉപയോഗിച്ച് ബാച്ച് ഇമേജ്-ടു-ടെക്സ്റ്റ് ഓട്ടോമേഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "\n      When you need to convert 100+ downloaded screenshots, invoices, or catalog images offline with zero cloud uploads, ",
+      "translatedText": "\n      നിങ്ങൾക്ക് 100 + ഡൌൺലോഡ് ചെയ്ത സ്ക്രീൻഷോട്ടുകൾ, ഇൻവോയ്സുകൾ അല്ലെങ്കിൽ കാറ്റലോഗ് ഇമേജുകൾ എന്നിവ സീറോ ക്ലൌഡ് അപ്ലോഡുകൾ ഉപയോഗിച്ച് ഓഫ്ലൈനിൽ പരിവർത്തനം ചെയ്യേണ്ടിവരുമ്പോൾ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Tesseract OCR",
+      "translatedText": "ടെസെറാക്റ്റ് ഒസിആർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "\n      If a site serves sharp graphics inside WebP containers or lazy-loads long tutorial figures as you scroll, download the complete rendered set first rather than stitching manual screen grabs together. Working from original extracted image files prevents half-clipped letters and keeps column alignments intact when converting multi-panel comparison charts into structured markdown or spreadsheets.\n    ",
+      "translatedText": "\n      ഒരു സൈറ്റ് വെബ്പി കണ്ടെയ്നറുകൾക്കുള്ളിൽ മൂർച്ചയുള്ള ഗ്രാഫിക്സ് നൽകുന്നുണ്ടെങ്കിൽ അല്ലെങ്കിൽ നിങ്ങൾ സ്ക്രോൾ ചെയ്യുമ്പോൾ അലസമായ-ലോഡ് ദൈർഘ്യമുള്ള ട്യൂട്ടോറിയൽ കണക്കുകൾ ഉണ്ടെങ്കിൽ, മാനുവൽ സ്ക്രീൻ പിടിച്ചെടുക്കലുകൾ ഒരുമിച്ച് തുന്നിച്ചേർക്കുന്നതിന് പകരം പൂർണ്ണ റെൻഡർ ചെയ്ത സെറ്റ് ആദ്യം ഡൌൺലോഡ് ചെയ്യുക. യഥാർത്ഥ എക്സ്ട്രാക്റ്റ് ചെയ്ത ഇമേജ് ഫയലുകളിൽ നിന്ന് പ്രവർത്തിക്കുന്നത് പകുതി ക്ലിപ്പ് ചെയ്ത അക്ഷരങ്ങളെ തടയുകയും മൾട്ടി-പാനൽ താരതമ്യ ചാർട്ടുകൾ ഘടനാപരമായ മാർക്ക്ഡൌൺ അല്ലെങ്കിൽ സ്പ്രെഡ്ഷീറ്റുകളായി പരിവർത്തനം ചെയ്യുമ്പോൾ കോളം വിന്യാസങ്ങൾ കേടുകൂടാതെ സൂക്ഷിക്കുകയും ചെയ്യുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "\n      Note the ",
+      "translatedText": "\n      അത് ശ്രദ്ധിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " paired with Python and Pillow gives you a fast, repeatable pipeline. Adding grayscale conversion and slight upscaling on small screenshots significantly boosts recognition:\n    ",
+      "translatedText": " പൈത്തണുമായും തലയിണയുമായും ജോടിയാക്കുന്നത് നിങ്ങൾക്ക് വേഗതയേറിയതും ആവർത്തിക്കാവുന്നതുമായ പൈപ്പ്ലൈൻ നൽകുന്നു. ഗ്രേസ്കെയിൽ പരിവർത്തനവും ചെറിയ സ്ക്രീൻഷോട്ടുകളിൽ നേരിയ ഉയർച്ചയും ചേർക്കുന്നത് തിരിച്ചറിയൽ ഗണ്യമായി വർദ്ധിപ്പിക്കുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": " (sparse text) instead.\n    ",
+      "translatedText": " (വിരളമായ വാചകം) പകരം.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "6. OCR Tool Comparison Matrix",
+      "translatedText": "6. ഒസിആർ ടൂൾ കംപാരിസൺ മാട്രിക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Tool",
+      "translatedText": "ഉപകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Privacy (Offline)",
+      "translatedText": "സ്വകാര്യത (ഓഫ്ലൈൻ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Batch Support",
+      "translatedText": "ബാച്ച് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " (Page Segmentation Mode) flag, which tells Tesseract to treat the image as a uniform block of text. For scattered labels inside diagrams or UI mockups, try ",
+      "translatedText": " (പേജ് സെഗ്മെന്റേഷൻ മോഡ്) ഫ്ലാഗ്, ടെസെറാക്റ്റിനോട് ചിത്രത്തെ വാചകത്തിന്റെ ഒരു ഏകീകൃത ബ്ലോക്കായി കണക്കാക്കാൻ പറയുന്നു. ഡയഗ്രാമുകളിലോ യുഐ മോക്കപ്പുകളിലോ ചിതറിക്കിടക്കുന്ന ലേബലുകൾക്കായി, ശ്രമിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Handwriting",
+      "translatedText": "കൈയക്ഷരം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "Windows Snipping Tool",
+      "translatedText": "വിൻഡോസ് സ്നിപ്പിംഗ് ടൂൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Yes (Local)",
+      "translatedText": "അതെ (പ്രാദേശികം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Single image",
+      "translatedText": "ഒറ്റ ചിത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Basic",
+      "translatedText": "അടിസ്ഥാനപരമായ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Apple Live Text",
+      "translatedText": "ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Yes (On-device)",
+      "translatedText": "അതെ (ഓൺ-ഡിവൈസ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Single image",
+      "translatedText": "ഒറ്റ ചിത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Quick screen captures on Windows 11",
+      "translatedText": "വിൻഡോസ് 11-ൽ ദ്രുത സ്ക്രീൻ ക്യാപ്ചറുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Good",
+      "translatedText": "കൊള്ളാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Fast copying on Mac, iPhone, Safari",
+      "translatedText": "മാക്, ഐഫോൺ, സഫാരി എന്നിവയിൽ വേഗത്തിൽ പകർത്തുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Google Drive &rarr; Docs",
+      "translatedText": "ഗൂഗിൾ ഡ്രൈവ് → ഡോക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "File-by-file",
+      "translatedText": "ഫയൽ-ബൈ-ഫയൽ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "No (Cloud)",
+      "translatedText": "ഇല്ല (മേഘം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Very Good",
+      "translatedText": "വളരെ നന്നായിരിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Multi-language scans &amp; formatted pages",
+      "translatedText": "മൾട്ടി-ലാംഗ്വേജ് സ്കാനുകളും ഫോർമാറ്റ് ചെയ്ത പേജുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Yes (100% Local)",
+      "translatedText": "അതെ (100% ലോക്കൽ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Tesseract OCR (CLI/Python)",
+      "translatedText": "ടെസെറാക്റ്റ് ഒസിആർ (സിഎൽഐ/പൈത്തൺ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Unlimited folders",
+      "translatedText": "പരിധിയില്ലാത്ത ഫോൾഡറുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "Limited",
+      "translatedText": "പരിമിതമായ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Automated bulk extraction pipelines",
+      "translatedText": "ഓട്ടോമേറ്റഡ് ബൾക്ക് എക്സ്ട്രാക്ഷൻ പൈപ്പ്ലൈനുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "7. Preprocessing, Layout Rules &amp; Troubleshooting OCR Output",
+      "translatedText": "7. പ്രീപ്രൊസസ്സിങ്, ലേഔട്ട് നിയമങ്ങൾ, ഒസിആർ ഔട്ട്പുട്ട് പ്രശ്നപരിഹാരം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Five Preprocessing Tricks to Push OCR Accuracy Above 99%",
+      "translatedText": "ഒസിആർ കൃത്യത 99 ശതമാനത്തിന് മുകളിൽ എത്തിക്കുന്നതിനുള്ള അഞ്ച് പ്രീ-പ്രോസസ്സിംഗ് തന്ത്രങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Crop out decorative sidebars and watermarks:",
+      "translatedText": "അലങ്കാര സൈഡ് ബാറുകളും വാട്ടർമാർക്കുകളും വെട്ടിമാറ്റുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "\n      Getting clean, copy-ready paragraphs from real-world screenshots, textbook scans, and web graphics requires more than clicking \"Run OCR.\" When you understand how optical engines segment columns, punctuation, and background textures, a 15-second prep step eliminates almost every recognition mistake.\n    ",
+      "translatedText": "\n      യഥാർത്ഥ ലോക സ്ക്രീൻഷോട്ടുകൾ, പാഠപുസ്തക സ്കാനുകൾ, വെബ് ഗ്രാഫിക്സ് എന്നിവയിൽ നിന്ന് വൃത്തിയുള്ളതും പകർത്താൻ തയ്യാറായതുമായ ഖണ്ഡികകൾ ലഭിക്കാൻ \"റൺ ഒസിആർ\" ക്ലിക്കുചെയ്യുന്നതിനേക്കാൾ കൂടുതൽ ആവശ്യമാണ്. ഒപ്റ്റിക്കൽ എഞ്ചിനുകളുടെ സെഗ്മെന്റ് നിരകൾ, വിരാമചിഹ്നങ്ങൾ, പശ്ചാത്തല ടെക്സ്ചറുകൾ എന്നിവ എങ്ങനെ മനസ്സിലാക്കുന്നുവെന്ന് നിങ്ങൾ മനസ്സിലാക്കുമ്പോൾ, 15 സെക്കൻഡ് പ്രീപെയ്ഡ് സ്റ്റെപ്പ് മിക്കവാറും എല്ലാ തിരിച്ചറിയൽ തെറ്റുകളും ഇല്ലാതാക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Invert white-on-dark screenshots:",
+      "translatedText": "വൈറ്റ്-ഓൺ-ഡാർക്ക് സ്ക്രീൻഷോട്ടുകൾ വിപരീതമാക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": " Removing surrounding UI chrome, browser tabs, and margin icons prevents OCR from injecting stray symbols or timestamps into your paragraph output.",
+      "translatedText": " ചുറ്റുമുള്ള യുഐ ക്രോം, ബ്രൌസർ ടാബുകൾ, മാർജിൻ ഐക്കണുകൾ എന്നിവ നീക്കം ചെയ്യുന്നത് നിങ്ങളുടെ ഖണ്ഡിക ഔട്ട്പുട്ടിലേക്ക് തെറ്റായ ചിഹ്നങ്ങളോ ടൈംസ്റ്റാമ്പുകളോ കുത്തിവയ്ക്കുന്നതിൽ നിന്ന് ഒസിആറിനെ തടയുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Deskew tilted photos and flatten page curves:",
+      "translatedText": "ടേബിൾ ചരിഞ്ഞ ഫോട്ടോകളും പരന്ന പേജ് കർവുകളുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": " Classic OCR engines like Tesseract perform noticeably better on dark text over a light background; invert dark-mode screenshots before scanning so glyph edges are cleanly separated.",
+      "translatedText": " ടെസ്സെറാക്റ്റ് പോലുള്ള ക്ലാസിക് ഒസിആർ എഞ്ചിനുകൾ ഇളം പശ്ചാത്തലത്തിൽ ഇരുണ്ട വാചകത്തിൽ മികച്ച പ്രകടനം കാഴ്ചവയ്ക്കുന്നു; സ്കാൻ ചെയ്യുന്നതിന് മുമ്പ് ഇരുണ്ട-മോഡ് സ്ക്രീൻഷോട്ടുകൾ വിപരീതമാക്കുക, അങ്ങനെ ഗ്ലിഫ് അരികുകൾ വൃത്തിയായി വേർതിരിക്കപ്പെടും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": " Rotating a crooked scan by even 3 degrees back to horizontal improves line segmentation dramatically. If photographing a book page, use a mobile scanner mode that flattens perspective distortion.",
+      "translatedText": " ഒരു വളഞ്ഞ സ്കാൻ തിരശ്ചീനമായി 3 ഡിഗ്രി പോലും തിരിക്കുന്നത് ലൈൻ സെഗ്മെന്റേഷൻ നാടകീയമായി മെച്ചപ്പെടുത്തുന്നു. ഒരു പുസ്തക പേജ് ഫോട്ടോ എടുക്കുകയാണെങ്കിൽ, കാഴ്ചയുടെ വളച്ചൊടിക്കൽ പരത്തുന്ന ഒരു മൊബൈൽ സ്കാനർ മോഡ് ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Preserve table grids separately:",
+      "translatedText": "ടേബിൾ ഗ്രിഡുകൾ പ്രത്യേകം സൂക്ഷിക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Never OCR tiny thumbnails:",
+      "translatedText": "ഒരിക്കലും ഒ. സി. ആർ. ചെറിയ ലഘുചിത്രങ്ങൾ ഉപയോഗിക്കരുത്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": " Always grab the full-size image first via ",
+      "translatedText": " എല്ലായ്പ്പോഴും ആദ്യം പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രം എടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "our image downloader tool",
+      "translatedText": "ഞങ്ങളുടെ ഇമേജ് ഡൌൺലോഡർ ടൂൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": " If extracting multi-column pricing tables, invoices, or lab worksheets, use a table-aware OCR parser or crop columns individually so adjacent rows do not merge into a single scrambled line.",
+      "translatedText": " മൾട്ടി-കോളം പ്രൈസിംഗ് ടേബിളുകൾ, ഇൻവോയ്സുകൾ അല്ലെങ്കിൽ ലാബ് വർക്ക്ഷീറ്റുകൾ എന്നിവ വേർതിരിച്ചെടുക്കുകയാണെങ്കിൽ, അടുത്തുള്ള വരികൾ ഒരൊറ്റ സ്ക്രാംബിൾഡ് ലൈനിലേക്ക് ലയിക്കാതിരിക്കാൻ ടേബിൾ-അവെയർ ഒസിആർ പാഴ്സർ അല്ലെങ്കിൽ ക്രോപ്പ് കോളങ്ങൾ വ്യക്തിഗതമായി ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": " or strip size-limiting CDN parameters using our ",
+      "translatedText": " അല്ലെങ്കിൽ സിഡിഎൻ പാരാമീറ്ററുകൾ വലിപ്പം പരിമിതപ്പെടുത്തുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "CDN URL parameter guide",
+      "translatedText": "സിഡിഎൻ യുആർഎൽ പാരാമീറ്റർ ഗൈഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "Handling Multi-Language Text, Math Symbols &amp; Privacy",
+      "translatedText": "ബഹുഭാഷാ വാചകം, ഗണിത ചിഹ്നങ്ങൾ, സ്വകാര്യത എന്നിവ കൈകാര്യം ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": " after installing the matching ",
+      "translatedText": " പൊരുത്തപ്പെടുത്തൽ ഇൻസ്റ്റാൾ ചെയ്ത ശേഷം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "\n      If your images contain bilingual labels, accented European characters, or Devanagari/CJK scripts, select the corresponding language pack explicitly before running OCR. In Tesseract, pass ",
+      "translatedText": "\n      നിങ്ങളുടെ ചിത്രങ്ങളിൽ ദ്വിഭാഷാ ലേബലുകൾ, യൂറോപ്യൻ അക്ഷരങ്ങൾ, ദേവനാഗരി/സിജെകെ സ്ക്രിപ്റ്റുകൾ എന്നിവ അടങ്ങിയിട്ടുണ്ടെങ്കിൽ, ഒസിആർ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് ബന്ധപ്പെട്ട ഭാഷാ പായ്ക്ക് വ്യക്തമായി തിരഞ്ഞെടുക്കുക. ടെസെറാക്റ്റിൽ, പാസ് ചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": " dictionary so diacritics are not coerced into plain ASCII letters.\n    ",
+      "translatedText": " അതിനാൽ ഡയക്രിട്ടിക്കുകൾ ലളിതമായ ASCII അക്ഷരങ്ങളിലേക്ക് നിർബന്ധിക്കപ്പെടുന്നില്ല.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "embedded PDF images versus rendered pages",
+      "translatedText": "ഉൾച്ചേർത്ത പിഡിഎഫ് ഇമേജുകളും റെൻഡർ ചെയ്ത പേജുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "—or use specialized math OCR tools for LaTeX output.\n    ",
+      "translatedText": "- അല്ലെങ്കിൽ ലാടെക്സ് ഔട്ട്പുട്ടിനായി പ്രത്യേക ഗണിത ഒസിആർ ഉപകരണങ്ങൾ ഉപയോഗിക്കുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": "\n      For equations, chemical formulas, and geometry diagrams, standard text OCR frequently misreads superscripts and fractions. In those cases, pair text extraction with cropped clean diagram PNGs—following our workflow on ",
+      "translatedText": "\n      സമവാക്യങ്ങൾ, രാസ സൂത്രവാക്യങ്ങൾ, ജ്യാമിതി രേഖാചിത്രങ്ങൾ എന്നിവയ്ക്കായി, സ്റ്റാൻഡേർഡ് ടെക്സ്റ്റ് ഒസിആർ പലപ്പോഴും സൂപ്പർസ്ക്രിപ്റ്റുകളും ഭിന്നസംഖ്യകളും തെറ്റായി വായിക്കുന്നു. അത്തരം സന്ദർഭങ്ങളിൽ, ക്രോപ്പ് ചെയ്ത ശുദ്ധമായ രേഖാചിത്രം പിഎൻജിയുമായി ടെക്സ്റ്റ് എക്സ്ട്രാക്ഷൻ ജോടിയാക്കുക-നമ്മുടെ വർക്ക്ഫ്ലോ പിന്തുടരുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "removing hidden metadata from photos",
+      "translatedText": "ഫോട്ടോകളിൽ നിന്ന് മറഞ്ഞിരിക്കുന്ന മെറ്റാഡാറ്റ നീക്കം ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "What is the easiest free way to extract text from an image?",
+      "translatedText": "ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം വേർതിരിച്ചെടുക്കാനുള്ള ഏറ്റവും എളുപ്പമാർഗ്ഗം ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "On Windows 11 use Snipping Tool Text Actions, on macOS or iPhone select text directly inside Preview or Photos with Live Text, or upload the image to Google Drive and open it with Google Docs to convert it automatically.",
+      "translatedText": "വിൻഡോസ് 11-ൽ സ്നിപ്പിംഗ് ടൂൾ ടെക്സ്റ്റ് ആക്ഷൻസ് ഉപയോഗിക്കുക, മാക്ഒഎസ് അല്ലെങ്കിൽ ഐഫോണിൽ ലൈവ് ടെക്സ്റ്റിനൊപ്പം പ്രിവ്യൂ അല്ലെങ്കിൽ ഫോട്ടോകൾക്കുള്ളിൽ നേരിട്ട് ടെക്സ്റ്റ് തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ചിത്രം ഗൂഗിൾ ഡ്രൈവിലേക്ക് അപ്ലോഡ് ചെയ്യുക, അത് യാന്ത്രികമായി പരിവർത്തനം ചെയ്യുന്നതിന് ഗൂഗിൾ ഡോക്സ് ഉപയോഗിച്ച് തുറക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "Why does OCR misread letters or numbers in downloaded web images?",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഒസിആർ ഡൌൺലോഡ് ചെയ്ത വെബ് ചിത്രങ്ങളിലെ അക്ഷരങ്ങളോ അക്കങ്ങളോ തെറ്റായി വായിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Low-resolution thumbnails, heavy JPEG compression artifacts around letters, rotated pages, and low-contrast backgrounds confuse character segmentation. Downloading the full-size original image dramatically improves accuracy.",
+      "translatedText": "കുറഞ്ഞ റെസല്യൂഷനുള്ള ലഘുചിത്രങ്ങൾ, അക്ഷരങ്ങൾക്ക് ചുറ്റുമുള്ള കനത്ത ജെപിഇജി കംപ്രഷൻ ആർട്ടിഫാക്റ്റുകൾ, തിരിഞ്ഞ പേജുകൾ, കുറഞ്ഞ വൈരുദ്ധ്യമുള്ള പശ്ചാത്തലങ്ങൾ എന്നിവ അക്ഷര വിഭജനത്തെ ആശയക്കുഴപ്പത്തിലാക്കുന്നു. പൂർണ്ണ വലുപ്പത്തിലുള്ള യഥാർത്ഥ ചിത്രം ഡൌൺലോഡ് ചെയ്യുന്നത് കൃത്യത ഗണ്യമായി മെച്ചപ്പെടുത്തുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "Can I extract text from hundreds of images at once?",
+      "translatedText": "എനിക്ക് ഒരേസമയം നൂറുകണക്കിന് ചിത്രങ്ങളിൽ നിന്ന് വാചകം വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Yes. You can bulk-download all images from a webpage or PDF into a folder first, then loop over the folder with Tesseract OCR in Python or CLI to export every image into text or CSV files.",
+      "translatedText": "അതെ. നിങ്ങൾക്ക് ഒരു വെബ്പേജിൽ നിന്നോ പിഡിഎഫിൽ നിന്നോ എല്ലാ ചിത്രങ്ങളും ആദ്യം ഒരു ഫോൾഡറിലേക്ക് ബൾക്ക്-ഡൌൺലോഡ് ചെയ്യാം, തുടർന്ന് എല്ലാ ചിത്രങ്ങളും ടെക്സ്റ്റിലേക്കോ സിഎസ്വി ഫയലുകളിലേക്കോ എക്സ്പോർട്ട് ചെയ്യുന്നതിന് പൈത്തണിലോ സിഎൽഐയിലോ ടെസെറാക്റ്റ് ഒസിആർ ഉപയോഗിച്ച് ഫോൾഡറിലൂടെ ലൂപ്പ് ചെയ്യാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Does OCR work on handwritten notes and old scanned worksheets?",
+      "translatedText": "കൈയ്യെഴുത്ത് കുറിപ്പുകളിലും പഴയ സ്കാൻ ചെയ്ത വർക്ക്ഷീറ്റുകളിലും ഒസിആർ പ്രവർത്തിക്കുന്നുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Modern vision OCR models read clear print and neat handwriting well, though cursive or faint pencil marks still require manual proofreading. Printed worksheets and screenshots achieve over 98% accuracy when crisp.",
+      "translatedText": "ആധുനിക വിഷൻ ഒസിആർ മോഡലുകൾ വ്യക്തമായ പ്രിന്റും വൃത്തിയുള്ള കൈയക്ഷരവും നന്നായി വായിക്കുന്നു, എന്നിരുന്നാലും കർസീവ് അല്ലെങ്കിൽ മങ്ങിയ പെൻസിൽ അടയാളങ്ങൾക്ക് ഇപ്പോഴും മാനുവൽ പ്രൂഫ് റീഡിംഗ് ആവശ്യമാണ്. അച്ചടിച്ച വർക്ക്ഷീറ്റുകളും സ്ക്രീൻഷോട്ടുകളും വ്യക്തമാകുമ്പോൾ 98 ശതമാനത്തിലധികം കൃത്യത കൈവരിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Is image-to-text OCR helpful for website accessibility audits?",
+      "translatedText": "വെബ്സൈറ്റ് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്ക് ഇമേജ്-ടു-ടെക്സ്റ്റ് ഒസിആർ സഹായകരമാണോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Yes. Auditing infographics or banners that contain baked-in text helps teams write accurate alt attributes and replace text-in-images with semantic HTML.",
+      "translatedText": "അതെ. ബേക്ക്ഡ്-ഇൻ ടെക്സ്റ്റ് അടങ്ങിയ ഇൻഫോഗ്രാഫിക്സ് അല്ലെങ്കിൽ ബാനറുകൾ ഓഡിറ്റ് ചെയ്യുന്നത് ടീമുകളെ കൃത്യമായ ആൾട്ട് ആട്രിബ്യൂട്ടുകൾ എഴുതാനും ടെക്സ്റ്റ്-ഇൻ-ഇമേജുകൾ സെമാന്റിക് എച്ച്ടിഎംഎൽ ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കാനും സഹായിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "How can I extract text from confidential images without cloud uploads?",
+      "translatedText": "ക്ലൌഡ് അപ്ലോഡുകളില്ലാതെ രഹസ്യാത്മക ചിത്രങ്ങളിൽ നിന്ന് എനിക്ക് എങ്ങനെ വാചകം വേർതിരിച്ചെടുക്കാൻ കഴിയും?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "Use offline on-device OCR tools such as Windows 11 Snipping Tool, Apple Live Text on macOS, Microsoft PowerToys Text Extractor, or local Python Tesseract scripts so sensitive files never leave your computer.",
+      "translatedText": "സെൻസിറ്റീവ് ഫയലുകൾ ഒരിക്കലും നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ നിന്ന് പുറത്തുപോകാതിരിക്കാൻ വിൻഡോസ് 11 സ്നിപ്പിംഗ് ടൂൾ, മാക്ഒഎസിലെ ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ്, മൈക്രോസോഫ്റ്റ് പവർടോയ്സ് ടെക്സ്റ്റ് എക്സ്ട്രാക്ടർ അല്ലെങ്കിൽ പ്രാദേശിക പൈത്തൺ ടെസെറാക്ട് സ്ക്രിപ്റ്റുകൾ എന്നിവ പോലുള്ള ഓഫ്ലൈൻ ഓൺ-ഡിവൈസ് ഒസിആർ ടൂളുകൾ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "\n      Finally, consider data sensitivity before uploading screenshots to random web OCR sites. Banking receipts, medical forms, student rosters, and internal business slides should never be sent to unvetted third-party servers. Stick to on-device Windows Snipping Tool, Apple Live Text, or local Tesseract scripts so sensitive files never leave your computer. Before sharing processed images externally, also check our guide on ",
+      "translatedText": "\n      അവസാനമായി, ക്രമരഹിതമായ വെബ് ഒസിആർ സൈറ്റുകളിലേക്ക് സ്ക്രീൻഷോട്ടുകൾ അപ്ലോഡ് ചെയ്യുന്നതിന് മുമ്പ് ഡാറ്റ സെൻസിറ്റിവിറ്റി പരിഗണിക്കുക. ബാങ്കിംഗ് രസീതുകൾ, മെഡിക്കൽ ഫോമുകൾ, സ്റ്റുഡന്റ് റോസ്റ്ററുകൾ, ഇന്റേണൽ ബിസിനസ് സ്ലൈഡുകൾ എന്നിവ ഒരിക്കലും അനാവരണം ചെയ്ത മൂന്നാം കക്ഷി സെർവറുകളിലേക്ക് അയയ്ക്കരുത്. സെൻസിറ്റീവ് ഫയലുകൾ ഒരിക്കലും നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ നിന്ന് പുറത്തുപോകാതിരിക്കാൻ ഓൺ-ഡിവൈസ് വിൻഡോസ് സ്നിപ്പിംഗ് ടൂൾ, ആപ്പിൾ ലൈവ് ടെക്സ്റ്റ് അല്ലെങ്കിൽ ലോക്കൽ ടെസെറാക്റ്റ് സ്ക്രിപ്റ്റുകളിൽ ഉറച്ചുനിൽക്കുക. പ്രോസസ്സ് ചെയ്ത ചിത്രങ്ങൾ ബാഹ്യമായി പങ്കിടുന്നതിന് മുമ്പ്, ഞങ്ങളുടെ ഗൈഡ് പരിശോധിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

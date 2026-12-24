@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം | imagedownloader.org</title>
+  <meta name="description" content="ഡെവ്ടൂൾസ്, പ്ലേരൈറ്റ്, imagedownloader.org എന്നിവ ഉപയോഗിച്ച് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാമെന്ന് അറിയുക. നിങ്ങളുടെ ഡബ്ല്യുസിഎജി പരിശോധന ഇന്ന് തന്നെ ആരംഭിക്കുക." />
+  <meta name="keywords" content="ആക്സസിബിലിറ്റിക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക, ആൾട്ട് ടെക്സ്റ്റ് ഓഡിറ്റ് സി. എസ്. വി, ഡബ്ല്യു. സി. എ. ജി ഇമേജ് ഓഡിറ്റ്, എക്സ്ട്രാക്റ്റ് ഇമേജ് ആൾട്ട് ടെക്സ്റ്റ്, ആക്സസിബിലിറ്റി ഇമേജ് ഇൻവെന്ററി, ബൾക്ക് ചെക്ക് ആൾട്ട് ആട്രിബ്യൂട്ടുകൾ" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/export-image-urls-and-alt-text-for-accessibility" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം" />
+  <meta property="og:description" content="ഡെവ്ടൂൾസ്, പ്ലേരൈറ്റ്, imagedownloader.org എന്നിവ ഉപയോഗിച്ച് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാമെന്ന് അറിയുക. നിങ്ങളുടെ ഡബ്ല്യുസിഎജി പരിശോധന ഇന്ന് തന്നെ ആരംഭിക്കുക." />
+  <meta property="og:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം" />
+  <meta name="twitter:description" content="ഡെവ്ടൂൾസ്, പ്ലേരൈറ്റ്, imagedownloader.org എന്നിവ ഉപയോഗിച്ച് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാമെന്ന് അറിയുക. നിങ്ങളുടെ ഡബ്ല്യുസിഎജി പരിശോധന ഇന്ന് തന്നെ ആരംഭിക്കുക." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ആക്സസിബിലിറ്റിക്കായി ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക",
+        "item": "https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം",
+    "description": "ഡെവ്ടൂൾസ്, പ്ലേരൈറ്റ്, imagedownloader.org എന്നിവ ഉപയോഗിച്ച് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാമെന്ന് അറിയുക. നിങ്ങളുടെ ഡബ്ല്യുസിഎജി പരിശോധന ഇന്ന് തന്നെ ആരംഭിക്കുക.",
+    "image": "https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം",
+    "description": "ഡെവ്ടൂൾസ്, പ്ലേരൈറ്റ്, imagedownloader.org എന്നിവ ഉപയോഗിച്ച് ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാമെന്ന് അറിയുക. നിങ്ങളുടെ ഡബ്ല്യുസിഎജി പരിശോധന ഇന്ന് തന്നെ ആരംഭിക്കുക.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ഡബ്ല്യു. സി. എ. ജി ഓഡിറ്റ് സി. എസ്. വി നിരകൾ നിർവചിക്കുക",
+        "text": "പേജ് _ യുആർഎൽ, കറന്റ്എസ്ആർസി ഇമേജ് _ യുആർഎൽ, ആൾട്ട് _ സ്റ്റേറ്റ് (മിസ്സിംഗ് _ ആൾട്ട്, എംപ്ടി _ ഡികോറേറ്റീവ്, പോപ്പുലേറ്റഡ്), ആൾട്ട് _ ടെക്സ്റ്റ്, പാരന്റ് ഇന്ററാക്ടീവ് ലിങ്ക്/ബട്ടൺ കോൺടെക്സ്റ്റ്, ആരിയ-ലേബൽ, ഫിഗ്കാപ്പ്ഷൻ, പിക്സൽ അളവുകൾ എന്നിവ ഉൾപ്പെടുത്തുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ഡെവ്ടൂൾസ് അല്ലെങ്കിൽ പ്ലേരൈറ്റ് വഴി ലൈവ് ഡോം ആട്രിബ്യൂട്ടുകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക",
+        "text": "അലസമായി ലോഡുചെയ്ത സ്ലോട്ടുകൾ ഹൈഡ്രേറ്റ് ചെയ്യുന്നതിനായി സ്ക്രോൾ ചെയ്യുക, തുടർന്ന് ക്ലയന്റ്-റെൻഡർ ചെയ്ത ഡിഒഎം അവസ്ഥ പിടിച്ചെടുക്കാൻ ഒറ്റ പേജുകളിൽ ഒരു ഡെവ്ടൂൾസ് കൺസോൾ സിഎസ്വി എക്സ്പോർട്ടർ അല്ലെങ്കിൽ സൈറ്റ്മാപ്പ് യുആർഎല്ലുകളിലുടനീളം ഹെഡ്ലെസ്സ് പ്ലേരൈറ്റ് നോഡ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "imagedownloader.org ഉപയോഗിച്ച് ഫ്ലാഗ് ചെയ്ത ആസ്തികൾ ദൃശ്യപരമായി അവലോകനം ചെയ്യുക",
+        "text": "imagedownloader.org അല്ലെങ്കിൽ അതിന്റെ ബ്രൌസർ എക്സ്റ്റെൻഷനുകളിൽ കാണാതായ-ആൾട്ട്, സംശയാസ്പദമായ ശൂന്യ-ആൾട്ട് അസറ്റുകൾ പരിശോധിക്കുക, ചെറിയ UI ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും ഫിൽട്ടർ ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ഡബ്ല്യു. സി. എ. ജി. വൈകല്യങ്ങൾ പരിശോധിക്കുകയും പരിഹരിക്കുകയും ചെയ്യുക",
+        "text": "ലേബൽ ചെയ്യാത്ത ഇമേജ് ലിങ്കുകൾ ആദ്യം ശരിയാക്കുക, ക്യാമറ ഫയൽനാമങ്ങളും ടെക്സ്റ്റ്-ഇൻ-ഇമേജ് വിടവുകളും മാറ്റിസ്ഥാപിക്കുക, അലങ്കാര alt = \"കൃത്യത\" പരിശോധിക്കുക, ഭാവിയിലെ റിഗ്രഷനുകൾ തടയാൻ CI ചെക്കുകൾ ചേർക്കുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ഒരു മിസ്സിംഗ് ആൾട്ട് ആട്രിബ്യൂട്ടും ആൾട്ട് = \"ഉം തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒരു മിസ്സിംഗ് ആൾട്ട് ആട്രിബ്യൂട്ട് ഡബ്ല്യുസിഎജി 1.1.1 ലംഘിക്കുകയും സ്ക്രീൻ റീഡർമാർക്ക് റോ ഇമേജ് ഫയൽനാമം അല്ലെങ്കിൽ സിഡിഎൻ യുആർഎൽ ഉറക്കെ വായിക്കാൻ കാരണമാവുകയും ചെയ്യുന്നു. വ്യക്തമായി ശൂന്യമായ ആൾട്ട് = \"സഹായക സാങ്കേതികവിദ്യയോട് ചിത്രം അലങ്കാരമാണെന്ന് പറയുന്നു, അതിനാൽ അത് ഒഴിവാക്കപ്പെടുന്നു-ഇത് ഗ്രാഫിക് സവിശേഷമായ വിവരങ്ങളൊന്നും ചേർക്കാത്തപ്പോൾ മാത്രമേ സാധുതയുള്ളൂ, കൂടാതെ ഒരു ലിങ്കിന്റെയോ ബട്ടണിന്റെയോ ഏക ഉള്ളടക്കമല്ല."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഒരു പേജിൽ നിന്ന് എക്സൽ അല്ലെങ്കിൽ സി. എസ്. വി. യിലേക്ക് എല്ലാ ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും ഞാൻ എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ക്രോം അല്ലെങ്കിൽ ഫയർഫോക്സ് ഡെവ്ടൂൾസ് കൺസോൾ തുറക്കുക, അലസമായ ലോഡുചെയ്ത ചിത്രങ്ങൾ ജലാംശമുള്ളതാക്കാൻ സ്ക്രോൾ ചെയ്യുക, കൂടാതെ ഒരു യുടിഎഫ്-8 ബിഒഎം സിഎസ്വി ബ്ലോബ് ഡൌൺലോഡിലേക്ക് img.currentSrc, ആൾട്ട് ആട്രിബ്യൂട്ട് സ്റ്റേറ്റ്, പാരന്റ് ലിങ്ക് കോൺടെക്സ്റ്റ്, അളവുകൾ എന്നിവ വായിക്കുന്ന ഒരു ജാവാസ്ക്രിപ്റ്റ് സ്നിപ്പെറ്റ് പ്രവർത്തിപ്പിക്കുക. മൾട്ടി-പേജ് സൈറ്റുകൾക്കായി, നിങ്ങളുടെ സൈറ്റ്മാപ്പ് യുആർഎല്ലുകളിലുടനീളം ഒരു ഹെഡ്ലെസ് പ്ലേറൈറ്റ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഓട്ടോമേറ്റഡ് ആൾട്ട് ടെക്സ്റ്റ് ചെക്കറുകൾക്ക് റിയാക്റ്റ് അല്ലെങ്കിൽ Next.js സൈറ്റുകളിൽ ചിത്രങ്ങൾ നഷ്ടപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ക്ലയന്റ്-സൈഡ് ഹൈഡ്രേഷൻ, ലേസി-ലോഡിംഗ് ഇന്റർസെക്ഷൻ ഒബ്സർവറുകൾ അല്ലെങ്കിൽ ഡൈനാമിക് കരോസൽ ഘടകങ്ങൾ എക്സിക്യൂട്ട് ചെയ്യുന്നതിന് മുമ്പ് അടിസ്ഥാന എച്ച്ടിടിപി എച്ച്ടിഎംഎൽ സ്ക്രാപ്പറുകൾ പ്രാരംഭ സെർവർ മാർക്ക്അപ്പ് പരിശോധിക്കുന്നു. ഡെവ്ടൂൾസ്, പ്ലേറൈറ്റ് അല്ലെങ്കിൽ imagedownloader.org ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റൻഷനുകൾ വഴി ഒരു യഥാർത്ഥ ബ്രൌസറിനുള്ളിൽ എക്സ്ട്രാക്ഷൻ പ്രവർത്തിപ്പിക്കുന്നത് അവസാന റെൻഡർ ചെയ്ത ഡിഒഎം പിടിച്ചെടുക്കുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ആക്സസ് ചെയ്യുന്നതിനും എസ്. ഇ. ഒയ്ക്കും ഇമേജ് ആൾട്ട് ടെക്സ്റ്റ് എത്ര സമയമെടുക്കും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "സാധ്യമാകുമ്പോഴെല്ലാം 125 അക്ഷരങ്ങൾക്ക് താഴെയുള്ള സംക്ഷിപ്തവും വിവരണാത്മകവുമായ ആൾട്ട് ടെക്സ്റ്റ് ലക്ഷ്യമിടുക, അങ്ങനെ സ്ക്രീൻ റീഡർ ഉപയോക്താക്കൾ വാക്കാലുള്ള ഫില്ലർ ഇല്ലാതെ അവശ്യ വിഷ്വൽ അർത്ഥം വേഗത്തിൽ കേൾക്കും. \"ഇമേജ് ഓഫ്\" അല്ലെങ്കിൽ \"പിക്ചർ ഓഫ്\" എന്നിവയിൽ നിന്ന് ആരംഭിക്കുന്നത് ഒഴിവാക്കുക, സങ്കീർണ്ണമായ ചാർട്ടിന് ആഴത്തിലുള്ള വിശദീകരണം ആവശ്യമാണെങ്കിൽ അടുത്തുള്ള അടിക്കുറിപ്പോ നീണ്ട വിവരണമോ ഉപയോഗിക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "സിഎസ്എസ് പശ്ചാത്തലചിത്രങ്ങൾക്ക് ആൾട്ട് ടെക്സ്റ്റ് ഉണ്ടായിരിക്കണമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CSS പശ്ചാത്തല-ചിത്ര ഘടകങ്ങൾക്ക് നേറ്റീവ് ആൾട്ട് ആട്രിബ്യൂട്ട് ഇല്ല. പൂർണ്ണമായും അലങ്കാര പശ്ചാത്തലങ്ങൾക്ക് ബദൽ വാചകം ആവശ്യമില്ല, അതേസമയം വിവരദായകമായ CSS പശ്ചാത്തല ഗ്രാഫിക്സ് ഒന്നുകിൽ സെമാന്റിക് എച്ച്ടിഎംഎൽ ഇമേജ് (ഐഎംജി) ഘടകങ്ങൾ ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കണം അല്ലെങ്കിൽ റോൾ = \"ഐഎംജി\", വിവരണാത്മക ഏരിയ-ലേബൽ നൽകണം."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ആക്സസിബിലിറ്റി ആൾട്ട് ടെക്സ്റ്റ് ഓഡിറ്റുകൾക്ക് imagedownloader.org എങ്ങനെ സഹായിക്കുന്നു?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "സിഎസ്വി കയറ്റുമതി അസംസ്കൃത യുആർഎല്ലുകളും ആൾട്ട് സ്ട്രിംഗുകളും പട്ടികപ്പെടുത്തുമ്പോൾ, കൃത്യമായ വിവരണങ്ങൾ എഴുതാൻ എഴുത്തുകാർ ഇപ്പോഴും യഥാർത്ഥ ഗ്രാഫിക്സ് കാണേണ്ടതുണ്ട്. imagedownloader.org ഒരു പേജിലെ ഓരോ റെൻഡർ ചെയ്ത ചിത്രവും പ്രിവ്യൂ ചെയ്യാനും ചെറിയ യുഐ ഐക്കണുകൾ ഫിൽറ്റർ ചെയ്യാനും വിഷ്വൽ ക്യുഎ, ഒസിആർ ടെക്സ്റ്റ് എക്സ്ട്രാക്ഷൻ, കോപ്പിറൈറ്റിംഗ് റിവ്യൂ എന്നിവയ്ക്കായി ശുദ്ധമായ സിപ്പ് ബാച്ചുകൾ എക്സ്പോർട്ട് ചെയ്യാനും നിങ്ങളെ അനുവദിക്കുന്നു."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">പ്രവേശനക്ഷമത &amp; എസ്. ഇ. ഒ. &lt;ഐ. ഡി1&gt;</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്കായി ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യാം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ടു. <strong>ആക്സസ് ചെയ്യുന്നതിനായി ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക</strong> ഓഡിറ്റുകൾ, നൽകിയ ഓരോ ചോദ്യവും <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, കൂടാതെ <code>role="img"</code> ഒരു ഡെവ്ടൂൾസ് കൺസോൾ സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ഹെഡ്ലെസ്സ് പ്ലേരൈറ്റ് ക്രോളർ വഴി നോഡ്, കയറ്റുമതി ചെയ്യുന്നു <code>currentSrc</code>, <code>alt</code> സംസ്ഥാനം (കാണാതായത് വേഴ്സസ്. <code>alt=""</code>), രക്ഷാകർതൃ ലിങ്കുകൾ, അളവുകൾ എന്നിവ CSV-യുമായി ജോടിയാക്കുക. <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a> ലഘുചിത്രങ്ങൾ ദൃശ്യപരമായി പരിശോധിക്കാൻ.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-alt-text-audits-require-url-context" style="color: #06b6d4; text-decoration: none;">1. ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്ക് ആൾട്ട് ടെക്സ്റ്റുമായി ജോടിയാക്കിയ ഇമേജ് യു. ആർ. എല്ലുകൾ ആവശ്യമായി വരുന്നത് എന്തുകൊണ്ട്?</a></li>
+      <li><a href="#accessibility-audit-csv-schema" style="color: #06b6d4; text-decoration: none;">2. ആക്സസിബിലിറ്റി ഓഡിറ്റ് എക്സ്പോർട്ട് സ്കീം രൂപകൽപ്പന ചെയ്യുക.</a></li>
+      <li><a href="#devtools-console-export" style="color: #06b6d4; text-decoration: none;">3. രീതി 1: ബ്രൌസർ ഡെവ്ടൂൾസ് വഴി ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക.</a></li>
+      <li><a href="#site-wide-playwright-cli" style="color: #06b6d4; text-decoration: none;">4. രീതി 2: പ്ലേരൈറ്റും Node.js ഉം ഉപയോഗിച്ച് സൈറ്റ്-വൈഡ് ഓട്ടോമേറ്റഡ് എക്സ്പോർട്ടുകൾ</a></li>
+      <li><a href="#visual-qa-imagedownloader" style="color: #06b6d4; text-decoration: none;">5. രീതി 3: imagedownloader.org ഉപയോഗിച്ച് വിഷ്വൽ ക്യുഎയും ബൾക്ക് അസറ്റ് റിവ്യൂവും</a></li>
+      <li><a href="#remediation-edge-cases" style="color: #06b6d4; text-decoration: none;">6. ഡബ്ല്യുസിഎജി പരിഹാര നിയമങ്ങളും സാധാരണ ആൾട്ട്-ടെക്സ്റ്റ് എഡ്ജ് കേസുകളും</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="why-alt-text-audits-require-url-context" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ആക്സസിബിലിറ്റി ഓഡിറ്റുകൾക്ക് ആൾട്ട് ടെക്സ്റ്റുമായി ജോടിയാക്കിയ ഇമേജ് യു. ആർ. എല്ലുകൾ ആവശ്യമായി വരുന്നത് എന്തുകൊണ്ട്?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഓട്ടോമേറ്റഡ് ലിന്ററുകൾ കാണാതായതായി റിപ്പോർട്ട് <code>alt</code> കണക്കാക്കുന്നു, എന്നിട്ടും അസംസ്കൃത കൌണ്ടറുകൾക്ക് രേഖകളില്ലാത്ത ഒരു ഫോട്ടോ എന്താണ് കാണിക്കുന്നതെന്ന് എഴുത്തുകാരോട് പറയാൻ കഴിയില്ല. <strong>ആക്സസ് ചെയ്യുന്നതിനായി ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക</strong> ഓഡിറ്റ് ചെയ്യുമ്പോൾ, നിങ്ങൾ ഓരോ എച്ച്. ടി. എം. എൽ ആട്രിബ്യൂട്ടിനെയും അതിന്റെ പരിഹരിക്കപ്പെട്ട ഇമേജ് യു. ആർ. എൽ, പാരന്റ് ലിങ്ക് സന്ദർഭം, കാനോനിക്കൽ പേജ് റൂട്ട് എന്നിവയുമായി നേരിട്ട് ബന്ധിപ്പിക്കുന്നു.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ഡബ്ല്യു. സി. എ. ജി 2.2 മാനദണ്ഡം 1.1.1, എ. ഡി. എ നിയമങ്ങൾ, യൂറോപ്യൻ പ്രവേശനക്ഷമത നിയമം എന്നിവ പ്രകാരം ഓഡിറ്റുകൾ മൂന്ന് വ്യത്യസ്ത ഡി. ഒ. എം അവസ്ഥകളെ വേർതിരിക്കണംഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>കാണാതായവർ. <code>alt</code> (<code>!el.hasAttribute('alt')</code>):</strong> എൻവിഡിഎ, ജെഎഡബ്ല്യുഎസ്, വോയ്സ് ഓവർ എന്നിവ അസംസ്കൃത ഫയൽനാമം അല്ലെങ്കിൽ സിഡിഎൻ അന്വേഷണ സ്ട്രിംഗ് ഉറക്കെ വായിക്കുന്ന ഒരു ഡബ്ല്യുസിഎജി പരാജയം.</li>
+      <li><strong>വ്യക്തമായി ശൂന്യമാണ് <code>alt=""</code>:</strong> അലങ്കാര ഗ്രാഫിക്സിന് മാത്രമേ സാധുതയുള്ളൂ. വിവരദായക ചാർട്ടിലോ ലേബൽ ചെയ്യാത്ത ലിങ്കിലോ സ്ഥാപിച്ചിരിക്കുന്ന ഇത് സഹായ സാങ്കേതികവിദ്യയിൽ നിന്ന് അവശ്യ സന്ദർഭം മറയ്ക്കുന്നു.</li>
+      <li><strong>അപര്യാപ്തമായ ജനസംഖ്യ <code>alt</code>:</strong> ക്യാമറ ഫയൽനാമങ്ങൾ പോലുള്ള ഉപയോക്താക്കൾ പരാജയപ്പെടുമ്പോൾ അടിസ്ഥാന മൂല്യനിർണ്ണയങ്ങൾ കടന്നുപോകുന്നു (<code>DSC_4821.jpg</code>), <code>"image"</code> പ്ലേസ്ഹോൾഡറുകൾ, അല്ലെങ്കിൽ കീവേഡ് സ്പാം.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      നിങ്ങൾ മാധ്യമ ഭാരവും പ്രതികരിക്കുന്ന സ്രോതസ്സുകളും ട്രാക്കുചെയ്യുകയാണെങ്കിൽ, ഞങ്ങളുടെ വെബ്സൈറ്റിൽ നിന്ന് ആരംഭിക്കുക. <a href="/blog/website-image-inventory" style="color: #38bdf8;">വെബ്സൈറ്റ് ഇമേജ് ഇൻവെന്ററി ഗൈഡ്</a> പ്രകടനവും ഡബ്ല്യു. സി. എ. ജി മെറ്റാഡാറ്റയും ഒരു മാനിഫെസ്റ്റിൽ സംയോജിപ്പിക്കുക.
+    </p>
+  </section>
+
+  <section id="accessibility-audit-csv-schema" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ആക്സസിബിലിറ്റി ഓഡിറ്റ് എക്സ്പോർട്ട് സ്കീം രൂപകൽപ്പന ചെയ്യുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      മാനുവൽ സ്ക്രീൻഷോട്ടുകളില്ലാതെ ഡെവലപ്പർമാർക്കും എഡിറ്റർമാർക്കും മുഴുവൻ സന്ദർഭവും ലഭിക്കുന്നതിന് ക്രാൾ ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങളുടെ CSV നിരകൾ നിർവചിക്കുകഃ
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ഡബ്ല്യു. സി. എ. ജി ഇമേജ് ഓഡിറ്റ് സി. എസ്. വി. ക്ക് ആവശ്യമായ നിരകൾ</h3>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><code>page_url</code> &amp; <code>image_url</code>: ബ്രൌസറിന്റെ പരിഹാരവുമായി ജോടിയാക്കിയ കാനോനിക്കൽ റൂട്ട് <code>currentSrc</code> (അല്ലെങ്കിൽ <code>data-src</code>).</li>
+        <li><code>alt_state</code> &amp; <code>alt_text</code>: കണക്കുകൾ <code>MISSING_ALT</code>, <code>EMPTY_DECORATIVE</code>, അല്ലെങ്കിൽ <code>POPULATED</code> അസംസ്കൃത ചരടിനും അക്ഷര ദൈർഘ്യത്തിനും ഒപ്പം.</li>
+        <li><code>interactive_context</code>: അകത്ത് പതാക ചിത്രങ്ങൾ <code>&lt;a&gt;</code> അല്ലെങ്കിൽ <code>&lt;button&gt;</code> ഘടകങ്ങൾ ഉൾക്കൊള്ളുകയും മാതൃ വാചകം പിടിച്ചെടുക്കുകയും ചെയ്യുക അല്ലെങ്കിൽ <code>aria-label</code>.</li>
+        <li><code>figcaption</code> &amp; <code>aria_hidden</code>: അടുത്തുള്ള അടിക്കുറിപ്പ് വാചകവും മറച്ചുവെച്ച കണ്ടെയ്നറുകളും റെക്കോർഡ് ചെയ്യുന്നു <code>aria-hidden="true"</code>.</li>
+        <li><code>natural_px</code> &amp; <code>rendered_px</code>: പ്രാഥമിക ഫോട്ടോകളെ യുഐ ഐക്കണുകളിൽ നിന്നും 1x1 ബീക്കണുകളിൽ നിന്നും വേർതിരിക്കുന്നു.</li>
+      </ul>
+    </div>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ക്രിട്ടിക്കൽ ഡബ്ല്യുസിഎജി ട്രാപ്പ്ഃ ശൂന്യമായ ആൾട്ട് = "ഇൻസൈഡ് ലിങ്കുകളും ബട്ടണുകളും</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        ഉണ്ടെങ്കിൽ <code>&lt;img alt=""&gt;</code> ഒരാളുടെ ഏക സന്താനമാണ് <code>&lt;a&gt;</code> അല്ലെങ്കിൽ <code>&lt;button&gt;</code> ദൃശ്യമായ വാചകമോ അല്ലെങ്കിൽ ഒരു വാചകമോ ഇല്ലാതെ <code>aria-label</code>സ്ക്രീൻ റീഡറുകൾ ലേബൽ ചെയ്യാത്ത നിയന്ത്രണം പ്രഖ്യാപിക്കുന്നു (ഡബ്ല്യുസിഎജി 2.4.4,4.1.2 എന്നിവയിൽ പരാജയപ്പെടുന്നു). എല്ലായ്പ്പോഴും കൂടെ രക്ഷാകർതൃ സംവേദനാത്മക സന്ദർഭം എക്സ്പോർട്ട് ചെയ്യുക <code>alt</code>.
+      </p>
+    </div>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">കയറ്റുമതി ചെയ്യുന്നതിന് മുമ്പ് അലങ്കാര ശബ്ദം ഫിൽട്ടർ ചെയ്യുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      പേജുകൾ സ്പ്രെഡ്ഷീറ്റുകളെ കുഴപ്പത്തിലാക്കുന്ന 1x1 അനലിറ്റിക്സ് പിക്സലുകളും ചെറിയ യുഐ ഐക്കണുകളും ഉൾച്ചേർക്കുന്നു. ഞങ്ങളുടെ ഗൈഡിൽ നിന്ന് പിക്സൽ ത്രെഷോൾഡുകൾ ഉപയോഗിക്കുക <a href="/ml/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">ഐക്കണുകളും ട്രാക്കിംഗ് പിക്സലുകളും എങ്ങനെ ഫിൽട്ടർ ചെയ്യാം</a> യഥാർത്ഥ ഉള്ളടക്ക ആസ്തികൾ വേർതിരിച്ചെടുക്കാൻ.
+    </p>
+  </section>
+
+  <section id="devtools-console-export" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. രീതി 1: ബ്രൌസർ ഡെവ്ടൂൾസ് വഴി ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും എക്സ്പോർട്ട് ചെയ്യുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഒരൊറ്റ ലാൻഡിംഗ് പേജ്, ചെക്ക്ഔട്ട് ഫ്ലോ, അല്ലെങ്കിൽ പാസ്വേഡ് പരിരക്ഷിത ഡാഷ്ബോർഡ് എന്നിവ ഓഡിറ്റ് ചെയ്യുമ്പോൾ, ബ്രൌസറിന്റെ തത്സമയ ഡി. ഒ. എം അടിസ്ഥാന സത്യമാണ്. സ്റ്റാറ്റിക് കേർൽ സ്ക്രാപ്പുകൾ റിയാക്ട്/വ്യൂ ഹൈഡ്രേഷൻ, ഡൈനാമിക് സിഎംഎസ് ബ്ലോക്കുകൾ, പ്രതികരണശേഷിയുള്ളവ എന്നിവ നഷ്ടപ്പെടുത്തുന്നു. <code>currentSrc</code> പരിഹാരം.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ദേവ്ടൂൾസ് കൺസോൾ CSV എക്സ്പോർട്ടറിൽ ഒറ്റ ക്ലിക്ക് ചെയ്യുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      അലസമായി ലോഡ് ചെയ്ത ഘടകങ്ങൾ റെൻഡർ ചെയ്യുന്നതിന് ആദ്യം ടാർഗെറ്റ് പേജ് താഴേക്ക് സ്ക്രോൾ ചെയ്യുക. തുടർന്ന് അമർത്തുക. <code>F12</code> (അല്ലെങ്കിൽ <code>Cmd+Option+I</code> മാക്ഓഎസിൽ), തുറക്കുക <strong>കൺസോൾ</strong> ടാബ് ചെയ്യുക, എല്ലാം പരിശോധിക്കാൻ ഈ റീഡ്-ഒൺലി സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, കൂടാതെ <code>[role="img"]</code> നോഡുകൾ ഡൌൺലോഡ് ചെയ്ത് ഒരു എക്സൽ-റെഡി യുടിഎഫ്-8 സിഎസ്വി ഫയൽ ഓട്ടോമാറ്റിക്കായി ഡൌൺലോഡ് ചെയ്യുകഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>(() =&gt; {
+  const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [];
+
+  document.querySelectorAll('img, input[type="image"], [role="img"]').forEach(el =&gt; {
+    const tag = el.tagName.toLowerCase();
+    const r = el.getBoundingClientRect();
+    if (tag === 'img' &amp;&amp; el.naturalWidth &lt;= 2 &amp;&amp; el.naturalHeight &lt;= 2) return;
+
+    const url = tag === 'img'
+      ? (el.currentSrc || el.getAttribute('src') || el.getAttribute('data-src') || '')
+      : (el.getAttribute('src') || getComputedStyle(el).backgroundImage.replace(/^url\(["']?|["']?\)$/g, '') || '[role-img]');
+
+    const hasAlt = el.hasAttribute('alt');
+    const altVal = hasAlt ? el.getAttribute('alt') : '';
+    const altState = tag === 'img' || tag === 'input'
+      ? (!hasAlt ? 'MISSING_ALT' : (altVal.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'))
+      : (el.getAttribute('aria-label') ? 'ARIA_LABELLED' : 'CHECK_ROLE_IMG');
+
+    const ctrl = el.closest('a, button');
+    const ctrlText = ctrl ? (ctrl.innerText || ctrl.getAttribute('aria-label') || '').trim() : '';
+    const linkRisk = ctrl &amp;&amp; (altState === 'MISSING_ALT' || altState === 'EMPTY_DECORATIVE') &amp;&amp; !ctrlText;
+    const badName = /\.(jpe?g|png|webp|gif|svg|avif)$/i.test(altVal.trim()) || /^(img|dsc)[-_]?\d+/i.test(altVal.trim());
+
+    rows.push({
+      page_url: location.href,
+      image_url: url,
+      alt_state: altState,
+      alt_text: altVal,
+      alt_len: altVal.length,
+      link_risk: linkRisk ? 'FAIL_UNLABELLED' : 'OK',
+      bad_filename: badName ? 'YES' : 'NO',
+      figcaption: el.closest('figure')?.querySelector('figcaption')?.innerText?.trim() || '',
+      aria_hidden: el.closest('[aria-hidden="true"]') ? 'YES' : 'NO',
+      size_px: tag === 'img' ? el.naturalWidth + 'x' + el.naturalHeight : Math.round(r.width) + 'x' + Math.round(r.height)
+    });
+  });
+
+  const headers = Object.keys(rows[0] || {});
+  const csv = [headers.join(','), ...rows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' }));
+  a.download = 'alt-audit-' + location.hostname + '.csv';
+  a.click();
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ശ്രദ്ധിക്കുക <code>\uFEFF</code> യു. ടി. എഫ്-8 ബൈറ്റ് ഓർഡർ മാർക്ക് സി. എസ്. വി ബ്ലോബിന് മുൻകൂട്ടി നൽകിയിരിക്കുന്നു. മൊജിബേക്ക് അഴിമതി കൂടാതെ ആക്സൻ്റ് ചെയ്ത പ്രതീകങ്ങൾ, ഇ. എം-ഡാഷുകൾ, ലാറ്റിൻ ഇതര ആൾട്ട് വിവരണങ്ങൾ എന്നിവ മൈക്രോസോഫ്റ്റ് എക്സൽ വൃത്തിയായി തുറക്കുമെന്ന് ബി. ഒ. എം ഉറപ്പ് നൽകുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">അലസമായ സ്ലോട്ടുകൾ, &lt;ചിത്രം&gt; ഘടകങ്ങൾ, ഷാഡോ ഡോം എന്നിവ പരിശോധിക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      അകത്ത് എ. <code>&lt;picture&gt;</code> ബ്ലോക്ക് ചെയ്യുക, <code>&lt;source&gt;</code> ടാഗുകൾ പ്രതികരിക്കുന്ന ഫോർമാറ്റുകൾ നൽകുമ്പോൾ അകത്ത് <code>&lt;img&gt;</code> ഉടമസ്ഥതയിലുള്ള <code>alt</code> ആട്രിബ്യൂട്ട്-അതിനാൽ പരിശോധിക്കുക <code>currentSrc</code> അതിൽ <code>&lt;img&gt;</code> ഓരോന്നിനും വരികൾ ഇരട്ടിയാക്കുന്നതിനുപകരം സ്വയം <code>&lt;source&gt;</code>നിങ്ങളുടെ സ്റ്റോർ ഫ്രണ്ട് തുറന്ന ഷാഡോ ഡി. ഒ. എം ഉള്ള വെബ് ഘടകങ്ങൾ ഉപയോഗിക്കുകയാണെങ്കിൽ, ഒരു റിക്കർസീവ് ഉപയോഗിച്ച് സ്ക്രിപ്റ്റ് വിപുലീകരിക്കുക. <code>el.shadowRoot</code> ട്രാവർസൽ അതിനാൽ എൻക്യാപ്സുലേറ്റഡ് ഹീറോ കാർഡുകൾ ഒരിക്കലും ഒഴിവാക്കില്ല.
+    </p>
+  </section>
+
+  <section id="site-wide-playwright-cli" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. രീതി 2: പ്ലേരൈറ്റും Node.js ഉം ഉപയോഗിച്ച് സൈറ്റ്-വൈഡ് ഓട്ടോമേറ്റഡ് എക്സ്പോർട്ടുകൾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നൂറുകണക്കിന് ഉൽപ്പന്ന പേജുകൾ, ഡോക്യുമെന്റേഷൻ റൂട്ടുകൾ അല്ലെങ്കിൽ സ്റ്റേജിംഗ് ടെംപ്ലേറ്റുകൾ ഓഡിറ്റ് ചെയ്യുന്നതിന് ഒരു ഓട്ടോമേറ്റഡ് ബ്രൌസർ പൈപ്പ്ലൈൻ ആവശ്യമാണ്. ഒരു ഹെഡ്ലെസ്സ് പ്ലേരൈറ്റ് സ്ക്രിപ്റ്റ് ക്ലയന്റ്-സൈഡ് ജാവാസ്ക്രിപ്റ്റ് എക്സിക്യൂട്ട് ചെയ്യുന്നു, സ്ക്രോൾ അടിസ്ഥാനമാക്കിയുള്ള അലസമായ ലോഡിംഗ് ട്രിഗർ ചെയ്യുന്നു, കൂടാതെ ഓരോ റൂട്ടിന്റെയും ഇമേജ് യുആർഎല്ലുകളും ആൾട്ട് ആട്രിബ്യൂട്ടുകളും ഒരു സാധാരണ CSV ഡാറ്റാസെറ്റിലേക്ക് ലയിപ്പിക്കുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Node.js പ്ലേരൈറ്റ് ബാച്ച് ആക്സസിബിലിറ്റി എക്സ്പോർട്ടർ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      നിങ്ങളുടെ ടാർഗെറ്റ് റൂട്ടുകൾ സംരക്ഷിക്കുക <code>urls.txt</code> (അതിൽ നിന്ന് വേർതിരിച്ചെടുത്തത്) <code>sitemap.xml</code>) എല്ലാ പേജുകളും സ്ഥിരമായി ഓഡിറ്റ് ചെയ്യുന്നതിന് ഈ നോഡ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുകഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>import fs from 'fs';
+import { chromium } from 'playwright';
+
+const urls = fs.readFileSync('urls.txt', 'utf8').split(/\r?\n/).filter(Boolean);
+const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+const allRows = [];
+
+for (const url of urls) {
+  await page.goto(url, { waitUntil: 'networkidle' });
+  await page.evaluate(async () =&gt; {
+    for (let y = 0; y &lt; document.body.scrollHeight; y += 700) {
+      window.scrollTo(0, y);
+      await new Promise(r =&gt; setTimeout(r, 100));
+    }
+  });
+
+  const rows = await page.evaluate(() =&gt; [...document.querySelectorAll('img')].map(img =&gt; {
+    const hasAlt = img.hasAttribute('alt');
+    const alt = hasAlt ? img.getAttribute('alt') : '';
+    const link = img.closest('a, button');
+    const txt = link ? (link.innerText || link.getAttribute('aria-label') || '').trim() : '';
+    return {
+      page_url: location.href,
+      image_url: img.currentSrc || img.getAttribute('src') || '',
+      alt_state: !hasAlt ? 'MISSING_ALT' : (alt.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'),
+      alt_text: alt,
+      unlabelled_control: Boolean(link &amp;&amp; (!hasAlt || !alt.trim()) &amp;&amp; !txt),
+      natural_px: img.naturalWidth + 'x' + img.naturalHeight
+    };
+  }));
+  allRows.push(...rows);
+}
+
+await browser.close();
+const headers = ['page_url', 'image_url', 'alt_state', 'alt_text', 'unlabelled_control', 'natural_px'];
+const csv = [headers.join(','), ...allRows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+fs.writeFileSync('wcag-image-audit.csv', '\uFEFF' + csv, 'utf8');</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">സിഎംഎസിലും സൈറ്റ് മൈഗ്രേഷനുകളിലും ഉടനീളം ആൾട്ട് ആട്രിബ്യൂട്ടുകൾ സംരക്ഷിക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      മീഡിയ പൈപ്പ്ലൈനുകൾ കോപ്പി ചെയ്യാതെ ഇമേജ് ബൈനറികൾ മൈഗ്രേറ്റ് ചെയ്യുമ്പോൾ ഹെഡ്ലെസ് സിഎംഎസ് റീപ്ലാറ്റ്ഫോർമിംഗിനിടെ ആക്സസിബിലിറ്റി റിഗ്രഷനുകൾ പതിവായി സംഭവിക്കുന്നു. <code>alt_text</code> ഡാറ്റാബേസ് കോളം. എല്ലായ്പ്പോഴും നിങ്ങളുടെ പ്രീ-ലോഞ്ച് സ്പ്രെഡ്ഷീറ്റ് സ്നാപ്പ്ഷോട്ട് ചെയ്യുകയും ഞങ്ങളുടെ വെബ്സൈറ്റ് ഉപയോഗിച്ച് സ്റ്റേജിംഗുമായി താരതമ്യം ചെയ്യുകയും ചെയ്യുക. <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">വെബ്സൈറ്റ് മൈഗ്രേഷൻ ഇമേജ് ക്യുഎ ചെക്ക്ലിസ്റ്റ്</a> ഡിഎൻഎസ് ഫ്ലിപ്പുചെയ്യുന്നതിന് മുമ്പ്.
+    </p>
+  </section>
+
+  <section id="visual-qa-imagedownloader" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. രീതി 3: imagedownloader.org ഉപയോഗിച്ച് വിഷ്വൽ ക്യുഎയും ബൾക്ക് അസറ്റ് റിവ്യൂവും</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഒരു CSV സ്പ്രെഡ്ഷീറ്റ് ഫ്ലാഗുകൾ <em>എവിടെ</em> ആൾട്ട് ടെക്സ്റ്റ് കാണുന്നില്ല, പക്ഷേ എഴുത്തുകാർക്കും ആക്സസിബിലിറ്റി സ്പെഷ്യലിസ്റ്റുകൾക്കും ഒരു അസംസ്കൃത സിഡിഎൻ ഹാഷിൽ നിന്ന് കൃത്യമായ വിവരണങ്ങൾ രചിക്കാൻ കഴിയില്ല <code>/cdn-cgi/image/w=800/a93f1b.webp</code>ശുദ്ധമായ ആസ്തികളുടെ കയറ്റുമതിയ്ക്കൊപ്പം നിങ്ങൾക്ക് വേഗത്തിലുള്ള ദൃശ്യ സ്ഥിരീകരണവും ആവശ്യമാണ്.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      ഏതെങ്കിലും പൊതു പേജ് അതിൽ ലോഡുചെയ്യുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a> അല്ലെങ്കിൽ <a href="/ml/image-downloader" style="color: #38bdf8;">ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ</a> കണ്ടെത്തിയ ഓരോന്നും റെൻഡർ ചെയ്യാൻ <code>&lt;img&gt;</code>, <code>srcset</code> പിക്സൽ അളവുകളും ഫോർമാറ്റ് ഫിൽട്ടറുകളും ഉള്ള ഒരു ശുദ്ധമായ വിഷ്വൽ ഗാലറിയിലെ വേരിയന്റും CSS പശ്ചാത്തലവും. ആധികാരിക പോർട്ടലുകൾക്കായി, VPN-കൾക്ക് പിന്നിലുള്ള സ്റ്റേജിംഗ് എൻവയോൺമെന്റുകൾ അല്ലെങ്കിൽ അനന്തമായ സ്ക്രോൾ കാറ്റലോഗുകൾക്കായി, ഞങ്ങളുടെ ഉപയോഗിക്കുക <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് ആഡൺ</a> ചെറിയ യുഐ ഐക്കണുകൾ നീക്കം ചെയ്യുകയും എഡിറ്റോറിയൽ ആൾട്ട്-ടെക്സ്റ്റ് ഓതറിംഗിനായി ഒരു സിപ്പായി പൂർണ്ണ-റെസല്യൂഷൻ ആസ്തികൾ ഡൌൺലോഡ് ചെയ്യുകയും ചെയ്യുക-മൾട്ടി-യുആർഎൽ ബാച്ച് കയറ്റുമതികൾ താഴെ ലഭ്യമാണ് <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയം</a>.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">കയറ്റുമതി രീതി</th>
+            <th style="padding: 13px 16px;">ജെഎസ് &amp; ലേസി ഹൈഡ്രേഷൻ</th>
+            <th style="padding: 13px 16px;">ആൾട്ട് &amp; എആർഐഎ സന്ദർഭം</th>
+            <th style="padding: 13px 16px;">വിഷ്വൽ ഇൻസ്പെക്ഷൻ</th>
+            <th style="padding: 13px 16px;">അനുയോജ്യമായ വർക്ക്ഫ്ലോ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools കൺസോൾ CSV</td>
+            <td style="padding: 12px 16px;">പൂർണ്ണ ലൈവ് ഡോം</td>
+            <td style="padding: 12px 16px;"><code>alt</code>, <code>aria-label</code>രക്ഷാകർതൃ ലിങ്ക് പരിശോധിക്കുക</td>
+            <td style="padding: 12px 16px;">മാനുവൽ ടാബ് സ്വിച്ചിംഗ്</td>
+            <td style="padding: 12px 16px;">ഒറ്റ പേജ് ക്യുഎയും ആധികാരിക പോർട്ടലുകളും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">സ്റ്റാറ്റിക് എച്ച്ടിഎംഎൽ ക്രോളർ</td>
+            <td style="padding: 12px 16px;">പ്രാരംഭ എച്ച്ടിഎംഎൽ മാത്രം</td>
+            <td style="padding: 12px 16px;">റോ. <code>alt</code> ആട്രിബ്യൂട്ട് മാത്രം</td>
+            <td style="padding: 12px 16px;">ഒന്നുമില്ല (യു. ആർ. എല്ലുകൾ മാത്രം)</td>
+            <td style="padding: 12px 16px;">ഫാസ്റ്റ് എസ്എസ്ആർ മിസ്സിംഗ്-ആൾട്ട് സ്വീപ്പുകൾ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">നാടകകൃത്തായ സിഎൽഐ പൈപ്പ്ലൈൻ</td>
+            <td style="padding: 12px 16px;">പൂർണ്ണ SPA + സ്ക്രോൾ ജലാംശം</td>
+            <td style="padding: 12px 16px;">പൂർണ്ണമായ ഡി. ഒ. എം, എ. ആർ. ഐ. എ, ഡബ്ല്യു. സി. എ. ജി നിയമങ്ങൾ</td>
+            <td style="padding: 12px 16px;">ഓപ്ഷണൽ സ്ക്രീൻഷോട്ട് ഹുക്കുകൾ</td>
+            <td style="padding: 12px 16px;">ഡൊമെയ്ൻ-വൈഡ് ഓഡിറ്റുകളും സിഐ ഗേറ്റുകളും</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org സ്യൂട്ട്</td>
+            <td style="padding: 12px 16px;">പൂർണ്ണ ഡോം, <code>srcset</code> &amp; സി. എസ്. എസ്.</td>
+            <td style="padding: 12px 16px;">അവലോകനത്തിനായി സി. എസ്. വി. യു. ആർ. എല്ലുകളുമായുള്ള ജോഡി</td>
+            <td style="padding: 12px 16px;">തൽക്ഷണ ഫിൽട്ടർ ചെയ്ത ലഘുചിത്ര ഗ്രിഡ്</td>
+            <td style="padding: 12px 16px;">കോപ്പിറൈറ്റിംഗ്, ഒസിആർ &amp; വിഷ്വൽ ട്രൈജ്</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="remediation-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ഡബ്ല്യുസിഎജി പരിഹാര നിയമങ്ങളും സാധാരണ ആൾട്ട്-ടെക്സ്റ്റ് എഡ്ജ് കേസുകളും</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങളുടെ സ്പ്രെഡ്ഷീറ്റ് എക്സ്പോർട്ട് ചെയ്ത ശേഷം, ഡെവലപ്പർമാർ വിവരദായക ഗ്രാഫിക്സ് നന്നാക്കുമ്പോൾ തകർന്ന ഘടക ടെംപ്ലേറ്റുകൾ ശരിയാക്കുന്നതിനായി തകരാറിന്റെ തീവ്രത അനുസരിച്ച് വരികൾ അടുക്കുക.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">അഞ്ച് ഉയർന്ന മുൻഗണനാ വിവാഹ നിയമങ്ങൾ</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>അറ്റകുറ്റപ്പണികൾ <code>FAIL_UNLABELLED</code> ആദ്യം ലിങ്കുകൾഃ</strong> അകത്തെ ചിത്രങ്ങൾ <code>&lt;a&gt;</code> അല്ലെങ്കിൽ <code>&lt;button&gt;</code> ടെക്സ്റ്റ് അല്ലെങ്കിൽ ഇല്ലാതെ ടാഗുകൾ <code>aria-label</code> സ്ക്രീൻ റീഡർ നാവിഗേഷൻ തടയുക. ലക്ഷ്യസ്ഥാനം വിവരിക്കുക (ഉദാ. <code>"imagedownloader.org home"</code>).</li>
+      <li><strong>വലുതാണോ എന്ന് പരിശോധിക്കുക <code>EMPTY_DECORATIVE</code> സ്വത്തുക്കൾഃ</strong> തരം തിരിക്കുക. <code>alt=""</code> 200x200 പിക്സലുകൾക്ക് മുകളിലുള്ള വരികൾ. ഹീറോ ബാനറുകളും ഉൽപ്പന്ന ഫോട്ടോകളും അടയാളപ്പെടുത്തിയിരിക്കുന്നു. <code>alt=""</code> അവ സാധാരണയായി ടെംപ്ലേറ്റ് ബഗുകളാണ്.</li>
+      <li><strong>ഫയലുകളുടെ പേരുകളും ഫില്ലർ ഓപ്പണറുകളും സ്ട്രിപ്പ് ചെയ്യുകഃ</strong> വിപുലീകരണങ്ങൾ നീക്കം ചെയ്യുക (<code>.jpg</code>, <code>.webp</code>), ക്യാമറ കോഡുകൾ (<code>IMG_</code>, <code>DSC</code>), ഇതുപോലുള്ള വാക്യങ്ങളും <code>"image of"</code>.</li>
+      <li><strong>രേഖാചിത്രങ്ങളിൽ നിന്ന് ബേക്ക്-ഇൻ ടെക്സ്റ്റ് വേർതിരിച്ചെടുക്കുകഃ</strong> ബാനറുകളും ചാർട്ടുകളും പലപ്പോഴും പിക്സലുകൾക്കുള്ളിൽ പകർത്തപ്പെടുന്നു. ഞങ്ങളുടെ ഗൈഡ് പിന്തുടരുക <a href="/ml/blog/how-to-extract-text-from-an-image" style="color: #38bdf8;">ഒരു ചിത്രത്തിൽ നിന്ന് വാചകം എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a> സംക്ഷിപ്തമായി എഴുതാൻ <code>alt</code> സംഗ്രഹങ്ങൾ.</li>
+      <li><strong>ഡ്യൂപ്ലിക്കേറ്റ് <code>alt</code> ഒപ്പം <code>figcaption</code> ജോഡിഃ</strong> അകത്ത് കൃത്യമായ അടിക്കുറിപ്പ് വാക്കാലുള്ള രീതിയിൽ ആവർത്തിക്കുന്നത് ഒഴിവാക്കുക. <code>alt</code>പകരം ദൃശ്യ വിഷയം സംക്ഷിപ്തമായി വിവരിക്കുക.</li>
+    </ul>
+
+    <div style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 18px 20px; border-radius: 8px; margin-bottom: 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">പ്രോ ടിപ്പ്ഃ ഒരു ഓട്ടോമേറ്റഡ് സിഐ ആക്സസിബിലിറ്റി ഗേറ്റ് ചേർക്കുക</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        എപ്പോൾ വേണമെങ്കിലും പുൾ അഭ്യർത്ഥനകൾ പരാജയപ്പെടാൻ നിങ്ങളുടെ പ്ലേരൈറ്റ് കയറ്റുമതിക്കാരനെ സി. ഐ. യിൽ പ്രവർത്തിപ്പിക്കുക <code>alt_state === 'MISSING_ALT'</code>, <code>unlabelled_control === true</code>, അല്ലെങ്കിൽ <code>alt_text</code> ഒരു ഫയൽ എക്സ്റ്റെൻഷൻ റെജെക്സുമായി പൊരുത്തപ്പെടുന്നു.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>ഒരു മിസ്സിംഗ് ആൾട്ട് ആട്രിബ്യൂട്ടും ആൾട്ട് = "ഉം തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?</summary>
+        <p>ഒരു മിസ്സിംഗ് ആൾട്ട് ആട്രിബ്യൂട്ട് ഡബ്ല്യുസിഎജി 1.1.1 ലംഘിക്കുകയും സ്ക്രീൻ റീഡർമാർക്ക് റോ ഇമേജ് ഫയൽനാമം അല്ലെങ്കിൽ സിഡിഎൻ യുആർഎൽ ഉറക്കെ വായിക്കാൻ കാരണമാവുകയും ചെയ്യുന്നു. വ്യക്തമായി ശൂന്യമായ ആൾട്ട് = "സഹായക സാങ്കേതികവിദ്യയോട് ചിത്രം അലങ്കാരമാണെന്ന് പറയുന്നു, അതിനാൽ അത് ഒഴിവാക്കപ്പെടുന്നു-ഇത് ഗ്രാഫിക് സവിശേഷമായ വിവരങ്ങളൊന്നും ചേർക്കാത്തപ്പോൾ മാത്രമേ സാധുതയുള്ളൂ, കൂടാതെ ഒരു ലിങ്കിന്റെയോ ബട്ടണിന്റെയോ ഏക ഉള്ളടക്കമല്ല.</p>
+      </details>
+
+      <details>
+        <summary>ഒരു പേജിൽ നിന്ന് എക്സൽ അല്ലെങ്കിൽ സി. എസ്. വി. യിലേക്ക് എല്ലാ ഇമേജ് യു. ആർ. എല്ലുകളും ആൾട്ട് ടെക്സ്റ്റും ഞാൻ എങ്ങനെ എക്സ്പോർട്ട് ചെയ്യും?</summary>
+        <p>ക്രോം അല്ലെങ്കിൽ ഫയർഫോക്സ് ഡെവ്ടൂൾസ് കൺസോൾ തുറക്കുക, അലസമായ ലോഡുചെയ്ത ചിത്രങ്ങൾ ജലാംശമുള്ളതാക്കാൻ സ്ക്രോൾ ചെയ്യുക, കൂടാതെ ഒരു യുടിഎഫ്-8 ബിഒഎം സിഎസ്വി ബ്ലോബ് ഡൌൺലോഡിലേക്ക് img.currentSrc, ആൾട്ട് ആട്രിബ്യൂട്ട് സ്റ്റേറ്റ്, പാരന്റ് ലിങ്ക് കോൺടെക്സ്റ്റ്, അളവുകൾ എന്നിവ വായിക്കുന്ന ഒരു ജാവാസ്ക്രിപ്റ്റ് സ്നിപ്പെറ്റ് പ്രവർത്തിപ്പിക്കുക. മൾട്ടി-പേജ് സൈറ്റുകൾക്കായി, നിങ്ങളുടെ സൈറ്റ്മാപ്പ് യുആർഎല്ലുകളിലുടനീളം ഒരു ഹെഡ്ലെസ് പ്ലേറൈറ്റ് സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക.</p>
+      </details>
+
+      <details>
+        <summary>ഓട്ടോമേറ്റഡ് ആൾട്ട് ടെക്സ്റ്റ് ചെക്കറുകൾക്ക് റിയാക്റ്റ് അല്ലെങ്കിൽ Next.js സൈറ്റുകളിൽ ചിത്രങ്ങൾ നഷ്ടപ്പെടുന്നത് എന്തുകൊണ്ട്?</summary>
+        <p>ക്ലയന്റ്-സൈഡ് ഹൈഡ്രേഷൻ, ലേസി-ലോഡിംഗ് ഇന്റർസെക്ഷൻ ഒബ്സർവറുകൾ അല്ലെങ്കിൽ ഡൈനാമിക് കരോസൽ ഘടകങ്ങൾ എക്സിക്യൂട്ട് ചെയ്യുന്നതിന് മുമ്പ് അടിസ്ഥാന എച്ച്ടിടിപി എച്ച്ടിഎംഎൽ സ്ക്രാപ്പറുകൾ പ്രാരംഭ സെർവർ മാർക്ക്അപ്പ് പരിശോധിക്കുന്നു. ഡെവ്ടൂൾസ്, പ്ലേറൈറ്റ് അല്ലെങ്കിൽ imagedownloader.org ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റൻഷനുകൾ വഴി ഒരു യഥാർത്ഥ ബ്രൌസറിനുള്ളിൽ എക്സ്ട്രാക്ഷൻ പ്രവർത്തിപ്പിക്കുന്നത് അവസാന റെൻഡർ ചെയ്ത ഡിഒഎം പിടിച്ചെടുക്കുന്നു.</p>
+      </details>
+
+      <details>
+        <summary>ആക്സസ് ചെയ്യുന്നതിനും എസ്. ഇ. ഒയ്ക്കും ഇമേജ് ആൾട്ട് ടെക്സ്റ്റ് എത്ര സമയമെടുക്കും?</summary>
+        <p>സാധ്യമാകുമ്പോഴെല്ലാം 125 അക്ഷരങ്ങൾക്ക് താഴെയുള്ള സംക്ഷിപ്തവും വിവരണാത്മകവുമായ ആൾട്ട് ടെക്സ്റ്റ് ലക്ഷ്യമിടുക, അങ്ങനെ സ്ക്രീൻ റീഡർ ഉപയോക്താക്കൾ വാക്കാലുള്ള ഫില്ലർ ഇല്ലാതെ അവശ്യ വിഷ്വൽ അർത്ഥം വേഗത്തിൽ കേൾക്കും. "ഇമേജ് ഓഫ്" അല്ലെങ്കിൽ "പിക്ചർ ഓഫ്" എന്നിവയിൽ നിന്ന് ആരംഭിക്കുന്നത് ഒഴിവാക്കുക, സങ്കീർണ്ണമായ ചാർട്ടിന് ആഴത്തിലുള്ള വിശദീകരണം ആവശ്യമാണെങ്കിൽ അടുത്തുള്ള അടിക്കുറിപ്പോ നീണ്ട വിവരണമോ ഉപയോഗിക്കുക.</p>
+      </details>
+
+      <details>
+        <summary>സിഎസ്എസ് പശ്ചാത്തലചിത്രങ്ങൾക്ക് ആൾട്ട് ടെക്സ്റ്റ് ഉണ്ടായിരിക്കണമോ?</summary>
+        <p>CSS പശ്ചാത്തല-ചിത്ര ഘടകങ്ങൾക്ക് നേറ്റീവ് ആൾട്ട് ആട്രിബ്യൂട്ട് ഇല്ല. പൂർണ്ണമായും അലങ്കാര പശ്ചാത്തലങ്ങൾക്ക് ബദൽ വാചകം ആവശ്യമില്ല, അതേസമയം വിവരദായകമായ CSS പശ്ചാത്തല ഗ്രാഫിക്സ് ഒന്നുകിൽ സെമാന്റിക് എച്ച്ടിഎംഎൽ &lt;ഐഎംജി&gt; ഘടകങ്ങൾ ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കണം അല്ലെങ്കിൽ റോൾ = "ഐഎംജി", വിവരണാത്മക ഏരിയ-ലേബൽ നൽകണം.</p>
+      </details>
+
+      <details>
+        <summary>ആക്സസിബിലിറ്റി ആൾട്ട് ടെക്സ്റ്റ് ഓഡിറ്റുകൾക്ക് imagedownloader.org എങ്ങനെ സഹായിക്കുന്നു?</summary>
+        <p>സിഎസ്വി കയറ്റുമതി അസംസ്കൃത യുആർഎല്ലുകളും ആൾട്ട് സ്ട്രിംഗുകളും പട്ടികപ്പെടുത്തുമ്പോൾ, കൃത്യമായ വിവരണങ്ങൾ എഴുതാൻ എഴുത്തുകാർ ഇപ്പോഴും യഥാർത്ഥ ഗ്രാഫിക്സ് കാണേണ്ടതുണ്ട്. imagedownloader.org ഒരു പേജിലെ ഓരോ റെൻഡർ ചെയ്ത ചിത്രവും പ്രിവ്യൂ ചെയ്യാനും ചെറിയ യുഐ ഐക്കണുകൾ ഫിൽറ്റർ ചെയ്യാനും വിഷ്വൽ ക്യുഎ, ഒസിആർ ടെക്സ്റ്റ് എക്സ്ട്രാക്ഷൻ, കോപ്പിറൈറ്റിംഗ് റിവ്യൂ എന്നിവയ്ക്കായി ശുദ്ധമായ സിപ്പ് ബാച്ചുകൾ എക്സ്പോർട്ട് ചെയ്യാനും നിങ്ങളെ അനുവദിക്കുന്നു.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

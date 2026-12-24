@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം | imagedownloader.org</title>
+  <meta name="description" content="സിപ്പ് അൺപാക്കിംഗ്, പൈത്തൺ, ബ്രൌസർ ടൂളുകൾ എന്നിവയിലൂടെ പവർപോയിന്റ് പിപിടിഎക്സ് ഫയലുകളിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാമെന്ന് അറിയുക. ഇന്ന് തന്നെ പൂർണ്ണ റെസല്യൂഷനുള്ള ഫോട്ടോകൾ ഡൌൺലോഡ് ചെയ്യുക!" />
+  <meta name="keywords" content="പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം, പിപിടിഎക്സിൽ നിന്ന് ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കാം, പിപിടി മീഡിയ ഫോൾഡർ സിപ്പ്, പവർപോയിന്റിൽ നിന്ന് ഉയർന്ന റെസല്യൂഷനുള്ള ചിത്രങ്ങൾ സംരക്ഷിക്കുക, പൈത്തൺ-പിപിടിഎക്സ് എക്സ്ട്രാക്റ്റ് ഇമേജുകൾ, പവർപോയിന്റ് ഇമേജ് വേർതിരിച്ചെടുക്കൽ" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/how-to-extract-original-images-from-powerpoint" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം" />
+  <meta property="og:description" content="സിപ്പ് അൺപാക്കിംഗ്, പൈത്തൺ, ബ്രൌസർ ടൂളുകൾ എന്നിവയിലൂടെ പവർപോയിന്റ് പിപിടിഎക്സ് ഫയലുകളിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാമെന്ന് അറിയുക. ഇന്ന് തന്നെ പൂർണ്ണ റെസല്യൂഷനുള്ള ഫോട്ടോകൾ ഡൌൺലോഡ് ചെയ്യുക!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/how-to-extract-original-images-from-powerpoint" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം" />
+  <meta name="twitter:description" content="സിപ്പ് അൺപാക്കിംഗ്, പൈത്തൺ, ബ്രൌസർ ടൂളുകൾ എന്നിവയിലൂടെ പവർപോയിന്റ് പിപിടിഎക്സ് ഫയലുകളിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാമെന്ന് അറിയുക. ഇന്ന് തന്നെ പൂർണ്ണ റെസല്യൂഷനുള്ള ഫോട്ടോകൾ ഡൌൺലോഡ് ചെയ്യുക!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+        "item": "https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+    "description": "സിപ്പ് അൺപാക്കിംഗ്, പൈത്തൺ, ബ്രൌസർ ടൂളുകൾ എന്നിവയിലൂടെ പവർപോയിന്റ് പിപിടിഎക്സ് ഫയലുകളിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാമെന്ന് അറിയുക. ഇന്ന് തന്നെ പൂർണ്ണ റെസല്യൂഷനുള്ള ഫോട്ടോകൾ ഡൌൺലോഡ് ചെയ്യുക!",
+    "image": "https://imagedownloader.org/og/how-to-extract-original-images-from-powerpoint.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+    "description": "സിപ് അൺപാക്കിംഗ്, സിഎൽഐ ടൂളുകൾ, പൈത്തൺ, ബ്രൌസർ വർക്ക്ഫ്ലോകൾ എന്നിവയിലൂടെ പവർപോയിന്റ് പിപിടിഎക്സ് ഡെക്കുകളിൽ നിന്ന് പൂർണ്ണ-റെസല്യൂഷൻ ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നതിനുള്ള ഘട്ടം ഘട്ടമായുള്ള ഗൈഡ്.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ഉറവിട അവതരണം പകർത്തുക",
+        "text": "നിങ്ങളുടെ. പിപിടിഎക്സ് ഡെക്കിന്റെ ഒരു ബാക്കപ്പ് കോപ്പി ഉണ്ടാക്കുക, അതിനാൽ പേര് മാറ്റുകയോ വേർതിരിച്ചെടുക്കുകയോ ചെയ്യുന്നത് നിങ്ങളുടെ പ്രവർത്തന അവതരണത്തെ ഒരിക്കലും മാറ്റില്ല."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "പിപിടിഎക്സ് ആർക്കൈവ് അൺപാക്ക് ചെയ്യുക",
+        "text": "പകർത്തിയ. pptx ഫയലിന്റെ പേര്. സിപ്പ് എന്ന് പുനർനാമകരണം ചെയ്യുക (അല്ലെങ്കിൽ. pptx-ൽ നേരിട്ട് അൺസിപ്പ്, ടാർ അല്ലെങ്കിൽ 7z പ്രവർത്തിപ്പിക്കുക) കൂടാതെ അതിന്റെ ഉള്ളടക്കങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "പിപിടി/മീഡിയ/എന്നിവയിൽ നിന്ന് അസംസ്കൃത ആസ്തികൾ ശേഖരിക്കുക",
+        "text": "ഉൾച്ചേർത്ത എല്ലാ ജെ. പി. ഇ. ജി, പി. എൻ. ജി, എസ്. വി. ജി, ഇ. എം. എഫ്, അല്ലെങ്കിൽ ടി. ഐ. എഫ്. എഫ് ഫയലുകളും നേറ്റീവ് റെസല്യൂഷനിൽ പകർത്താൻ വേർതിരിച്ചെടുത്ത പി. പി. ടി/മീഡിയ/ഡയറക്ടറി തുറക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "സ്ലൈഡ് വിത്ത് പൈത്തൺ മാപ്പ് ഇമേജുകൾ",
+        "text": "സ്ലൈഡ് മാസ്റ്റർ ലോഗോകൾ ഒഴിവാക്കാൻ prs.slides-ൽ ഒരു പൈത്തൺ-PPTX സ്ക്രിപ്റ്റ് പ്രവർത്തിപ്പിക്കുക, SHA-256 ഹാഷ് ഉപയോഗിച്ച് ഡിഡുപ്ലിക്കേറ്റ് ചെയ്യുക, സ്ലൈഡ് നമ്പർ ഉപയോഗിച്ച് ഫയലുകൾ ലേബൽ ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ബ്രൌസർ ഉപകരണങ്ങൾ വഴി വെബ്-ഹോസ്റ്റുചെയ്ത സ്ലൈഡുകൾ വേർതിരിച്ചെടുക്കുക",
+        "text": "പി. പി. ടി. എക്സ് ഡൌൺലോഡ് ചെയ്യാത്ത കാഴ്ച മാത്രമുള്ള ഓൺലൈൻ സ്ലൈഡ് കാഴ്ചക്കാർക്ക്, imagedownloader.org അല്ലെങ്കിൽ വീതി ഫിൽട്ടറിംഗുള്ള ബ്രൌസർ എക്സ്റ്റെൻഷൻ ഉപയോഗിക്കുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കാനുള്ള ഏറ്റവും നല്ല മാർഗം ഏതാണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പി. പി. ടി. എക്സ്. ഫയൽ ഒരു സിപ് ആർക്കൈവ് ആയി അൺപാക്ക് ചെയ്ത് പി. പി. ടി./മീഡിയ/ൽ നിന്ന് ഫയലുകൾ പകർത്തുക. കാരണം. പി. പി. ടി. എക്സ്. ഓപ്പൺ എക്സ്. എം. എൽ. പാക്കേജ് സ്പെക്ക് പിന്തുടരുന്നതിനാൽ, പി. പി. ടി./മീഡിയ/സ്റ്റോറുകൾ ഉൾച്ചേർത്ത ജെ. പി. ഇ. ജി, പി. എൻ. ജി, എസ്. വി. ജി, ടി. ഐ. എഫ്. എഫ് ഫയലുകൾ സ്ലൈഡ് സ്കെയിലിംഗ് അല്ലെങ്കിൽ റൈറ്റ് ക്ലിക്ക് റീ-എൻകോഡിംഗ് വഴി സ്പർശിച്ചിട്ടില്ല."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എന്തുകൊണ്ടാണ് പവർപോയിന്റിലെ \"സേവ് ആസ് പിക്ചർ\" സിപ്പ് രീതിയേക്കാൾ കുറഞ്ഞ ഗുണനിലവാരമുള്ളത്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒരു സ്ലൈഡ് ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുകയും സേവ് ആസ് പിക്ചർ തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നത് പലപ്പോഴും ക്രോപ്പുകൾ, കംപ്രഷൻ പ്രീസെറ്റുകൾ അല്ലെങ്കിൽ സ്ക്രീൻ-ഡിപിഐ സ്കെയിലിംഗ് എന്നിവ പ്രയോഗിച്ചതിന് ശേഷം റെൻഡർ ചെയ്ത പകർപ്പ് കയറ്റുമതി ചെയ്യുന്നു. പിപിടി/മീഡിയ/ബൈപാസ് റെൻഡറിംഗ് അൺപാക്ക് ചെയ്യുകയും ഡെക്കിനുള്ളിൽ സംഭരിച്ചിരിക്കുന്ന അസംസ്കൃത ബിറ്റ്മാപ്പ് വീണ്ടെടുക്കുകയും ചെയ്യുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "അൺസിപ്പ് ചെയ്യാത്ത ഒരു ലെഗസി. പിപിടി ഫയലിൽ നിന്ന് ഞാൻ എങ്ങനെ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പഴയ ബൈനറി. പിപിടി ഡെക്കുകൾ (പവർപോയിന്റ് 97-2003) സിപ്പിന് പകരം ഒഎൽഇ2 കോമ്പൌണ്ട് ഫയൽ ഫോർമാറ്റ് ഉപയോഗിക്കുന്നു. പവർപോയിന്റ് അല്ലെങ്കിൽ ലിബ്രെ ഓഫീസ് ഇംപ്രസ്സിൽ ഡെക്ക് തുറന്ന്. പിപിടിഎക്സ് ആയി സേവ് ചെയ്യുക (അല്ലെങ്കിൽ സോഫ്സ്-ഹെഡ്ലെസ്-കൺവേർട്ട്-ടു പിപിടിഎക്സ് deck.ppt), തുടർന്ന് പുതിയ. പിപിടിഎക്സ് അൺസിപ്പ് ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "പിപിടി/മീഡിയ എക്സ്ട്രാക്റ്റുചെയ്യുന്നത് ഒരു പവർപോയിന്റ് ഇമേജിന്റെ ക്രോപ്പ് ചെയ്ത ഭാഗങ്ങൾ വീണ്ടെടുക്കുന്നുണ്ടോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ, സാധാരണയായി. XML srcRect ആട്രിബ്യൂട്ടുകൾ ഉപയോഗിച്ച് പവർപോയിന്റ് ക്രോപ്പുകൾ വിനാശകരമല്ലാത്ത രീതിയിൽ ക്രോപ്പ് ചെയ്യാത്ത ചിത്രം ppt/മീഡിയാ/യിൽ സൂക്ഷിക്കുന്നു. ക്രോപ്പ് ചെയ്ത പ്രദേശങ്ങൾ ഇല്ലാതാക്കുക പ്രവർത്തനക്ഷമമാക്കി കംപ്രസ് ചിത്രങ്ങൾ പ്രവർത്തിപ്പിക്കുകയാണെങ്കിൽ മാത്രമേ ഔട്ടർ പിക്സലുകൾ ഉപേക്ഷിക്കപ്പെടുകയുള്ളൂ."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എനിക്ക് എങ്ങനെ നിർദ്ദിഷ്ട സ്ലൈഡുകളിൽ നിന്ന് ചിത്രങ്ങൾ മാത്രം വേർതിരിച്ചെടുക്കാനും മാസ്റ്റർ സ്ലൈഡ് ലോഗോകൾ ഒഴിവാക്കാനും കഴിയും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "prs.slides-ൽ ആവർത്തിക്കാൻ പൈത്തൺ-PPTX ഉപയോഗിക്കുക, ഗ്രൂപ്പുചെയ്ത ആകൃതിയിൽ നടക്കുക, ഓരോ സ്ലൈഡ് നമ്പറിനും shape.image.blob വായിക്കുക. ഇത് സ്ലൈഡ് ലേഔട്ടുകളിലും സ്ലൈഡ്മാസ്റ്ററുകളിലും ആവർത്തിച്ചുള്ള ഫൂട്ടർ ലോഗോകൾ ഒഴിവാക്കുകയും സ്ലൈഡ് സന്ദർഭം സംരക്ഷിക്കുകയും ചെയ്യുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ക്രോം അല്ലെങ്കിൽ എഡ്ജിൽ ഓൺലൈനിൽ കാണുന്ന ഒരു പവർപോയിന്റ് അവതരണത്തിൽ നിന്ന് ഞാൻ എങ്ങനെ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പവർപോയിന്റ് ഓൺലൈനിൽ അല്ലെങ്കിൽ ഷെയർപോയിന്റിൽ, ഒരു. പിപിടിഎക്സ് കോപ്പി ഡൌൺലോഡ് ചെയ്ത് അൺസിപ്പ് പിപിടി/മീഡിയ/ചെയ്യുക. ഡിഒഎമ്മിൽ റെൻഡർ ചെയ്തിരിക്കുന്ന വ്യൂ-ഒൺലി വെബ് സ്ലൈഡ് ഡെക്കുകൾക്കായി, പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രങ്ങൾ സിപ്പായി സേവ് ചെയ്യുന്നതിന് imagedownloader.org അല്ലെങ്കിൽ വൈഡ് ഫിൽറ്ററുള്ള ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റൻഷനുകൾ ഉപയോഗിക്കുക."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-extract-original-images-from-powerpoint" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-extract-original-images-from-powerpoint" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-extract-original-images-from-powerpoint" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-extract-original-images-from-powerpoint" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-extract-original-images-from-powerpoint" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-extract-original-images-from-powerpoint" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-extract-original-images-from-powerpoint" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-extract-original-images-from-powerpoint" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ഡോക്യുമെൻ്റ് എക്സ്ട്രാക്ഷൻ • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      ഏറ്റവും വൃത്തിയുള്ള രീതി <strong>പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> കംപ്രഷൻ ഇല്ലാതെ ഡെക്ക് ഒരു സിപ്പ് ആർക്കൈവ് ആയി അൺപാക്ക് ചെയ്യുന്നു. നിങ്ങളുടെ കോപ്പി ചെയ്യുക <code>.pptx</code>, എന്ന് പുനർനാമകരണം ചെയ്യുക <code>.zip</code> (അല്ലെങ്കിൽ ഓടുക. <code>unzip -j deck.pptx "ppt/media/*"</code>), തുറക്കുക <code>ppt/media/</code> ഉൾച്ചേർത്ത എല്ലാ സ്വത്തുക്കളും നേറ്റീവ് റെസല്യൂഷനിൽ പിടിച്ചെടുക്കാൻ ഉപയോഗിക്കുക. <code>python-pptx</code> സ്ലൈഡ് നമ്പർ കയറ്റുമതിക്ക്, അല്ലെങ്കിൽ <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a> വെബ് ഹോസ്റ്റ് ചെയ്ത സ്ലൈഡ് ഡെക്കുകൾക്കായി.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#pptx-architecture" style="color: #06b6d4; text-decoration: none;">1. പിപിടിഎക്സ് ഫയലുകൾക്കുള്ളിൽ പവർപോയിന്റ് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ സംഭരിക്കുന്നു</a></li>
+      <li><a href="#zip-extraction-method" style="color: #06b6d4; text-decoration: none;">2. സിപ്പ് അൺപാക്കിംഗ് വഴി പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a></li>
+      <li><a href="#python-pptx-automation" style="color: #06b6d4; text-decoration: none;">3. സ്ലൈഡ്-മാപ്പ് &amp; ബാച്ച് എക്സ്ട്രാക്ഷൻ വിത്ത് പൈത്തൺ (പൈത്തൺ-പിപിടിഎക്സ്)</a></li>
+      <li><a href="#web-and-cloud-decks" style="color: #06b6d4; text-decoration: none;">4. പവർപോയിന്റ് ഓൺലൈൻ, ഗൂഗിൾ സ്ലൈഡുകൾ, വെബ് വ്യൂവറുകൾ എന്നിവയിൽ നിന്ന് ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നു.</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">5. പവർപോയിന്റ് ഇമേജ് എക്സ്ട്രാക്ഷൻ രീതികൾ താരതമ്യം ചെയ്തു</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. ക്രോപ്പ് ചെയ്ത ഫോട്ടോകൾ, വെക്ടറുകൾ, കംപ്രഷൻ, ലെഗസി എന്നിവയുടെ പ്രശ്നപരിഹാരം.</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="pptx-architecture" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. പിപിടിഎക്സ് ഫയലുകൾക്കുള്ളിൽ പവർപോയിന്റ് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ സംഭരിക്കുന്നു</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      സ്ലൈഡ് ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക <strong>ചിത്രമായി സൂക്ഷിക്കുക</strong> പലപ്പോഴും ക്രോപ്പ് ചെയ്തതോ മൃദുവായതോ ഡൌൺസ്കെയിൽ ചെയ്തതോ ആയ ഒരു ഫയൽ നിർമ്മിക്കുന്നു. <strong>പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> എല്ലാ ആധുനിക ആളുകളും ഉപയോഗിക്കുന്ന ഇസിഎംഎ-376 ഓഫീസ് ഓപ്പൺ എക്സ്എംഎൽ (ഒഒഎക്സ്എംഎൽ) കണ്ടെയ്നർ നോക്കേണ്ടതുണ്ട്. <code>.pptx</code>, <code>.ppsx</code>, കൂടാതെ <code>.potx</code> ഫയൽ.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      എ. <code>.pptx</code> സ്ലൈഡ് എക്സ്എംഎല്ലിനെ ഉൾച്ചേർത്ത മാധ്യമങ്ങളിൽ നിന്ന് വേർതിരിക്കുന്ന ഓപ്പൺ പാക്കേജിംഗ് കൺവെൻഷനുകൾ (ഒപിസി) പിന്തുടരുന്ന ഒരു സ്റ്റാൻഡേർഡ് സിപ്പ് ആർക്കൈവാണ് ഫയൽഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>ppt/media/</code>:</strong> സ്റ്റോറുകൾ റോ ഇമേജ് ബൈനറികൾ (<code>image1.jpeg</code>, <code>image2.png</code>, <code>image3.svg</code>, <code>.tiff</code>, അല്ലെങ്കിൽ <code>.emf</code> മെറ്റാഫൈലുകൾ) കൃത്യമായി ഉൾച്ചേർത്തതുപോലെ.</li>
+      <li><strong><code>ppt/slides/slide1.xml</code>:</strong> സ്ലൈഡ് കോർഡിനേറ്റുകൾ, ഇഫക്റ്റുകൾ, വിനാശകരമല്ലാത്ത വിള പരിധികൾ എന്നിവ രേഖപ്പെടുത്തുന്നു (<code>&lt;a:srcRect&gt;</code>) അടിസ്ഥാന റാസ്റ്റർ ഫയൽ പരിഷ്ക്കരിക്കാതെ.</li>
+      <li><strong><code>ppt/slides/_rels/slide1.xml.rels</code>:</strong> ഓരോ സ്ലൈഡ് റിലേഷൻഷിപ്പ് ഐഡിയും മാപ്പ് ചെയ്യുക (<code>rId2</code>) അതിന്റെ സ്വത്തിനകത്ത് <code>../media/</code>.</li>
+      <li><strong><code>ppt/slideMasters/</code> &amp; <code>ppt/slideLayouts/</code>:</strong> റഫറൻസ് പങ്കിട്ട ടെംപ്ലേറ്റ് പശ്ചാത്തലങ്ങളും കോർണർ ലോഗോകളും അതേ രീതിയിൽ സംഭരിച്ചിരിക്കുന്നു <code>ppt/media/</code> ഡയറക്ടറി.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഈ ഘടന വാക്കിന്റെ രൂപത്തെ പ്രതിഫലിപ്പിക്കുന്നു. <code>word/media/</code> ഫോൾഡർ മൂടിയിരിക്കുന്നു <a href="/ml/blog/how-to-extract-images-from-word" style="color: #38bdf8;">വാക്കിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a>1920x1080 വൈഡ്സ്ക്രീൻ സ്ലൈഡിലേക്ക് ആരെങ്കിലും ഒരു 4000x2667 ഫോട്ടോ ചുരുക്കുമ്പോൾ, പവർപോയിന്റ് മുഴുവൻ 4000x2667 ഫയലും അകത്ത് സൂക്ഷിക്കുന്നു. <code>ppt/media/</code> കംപ്രഷൻ വ്യക്തമായി പ്രയോഗിച്ചിട്ടില്ലെങ്കിൽ. ഓരോ ചിത്ര ബന്ധവും <code>_rels/*.xml.rels</code> ഒരേ ബാനർ പത്ത് സ്ലൈഡുകളിൽ വയ്ക്കുന്നത് ഒരു ബൈനറി ഫയൽ മാത്രമേ സംഭരിക്കുകയുള്ളൂ. ഇതിനു വിപരീതമായി, സ്ക്രീൻഷോട്ടുകൾ എടുക്കുകയോ അല്ലെങ്കിൽ മോണിറ്റർ ഡിപിഐയിൽ പിഎൻജി റാസ്റ്ററൈസ് ചെയ്യുന്ന സ്ലൈഡുകൾ എക്സ്പോർട്ട് ചെയ്യുകയോ ചെയ്യുന്നത് ഇതിൽ വിശദമായി വിവരിച്ചിരിക്കുന്ന കൃത്യമായ അപചയത്തിന് കാരണമാകുന്നു. <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്</a>.
+    </p>
+  </section>
+
+  <section id="zip-extraction-method" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. സിപ്പ് അൺപാക്കിംഗ് വഴി പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      OOXML കണ്ടെയ്നർ അൺപാക്ക് ചെയ്യുന്നത് സീറോ റീ കംപ്രഷൻ ഉപയോഗിച്ച് റോ ഇമേജ് ബൈറ്റുകൾ നേരിട്ട് ഡിസ്കിലേക്ക് പകർത്തുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി എഃ വിൻഡോസ് എക്സ്പ്ലോററിലോ മാക്ഓഎസ് ഫൈൻഡറിലോ. സിപ്പ് എന്ന് പുനർനാമകരണം ചെയ്യുക</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ഡെക്ക് ഡ്യൂപ്ലിക്കേറ്റ് ചെയ്യുകഃ</strong> പകർത്തുക <code>deck.pptx</code> എന്നതിലേക്ക് <code>deck-copy.pptx</code> അതിനാൽ നിങ്ങളുടെ പ്രവർത്തന ഫയൽ സുരക്ഷിതമായി തുടരും.</li>
+      <li><strong>ഫയൽ വിപുലീകരണങ്ങൾ കാണിക്കുകഃ</strong> വിൻഡോസ് എക്സ്പ്ലോററിൽ, പ്രവർത്തനക്ഷമമാക്കുക <strong>കാണുക&gt; കാണിക്കുക&gt; ഫയൽ നാമ വിപുലീകരണങ്ങൾ</strong>മാക്ഓഎസ് ഫൈൻഡറിൽ, പ്രവർത്തനക്ഷമമാക്കുക. <strong>ക്രമീകരണങ്ങൾ&gt; വിപുലീകൃതം&gt; എല്ലാ ഫയൽനാമ വിപുലീകരണങ്ങളും കാണിക്കുക</strong>.</li>
+      <li><strong>പേര് മാറ്റുക <code>.zip</code>:</strong> മാറ്റം <code>deck-copy.pptx</code> എന്നതിലേക്ക് <code>deck-copy.zip</code> മുന്നറിയിപ്പ് പ്രോംപ്റ്റ് സ്ഥിരീകരിക്കുക.</li>
+      <li><strong>ആർക്കൈവ് വേർതിരിച്ചെടുക്കുകഃ</strong> വലത് ക്ലിക്ക് ചെയ്യുക&gt; <strong>എല്ലാം വേർതിരിച്ചെടുക്കുക</strong> വിൻഡോസിൽ, അല്ലെങ്കിൽ മാക്ഒഎസിൽ ആർക്കൈവ് യൂട്ടിലിറ്റി ഉപയോഗിച്ച് ഡബിൾ ക്ലിക്ക് ചെയ്യുക.</li>
+      <li><strong>തുറക്കുക. <code>ppt/media/</code>:</strong> അകത്തുള്ള എല്ലാ യഥാർത്ഥ ജെ. പി. ഇ. ജി, പി. എൻ. ജി, എസ്. വി. ജി, ടി. ഐ. എഫ്. എഫ് ആസ്തികളും പകർത്തുക. <code>ppt/media/</code>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">രീതി ബിഃ വൺ-ലൈൻ സിഎൽഐ എക്സ്ട്രാക്ഷൻ (മാക്ഒഎസ്, ലിനക്സ്, പവർഷെൽ &amp; 7-സിപ്പ്)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      സി. എൽ. ഐ. ആർക്കൈവറുകൾ വലിക്കുന്നു <code>ppt/media/</code> എൽ നിന്ന് നേരിട്ട് <code>.pptx</code> വിപുലീകരണങ്ങളുടെ പേര് മാറ്റാതെ ഫയൽഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># macOS / Linux (Info-ZIP): flatten ppt/media/ into ./pptx_images
+mkdir -p pptx_images
+unzip -j deck.pptx "ppt/media/*" -d ./pptx_images
+
+# Windows 10/11 built-in tar (extracts .pptx without renaming)
+mkdir pptx_images
+tar -xf deck.pptx -C ./pptx_images ppt/media
+
+# PowerShell native fallback
+Copy-Item deck.pptx deck.zip
+Expand-Archive deck.zip -DestinationPath ./deck_unpacked -Force
+Copy-Item ./deck_unpacked/ppt/media/* ./pptx_images/
+
+# 7-Zip: extract only media files flat
+7z e deck.pptx -o./pptx_images "ppt/media/*" -y</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പവർപോയിന്റ് ഫയലുകൾക്ക് തുടർച്ചയായി പേരുകൾ നൽകുന്നുവെന്നത് ശ്രദ്ധിക്കുക (<code>image1.png</code>, <code>image2.jpeg</code>) സ്ലൈഡ് ഓർഡറിന് പകരം ഇൻസെർഷൻ ഓർഡർ വഴി. നിങ്ങൾ നേരിടുകയാണെങ്കിൽ സെക്ഷൻ 6 കാണുക <code>.wdp</code> അല്ലെങ്കിൽ <code>.emf</code> ഫയലുകൾ.
+    </p>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">പ്രോ ടിപ്പ്ഃ പുതിയ ഡെക്കുകളിൽ സ്ഥിരസ്ഥിതി 220 പിപിഐ കംപ്രഷൻ പ്രവർത്തനരഹിതമാക്കുക</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ഡെസ്ക്ടോപ്പ് പവർപോയിന്റ് സ്ഥിരസ്ഥിതികൾ <strong>220 പിപിഐ</strong> സേവ് ചെയ്യുമ്പോൾ കംപ്രഷൻ ചെയ്യുക. ഭാവിയിലെ ഡെക്കുകളിൽ 100% ക്യാമറ ഒറിജിനലുകൾ സൂക്ഷിക്കാൻ, തുറക്കുക. <strong>ഫയൽ&gt; ഓപ്ഷനുകൾ&gt; അഡ്വാൻസ്ഡ്&gt; ചിത്ര വലുപ്പവും ഗുണനിലവാരവും</strong>, പരിശോധിക്കുക <strong>ഫയലിലെ ചിത്രങ്ങൾ അമർത്തരുത്</strong>, എന്നിട്ട് തിരഞ്ഞെടുക്കുക <strong>ഉയർന്ന വിശ്വസ്തത.</strong>.</span>
+    </div>
+  </section>
+
+  <section id="python-pptx-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. സ്ലൈഡ്-മാപ്പ് &amp; ബാച്ച് എക്സ്ട്രാക്ഷൻ വിത്ത് പൈത്തൺ (പൈത്തൺ-പിപിടിഎക്സ്)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      വേർതിരിച്ചെടുക്കുന്നു <code>ppt/media/</code> സ്ലൈഡ് ഫോട്ടോകൾ ആവർത്തിച്ചുള്ള ടെംപ്ലേറ്റ് ലോഗോകളുമായി സംയോജിപ്പിക്കുന്നു <code>slideMasters</code> സ്ലൈഡ് നമ്പറുകൾ സ്ട്രിപ്പ് ചെയ്യുന്നു. ഇൻസ്റ്റാൾ ചെയ്യുന്നു <strong><code>python-pptx</code></strong> (<code>pip install python-pptx pillow</code>) സ്ലൈഡ് നമ്പർ ഉപയോഗിച്ച് ആസ്തികൾ വൃത്തിയായി മാപ്പ് ചെയ്യാനും ഗ്രൂപ്പുചെയ്ത ആകൃതികൾ ആവർത്തിക്കാനും 150 പിക്സലിന് താഴെയുള്ള ഐക്കണുകൾ ഫിൽട്ടർ ചെയ്യാനും എസ്എച്ച്എ-256 ഹാഷ് ഉപയോഗിച്ച് ഡിഡുപ്ലിക്കേറ്റ് ചെയ്യാനും നിങ്ങളെ അനുവദിക്കുന്നുഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import hashlib
+import io
+from pathlib import Path
+from PIL import Image
+from pptx import Presentation
+from pptx.enum.shapes import MSO_SHAPE_TYPE
+
+def walk_shapes(shapes):
+    for shape in shapes:
+        if shape.shape_type == MSO_SHAPE_TYPE.GROUP:
+            yield from walk_shapes(shape.shapes)
+        else:
+            yield shape
+
+def extract_slide_images(pptx_path: str, out_dir: str, min_px: int = 150) -&gt; int:
+    output = Path(out_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    prs = Presentation(pptx_path)
+
+    seen_hashes = set()
+    saved = 0
+
+    for slide_idx, slide in enumerate(prs.slides, start=1):
+        img_idx = 0
+        for shape in walk_shapes(slide.shapes):
+            if not hasattr(shape, "image"):
+                continue
+
+            img = shape.image
+            blob = img.blob
+            digest = hashlib.sha256(blob).hexdigest()
+            if digest in seen_hashes:
+                continue
+
+            ext = img.ext.lower()
+            w, h = 0, 0
+            if ext not in {"svg", "emf", "wmf"}:
+                try:
+                    with Image.open(io.BytesIO(blob)) as pil_img:
+                        w, h = pil_img.size
+                    if w &lt; min_px or h &lt; min_px:
+                        continue
+                except Exception:
+                    pass
+
+            seen_hashes.add(digest)
+            img_idx += 1
+            saved += 1
+            dim_tag = f"_{w}x{h}" if w and h else ""
+            out_file = output / f"slide_{slide_idx:03d}_img_{img_idx:02d}{dim_tag}.{ext}"
+            out_file.write_bytes(blob)
+
+    return saved
+
+if __name__ == "__main__":
+    count = extract_slide_images("quarterly-deck.pptx", "./slide_assets", min_px=150)
+    print(f"Extracted {count} unique slide images.")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പരിശോധിക്കുന്നു. <code>hasattr(shape, "image")</code> ഒറ്റപ്പെട്ട ചിത്രങ്ങളും ഇമേജ് പ്ലേസ്ഹോൾഡറുകളും പകർത്തുന്നു, അതേസമയം <code>shape.image.blob</code> ജെപിഇജി റീ-എൻകോഡിംഗ് ഇല്ലാതെ കൃത്യമായ പാക്കേജ് സ്ട്രീം നൽകുന്നു. കാരണം ലൂപ്പ് പൂർണ്ണമായും ആവർത്തിക്കുന്നു <code>prs.slides</code> പകരം <code>prs.slide_masters</code> അല്ലെങ്കിൽ <code>prs.slide_layouts</code>പശ്ചാത്തല പ്രമേയങ്ങളും കോർപ്പറേറ്റ് കോർണർ ലോഗോകളും ഒരിക്കലും നിങ്ങളുടെ ഔട്ട്പുട്ട് ഫോൾഡറിനെ കുഴപ്പത്തിലാക്കില്ല. സ്ലൈഡ് ടേബിളുകൾക്കുള്ളിൽ ഉൾച്ചേർത്ത ചിത്രങ്ങളും നിങ്ങൾക്ക് ആവശ്യമാണെങ്കിൽ, നീട്ടുക. <code>walk_shapes</code> പരിശോധിക്കാൻ <code>shape.table</code> സെല്ലുകൾ അല്ലെങ്കിൽ ഈ സ്ക്രിപ്റ്റ് പൈത്തണിന്റെ സ്റ്റാൻഡേർഡുമായി ജോടിയാക്കുക <code>zipfile</code> റോ എക്സ്എംഎൽ ഓഡിറ്റിംഗിനുള്ള മൊഡ്യൂൾ.
+    </p>
+  </section>
+
+  <section id="web-and-cloud-decks" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. പവർപോയിന്റ് ഓൺലൈൻ, ഗൂഗിൾ സ്ലൈഡുകൾ, വെബ് വ്യൂവറുകൾ എന്നിവയിൽ നിന്ന് ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നു.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡെക്കുകൾ ഒരു പ്രാദേശിക ഫോൾഡറിന് പകരം വെബ്, ഷെയർപോയിന്റ്, ഗൂഗിൾ സ്ലൈഡുകൾ അല്ലെങ്കിൽ എച്ച്ടിഎംഎൽ സ്ലൈഡ് പോർട്ടലുകൾക്കായുള്ള പവർപോയിന്റിൽ ലൈവ് ചെയ്യുമ്പോൾ, നിങ്ങളുടെ ആക്സസ് ലെവലുമായി പൊരുത്തപ്പെടുന്ന പാത തിരഞ്ഞെടുക്കുകഃ
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ക്ലൌഡ് ഡെക്ക് ഡൌൺലോഡുകളും ഡോക്യുമെന്റ് പരിവർത്തനങ്ങളും</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>പവർപോയിന്റ് ഓൺലൈൻ/ഷെയർപോയിന്റ്ഃ</strong> ഉപയോഗിക്കുക. <strong>ഫയൽ&gt; ഒരു പകർപ്പ് സൃഷ്ടിക്കുക&gt; ഒരു പകർപ്പ് ഡൌൺലോഡ് ചെയ്യുക</strong> പിടിക്കാൻ <code>.pptx</code>, എന്നിട്ട് അൺപാക്ക് ചെയ്യുക <code>ppt/media/</code> പ്രാദേശികമായി.</li>
+      <li><strong>ഗൂഗിൾ സ്ലൈഡ്സ് ഡെക്കുകൾഃ</strong> തിരഞ്ഞെടുക്കുക <strong>ഫയൽ&gt; ഡൌൺലോഡ്&gt; മൈക്രോസോഫ്റ്റ് പവർപോയിന്റ് (. ppptx)</strong>, അല്ലെങ്കിൽ ഞങ്ങളുടെ സമർപ്പിത വർക്ക്ഫ്ലോ പിന്തുടരുക <a href="/ml/blog/how-to-extract-images-from-google-docs" style="color: #38bdf8;">ഗൂഗിൾ ഡോക്സിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a> ഒപ്പം വർക്ക്സ്പേസ് ഫയലുകളും.</li>
+      <li><strong>പിഡിഎഫ് സ്ലൈഡ് ഹാൻഡ്ഔട്ടുകൾഃ</strong> ഒരു ഡെക്ക് ഒരു പിഡിഎഫ് ആയി മാത്രം പങ്കിടുകയാണെങ്കിൽ, ഞങ്ങളുടെ ഗൈഡ് ഉപയോഗിച്ച് ഉൾച്ചേർത്ത എക്സ്ഒബ്ജക്റ്റുകൾ പോപ്ലർ അല്ലെങ്കിൽ പൈമുപിഡിഎഫ് ഉപയോഗിച്ച് നേരിട്ട് വേർതിരിച്ചെടുക്കുക. <a href="/ml/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">പി. ഡി. എഫിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</a>.</li>
+      <li><strong>എച്ച്. ടി. എം. എൽ സ്ലൈഡ് പോർട്ടലുകൾ മാത്രം കാണുകഃ</strong> ലോഡ് ചെയ്ത ഡോമും പശ്ചാത്തല ചിത്രങ്ങളും പേജിൽ നിന്ന് നേരിട്ട് വേർതിരിച്ചെടുക്കുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a> അല്ലെങ്കിൽ ഞങ്ങളെ പര്യവേക്ഷണം ചെയ്യുക <a href="/ml/image-downloader" style="color: #38bdf8;">ഇമേജ് ഡൌൺലോഡർ സവിശേഷത അവലോകനം</a>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">വെബ്-ഹോസ്റ്റുചെയ്ത സ്ലൈഡുകൾക്കായുള്ള ബ്രൌസർ എക്സ്റ്റെൻഷൻ വർക്ക്ഫ്ലോ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ആധികാരിക പോർട്ടലുകൾക്കോ Reveal.js ഡെക്കുകൾക്കോ, ഞങ്ങളുടെ പോർട്ടൽ ഇൻസ്റ്റാൾ ചെയ്യുക. <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ</a>അലസമായ ഫ്രെയിമുകൾ റെൻഡർ ചെയ്യുന്ന തരത്തിൽ സ്ലൈഡുകളിലൂടെ ചുവടുവെക്കുക, കുറഞ്ഞ വീതി ക്രമീകരിച്ചുകൊണ്ട് ചെറിയ ഐക്കണുകൾ ഫിൽട്ടർ ചെയ്യുക (<code>600px+</code>), പൂർണ്ണ-റെസല്യൂഷൻ ആസ്തികൾ ഒരു ശുദ്ധമായ സിപ്പ് ആർക്കൈവ് ആയി ഡൌൺലോഡ് ചെയ്യുക. വലിയ മൾട്ടി-യുആർഎൽ എക്സ്ട്രാക്ഷനുകൾ പ്രവർത്തിപ്പിക്കുന്ന ടീമുകൾക്ക് ഞങ്ങളുടെ വെബ്സൈറ്റിൽ ബാച്ച് പ്ലാനുകൾ കാണാൻ കഴിയും. <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയ പേജ്</a>.
+    </p>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. പവർപോയിന്റ് ഇമേജ് എക്സ്ട്രാക്ഷൻ രീതികൾ താരതമ്യം ചെയ്തു</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഓരോ രീതിയും താരതമ്യം ചെയ്യുക <strong>പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം</strong> ഗുണനിലവാരം നിലനിർത്തൽ, സ്ലൈഡ് മാപ്പിംഗ്, വേഗത എന്നിവ വഴിഃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">വേർതിരിച്ചെടുക്കൽ രീതി</th>
+            <th style="padding: 14px 16px;">യഥാർത്ഥ ഗുണനിലവാരം</th>
+            <th style="padding: 14px 16px;">സ്ലൈഡ് മാപ്പിംഗ്</th>
+            <th style="padding: 14px 16px;">ബൾക്ക് സ്പീഡ്</th>
+            <th style="padding: 14px 16px;">ഏറ്റവും മികച്ചത്</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">പേര് മാറ്റുക. <code>.pptx</code> എന്നതിലേക്ക് <code>.zip</code></td>
+            <td style="padding: 12px 16px;">100% നഷ്ടമില്ലാത്ത ബിറ്റ്-കൃത്യം</td>
+            <td style="padding: 12px 16px;">ഇല്ല (ഉൾപ്പെടുത്തൽ ക്രമം)</td>
+            <td style="padding: 12px 16px;">ഫാസ്റ്റ് (സിംഗിൾ ഡെക്ക്)</td>
+            <td style="padding: 12px 16px;">പൂജ്യം ഉപകരണങ്ങൾ ഉപയോഗിച്ച് വേഗത്തിലുള്ള യുഐ വേർതിരിച്ചെടുക്കൽ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">സി. എൽ. ഐ. (<code>unzip</code> / <code>tar</code> / <code>7z</code>)</td>
+            <td style="padding: 12px 16px;">100% നഷ്ടമില്ലാത്ത ബിറ്റ്-കൃത്യം</td>
+            <td style="padding: 12px 16px;">ഇല്ല (<code>ppt/media/</code> കുഴിച്ചുമൂടൽ)</td>
+            <td style="padding: 12px 16px;">തൽക്ഷണം (സ്ക്രിപ്റ്റബിൾ)</td>
+            <td style="padding: 12px 16px;">ഡെവലപ്പർമാരും ബാച്ച് ഷെൽ സ്ക്രിപ്റ്റുകളും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">പൈത്തൺ (<code>python-pptx</code>)</td>
+            <td style="padding: 12px 16px;">100% നഷ്ടമില്ലാത്ത (<code>img.blob</code>)</td>
+            <td style="padding: 12px 16px;">അതെ (സ്ലൈഡും അളവുകളും)</td>
+            <td style="padding: 12px 16px;">ഓട്ടോമേറ്റഡ് പൈപ്പ് ലൈനുകൾ</td>
+            <td style="padding: 12px 16px;">മാസ്റ്റർ ലോഗോകളും തനിപ്പകർപ്പുകളും ഒഴിവാക്കുന്നു</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">"ചിത്രമായി സംരക്ഷിക്കുക" എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുക</td>
+            <td style="padding: 12px 16px;">പലപ്പോഴും ക്രോപ്പ്/റീ-എൻകോഡ് ചെയ്തിരിക്കുന്നു</td>
+            <td style="padding: 12px 16px;">ഓരോ ചിത്രത്തിനും മാനുവൽ</td>
+            <td style="padding: 12px 16px;">പതുക്കെ (ഒരു സമയത്ത് 1)</td>
+            <td style="padding: 12px 16px;">ഒരൊറ്റ കോമ്പോസിറ്റ് ഗ്രാഫിക് സംരക്ഷിക്കുന്നു</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org/എക്സ്റ്റൻഷൻ</td>
+            <td style="padding: 12px 16px;">മത്സരങ്ങൾ ഹോസ്റ്റുചെയ്ത വെബ് അസറ്റ്</td>
+            <td style="padding: 12px 16px;">ദൃശ്യമായ ഡി. ഒ. എം സ്ലൈഡ് ക്രമം</td>
+            <td style="padding: 12px 16px;">ഒറ്റ ക്ലിക്കിൽ ZIP ഡൌൺലോഡ് ചെയ്യുക</td>
+            <td style="padding: 12px 16px;">വെബ് സ്ലൈഡ് ഡെക്കുകളും കാഴ്ച മാത്രമുള്ള പോർട്ടലുകളും</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ക്രോപ്പ് ചെയ്ത ഫോട്ടോകൾ, വെക്ടറുകൾ, കംപ്രഷൻ, ലെഗസി എന്നിവയുടെ പ്രശ്നപരിഹാരം.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പിൻവലിച്ച ഫയലുകൾ പരിശോധിക്കുമ്പോൾ അഞ്ച് സാധാരണ വിചിത്രതകൾ ശ്രദ്ധിക്കുക <code>ppt/media/</code>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ക്രോപ്പ് ചെയ്യാത്ത മാർജിനുകൾ വീണ്ടും പ്രത്യക്ഷപ്പെടുന്നുഃ</strong> പവർപോയിന്റ് എക്സ്എംഎൽ വഴി വിളകൾ സംഭരിക്കുന്നു <code>srcRect</code> ടാഗുകൾ, അങ്ങനെ <code>ppt/media/</code> ക്രോപ്പ് ചെയ്യാത്ത മുഴുവൻ ഫോട്ടോയും തിരികെ നൽകുന്നു <strong>ചിത്രങ്ങൾ അമർത്തുക&gt; ക്രോപ്പ് ചെയ്ത പ്രദേശങ്ങൾ ഇല്ലാതാക്കുക</strong> ഓടി.</li>
+      <li><strong>പാരമ്പര്യം. <code>.ppt</code> (1997-2003) ബൈനറി ഡെക്കുകൾഃ</strong> പാരമ്പര്യം. <code>.ppt</code> ഫയലുകൾ OLE2 ബൈനറി സ്റ്റോറേജ് ഉപയോഗിക്കുന്നു, അത് അൺസിപ്പ് ചെയ്യില്ല. വഴി പരിവർത്തനം ചെയ്യുക <strong>ഫയൽ&gt; സേവ് ആസ്&gt;. ppptx</strong> അല്ലെങ്കിൽ ഓടുക. <code>soffice --headless --convert-to pptx legacy.ppt</code> ആദ്യം.</li>
+      <li><strong>എസ്വിജി + പിഎൻജി ജോഡികളും ഇഎംഎഫ് മെറ്റാഫൈലുകളുംഃ</strong> മൈക്രോസോഫ്റ്റ് 365 വെക്റ്റർ ഐക്കണുകൾ രണ്ടായും സംരക്ഷിക്കുന്നു <code>.svg</code> ഒപ്പം വീഴ്ചയും <code>.png</code>; ഒട്ടിച്ച എക്സൽ ചാർട്ടുകൾ ഇങ്ങനെ ദൃശ്യമാകും <code>.emf</code>/<code>.wmf</code>, ഏത് ഇങ്ക്സ്കേപ്പ് അല്ലെങ്കിൽ ലിബ്രെ ഓഫീസ് ഡ്രോ വൃത്തിയായി എസ്. വി. ജിയിലേക്ക് പരിവർത്തനം ചെയ്യുന്നു.</li>
+      <li><strong><code>.wdp</code> / എച്ച്ഡി ഫോട്ടോ ഫയലുകൾഃ</strong> ഓഫീസ് ഇടയ്ക്കിടെ വർണ്ണ-ക്രമീകരിച്ച ചിത്രങ്ങൾ സംഭരിക്കുന്നു <code>.wdp</code>ഇമേജ് മാജിക് വഴി ജനറേഷൻ ലോസ് ഇല്ലാതെ അവയെ പിഎൻജിയിലേക്ക് പരിവർത്തനം ചെയ്യുകഃ <code>magick image1.wdp image1.png</code>.</li>
+      <li><strong>സ്മാർട്ട് ആർട്ടും തദ്ദേശീയ രൂപങ്ങളുംഃ</strong> പവർപോയിന്റ് ആകൃതിയിൽ നിന്ന് നിർമ്മിച്ച രേഖാചിത്രങ്ങൾ സ്ലൈഡ് എക്സ്എംഎല്ലിലാണ് ജീവിക്കുന്നത്. <code>ppt/media/</code>സ്ലൈഡിലെ ഗ്രൂപ്പ് തിരഞ്ഞെടുക്കുക, റൈറ്റ് ക്ലിക്ക് ചെയ്യുക&gt; <strong>ചിത്രമായി സൂക്ഷിക്കുക</strong>, എന്നിട്ട് തിരഞ്ഞെടുക്കുക <strong>SVG</strong>.</li>
+    </ul>
+
+    <div style="background: rgba(16, 185, 129, 0.08); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #10b981; display: block; margin-bottom: 6px;">ഡിസ്ട്രക്റ്റീവ് കംപ്രഷൻ ഇതിനകം പ്രവർത്തിച്ചിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ഒരു ഫോട്ടോ ഉണ്ടെങ്കിൽ <code>ppt/media/</code> അപ്പോഴും അളവ് 1280x720 അല്ലെങ്കിൽ അതിലും ചെറുതാണ്, അയച്ചയാൾ ഡെക്ക് സംരക്ഷിച്ചു <strong>ചിത്രങ്ങൾ അമർത്തുക</strong> സജ്ജമാക്കുക <strong>വെബ് (150 പിപിഐ)</strong> അല്ലെങ്കിൽ <strong>ഇ-മെയിൽ (96 പിപിഐ)</strong>, അല്ലെങ്കിൽ ക്ലൌഡ് ഒപ്റ്റിമൈസറിൽ നിന്ന് എക്സ്പോർട്ട് ചെയ്യുക. പവർപോയിന്റ് സേവിൽ വിനാശകരമായ ഡൌൺസാമ്പ്ലിംഗ് ചെയ്തുകഴിഞ്ഞാൽ, ഉപേക്ഷിച്ച പിക്സലുകൾ അതിൽ നിന്ന് വീണ്ടെടുക്കാൻ കഴിയില്ല. <code>.pptx</code> കണ്ടെയ്നർ യഥാർത്ഥ രചയിതാവിൽ നിന്ന് നേരിട്ട് അഭ്യർത്ഥിക്കണം.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>ഗുണനിലവാരം നഷ്ടപ്പെടാതെ പവർപോയിന്റിൽ നിന്ന് യഥാർത്ഥ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കാനുള്ള ഏറ്റവും നല്ല മാർഗം ഏതാണ്?</summary>
+        <p>പി. പി. ടി. എക്സ്. ഫയൽ ഒരു സിപ് ആർക്കൈവ് ആയി അൺപാക്ക് ചെയ്ത് പി. പി. ടി./മീഡിയ/ൽ നിന്ന് ഫയലുകൾ പകർത്തുക. കാരണം. പി. പി. ടി. എക്സ്. ഓപ്പൺ എക്സ്. എം. എൽ. പാക്കേജ് സ്പെക്ക് പിന്തുടരുന്നതിനാൽ, പി. പി. ടി./മീഡിയ/സ്റ്റോറുകൾ ഉൾച്ചേർത്ത ജെ. പി. ഇ. ജി, പി. എൻ. ജി, എസ്. വി. ജി, ടി. ഐ. എഫ്. എഫ് ഫയലുകൾ സ്ലൈഡ് സ്കെയിലിംഗ് അല്ലെങ്കിൽ റൈറ്റ് ക്ലിക്ക് റീ-എൻകോഡിംഗ് വഴി സ്പർശിച്ചിട്ടില്ല.</p>
+      </details>
+      <details>
+        <summary>എന്തുകൊണ്ടാണ് പവർപോയിന്റിലെ "സേവ് ആസ് പിക്ചർ" സിപ്പ് രീതിയേക്കാൾ കുറഞ്ഞ ഗുണനിലവാരമുള്ളത്?</summary>
+        <p>ഒരു സ്ലൈഡ് ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുകയും സേവ് ആസ് പിക്ചർ തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നത് പലപ്പോഴും ക്രോപ്പുകൾ, കംപ്രഷൻ പ്രീസെറ്റുകൾ അല്ലെങ്കിൽ സ്ക്രീൻ-ഡിപിഐ സ്കെയിലിംഗ് എന്നിവ പ്രയോഗിച്ചതിന് ശേഷം റെൻഡർ ചെയ്ത പകർപ്പ് കയറ്റുമതി ചെയ്യുന്നു. പിപിടി/മീഡിയ/ബൈപാസ് റെൻഡറിംഗ് അൺപാക്ക് ചെയ്യുകയും ഡെക്കിനുള്ളിൽ സംഭരിച്ചിരിക്കുന്ന അസംസ്കൃത ബിറ്റ്മാപ്പ് വീണ്ടെടുക്കുകയും ചെയ്യുന്നു.</p>
+      </details>
+      <details>
+        <summary>അൺസിപ്പ് ചെയ്യാത്ത ഒരു ലെഗസി. പിപിടി ഫയലിൽ നിന്ന് ഞാൻ എങ്ങനെ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കും?</summary>
+        <p>പഴയ ബൈനറി. പിപിടി ഡെക്കുകൾ (പവർപോയിന്റ് 97-2003) സിപ്പിന് പകരം ഒഎൽഇ2 കോമ്പൌണ്ട് ഫയൽ ഫോർമാറ്റ് ഉപയോഗിക്കുന്നു. പവർപോയിന്റ് അല്ലെങ്കിൽ ലിബ്രെ ഓഫീസ് ഇംപ്രസ്സിൽ ഡെക്ക് തുറന്ന്. പിപിടിഎക്സ് ആയി സേവ് ചെയ്യുക (അല്ലെങ്കിൽ സോഫ്സ്-ഹെഡ്ലെസ്-കൺവേർട്ട്-ടു പിപിടിഎക്സ് deck.ppt), തുടർന്ന് പുതിയ. പിപിടിഎക്സ് അൺസിപ്പ് ചെയ്യുക.</p>
+      </details>
+      <details>
+        <summary>പിപിടി/മീഡിയ എക്സ്ട്രാക്റ്റുചെയ്യുന്നത് ഒരു പവർപോയിന്റ് ഇമേജിന്റെ ക്രോപ്പ് ചെയ്ത ഭാഗങ്ങൾ വീണ്ടെടുക്കുന്നുണ്ടോ?</summary>
+        <p>അതെ, സാധാരണയായി. XML srcRect ആട്രിബ്യൂട്ടുകൾ ഉപയോഗിച്ച് പവർപോയിന്റ് ക്രോപ്പുകൾ വിനാശകരമല്ലാത്ത രീതിയിൽ ക്രോപ്പ് ചെയ്യാത്ത ചിത്രം ppt/മീഡിയാ/യിൽ സൂക്ഷിക്കുന്നു. ക്രോപ്പ് ചെയ്ത പ്രദേശങ്ങൾ ഇല്ലാതാക്കുക പ്രവർത്തനക്ഷമമാക്കി കംപ്രസ് ചിത്രങ്ങൾ പ്രവർത്തിപ്പിക്കുകയാണെങ്കിൽ മാത്രമേ ഔട്ടർ പിക്സലുകൾ ഉപേക്ഷിക്കപ്പെടുകയുള്ളൂ.</p>
+      </details>
+      <details>
+        <summary>എനിക്ക് എങ്ങനെ നിർദ്ദിഷ്ട സ്ലൈഡുകളിൽ നിന്ന് ചിത്രങ്ങൾ മാത്രം വേർതിരിച്ചെടുക്കാനും മാസ്റ്റർ സ്ലൈഡ് ലോഗോകൾ ഒഴിവാക്കാനും കഴിയും?</summary>
+        <p>prs.slides-ൽ ആവർത്തിക്കാൻ പൈത്തൺ-PPTX ഉപയോഗിക്കുക, ഗ്രൂപ്പുചെയ്ത ആകൃതിയിൽ നടക്കുക, ഓരോ സ്ലൈഡ് നമ്പറിനും shape.image.blob വായിക്കുക. ഇത് സ്ലൈഡ് ലേഔട്ടുകളിലും സ്ലൈഡ്മാസ്റ്ററുകളിലും ആവർത്തിച്ചുള്ള ഫൂട്ടർ ലോഗോകൾ ഒഴിവാക്കുകയും സ്ലൈഡ് സന്ദർഭം സംരക്ഷിക്കുകയും ചെയ്യുന്നു.</p>
+      </details>
+      <details>
+        <summary>ക്രോം അല്ലെങ്കിൽ എഡ്ജിൽ ഓൺലൈനിൽ കാണുന്ന ഒരു പവർപോയിന്റ് അവതരണത്തിൽ നിന്ന് ഞാൻ എങ്ങനെ ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കും?</summary>
+        <p>പവർപോയിന്റ് ഓൺലൈനിൽ അല്ലെങ്കിൽ ഷെയർപോയിന്റിൽ, ഒരു. പിപിടിഎക്സ് കോപ്പി ഡൌൺലോഡ് ചെയ്ത് അൺസിപ്പ് പിപിടി/മീഡിയ/ചെയ്യുക. ഡിഒഎമ്മിൽ റെൻഡർ ചെയ്തിരിക്കുന്ന വ്യൂ-ഒൺലി വെബ് സ്ലൈഡ് ഡെക്കുകൾക്കായി, പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രങ്ങൾ സിപ്പായി സേവ് ചെയ്യുന്നതിന് imagedownloader.org അല്ലെങ്കിൽ വൈഡ് ഫിൽറ്ററുള്ള ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റൻഷനുകൾ ഉപയോഗിക്കുക.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
