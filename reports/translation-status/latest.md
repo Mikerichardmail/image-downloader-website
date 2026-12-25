@@ -1,9 +1,9 @@
 # Translation Status Report
 
-- **Generated:** 2026-12-24T06:59:13.187Z
+- **Generated:** 2026-12-25T07:10:41.772Z
 - **Indexable English Pages:** 83
 - **Excluded (noindex/404):** /404, /install, /uninstall
-- **Cache Entries:** 34800 (needs review: 34800, approved: 0)
+- **Cache Entries:** 36364 (needs review: 36364, approved: 0)
 
 | Code | Language | Enabled | Published | Pending Review | Failed | Awaiting Quota |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | bn | Bengali | Yes | 83 | 83 | 0 | 0 |
 | ta | Tamil | Yes | 83 | 83 | 0 | 0 |
 | te | Telugu | Yes | 83 | 83 | 0 | 0 |
-| ml | Malayalam | Yes | 57 | 57 | 0 | 0 |
+| ml | Malayalam | Yes | 74 | 74 | 0 | 0 |
 | gu | Gujarati | No | 0 | 0 | 0 | 0 |
 | pa | Punjabi | No | 0 | 0 | 0 | 0 |
 | ur | Urdu | No | 0 | 0 | 0 | 0 |
@@ -25,4 +25,4 @@
 | km | Khmer | No | 0 | 0 | 0 | 0 |
 | fr | French | No | 0 | 0 | 0 | 0 |
 
-## Missing / Unfinished Translations (26 total; 26 pending)
+## Missing / Unfinished Translations (9 total; 9 pending)

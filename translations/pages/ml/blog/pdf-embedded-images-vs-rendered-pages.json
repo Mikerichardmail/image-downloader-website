@@ -1,0 +1,2311 @@
+{
+  "routePath": "/blog/pdf-embedded-images-vs-rendered-pages",
+  "sourceFile": "blog/pdf-embedded-images-vs-rendered-pages.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "e0bdda4bc0846fd98674471a8324cd44ec2160f9bb90dcf6307935add1c49c81",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-25",
+  "createdAt": "2026-12-25T07:09:26.167Z",
+  "updatedAt": "2026-12-25T07:10:38.881Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "നഷ്ടപ്പെടാത്ത എക്സ് ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷനും ഉയർന്ന-ഡിപിഐ പേജ് റാസ്റ്ററൈസേഷനും തിരഞ്ഞെടുക്കുന്നതിന് പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും താരതമ്യം ചെയ്യുക. ഇന്ന് നിങ്ങളുടെ വർക്ക്ഫ്ലോ ഒപ്റ്റിമൈസ് ചെയ്യുക!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ ഏത് എക്സ്ട്രാക്ഷൻ രീതിയാണ് വിജയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "നഷ്ടപ്പെടാത്ത എക്സ് ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷനും ഉയർന്ന-ഡിപിഐ പേജ് റാസ്റ്ററൈസേഷനും തിരഞ്ഞെടുക്കുന്നതിന് പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും താരതമ്യം ചെയ്യുക. ഇന്ന് നിങ്ങളുടെ വർക്ക്ഫ്ലോ ഒപ്റ്റിമൈസ് ചെയ്യുക!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ ഏത് എക്സ്ട്രാക്ഷൻ രീതിയാണ് വിജയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "നഷ്ടപ്പെടാത്ത എക്സ് ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷനും ഉയർന്ന-ഡിപിഐ പേജ് റാസ്റ്ററൈസേഷനും തിരഞ്ഞെടുക്കുന്നതിന് പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും താരതമ്യം ചെയ്യുക. ഇന്ന് നിങ്ങളുടെ വർക്ക്ഫ്ലോ ഒപ്റ്റിമൈസ് ചെയ്യുക!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ ഏത് എക്സ്ട്രാക്ഷൻ രീതിയാണ് വിജയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Compare PDF embedded images vs rendered pages to choose between lossless XObject extraction and high-DPI page rasterization. Optimize your workflow today!",
+      "translatedText": "നഷ്ടപ്പെടാത്ത എക്സ് ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷനും ഉയർന്ന-ഡിപിഐ പേജ് റാസ്റ്ററൈസേഷനും തിരഞ്ഞെടുക്കുന്നതിന് പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും താരതമ്യം ചെയ്യുക. ഇന്ന് നിങ്ങളുടെ വർക്ക്ഫ്ലോ ഒപ്റ്റിമൈസ് ചെയ്യുക!",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Document Extraction &bull; imagedownloader.org",
+      "translatedText": "ഡോക്യുമെൻ്റ് എക്സ്ട്രാക്ഷൻ • imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ ഏത് എക്സ്ട്രാക്ഷൻ രീതിയാണ് വിജയിക്കുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ടീം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 മിനിറ്റ് വായിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "ഉള്ളടക്ക പട്ടിക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Image XObjects",
+      "translatedText": "ചിത്രം എക്സ് ഒബ്ജക്റ്റുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "how to extract images from PDF",
+      "translatedText": "പി. ഡി. എഫിൽ നിന്ന് ചിത്രങ്ങൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " files.\n    ",
+      "translatedText": " ഫയലുകൾ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "image file formats explained",
+      "translatedText": "ഇമേജ് ഫയൽ ഫോർമാറ്റുകൾ വിശദീകരിച്ചു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "reuse images from old worksheets for a new quiz",
+      "translatedText": "ഒരു പുതിയ ക്വിസിനായി പഴയ വർക്ക്ഷീറ്റുകളിൽ നിന്നുള്ള ചിത്രങ്ങൾ വീണ്ടും ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "\n      Run ",
+      "translatedText": "\n      ഓടുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": ", and ",
+      "translatedText": ", കൂടാതെ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "\n      If ",
+      "translatedText": "\n      ഉണ്ടെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "\n      Use ",
+      "translatedText": "\n      ഉപയോഗിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "imagedownloader.org free online tool",
+      "translatedText": "imagedownloader.org സൌജന്യ ഓൺലൈൻ ഉപകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ഫയർഫോക്സ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Pro pricing page",
+      "translatedText": "പ്രോ വിലനിർണ്ണയ പേജ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": " locally.\n    ",
+      "translatedText": " പ്രാദേശികമായി.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "PDF embedded images vs rendered pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": " in ",
+      "translatedText": " അകത്ത് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": " first.",
+      "translatedText": " ആദ്യം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": " into ",
+      "translatedText": " അകത്തേക്ക് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "PDF Embedded Images vs Rendered Pages: Which Extraction Method Wins? | imagedownloader.org",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ ഏത് എക്സ്ട്രാക്ഷൻ രീതിയാണ് വിജയിക്കുന്നത്? | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "PDF Embedded Images vs Rendered Pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "pdf embedded images vs rendered pages, extract embedded images from pdf, render pdf pages as images, pdfimages vs pdftoppm, pdf xobject extraction, pdf rasterization dpi",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ, പിഡിഎഫിൽ നിന്ന് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, പിഡിഎഫ് പേജുകൾ ചിത്രങ്ങളായി റെൻഡർ ചെയ്യുക, പിഡിഎഫ് ഇമേജുകൾ വേഴ്സസ് പിഡിഎഫ് ടോപ്പിഎം, പിഡിഎഫ് എക്സ്ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷൻ, പിഡിഎഫ് റാസ്റ്ററൈസേഷൻ ഡിപിഐ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Choose Between Extracting PDF Embedded Images and Rendering Pages",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നതിനും പേജുകൾ റെൻഡർ ചെയ്യുന്നതിനും ഇടയിൽ എങ്ങനെ തിരഞ്ഞെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Audit PDF Image XObjects",
+      "translatedText": "ഓഡിറ്റ് പിഡിഎഫ് ഇമേജ് എക്സ് ഒബ്ജക്റ്റുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Technical decision and execution workflow for choosing between lossless embedded XObject extraction and high-DPI PDF page rasterization.",
+      "translatedText": "ലോസ്ലെസ് എംബഡഡ് എക്സ്ഒബ്ജെക്ട് എക്സ്ട്രാക്ഷനും ഹൈ-ഡിപിഐ പിഡിഎഫ് പേജ് റാസ്റ്ററൈസേഷനും തിരഞ്ഞെടുക്കുന്നതിനുള്ള സാങ്കേതിക തീരുമാനവും എക്സിക്യൂഷൻ വർക്ക്ഫ്ലോയും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Extract Standalone Photos Losslessly",
+      "translatedText": "ഒറ്റപ്പെട്ട ഫോട്ടോകൾ നഷ്ടമില്ലാതെ വേർതിരിച്ചെടുക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -list on your PDF to inspect native pixel dimensions, compression filters, effective PPI, and soft-mask alpha channels.",
+      "translatedText": "നേറ്റീവ് പിക്സൽ അളവുകൾ, കംപ്രഷൻ ഫിൽട്ടറുകൾ, ഫലപ്രദമായ പിപിഐ, സോഫ്റ്റ്-മാസ്ക് ആൽഫ ചാനലുകൾ എന്നിവ പരിശോധിക്കാൻ നിങ്ങളുടെ പിഡിഎഫിൽ പിഡിഎഫ് ഇമേജുകൾ-ലിസ്റ്റ് പ്രവർത്തിപ്പിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Detect Vector-Heavy or Tiled Pages",
+      "translatedText": "വെക്റ്റർ-ഹെവി അല്ലെങ്കിൽ ടൈൽ പേജുകൾ കണ്ടെത്തുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdfimages -all (or -png for CMYK and SMask assets) to extract native raster photographs and scans without recompression.",
+      "translatedText": "റീ കംപ്രഷൻ ഇല്ലാതെ നേറ്റീവ് റാസ്റ്റർ ഫോട്ടോഗ്രാഫുകളും സ്കാനുകളും വേർതിരിച്ചെടുക്കാൻ പിഡിഎഫ് ഇമേജുകൾ-എല്ലാം (അല്ലെങ്കിൽ സിഎംവൈകെ, എസ്മാസ്ക് അസറ്റുകൾക്കായി-പിഎൻജി) പ്രവർത്തിപ്പിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Render Composite Pages at 300 to 600 DPI",
+      "translatedText": "കോമ്പോസിറ്റ് പേജുകൾ 300 മുതൽ 600 ഡിപിഐ വരെ റെൻഡർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Check pages where pdfimages returns zero objects or thin horizontal strips using PyMuPDF page.get_drawings() or visual inspection.",
+      "translatedText": "പൈമൂപിഡിഎഫ് page.get_drawings () അല്ലെങ്കിൽ വിഷ്വൽ ഇൻസ്പെക്ഷൻ ഉപയോഗിച്ച് പിഡിഎഫ് ഇമേജുകൾ പൂജ്യ വസ്തുക്കളോ നേർത്ത തിരശ്ചീന സ്ട്രിപ്പുകളോ നൽകുന്ന പേജുകൾ പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Batch Export Web Previews in Browsers",
+      "translatedText": "ബ്രൌസറുകളിൽ ബാച്ച് എക്സ്പോർട്ട് വെബ് പ്രിവ്യൂകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Run pdftoppm -png -r 300 (or 600 for dense schematics) to rasterize vector charts, overlaid text callouts, and tiled strips into lossless PNGs.",
+      "translatedText": "വെക്റ്റർ ചാർട്ടുകൾ, ഓവർലൈഡ് ടെക്സ്റ്റ് കോൾഔട്ടുകൾ, ടൈൽ ചെയ്ത സ്ട്രിപ്പുകൾ എന്നിവ നഷ്ടമില്ലാത്ത പിഎൻജികളാക്കി റാസ്റ്ററൈസ് ചെയ്യുന്നതിന് പിഡിഎഫ് ടോപ്പിഎം-പിഎൻജി-ആർ 300 (അല്ലെങ്കിൽ ഡെൻസ് സ്കീമാറ്റിക്സിന് 600) പ്രവർത്തിപ്പിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "For HTML document previews or PDF.js web galleries, scan and download rendered assets as ZIP archives with imagedownloader.org or its Chrome and Firefox extensions.",
+      "translatedText": "എച്ച്ടിഎംഎൽ ഡോക്യുമെന്റ് പ്രിവ്യൂകൾക്കോ PDF.js വെബ് ഗാലറികൾക്കോ, imagedownloader.org അല്ലെങ്കിൽ അതിന്റെ ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിച്ച് സിപ്പ് ആർക്കൈവുകളായി റെൻഡർ ചെയ്ത അസറ്റുകൾ സ്കാൻ ചെയ്ത് ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is the main difference between PDF embedded images vs rendered pages?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും തമ്മിലുള്ള പ്രധാന വ്യത്യാസം എന്താണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Which method gives higher image quality for photographs inside a PDF?",
+      "translatedText": "ഒരു പി. ഡി. എഫിനുള്ളിലെ ഫോട്ടോഗ്രാഫുകൾക്ക് ഉയർന്ന ചിത്ര ഗുണനിലവാരം നൽകുന്ന രീതി ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Extracting embedded images copies raw raster Image XObjects directly from the PDF at their native resolution. Rendering pages runs the entire PDF content stream through a rasterizer, flattening text, vectors, clipping masks, and photos into one composite bitmap at a chosen DPI.",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രങ്ങൾ പിഡിഎഫിൽ നിന്ന് റോ റാസ്റ്റർ ഇമേജ് എക്സ്ഒബ്ജക്റ്റുകൾ അവരുടെ നേറ്റീവ് റെസല്യൂഷനിൽ നേരിട്ട് പകർത്തുന്നു. റെൻഡറിംഗ് പേജുകൾ മുഴുവൻ പിഡിഎഫ് ഉള്ളടക്ക സ്ട്രീമും ഒരു റാസ്റ്ററൈസർ, ഫ്ലാറ്റണിംഗ് ടെക്സ്റ്റ്, വെക്ടറുകൾ, ക്ലിപ്പിംഗ് മാസ്കുകൾ, ഫോട്ടോകൾ എന്നിവയിലൂടെ തിരഞ്ഞെടുത്ത ഡിപിഐയിൽ ഒരു സംയോജിത ബിറ്റ്മാപ്പിലേക്ക് പ്രവർത്തിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Extracting embedded images delivers higher quality for photographs because it retrieves the exact stored pixel dimensions and avoids JPEG generational recompression. Full-page rendering at 150 or 300 DPI frequently downsamples large photos placed inside small layout boxes.",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് ഫോട്ടോഗ്രാഫുകൾക്ക് ഉയർന്ന നിലവാരം നൽകുന്നു, കാരണം ഇത് കൃത്യമായ സംഭരിച്ചിരിക്കുന്ന പിക്സൽ അളവുകൾ വീണ്ടെടുക്കുകയും ജെപിഇജി ജനറേഷൻ റീ കംപ്രഷൻ ഒഴിവാക്കുകയും ചെയ്യുന്നു. 150 അല്ലെങ്കിൽ 300 ഡിപിഐയിൽ ഫുൾ പേജ് റെൻഡറിംഗ് പലപ്പോഴും ചെറിയ ലേഔട്ട് ബോക്സുകൾക്കുള്ളിൽ സ്ഥാപിച്ചിരിക്കുന്ന വലിയ ഫോട്ടോകളുടെ ഡൌൺസാമ്പിളുകൾ നൽകുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Why does pdfimages return zero files on pages with charts and diagrams?",
+      "translatedText": "എന്തുകൊണ്ടാണ് പിഡിഎഫ് ഇമേജുകൾ ചാർട്ടുകളും രേഖാചിത്രങ്ങളും ഉള്ള പേജുകളിലെ പൂജ്യം ഫയലുകൾ നൽകുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "What DPI should I use when rendering PDF pages as images?",
+      "translatedText": "പിഡിഎഫ് പേജുകൾ ചിത്രങ്ങളായി റെൻഡർ ചെയ്യുമ്പോൾ ഞാൻ ഏത് ഡിപിഐ ഉപയോഗിക്കണം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Many charts, flowcharts, and CAD drawings use PDF vector paths and font glyphs rather than raster Image XObjects. Because pdfimages only extracts embedded raster streams, you must render those pages with pdftoppm or convert them to SVG.",
+      "translatedText": "പല ചാർട്ടുകളും ഫ്ലോചാർട്ടുകളും സിഎഡി ഡ്രോയിംഗുകളും റാസ്റ്റർ ഇമേജ് എക്സ് ഒബ്ജക്റ്റുകളേക്കാൾ പിഡിഎഫ് വെക്റ്റർ പാതകളും ഫോണ്ട് ഗ്ലിഫുകളും ഉപയോഗിക്കുന്നു. പിഡിഎഫ് ഇമേജുകൾ ഉൾച്ചേർത്ത റാസ്റ്റർ സ്ട്രീമുകൾ മാത്രമേ എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നുള്ളൂ എന്നതിനാൽ, നിങ്ങൾ ആ പേജുകൾ പിഡിഎഫ് ടോപ്പ് പിഎം ഉപയോഗിച്ച് റെൻഡർ ചെയ്യണം അല്ലെങ്കിൽ അവയെ എസ്വിജിയിലേക്ക് പരിവർത്തനം ചെയ്യണം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Use 150 DPI for lightweight screen previews, 300 DPI for crisp publication figures, quiz diagrams, and OCR pipelines, and 600 DPI only for dense CAD schematics or tiny technical labels.",
+      "translatedText": "ഭാരം കുറഞ്ഞ സ്ക്രീൻ പ്രിവ്യൂകൾക്കായി 150 ഡിപിഐ, മികച്ച പ്രസിദ്ധീകരണ കണക്കുകൾ, ക്വിസ് ഡയഗ്രാമുകൾ, ഒസിആർ പൈപ്പ്ലൈനുകൾ എന്നിവയ്ക്കായി 300 ഡിപിഐ, സാന്ദ്രമായ സിഎഡി സ്കീമറ്റിക്സ് അല്ലെങ്കിൽ ചെറിയ സാങ്കേതിക ലേബലുകൾക്കായി മാത്രം 600 ഡിപിഐ എന്നിവ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Why did embedded extraction split one PDF picture into 20 thin horizontal slices?",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഉൾച്ചേർത്ത വേർതിരിച്ചെടുക്കൽ ഒരു പിഡിഎഫ് ചിത്രത്തെ 20 നേർത്ത തിരശ്ചീന കഷണങ്ങളായി വിഭജിച്ചത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "Can browser extensions extract embedded images directly from Chrome's PDF viewer?",
+      "translatedText": "ബ്രൌസർ എക്സ്റ്റെൻഷനുകൾക്ക് ക്രോമിന്റെ പിഡിഎഫ് വ്യൂവറിൽ നിന്ന് നേരിട്ട് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Certain PDF exporters and scanner drivers tile large images into horizontal Image XObject bands to save memory. Rendering the page or bounding box at 300 DPI composites those strips back into one seamless image.",
+      "translatedText": "ചില പിഡിഎഫ് കയറ്റുമതിക്കാരും സ്കാനർ ഡ്രൈവർമാരും മെമ്മറി സംരക്ഷിക്കുന്നതിനായി വലിയ ചിത്രങ്ങൾ തിരശ്ചീന ഇമേജ് എക്സ് ഒബ്ജക്റ്റ് ബാൻഡുകളിലേക്ക് ടൈൽ ചെയ്യുന്നു. 300 ഡിപിഐയിൽ പേജ് അല്ലെങ്കിൽ ബൌണ്ടിംഗ് ബോക്സ് റെൻഡർ ചെയ്യുന്നത് ആ സ്ട്രിപ്പുകളെ തടസ്സമില്ലാത്ത ഒരു ചിത്രത്തിലേക്ക് തിരികെ സംയോജിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: PDF Embedded Images vs Rendered Pages",
+      "translatedText": "പെട്ടെന്നുള്ള ഉത്തരംഃ പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേഴ്സസ് റെൻഡർ ചെയ്ത പേജുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      When evaluating ",
+      "translatedText": "\n      വിലയിരുത്തുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", extract embedded ",
+      "translatedText": ", ഉൾച്ചേർത്ത എക്സ്ട്രാക്റ്റ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": " (via ",
+      "translatedText": " (വഴി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "No. Chrome and Edge render PDFs inside a sandboxed PDFium plugin frame that blocks DOM extensions from inspecting internal XObjects. Use imagedownloader.org or our Chrome and Firefox extensions on HTML document previews and PDF.js galleries, or save raw PDF files to run pdfimages locally.",
+      "translatedText": "ക്രോം, എഡ്ജ് എന്നിവ ഒരു സാൻഡ്ബോക്സ്ഡ് പിഡിഎഫ് പ്ലഗിൻ ഫ്രെയിമിനുള്ളിൽ പിഡിഎഫ് റെൻഡർ ചെയ്യുന്നു, അത് ഡിഒഎം എക്സ്റ്റെൻഷനുകളെ ആന്തരിക എക്സ്ഒബ്ജക്റ്റുകൾ പരിശോധിക്കുന്നതിൽ നിന്ന് തടയുന്നു. എച്ച്. ടി. എം. എൽ ഡോക്യുമെന്റ് പ്രിവ്യൂകളിലും PDF.js ഗാലറികളിലും imagedownloader.org അല്ലെങ്കിൽ ഞങ്ങളുടെ ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിക്കുക, അല്ലെങ്കിൽ പിഡിഎഫ് ഇമേജുകൾ പ്രാദേശികമായി പ്രവർത്തിപ്പിക്കുന്നതിന് അസംസ്കൃത പിഡിഎഫ് ഫയലുകൾ സംരക്ഷിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " or PyMuPDF) whenever you need standalone photos or scans at native, lossless pixel resolution. Render full pages (via ",
+      "translatedText": " അല്ലെങ്കിൽ പൈമൂപിഡിഎഫ്) നിങ്ങൾക്ക് ആവശ്യമുള്ളപ്പോഴെല്ലാം ഒറ്റപ്പെട്ട ഫോട്ടോകളോ നേറ്റീവ്, നഷ്ടമില്ലാത്ത പിക്സൽ റെസല്യൂഷനിൽ സ്കാൻ ചെയ്യുകയോ ചെയ്യുക. പൂർണ്ണ പേജുകൾ നൽകുക (വഴി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": ") when you need vector charts, text labels, clipping masks, or multi-layer layouts flattened into one composite bitmap.\n    ",
+      "translatedText": ") നിങ്ങൾക്ക് വെക്റ്റർ ചാർട്ടുകൾ, ടെക്സ്റ്റ് ലേബലുകൾ, ക്ലിപ്പിംഗ് മാസ്കുകൾ അല്ലെങ്കിൽ മൾട്ടി-ലെയർ ലേഔട്ടുകൾ എന്നിവ ആവശ്യമുള്ളപ്പോൾ ഒരു സംയോജിത ബിറ്റ്മാപ്പിലേക്ക് പരന്നുകിടക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "1. PDF Embedded Images vs Rendered Pages: The Architectural Difference",
+      "translatedText": "1. പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ വാസ്തുവിദ്യാ വ്യത്യാസം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "2. Resolution, Effective PPI, and Recompression Math",
+      "translatedText": "2. റെസല്യൂഷൻ, ഫലപ്രദമായ പി. പി. ഐ, റീകംപ്രഷൻ കണക്ക്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "3. When to Extract Embedded Images (Poppler &amp; Python Workflows)",
+      "translatedText": "3. ഉൾച്ചേർത്ത ചിത്രങ്ങൾ എപ്പോൾ വേർതിരിച്ചെടുക്കണം (പോപ്ലറും പൈത്തൺ വർക്ക്ഫ്ലോകളും)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "4. When to Render PDF Pages as Images (CLI &amp; Browser Workflows)",
+      "translatedText": "4. പിഡിഎഫ് പേജുകൾ ചിത്രങ്ങളായി എപ്പോൾ റെൻഡർ ചെയ്യണം (സിഎൽഐ & ബ്രൌസർ വർക്ക്ഫ്ലോ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "5. Embedded Extraction vs. Page Rendering Comparison Table",
+      "translatedText": "5. ഉൾച്ചേർത്ത എക്സ്ട്രാക്ഷനും പേജ് റെൻഡറിംഗ് താരതമ്യ പട്ടികയും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "1. PDF Embedded Images vs Rendered Pages: The Architectural Difference",
+      "translatedText": "1. പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളുംഃ വാസ്തുവിദ്യാ വ്യത്യാസം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "6. Edge Cases: Tiled Strips, Soft Masks, CMYK &amp; Hybrid Figures",
+      "translatedText": "6. എഡ്ജ് കേസുകൾഃ ടൈൽഡ് സ്ട്രിപ്പുകൾ, സോഫ്റ്റ് മാസ്കുകൾ, സിഎംവൈകെ, ഹൈബ്രിഡ് കണക്കുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " starts with how each workflow reads that internal graph.\n    ",
+      "translatedText": " ഓരോ വർക്ക്ഫ്ലോയും ആ ആന്തരിക ഗ്രാഫ് എങ്ങനെ വായിക്കുന്നു എന്നതിൽ നിന്നാണ് ആരംഭിക്കുന്നത്.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "How Embedded Images Live Inside a PDF",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രങ്ങൾ ഒരു പി. ഡി. എഫിനുള്ളിൽ എങ്ങനെ ജീവിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "\n      Most quality losses during document reuse happen because teams treat a PDF as a stack of flat JPEGs. Under ISO 32000, a PDF is an object graph of content streams, fonts, vector paths, and binary attachments. Understanding ",
+      "translatedText": "\n      രേഖകൾ പുനരുപയോഗിക്കുമ്പോൾ മിക്ക ഗുണനിലവാര നഷ്ടങ്ങളും സംഭവിക്കുന്നത് ടീമുകൾ ഒരു പിഡിഎഫിനെ ഫ്ലാറ്റ് ജെപിഇജികളുടെ ഒരു സ്റ്റാക്കായി കണക്കാക്കുന്നതുകൊണ്ടാണ്. ഐഎസ്ഒ 32000 പ്രകാരം, ഉള്ളടക്ക സ്ട്രീമുകൾ, ഫോണ്ടുകൾ, വെക്റ്റർ പാതകൾ, ബൈനറി അറ്റാച്ച്മെന്റുകൾ എന്നിവയുടെ ഒബ്ജക്റ്റ് ഗ്രാഫാണ് പിഡിഎഫ്. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "\n      Photos, scans, and bitmap logos live inside a PDF as ",
+      "translatedText": "\n      ഫോട്ടോകൾ, സ്കാനുകൾ, ബിറ്റ്മാപ്പ് ലോഗോകൾ എന്നിവ ഒരു പിഡിഎഫിനുള്ളിൽ ജീവിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " Standard JPEG streams copied byte-for-byte into a ",
+      "translatedText": " സ്റ്റാൻഡേർഡ് ജെപിഇജി സ്ട്രീമുകൾ ബൈറ്റിനായി ബൈറ്റിലേക്ക് പകർത്തി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": ") referenced by a page's resource dictionary. Each object preserves its native dimensions, color space, and stream filter independent of page layout:\n    ",
+      "translatedText": ") ഒരു പേജിന്റെ റിസോഴ്സ് നിഘണ്ടു പരാമർശിക്കുന്നു. ഓരോ വസ്തുവും പേജ് ലേഔട്ടിൽ നിന്ന് സ്വതന്ത്രമായി അതിൻറെ നേറ്റീവ് അളവുകൾ, വർണ്ണ ഇടം, സ്ട്രീം ഫിൽട്ടർ എന്നിവ സംരക്ഷിക്കുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " file with zero re-encoding.",
+      "translatedText": " പൂജ്യം റീ-എൻകോഡിംഗുള്ള ഫയൽ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " JPEG 2000 wavelet streams used in archival journals and medical imaging PDFs.",
+      "translatedText": " ആർക്കൈവൽ ജേണലുകളിലും മെഡിക്കൽ ഇമേജിംഗ് പിഡിഎഫുകളിലും ഉപയോഗിക്കുന്ന ജെപിഇജി 2000 വേവ്ലെറ്റ് സ്ട്രീമുകൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " Lossless zlib-compressed RGB, grayscale, or indexed buffers, plus separate ",
+      "translatedText": " നഷ്ടമില്ലാത്ത സ്ലിബ്-കംപ്രസ്ഡ് ആർജിബി, ഗ്രേസ്കെയിൽ അല്ലെങ്കിൽ ഇൻഡെക്സ്ഡ് ബഫറുകൾ, കൂടാതെ പ്രത്യേക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " alpha layers.",
+      "translatedText": " ആൽഫ പാളികൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "\n      Because placement uses a coordinate transformation matrix (",
+      "translatedText": "\n      കാരണം പ്ലെയ്സ്മെന്റ് ഒരു കോർഡിനേറ്റ് ട്രാൻസ്ഫോർമേഷൻ മാട്രിക്സ് ഉപയോഗിക്കുന്നു (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " Compact 1-bit monochrome bitmaps produced by scanners and OCR pipelines.",
+      "translatedText": " സ്കാനറുകളും ഒസിആർ പൈപ്പ്ലൈനുകളും നിർമ്മിക്കുന്ന കോംപാക്ട് 1-ബിറ്റ് മോണോക്രോം ബിറ്റ്മാപ്പുകൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "What Happens When You Render a PDF Page",
+      "translatedText": "നിങ്ങൾ ഒരു പിഡിഎഫ് പേജ് റെൻഡർ ചെയ്യുമ്പോൾ എന്താണ് സംഭവിക്കുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "), an Image XObject often stores far more pixels than its on-page display box. For step-by-step extraction commands, read our guide on ",
+      "translatedText": "), ഒരു ഇമേജ് എക്സ് ഒബ്ജക്റ്റ് പലപ്പോഴും അതിന്റെ ഓൺ-പേജ് ഡിസ്പ്ലേ ബോക്സിനേക്കാൾ കൂടുതൽ പിക്സലുകൾ സംഭരിക്കുന്നു. ഘട്ടം ഘട്ടമായുള്ള എക്സ്ട്രാക്ഷൻ കമാൻഡുകൾക്കായി, ഞങ്ങളുടെ ഗൈഡ് വായിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "), and embedded photos onto one fixed-DPI pixel grid. You gain complete layout fidelity at the expense of object separation and native source dimensions.\n    ",
+      "translatedText": "), കൂടാതെ ഒരു ഫിക്സഡ്-ഡിപിഐ പിക്സൽ ഗ്രിഡിലേക്ക് ഉൾച്ചേർത്ത ഫോട്ടോകളും. ഒബ്ജക്റ്റ് വേർതിരിക്കലിന്റെയും നേറ്റീവ് സോഴ്സ് അളവുകളുടെയും ചെലവിൽ നിങ്ങൾക്ക് പൂർണ്ണമായ ലേഔട്ട് ഫിഡിലിറ്റി ലഭിക്കും.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "2. Resolution, Effective PPI, and Recompression Math",
+      "translatedText": "2. റെസല്യൂഷൻ, ഫലപ്രദമായ പി. പി. ഐ, റീകംപ്രഷൻ കണക്ക്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "\n      Page rendering executes the full content stream through a rasterizer—such as Poppler Splash, MuPDF, Ghostscript, or Chrome PDFium. It draws vector Bezier curves, font glyphs, drop shadows, clipping paths (",
+      "translatedText": "\n      പേജ് റെൻഡറിംഗ് പോപ്ലർ സ്പ്ലാഷ്, മുപ്ദ്ഫ്, ഗോസ്റ്റ്സ്ക്രിപ്റ്റ് അല്ലെങ്കിൽ ക്രോം പിഡിഎഫ്ിയം പോലുള്ള റാസ്റ്ററൈസറുകളിലൂടെ മുഴുവൻ ഉള്ളടക്ക സ്ട്രീമും നടപ്പിലാക്കുന്നു. ഇത് വെക്റ്റർ ബെസിയർ കർവുകൾ, ഫോണ്ട് ഗ്ലിഫുകൾ, ഡ്രോപ്പ് ഷാഡോകൾ, ക്ലിപ്പിംഗ് പാതകൾ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "\n      The biggest practical divide in ",
+      "translatedText": "\n      ഏറ്റവും വലിയ പ്രായോഗിക വിഭജനം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " after export.\n    ",
+      "translatedText": " കയറ്റുമതിക്ക് ശേഷം.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " comes down to pixel math. Picking the wrong DPI explains ",
+      "translatedText": " പിക്സൽ ഗണിതത്തിലേക്ക് വരുന്നു. തെറ്റായ ഡിപിഐ തിരഞ്ഞെടുക്കുന്നത് വിശദീകരിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "\n      Suppose a catalog embeds a ",
+      "translatedText": "\n      ഒരു കാറ്റലോഗ് എ ഉൾച്ചേർക്കുന്നുവെന്ന് കരുതുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Native Pixel Dimensions vs. Target Rasterization DPI",
+      "translatedText": "നേറ്റീവ് പിക്സൽ അളവുകൾ വേഴ്സസ് ടാർഗെറ്റ് റാസ്റ്ററൈസേഷൻ ഡിപിഐ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": " photo inside a ",
+      "translatedText": " ഒരു ഉള്ളിലെ ഫോട്ടോ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": ". Each method yields sharply different output:\n    ",
+      "translatedText": "ഓരോ രീതിയും വളരെ വ്യത്യസ്തമായ ഔട്ട്പുട്ട് നൽകുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " inch card on an 8.5&times;11-inch page—an effective density of ",
+      "translatedText": " 8. 5 x 11 ഇഞ്ച് പേജിൽ ഇഞ്ച് കാർഡ്-ഫലപ്രദമായ സാന്ദ്രത ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " Recovers the exact ",
+      "translatedText": " കൃത്യമായി വീണ്ടെടുക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Embedded XObject Extraction:",
+      "translatedText": "ഉൾച്ചേർത്ത XObject എക്സ്ട്രാക്ഷൻഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": " master (4.32 MP) with zero resampling.",
+      "translatedText": " പൂജ്യം റീസാംപ്ലിംഗ് ഉള്ള മാസ്റ്റർ (4.32 എംപി).",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Page Render at 150 DPI:",
+      "translatedText": "150 ഡിപിഐയിൽ പേജ് റെൻഡർ ചെയ്യുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " Generates a ",
+      "translatedText": " ഒരു ഉൽപ്പാദിപ്പിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " page where that 3-inch photo shrinks to ",
+      "translatedText": " ആ 3 ഇഞ്ച് ഫോട്ടോ ചുരുങ്ങുന്ന പേജ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Page Render at 300 DPI:",
+      "translatedText": "300 ഡിപിഐയിൽ പേജ് റെൻഡർ ചെയ്യുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " Generates a ",
+      "translatedText": " ഒരു ഉൽപ്പാദിപ്പിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": " pixels (0.15 MP)—losing 96% of original detail.",
+      "translatedText": " പിക്സലുകൾ (0.15 എംപി)-യഥാർത്ഥ വിശദാംശങ്ങളുടെ 96 ശതമാനം നഷ്ടപ്പെടുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": " page where the cropped photo measures ",
+      "translatedText": " ക്രോപ്പ് ചെയ്ത ഫോട്ടോ അളക്കുന്ന പേജ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " pixels (0.61 MP)—still one-seventh of the native asset.",
+      "translatedText": " പിക്സലുകൾ (0.61 എംപി)-ഇപ്പോഴും തദ്ദേശീയ ആസ്തിയുടെ ഏഴിലൊന്ന്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Generational Loss and Output Formats",
+      "translatedText": "തലമുറ നഷ്ടവും ഔട്ട്പുട്ട് ഫോർമാറ്റുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "\n      Extracting a ",
+      "translatedText": "\n      എ വേർതിരിച്ചെടുക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": " for format tradeoffs.\n    ",
+      "translatedText": " ഫോർമാറ്റ് ട്രേഡ്ഓഫുകൾക്കായി.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "3. When to Extract Embedded Images (Poppler &amp; Python Workflows)",
+      "translatedText": "3. ഉൾച്ചേർത്ത ചിത്രങ്ങൾ എപ്പോൾ വേർതിരിച്ചെടുക്കണം (പോപ്ലറും പൈത്തൺ വർക്ക്ഫ്ലോകളും)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "\n      Extract embedded streams whenever your target is a standalone photograph, microscopy plate, product shot, or illustration without overlaid vector labels. Teachers who ",
+      "translatedText": "\n      നിങ്ങളുടെ ലക്ഷ്യം ഒരു ഒറ്റപ്പെട്ട ഫോട്ടോ, മൈക്രോസ്കോപ്പി പ്ലേറ്റ്, ഉൽപ്പന്ന ഷോട്ട് അല്ലെങ്കിൽ ഓവർലൈഡ് വെക്റ്റർ ലേബലുകളില്ലാത്ത ചിത്രീകരണം എന്നിവ ആയിരിക്കുമ്പോഴെല്ലാം ഉൾച്ചേർത്ത സ്ട്രീമുകൾ വേർതിരിച്ചെടുക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": " stream copies original JPEG blocks untouched, avoiding a second lossy quantization pass. Conversely, saving rendered pages as JPEG introduces ringing artifacts around crisp text and thin chart gridlines. Always export rendered pages to lossless PNG or WebP—see ",
+      "translatedText": " സ്ട്രീം യഥാർത്ഥ ജെപിഇജി ബ്ലോക്കുകളെ സ്പർശിക്കാതെ പകർത്തുന്നു, രണ്ടാമത്തെ ലോസി ക്വാണ്ടൈസേഷൻ പാസ് ഒഴിവാക്കുന്നു. നേരെമറിച്ച്, ജെപിഇജി ആയി റെൻഡർ ചെയ്ത പേജുകൾ സേവ് ചെയ്യുന്നത് മികച്ച വാചകത്തിനും നേർത്ത ചാർട്ട് ഗ്രിഡ് ലൈനുകൾക്കും ചുറ്റുമുള്ള റിംഗ് ആർട്ടിഫാക്റ്റുകൾ അവതരിപ്പിക്കുന്നു. എല്ലായ്പ്പോഴും റെൻഡർ ചെയ്ത പേജുകൾ ലോസ്ലെസ് പിഎൻജിയിലേക്കോ വെബ്ബ്പി-സീയിലേക്കോ എക്സ്പോർട്ട് ചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " rely on XObject extraction so clean illustrations drop into digital quizzes without stray page margins or question numbers.\n    ",
+      "translatedText": " എക്സ് ഒബ്ജക്റ്റ് എക്സ്ട്രാക്ഷനെ ആശ്രയിക്കുന്നതിനാൽ തെറ്റായ പേജ് മാർജിനുകളോ ചോദ്യസംഖ്യകളോ ഇല്ലാതെ വൃത്തിയുള്ള ചിത്രീകരണങ്ങൾ ഡിജിറ്റൽ ക്വിസുകളിലേക്ക് വീഴുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Step 1: Audit Contents with Poppler ",
+      "translatedText": "ഘട്ടം 1: പോപ്ലർ ഉപയോഗിച്ച് ഉള്ളടക്കം ഓഡിറ്റ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " first to inspect pixel dimensions, color space, encoding, and effective ",
+      "translatedText": " ആദ്യം പിക്സൽ അളവുകൾ, കളർ സ്പേസ്, എൻകോഡിംഗ്, ഫലപ്രദമായ കാര്യങ്ങൾ എന്നിവ പരിശോധിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " before extracting. Pay close attention to three columns in the terminal table: ",
+      "translatedText": " എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നതിന് മുമ്പ്. ടെർമിനൽ ടേബിളിലെ മൂന്ന് നിരകളിൽ ശ്രദ്ധിക്കുകഃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " distinguishes main ",
+      "translatedText": " പ്രധാന കാര്യങ്ങൾ വേർതിരിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " streams from companion ",
+      "translatedText": " കൂട്ടാളികളിൽ നിന്നുള്ള അരുവികൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " transparency layers, ",
+      "translatedText": " സുതാര്യത പാളികൾ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " or lossless ",
+      "translatedText": " അല്ലെങ്കിൽ നഷ്ടപ്പെടാതെ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " reveals whether the asset is lossy ",
+      "translatedText": " സ്വത്ത് നഷ്ടത്തിലാണോ എന്ന് വെളിപ്പെടുത്തുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " flags heavily compressed scans:\n    ",
+      "translatedText": " ഫ്ലാഗുകൾ വളരെയധികം കംപ്രസ് ചെയ്ത സ്കാനുകൾഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " reports dozens of tiny 1&times;1 or 16&times;16 ",
+      "translatedText": " ഡസൻ കണക്കിന് ചെറിയ 1 × 1 അല്ലെങ്കിൽ 16 × 16 റിപ്പോർട്ട് ചെയ്യുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Step 2: Automated Per-Page Triage in Python (PyMuPDF)",
+      "translatedText": "ഘട്ടം 2: ഓട്ടോമേറ്റഡ് പെർ-പേജ് ട്രയേജ് ഇൻ പൈത്തൺ (പൈമൂപിഡിഎഫ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " entries, those are UI spacer fills or gradient masks rather than real photos—filter them out automatically by dimension in Python.\n    ",
+      "translatedText": " എൻട്രികൾ, അവ യഥാർത്ഥ ഫോട്ടോകളേക്കാൾ യുഐ സ്പെയ്സർ ഫിൽസ് അല്ലെങ്കിൽ ഗ്രേഡിയന്റ് മാസ്കുകളാണ്-പൈത്തണിലെ അളവ് അനുസരിച്ച് അവ യാന്ത്രികമായി ഫിൽട്ടർ ചെയ്യുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " per page using PyMuPDF (",
+      "translatedText": " പൈമൂപിഡിഎഫ് ഉപയോഗിച്ച് ഓരോ പേജിലും (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "\n      Mixed reports often combine photos with vector charts. Automate ",
+      "translatedText": "\n      മിക്സഡ് റിപ്പോർട്ടുകൾ പലപ്പോഴും ഫോട്ടോകളെ വെക്റ്റർ ചാർട്ടുകളുമായി സംയോജിപ്പിക്കുന്നു. ഓട്ടോമേറ്റ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "\n      This script exports high-resolution photos into ",
+      "translatedText": "\n      ഈ സ്ക്രിപ്റ്റ് ഉയർന്ന റെസല്യൂഷനുള്ള ഫോട്ടോകൾ കയറ്റുമതി ചെയ്യുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " while rasterizing vector-heavy diagram pages into ",
+      "translatedText": " വെക്റ്റർ-ഹെവി ഡയഗ്രം പേജുകൾ റാസ്റ്ററൈസ് ചെയ്യുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "4. When to Render PDF Pages as Images (CLI &amp; Browser Workflows)",
+      "translatedText": "4. പിഡിഎഫ് പേജുകൾ ചിത്രങ്ങളായി എപ്പോൾ റെൻഡർ ചെയ്യണം (സിഎൽഐ & ബ്രൌസർ വർക്ക്ഫ്ലോ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " at 300 DPI automatically.\n    ",
+      "translatedText": " 300 ഡിപിഐയിൽ യാന്ത്രികമായി.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": " outputs nothing for them. Blueprints, annotated diagrams, and slide decks likewise require full rasterization.\n    ",
+      "translatedText": " അവർക്ക് ഒന്നും ലഭിക്കുന്നില്ല. ബ്ലൂപ്രിന്റുകൾ, വ്യാഖ്യാന രേഖാചിത്രങ്ങൾ, സ്ലൈഡ് ഡെക്കുകൾ എന്നിവയ്ക്കും പൂർണ്ണ റാസ്റ്ററൈസേഷൻ ആവശ്യമാണ്.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "\n      Render pages whenever meaning depends on vector geometry or layered text. Charts exported from Matplotlib, R, or Illustrator contain zero Image XObjects—",
+      "translatedText": "\n      അർത്ഥം വെക്റ്റർ ജ്യാമിതിയെയോ ലേയേർഡ് ടെക്സ്റ്റിനെയോ ആശ്രയിച്ചിരിക്കുമ്പോഴെല്ലാം പേജുകൾ റെൻഡർ ചെയ്യുക. മാറ്റ്പ്ലോട്ലിബ്, ആർ, അല്ലെങ്കിൽ ഇല്ലസ്ട്രേറ്ററിൽ നിന്ന് എക്സ്പോർട്ട് ചെയ്യുന്ന ചാർട്ടുകളിൽ പൂജ്യം ഇമേജ് എക്സ് ഒബ്ജക്റ്റുകൾ അടങ്ങിയിരിക്കുന്നു -",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "High-DPI Rendering with ",
+      "translatedText": "ഉയർന്ന-ഡിപിഐ റെൻഡറിംഗ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " for crisp 8-point chart labels and OCR accuracy; reserve ",
+      "translatedText": " 8-പോയിന്റ് ചാർട്ട് ലേബലുകൾക്കും ഒസിആർ കൃത്യതയ്ക്കും; കരുതൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " for dense CAD drawings, since doubling DPI quadruples memory usage.\n    ",
+      "translatedText": " സാന്ദ്രമായ സിഎഡി ഡ്രോയിംഗുകൾക്കായി, ഡിപിഐ ഇരട്ടിയാക്കുന്നത് മെമ്മറി ഉപയോഗത്തെ നാലിരട്ടിയായി വർദ്ധിപ്പിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Browser Viewers, PDF.js Canvases &amp; Web Previews",
+      "translatedText": "ബ്രൌസർ വ്യൂവറുകൾ, PDF.js ക്യാൻവാസുകളും വെബ് പ്രിവ്യൂകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " or HTML brochure viewers expose rendered ",
+      "translatedText": " അല്ലെങ്കിൽ എച്ച്. ടി. എം. എൽ ബ്രോഷർ കാഴ്ചക്കാർ റെൻഡർ ചെയ്തതായി വെളിപ്പെടുത്തുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "\n      Browsers isolate native PDFs inside Chrome's sandboxed PDFium plugin frame, blocking DOM extensions from reading internal XObjects. However, web portals using Mozilla ",
+      "translatedText": "\n      ബ്രൌസറുകൾ ക്രോമിന്റെ സാൻഡ്ബോക്സ് ചെയ്ത പിഡിഎഫ് പ്ലഗിൻ ഫ്രെയിമിനുള്ളിൽ തദ്ദേശീയ പിഡിഎഫുകൾ വേർതിരിക്കുന്നു, ഇത് ഡിഒഎം എക്സ്റ്റെൻഷനുകളെ ആന്തരിക എക്സ്ഒബ്ജക്റ്റുകൾ വായിക്കുന്നതിൽ നിന്ന് തടയുന്നു. എന്നിരുന്നാലും, മോസില്ല ഉപയോഗിക്കുന്ന വെബ് പോർട്ടലുകൾ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " layers, page PNGs, and inline SVGs directly in the page.\n    ",
+      "translatedText": " പാളികൾ, പേജ് പിഎൻജികൾ, ഇൻലൈൻ എസ്വിജികൾ എന്നിവ പേജിൽ നേരിട്ട്.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " or review our ",
+      "translatedText": " അല്ലെങ്കിൽ ഞങ്ങളുടെ അവലോകനം ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "\n      When platforms publish web previews alongside a PDF, extract those rendered assets immediately with the ",
+      "translatedText": "\n      പ്ലാറ്റ്ഫോമുകൾ ഒരു പിഡിഎഫിനൊപ്പം വെബ് പ്രിവ്യൂകൾ പ്രസിദ്ധീകരിക്കുമ്പോൾ, റെൻഡർ ചെയ്ത ആസ്തികൾ ഉടൻ എക്സ്ട്രാക്റ്റ് ചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Image Downloader capabilities",
+      "translatedText": "ഇമേജ് ഡൌൺലോഡർ കഴിവുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": ". For authenticated portals, use the ",
+      "translatedText": "ആധികാരികമായ പോർട്ടലുകൾക്കായി, ഉപയോഗിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " to download rendered galleries as ZIP archives, or check batch tiers on our ",
+      "translatedText": " റെൻഡർ ചെയ്ത ഗാലറികൾ സിപ്പ് ആർക്കൈവുകളായി ഡൌൺലോഡ് ചെയ്യുക, അല്ലെങ്കിൽ ഞങ്ങളുടെ ബാച്ച് നിരകൾ പരിശോധിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "5. Embedded Extraction vs. Page Rendering Comparison Table",
+      "translatedText": "5. ഉൾച്ചേർത്ത എക്സ്ട്രാക്ഷനും പേജ് റെൻഡറിംഗ് താരതമ്യ പട്ടികയും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "\n      Compare ",
+      "translatedText": "\n      താരതമ്യം ചെയ്യുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": ". For raw PDF binaries inside Chrome's viewer, save the file via DevTools Network and run ",
+      "translatedText": "ക്രോം വ്യൂവറിനുള്ളിലെ പിഡിഎഫ് ബൈനറികൾക്കായി, ഡിവ്ടൂൾസ് നെറ്റ്വർക്ക് വഴി ഫയൽ സേവ് ചെയ്ത് പ്രവർത്തിപ്പിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Technical Factor",
+      "translatedText": "സാങ്കേതിക ഘടകം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " across eight production criteria:\n    ",
+      "translatedText": " എട്ട് ഉൽപ്പാദന മാനദണ്ഡങ്ങളിൽഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Embedded Image Extraction",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രം വേർതിരിച്ചെടുക്കൽ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Rendered Page Rasterization",
+      "translatedText": "റെൻഡർ ചെയ്ത പേജ് റാസ്റ്ററൈസേഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "PDF Data Read",
+      "translatedText": "പിഡിഎഫ് ഡാറ്റ വായിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Individual ",
+      "translatedText": "വ്യക്തിഗതം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": " streams only",
+      "translatedText": " സ്ട്രീമുകൾ മാത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Output Resolution",
+      "translatedText": "ഔട്ട്പുട്ട് റെസലൂഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "Full page content stream (text + vector + raster)",
+      "translatedText": "പൂർണ്ണ പേജ് ഉള്ളടക്ക സ്ട്രീം (വാചകം + വെക്റ്റർ + റാസ്റ്റർ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "Native stored pixels (100% original)",
+      "translatedText": "നേറ്റീവ് സ്റ്റോർഡ് പിക്സലുകൾ (100% ഒറിജിനൽ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Fixed by target DPI (150, 300, 600 DPI)",
+      "translatedText": "ടാർഗെറ്റ് ഡിപിഐ (150,300,600 ഡിപിഐ) അനുസരിച്ച് നിശ്ചയിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "Compression Quality",
+      "translatedText": "കംപ്രഷൻ നിലവാരം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Re-rasterized; lossless PNG recommended",
+      "translatedText": "റീ-റാസ്റ്ററൈസ്ഡ്; നഷ്ടമില്ലാത്ത പിഎൻജി ശുപാർശ ചെയ്യുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "Zero generational loss on JPEG/JP2/Flate",
+      "translatedText": "ജെ. പി. ഇ. ജി./ജെ. പി. 2/ഫ്ളേറ്റിൽ തലമുറകളുടെ നഷ്ടം പൂജ്യമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "Vector Charts &amp; CAD",
+      "translatedText": "വെക്ടർ ചാർട്ടുകളും സിഎഡിയും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Skipped completely (0 files output)",
+      "translatedText": "പൂർണ്ണമായും ഒഴിവാക്കി (0 ഫയലുകളുടെ ഔട്ട്പുട്ട്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Captured crisply at chosen DPI",
+      "translatedText": "തിരഞ്ഞെടുത്ത ഡിപിഐയിൽ കൃത്യതയോടെ പിടിച്ചെടുക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Text Labels &amp; Callouts",
+      "translatedText": "ടെക്സ്റ്റ് ലേബലുകളും കോൾഔട്ടുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "Excluded (bare background photo only)",
+      "translatedText": "ഒഴിവാക്കിയിരിക്കുന്നു (നഗ്നമായ പശ്ചാത്തല ഫോട്ടോ മാത്രം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": "Included in exact typographic position",
+      "translatedText": "കൃത്യമായ ടൈപ്പോഗ്രാഫിക് സ്ഥാനത്ത് ഉൾപ്പെടുത്തിയിട്ടുണ്ട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Clipping &amp; Rotations",
+      "translatedText": "ക്ലിപ്പിംഗും ഭ്രമണങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Ignored; outputs uncropped raw asset",
+      "translatedText": "അവഗണിച്ചു; ഉൽപ്പാദിപ്പിക്കപ്പെടാത്ത അസംസ്കൃത സ്വത്ത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Applied accurately as seen in viewer",
+      "translatedText": "കാഴ്ചക്കാരിൽ കാണുന്നതുപോലെ കൃത്യമായി പ്രയോഗിച്ചു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Tiled Strips",
+      "translatedText": "ടൈൽഡ് സ്ട്രിപ്പുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "Splits one visual into thin horizontal bands",
+      "translatedText": "ഒരു ദൃശ്യത്തെ നേർത്ത തിരശ്ചീന ബാൻഡുകളായി വിഭജിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Stitches all strips into one seamless bitmap",
+      "translatedText": "എല്ലാ സ്ട്രിപ്പുകളും തടസ്സമില്ലാത്ത ഒരു ബിറ്റ്മാപ്പിലേക്ക് തുന്നിച്ചേർക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Primary CLI Tools",
+      "translatedText": "പ്രാഥമിക സിഎൽഐ ഉപകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": ", PyMuPDF ",
+      "translatedText": ", പി. ഐ. എം. യു. പി. ഡി. എഫ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "6. Edge Cases: Tiled Strips, Soft Masks, CMYK &amp; Hybrid Figures",
+      "translatedText": "6. എഡ്ജ് കേസുകൾഃ ടൈൽഡ് സ്ട്രിപ്പുകൾ, സോഫ്റ്റ് മാസ്കുകൾ, സിഎംവൈകെ, ഹൈബ്രിഡ് കണക്കുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": ", PyMuPDF ",
+      "translatedText": ", പി. ഐ. എം. യു. പി. ഡി. എഫ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "\n      Real-world PDFs from scanners, print shops, and spreadsheet tools trigger four common edge cases:\n    ",
+      "translatedText": "\n      സ്കാനറുകൾ, പ്രിന്റ് ഷോപ്പുകൾ, സ്പ്രെഡ്ഷീറ്റ് ടൂളുകൾ എന്നിവയിൽ നിന്നുള്ള യഥാർത്ഥ ലോക പി. ഡി. എഫുകൾ നാല് സാധാരണ എഡ്ജ് കേസുകൾക്ക് കാരണമാകുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Tiled Horizontal Image Strips:",
+      "translatedText": "ടൈൽ ചെയ്ത തിരശ്ചീന ഇമേജ് സ്ട്രിപ്പുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": " Legacy PDF writers slice large photos into 16 or 32 ",
+      "translatedText": " ലെഗസി പിഡിഎഫ് എഴുത്തുകാർ വലിയ ഫോട്ടോകളെ 16 അല്ലെങ്കിൽ 32 ആയി മുറിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "Separate ",
+      "translatedText": "വേർതിരിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": " bands. Embedded extraction produces unusable slices, whereas 300-DPI rendering stitches them seamlessly.",
+      "translatedText": " ബാൻഡുകൾ. ഉൾച്ചേർത്ത വേർതിരിച്ചെടുക്കൽ ഉപയോഗശൂന്യമായ കഷണങ്ങൾ സൃഷ്ടിക്കുന്നു, അതേസമയം 300-ഡിപിഐ റെൻഡറിംഗ് അവയെ തടസ്സമില്ലാതെ തുന്നിച്ചേർക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": " Alpha &amp; Inverted CMYK:",
+      "translatedText": " ആൽഫ & ഇൻവെർട്ടഡ് CMYK:",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": " Print PDFs store transparency in a separate ",
+      "translatedText": " പ്രിന്റ് പി. ഡി. എഫുകൾ സുതാര്യത ഒരു പ്രത്യേക രീതിയിൽ സംഭരിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": " stream and embed ",
+      "translatedText": " സ്ട്രീം ചെയ്യുകയും ഉൾച്ചേർക്കുകയും ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " JPEGs with inverted decode arrays. Pass ",
+      "translatedText": " ഇൻവെർട്ടഡ് ഡീകോഡ് അറേകളുള്ള ജെപിഇജികൾ. പാസ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": ", composite masks in PyMuPDF, or render the page to avoid black boxes and negative colors.",
+      "translatedText": ", പൈമൂപിഡിഎഫിൽ കോമ്പോസിറ്റ് മാസ്കുകൾ, അല്ലെങ്കിൽ ബ്ലാക്ക് ബോക്സുകളും നെഗറ്റീവ് നിറങ്ങളും ഒഴിവാക്കാൻ പേജ് റെൻഡർ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": "Pre-Downsampled Exports:",
+      "translatedText": "മുൻകൂട്ടി കുറച്ച കയറ്റുമതിഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": " to 600 DPI only upscales blurry blocks. Verify ",
+      "translatedText": " 600 ഡിപിഐ വരെ മങ്ങിയ ബ്ലോക്കുകൾ മാത്രം ഉയർത്തുന്നു. പരിശോധിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": " If an author exported a PDF at 72 DPI, raising ",
+      "translatedText": " ഒരു രചയിതാവ് 72 ഡിപിഐയിൽ ഒരു പിഡിഎഫ് എക്സ്പോർട്ട് ചെയ്യുകയാണെങ്കിൽ, അത് വർദ്ധിപ്പിക്കും. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "Hybrid Figures:",
+      "translatedText": "ഹൈബ്രിഡ് കണക്കുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Pro Tip: Crop Rendered Regions Instead of Full Pages",
+      "translatedText": "പ്രോ ടിപ്പ്ഃ മുഴുവൻ പേജുകൾക്ക് പകരം വിള റെൻഡർ ചെയ്ത പ്രദേശങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "In PyMuPDF, passing ",
+      "translatedText": "പി. ഐ. എം. യു. പി. ഡി. എഫിൽ, കടന്നുപോകുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": " Scientific plates often layer vector scale bars over raster micrographs. Extract the XObject for raw specimen analysis, or render the cropped region for publication figures.",
+      "translatedText": " ശാസ്ത്രീയ ഫലകങ്ങൾ പലപ്പോഴും റാസ്റ്റർ മൈക്രോഗ്രാഫുകൾക്ക് മുകളിൽ ലെയർ വെക്റ്റർ സ്കെയിൽ ബാറുകൾ. അസംസ്കൃത സാമ്പിൾ വിശകലനത്തിനായി എക്സ്ഒബ്ജക്റ്റ് വേർതിരിച്ചെടുക്കുക, അല്ലെങ്കിൽ ക്രോപ്പ് ചെയ്ത പ്രദേശം പ്രസിദ്ധീകരണ കണക്കുകൾക്കായി റെൻഡർ ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "What is the main difference between PDF embedded images vs rendered pages?",
+      "translatedText": "പിഡിഎഫ് ഉൾച്ചേർത്ത ചിത്രങ്ങളും റെൻഡർ ചെയ്ത പേജുകളും തമ്മിലുള്ള പ്രധാന വ്യത്യാസം എന്താണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Extracting embedded images copies raw raster Image XObjects directly from the PDF at their native resolution. Rendering pages runs the entire PDF content stream through a rasterizer, flattening text, vectors, clipping masks, and photos into one composite bitmap at a chosen DPI.",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രങ്ങൾ പിഡിഎഫിൽ നിന്ന് റോ റാസ്റ്റർ ഇമേജ് എക്സ്ഒബ്ജക്റ്റുകൾ അവരുടെ നേറ്റീവ് റെസല്യൂഷനിൽ നേരിട്ട് പകർത്തുന്നു. റെൻഡറിംഗ് പേജുകൾ മുഴുവൻ പിഡിഎഫ് ഉള്ളടക്ക സ്ട്രീമും ഒരു റാസ്റ്ററൈസർ, ഫ്ലാറ്റണിംഗ് ടെക്സ്റ്റ്, വെക്ടറുകൾ, ക്ലിപ്പിംഗ് മാസ്കുകൾ, ഫോട്ടോകൾ എന്നിവയിലൂടെ തിരഞ്ഞെടുത്ത ഡിപിഐയിൽ ഒരു സംയോജിത ബിറ്റ്മാപ്പിലേക്ക് പ്രവർത്തിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Which method gives higher image quality for photographs inside a PDF?",
+      "translatedText": "ഒരു പി. ഡി. എഫിനുള്ളിലെ ഫോട്ടോഗ്രാഫുകൾക്ക് ഉയർന്ന ചിത്ര ഗുണനിലവാരം നൽകുന്ന രീതി ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "Extracting embedded images delivers higher quality for photographs because it retrieves the exact stored pixel dimensions and avoids JPEG generational recompression. Full-page rendering at 150 or 300 DPI frequently downsamples large photos placed inside small layout boxes.",
+      "translatedText": "ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കുന്നത് ഫോട്ടോഗ്രാഫുകൾക്ക് ഉയർന്ന നിലവാരം നൽകുന്നു, കാരണം ഇത് കൃത്യമായ സംഭരിച്ചിരിക്കുന്ന പിക്സൽ അളവുകൾ വീണ്ടെടുക്കുകയും ജെപിഇജി ജനറേഷൻ റീ കംപ്രഷൻ ഒഴിവാക്കുകയും ചെയ്യുന്നു. 150 അല്ലെങ്കിൽ 300 ഡിപിഐയിൽ ഫുൾ പേജ് റെൻഡറിംഗ് പലപ്പോഴും ചെറിയ ലേഔട്ട് ബോക്സുകൾക്കുള്ളിൽ സ്ഥാപിച്ചിരിക്കുന്ന വലിയ ഫോട്ടോകളുടെ ഡൌൺസാമ്പിളുകൾ നൽകുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "Why does pdfimages return zero files on pages with charts and diagrams?",
+      "translatedText": "എന്തുകൊണ്ടാണ് പിഡിഎഫ് ഇമേജുകൾ ചാർട്ടുകളും രേഖാചിത്രങ്ങളും ഉള്ള പേജുകളിലെ പൂജ്യം ഫയലുകൾ നൽകുന്നത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "Many charts, flowcharts, and CAD drawings use PDF vector paths and font glyphs rather than raster Image XObjects. Because pdfimages only extracts embedded raster streams, you must render those pages with pdftoppm or convert them to SVG.",
+      "translatedText": "പല ചാർട്ടുകളും ഫ്ലോചാർട്ടുകളും സിഎഡി ഡ്രോയിംഗുകളും റാസ്റ്റർ ഇമേജ് എക്സ് ഒബ്ജക്റ്റുകളേക്കാൾ പിഡിഎഫ് വെക്റ്റർ പാതകളും ഫോണ്ട് ഗ്ലിഫുകളും ഉപയോഗിക്കുന്നു. പിഡിഎഫ് ഇമേജുകൾ ഉൾച്ചേർത്ത റാസ്റ്റർ സ്ട്രീമുകൾ മാത്രമേ എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നുള്ളൂ എന്നതിനാൽ, നിങ്ങൾ ആ പേജുകൾ പിഡിഎഫ് ടോപ്പ് പിഎം ഉപയോഗിച്ച് റെൻഡർ ചെയ്യണം അല്ലെങ്കിൽ അവയെ എസ്വിജിയിലേക്ക് പരിവർത്തനം ചെയ്യണം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "What DPI should I use when rendering PDF pages as images?",
+      "translatedText": "പിഡിഎഫ് പേജുകൾ ചിത്രങ്ങളായി റെൻഡർ ചെയ്യുമ്പോൾ ഞാൻ ഏത് ഡിപിഐ ഉപയോഗിക്കണം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Use 150 DPI for lightweight screen previews, 300 DPI for crisp publication figures, quiz diagrams, and OCR pipelines, and 600 DPI only for dense CAD schematics or tiny technical labels.",
+      "translatedText": "ഭാരം കുറഞ്ഞ സ്ക്രീൻ പ്രിവ്യൂകൾക്കായി 150 ഡിപിഐ, മികച്ച പ്രസിദ്ധീകരണ കണക്കുകൾ, ക്വിസ് ഡയഗ്രാമുകൾ, ഒസിആർ പൈപ്പ്ലൈനുകൾ എന്നിവയ്ക്കായി 300 ഡിപിഐ, സാന്ദ്രമായ സിഎഡി സ്കീമറ്റിക്സ് അല്ലെങ്കിൽ ചെറിയ സാങ്കേതിക ലേബലുകൾക്കായി മാത്രം 600 ഡിപിഐ എന്നിവ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "Why did embedded extraction split one PDF picture into 20 thin horizontal slices?",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഉൾച്ചേർത്ത വേർതിരിച്ചെടുക്കൽ ഒരു പിഡിഎഫ് ചിത്രത്തെ 20 നേർത്ത തിരശ്ചീന കഷണങ്ങളായി വിഭജിച്ചത്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Certain PDF exporters and scanner drivers tile large images into horizontal Image XObject bands to save memory. Rendering the page or bounding box at 300 DPI composites those strips back into one seamless image.",
+      "translatedText": "ചില പിഡിഎഫ് കയറ്റുമതിക്കാരും സ്കാനർ ഡ്രൈവർമാരും മെമ്മറി സംരക്ഷിക്കുന്നതിനായി വലിയ ചിത്രങ്ങൾ തിരശ്ചീന ഇമേജ് എക്സ് ഒബ്ജക്റ്റ് ബാൻഡുകളിലേക്ക് ടൈൽ ചെയ്യുന്നു. 300 ഡിപിഐയിൽ പേജ് അല്ലെങ്കിൽ ബൌണ്ടിംഗ് ബോക്സ് റെൻഡർ ചെയ്യുന്നത് ആ സ്ട്രിപ്പുകളെ തടസ്സമില്ലാത്ത ഒരു ചിത്രത്തിലേക്ക് തിരികെ സംയോജിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Can browser extensions extract embedded images directly from Chrome's PDF viewer?",
+      "translatedText": "ബ്രൌസർ എക്സ്റ്റെൻഷനുകൾക്ക് ക്രോമിന്റെ പിഡിഎഫ് വ്യൂവറിൽ നിന്ന് നേരിട്ട് ഉൾച്ചേർത്ത ചിത്രങ്ങൾ വേർതിരിച്ചെടുക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "No. Chrome and Edge render PDFs inside a sandboxed PDFium plugin frame that blocks DOM extensions from inspecting internal XObjects. Use imagedownloader.org or our Chrome and Firefox extensions on HTML document previews and PDF.js galleries, or save raw PDF files to run pdfimages locally.",
+      "translatedText": "ക്രോം, എഡ്ജ് എന്നിവ ഒരു സാൻഡ്ബോക്സ്ഡ് പിഡിഎഫ് പ്ലഗിൻ ഫ്രെയിമിനുള്ളിൽ പിഡിഎഫ് റെൻഡർ ചെയ്യുന്നു, അത് ഡിഒഎം എക്സ്റ്റെൻഷനുകളെ ആന്തരിക എക്സ്ഒബ്ജക്റ്റുകൾ പരിശോധിക്കുന്നതിൽ നിന്ന് തടയുന്നു. എച്ച്. ടി. എം. എൽ ഡോക്യുമെന്റ് പ്രിവ്യൂകളിലും PDF.js ഗാലറികളിലും imagedownloader.org അല്ലെങ്കിൽ ഞങ്ങളുടെ ക്രോം, ഫയർഫോക്സ് എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിക്കുക, അല്ലെങ്കിൽ പിഡിഎഫ് ഇമേജുകൾ പ്രാദേശികമായി പ്രവർത്തിപ്പിക്കുന്നതിന് അസംസ്കൃത പിഡിഎഫ് ഫയലുകൾ സംരക്ഷിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": " rasterizes only a target chart or hybrid figure at 400 DPI without wasting RAM on surrounding margins.",
+      "translatedText": " ചുറ്റുമുള്ള അരികുകളിൽ റാം പാഴാക്കാതെ 400 ഡിപിഐയിൽ ഒരു ടാർഗെറ്റ് ചാർട്ട് അല്ലെങ്കിൽ ഹൈബ്രിഡ് ഫിഗർ മാത്രം റാസ്റ്ററൈസ് ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}
