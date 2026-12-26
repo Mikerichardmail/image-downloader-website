@@ -1,0 +1,2608 @@
+{
+  "routePath": "/blog/why-downloaded-images-look-blurry",
+  "sourceFile": "blog/why-downloaded-images-look-blurry.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "ml",
+  "sourceHash": "ddfd50fb9f50fb66a494008e60dce9f0eda4a619268bfbcc1bfa592b198c6c37",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-26",
+  "createdAt": "2026-12-26T06:35:48.071Z",
+  "updatedAt": "2026-12-26T06:37:15.507Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today.",
+      "translatedText": "സിഡിഎൻ ലഘുചിത്രങ്ങൾ, എസ്ആർസി സെറ്റ് ട്രാപ്പുകൾ, എൽക്യുഐപി പ്രിവ്യൂകൾ മുതൽ ഡിപിആർ സ്കെയിലിംഗ് വരെ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ടാണെന്ന് മനസിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today.",
+      "translatedText": "സിഡിഎൻ ലഘുചിത്രങ്ങൾ, എസ്ആർസി സെറ്റ് ട്രാപ്പുകൾ, എൽക്യുഐപി പ്രിവ്യൂകൾ മുതൽ ഡിപിആർ സ്കെയിലിംഗ് വരെ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ടാണെന്ന് മനസിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today.",
+      "translatedText": "സിഡിഎൻ ലഘുചിത്രങ്ങൾ, എസ്ആർസി സെറ്റ് ട്രാപ്പുകൾ, എൽക്യുഐപി പ്രിവ്യൂകൾ മുതൽ ഡിപിആർ സ്കെയിലിംഗ് വരെ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ടാണെന്ന് മനസിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn why downloaded images look blurry—from CDN thumbnails, srcset traps, and LQIP previews to DPR scaling—and extract full-resolution originals today.",
+      "translatedText": "സിഡിഎൻ ലഘുചിത്രങ്ങൾ, എസ്ആർസി സെറ്റ് ട്രാപ്പുകൾ, എൽക്യുഐപി പ്രിവ്യൂകൾ മുതൽ ഡിപിആർ സ്കെയിലിംഗ് വരെ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ടാണെന്ന് മനസിലാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "വീട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ബ്ലോഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "പ്രോ നേടുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Why Downloaded Images Look Blurry (7 Technical Causes &amp; How to Fix Them)",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ അവ്യക്തമായി കാണപ്പെടുന്നത് (7 സാങ്കേതിക കാരണങ്ങളും അവ എങ്ങനെ പരിഹരിക്കാം)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ടീം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 മിനിറ്റ് വായിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "ഉള്ളടക്ക പട്ടിക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Responsive ",
+      "translatedText": "പ്രതികരിക്കുന്നവർ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " selection:",
+      "translatedText": " തിരഞ്ഞെടുക്കൽഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": " file.",
+      "translatedText": " ഫയൽ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "image CDN URL parameters guide",
+      "translatedText": "ഇമേജ് സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ ഗൈഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "finding full-size images instead of thumbnails",
+      "translatedText": "ലഘുചിത്രങ്ങൾക്ക് പകരം പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രങ്ങൾ കണ്ടെത്തുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Responsive ",
+      "translatedText": "പ്രതികരിക്കുന്നവർ. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " ഒപ്പം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": ", and ",
+      "translatedText": ", കൂടാതെ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": " (or ",
+      "translatedText": " (അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Console",
+      "translatedText": "കൺസോൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "\n      If ",
+      "translatedText": "\n      ഉണ്ടെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": " is smaller than ",
+      "translatedText": " അതിനെക്കാൾ ചെറുതാണ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "online image downloader",
+      "translatedText": "ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": ". It parses ",
+      "translatedText": "ഇത് പാഴ്സ് ചെയ്യുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Firefox Add-on",
+      "translatedText": "ഫയർഫോക്സ് ആഡ്-ഓൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Auto-Scroll",
+      "translatedText": "ഓട്ടോ സ്ക്രോൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Pro plan",
+      "translatedText": "പ്രോ പ്ലാൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": " for ",
+      "translatedText": " അതിനു വേണ്ടി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "Img",
+      "translatedText": "ഐ. എം. ജി.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:215": {
+      "id": "text:215",
+      "kind": "text",
+      "sourceText": "8. Frequently Asked Questions",
+      "translatedText": "8. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:228": {
+      "id": "text:228",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:229": {
+      "id": "text:229",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:230": {
+      "id": "text:230",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:231": {
+      "id": "text:231",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ലോഗോ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:232": {
+      "id": "text:232",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:233": {
+      "id": "text:233",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "വിപുലീകരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:234": {
+      "id": "text:234",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ക്രോം എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:235": {
+      "id": "text:235",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ഫയർഫോക്സ് ആഡൺ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:236": {
+      "id": "text:236",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "എഡ്ജ് എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:237": {
+      "id": "text:237",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ധീരമായ വിപുലീകരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:238": {
+      "id": "text:238",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ഓപ്പറ എക്സ്റ്റൻഷൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:239": {
+      "id": "text:239",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "നിയമപരമായി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:240": {
+      "id": "text:240",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "സ്വകാര്യത നയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:241": {
+      "id": "text:241",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "സേവന നിബന്ധനകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:242": {
+      "id": "text:242",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:243": {
+      "id": "text:243",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ഞങ്ങളെക്കുറിച്ച്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:244": {
+      "id": "text:244",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "കോൺടാക്റ്റ് പിന്തുണ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:245": {
+      "id": "text:245",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "പ്രോ വിലനിർണ്ണയം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:246": {
+      "id": "text:246",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:247": {
+      "id": "text:247",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:248": {
+      "id": "text:248",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:249": {
+      "id": "text:249",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes | imagedownloader.org",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ അവ്യക്തമായി കാണപ്പെടുന്നത്ഃ 7 സാങ്കേതിക കാരണങ്ങളും പരിഹാരങ്ങളും | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ അവ്യക്തമായി കാണപ്പെടുന്നത്ഃ 7 സാങ്കേതിക കാരണങ്ങളും പരിഹാരങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ അവ്യക്തമായി കാണപ്പെടുന്നത്ഃ 7 സാങ്കേതിക കാരണങ്ങളും പരിഹാരങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "why downloaded images look blurry, blurry downloaded images fix, downloaded picture low resolution, extract full resolution images, cdn thumbnail blurry, srcset blurry image",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്, മങ്ങിയ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ ശരിയാക്കുക, ഡൌൺലോഡ് ചെയ്ത ചിത്രം കുറഞ്ഞ റെസല്യൂഷൻ, പൂർണ്ണ റെസല്യൂഷൻ ചിത്രങ്ങൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, സിഡിഎൻ ലഘുചിത്രം മങ്ങൽ, എസ്ആർസി സെറ്റ് മങ്ങിയ ചിത്രം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "Why Downloaded Images Look Blurry: 7 Technical Causes & Fixes",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ അവ്യക്തമായി കാണപ്പെടുന്നത്ഃ 7 സാങ്കേതിക കാരണങ്ങളും പരിഹാരങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "Why Downloaded Images Look Blurry",
+      "translatedText": "എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Fix Blurry Downloaded Images and Extract Full-Resolution Originals",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത മങ്ങിയ ചിത്രങ്ങൾ എങ്ങനെ ശരിയാക്കാം, പൂർണ്ണ-റെസല്യൂഷൻ ഒറിജിനലുകൾ എങ്ങനെ വേർതിരിച്ചെടുക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Audit Intrinsic Resolution in DevTools",
+      "translatedText": "DevTools-ലെ ഇൻട്രിൻസിക് റെസല്യൂഷൻ ഓഡിറ്റ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step diagnostic and extraction workflow to bypass thumbnails, CDN resize parameters, lazy placeholders, and srcset traps.",
+      "translatedText": "ലഘുചിത്രങ്ങൾ, സിഡിഎൻ റീസൈസ് പാരാമീറ്ററുകൾ, അലസമായ പ്ലേസ്ഹോൾഡറുകൾ, എസ്ആർസിസെറ്റ് ട്രാപ്പുകൾ എന്നിവ മറികടക്കുന്നതിനുള്ള ഘട്ടം ഘട്ടമായുള്ള ഡയഗ്നോസ്റ്റിക്, എക്സ്ട്രാക്ഷൻ വർക്ക്ഫ്ലോ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Trigger Lazy-Loaded Full Assets",
+      "translatedText": "അലസമായി നിറച്ച മുഴുവൻ ആസ്തികളും ട്രിഗർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Open Browser DevTools, inspect the image element, and check naturalWidth against rendered CSS size and srcset attributes.",
+      "translatedText": "ബ്രൌസർ DevTools തുറക്കുക, ഇമേജ് ഘടകം പരിശോധിക്കുക, റെൻഡർ ചെയ്ത CSS വലുപ്പത്തിനും srcset ആട്രിബ്യൂട്ടുകൾക്കുമെതിരെ നാച്ചുറൽ വിഡ്ത്ത് പരിശോധിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Strip CDN Resize and Quality Parameters",
+      "translatedText": "സിഡിഎൻ വലുപ്പവും ഗുണനിലവാര പാരാമീറ്ററുകളും സ്ട്രിപ്പ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Maximize your browser window and scroll slowly (or run ImageMaster Auto-Scroll) so LQIP placeholders swap to real URLs.",
+      "translatedText": "നിങ്ങളുടെ ബ്രൌസർ വിൻഡോ പരമാവധി വലുതാക്കി പതുക്കെ സ്ക്രോൾ ചെയ്യുക (അല്ലെങ്കിൽ ഇമേജ്മാസ്റ്റർ ഓട്ടോ-സ്ക്രോൾ പ്രവർത്തിപ്പിക്കുക) അങ്ങനെ എൽ. ക്യു. ഐ. പി പ്ലേസ്ഹോൾഡർമാർ യഥാർത്ഥ യു. ആർ. എല്ലുകളിലേക്ക് മാറുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Remove query strings such as ?w=400 or path segments like /cdn-cgi/image/ and -300x200 filename suffixes.",
+      "translatedText": "'w = 400'പോലുള്ള അന്വേഷണ സ്ട്രിംഗുകൾ അല്ലെങ്കിൽ/cdn-cgi/ഇമേജ് /,-300x200 ഫയൽ നെയിം സഫിക്സുകൾ പോലുള്ള പാത്ത് സെഗ്മെന്റുകൾ നീക്കം ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Extract and Filter High-Resolution Files",
+      "translatedText": "ഉയർന്ന റെസല്യൂഷനുള്ള ഫയലുകൾ വേർതിരിച്ചെടുക്കുകയും ഫിൽറ്റർ ചെയ്യുകയും ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Why do downloaded images look blurry even when they looked sharp on the website?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ വെബ്സൈറ്റിൽ മൂർച്ചയുള്ളതായി കാണുമ്പോൾ പോലും മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Use imagedownloader.org or the browser extension with a minimum width filter (800px+) to save original files in a clean ZIP archive.",
+      "translatedText": "ശുദ്ധമായ ഒരു സിപ്പ് ആർക്കൈവിൽ യഥാർത്ഥ ഫയലുകൾ സേവ് ചെയ്യുന്നതിന് imagedownloader.org അല്ലെങ്കിൽ കുറഞ്ഞ വീതി ഫിൽട്ടറുള്ള (800 പിക്സൽ +) ബ്രൌസർ എക്സ്റ്റെൻഷൻ ഉപയോഗിക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How can I check if a downloaded image is a thumbnail or the full-resolution original?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത ചിത്രം ലഘുചിത്രമാണോ അതോ പൂർണ്ണ റെസല്യൂഷനുള്ള ഒറിജിനലാണോ എന്ന് എനിക്ക് എങ്ങനെ പരിശോധിക്കാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Websites often render a small thumbnail inside a constrained CSS card where pixel density hides low resolution. Opening that saved file at full screen forces your viewer to upscale a small naturalWidth and naturalHeight grid, exposing softness and compression blocks.",
+      "translatedText": "വെബ്സൈറ്റുകൾ പലപ്പോഴും പരിമിതമായ സിഎസ്എസ് കാർഡിനുള്ളിൽ ഒരു ചെറിയ ലഘുചിത്രം റെൻഡർ ചെയ്യുന്നു, അവിടെ പിക്സൽ സാന്ദ്രത കുറഞ്ഞ റെസല്യൂഷൻ മറയ്ക്കുന്നു. പൂർണ്ണ സ്ക്രീനിൽ സേവ് ചെയ്ത ഫയൽ തുറക്കുന്നത് നിങ്ങളുടെ കാഴ്ചക്കാരനെ മൃദുത്വവും കംപ്രഷൻ ബ്ലോക്കുകളും തുറന്നുകാട്ടുന്ന ഒരു ചെറിയ സ്വാഭാവിക വീതിയും സ്വാഭാവിക ഉയരവും ഗ്രിഡ് ഉയർത്താൻ പ്രേരിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Why does right-clicking \"Save image as\" save a blurry WebP or low-res JPG?",
+      "translatedText": "\"സേവ് ഇമേജ് ആസ്\" എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഒരു മങ്ങിയ വെബ്പിയോ കുറഞ്ഞ റെസൊലൂഷനുള്ള ജെപിജിയോ സംരക്ഷിക്കുന്നത് എന്തുകൊണ്ട്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Check file properties in Explorer, Finder, or ImageMagick identify for true pixel dimensions and byte size. In your browser, open DevTools (F12) and compare img.naturalWidth against the URL resize parameters or srcset width descriptors.",
+      "translatedText": "യഥാർത്ഥ പിക്സൽ അളവുകളും ബൈറ്റ് വലുപ്പവും തിരിച്ചറിയാൻ എക്സ്പ്ലോറർ, ഫൈൻഡർ, അല്ലെങ്കിൽ ഇമേജ്മാജിക് എന്നിവയിൽ ഫയൽ പ്രോപ്പർട്ടികൾ പരിശോധിക്കുക. നിങ്ങളുടെ ബ്രൌസറിൽ, ഡെവ്ടൂൾസ് (എഫ് 12) തുറന്ന് യുആർഎൽ റീസൈസ് പാരാമീറ്ററുകൾ അല്ലെങ്കിൽ എസ്ആർസിസെറ്റ് വിഡ്ത് ഡിസ്ക്രിപ്റ്ററുകൾക്കെതിരെ img.naturalWidth താരതമ്യം ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Can I fix a blurry downloaded image after saving it?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത മങ്ങിയ ഒരു ചിത്രം സേവ് ചെയ്തതിനുശേഷം എനിക്ക് അത് ശരിയാക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Right-click saving downloads img.currentSrc—the candidate chosen for your current viewport width and device pixel ratio—or a compressed CDN resize URL. If a transparent overlay or lazy placeholder covers the image, you may save the wrong layer entirely.",
+      "translatedText": "നിങ്ങളുടെ നിലവിലെ വ്യൂപോർട്ട് വീതിയ്ക്കും ഉപകരണ പിക്സൽ അനുപാതത്തിനും വേണ്ടി തിരഞ്ഞെടുത്ത ഡൌൺലോഡുകൾ സംരക്ഷിക്കുന്ന img.currentSrc-the കാൻഡിഡേറ്റിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുക-അല്ലെങ്കിൽ കംപ്രസ് ചെയ്ത സിഡിഎൻ വലുപ്പം മാറ്റുന്ന യുആർഎൽ. ഒരു സുതാര്യമായ ഓവർലേ അല്ലെങ്കിൽ അലസമായ പ്ലേസ്ഹോൾഡർ ചിത്രം ഉൾക്കൊള്ളുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് തെറ്റായ പാളി പൂർണ്ണമായും സംരക്ഷിക്കാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "How do CDN URL parameters make downloaded images look blurry?",
+      "translatedText": "സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതാക്കുന്നത് എങ്ങനെ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Once detail is discarded by downscaling or lossy compression, standard resampling cannot restore lost pixels. The reliable fix is re-extracting the full-resolution master from the srcset list, data-src attribute, or unparameterized CDN endpoint.",
+      "translatedText": "ഡൌൺസ്കെയിലിംഗ് അല്ലെങ്കിൽ ലോസി കംപ്രഷൻ വഴി വിശദാംശങ്ങൾ ഉപേക്ഷിച്ചുകഴിഞ്ഞാൽ, സ്റ്റാൻഡേർഡ് റീസാംപ്ലിംഗിന് നഷ്ടപ്പെട്ട പിക്സലുകൾ പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല. എസ്ആർസിസെറ്റ് ലിസ്റ്റ്, ഡാറ്റ-എസ്ആർസി ആട്രിബ്യൂട്ട് അല്ലെങ്കിൽ പാരാമീറ്റർ ചെയ്യാത്ത സിഡിഎൻ എൻഡ് പോയിന്റിൽ നിന്ന് പൂർണ്ണ-റെസല്യൂഷൻ മാസ്റ്റർ വീണ്ടും വേർതിരിച്ചെടുക്കുക എന്നതാണ് വിശ്വസനീയമായ പരിഹാരം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "What is the fastest way to avoid blurry thumbnails when downloading multiple images?",
+      "translatedText": "ഒന്നിലധികം ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുമ്പോൾ മങ്ങിയ ലഘുചിത്രങ്ങൾ ഒഴിവാക്കാനുള്ള ഏറ്റവും വേഗതയേറിയ മാർഗം ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Image CDNs such as Imgix, Cloudinary, Shopify, and Cloudflare append sizing and quality tokens like ?width=400&quality=60 or /cdn-cgi/image/w=320/ to the URL. Saving that URL downloads the downscaled derivative instead of the uncompressed master file.",
+      "translatedText": "ഇമേജ് സിഡിഎൻ ആയ ഇമ്ജിക്സ്, ക്ലൌഡിനറി, ഷോപ്പിഫൈ, ക്ലൌഡ്ഫ്ലെയർ എന്നിവ വലിപ്പവും ഗുണനിലവാരവുമുള്ള ടോക്കണുകളായ'വീതി = 400 & ഗുണനിലവാരം = 60 അല്ലെങ്കിൽ/സിഡിഎൻ-സിജിഐ/ചിത്രം/ഡബ്ല്യു = 320/എന്നിവ യുആർഎല്ലിലേക്ക് ചേർക്കുന്നു. ആ യുആർഎൽ സംരക്ഷിക്കുന്നത് കംപ്രസ് ചെയ്യാത്ത മാസ്റ്റർ ഫയലിന് പകരം ഡൌൺസ്കെയിൽ ചെയ്ത ഡെറിവേറ്റീവ് ഡൌൺലോഡ് ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Troubleshooting &amp; Quality &bull; imagedownloader.org",
+      "translatedText": "പ്രശ്നപരിഹാരവും ഗുണനിലവാരവും imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: Why Downloaded Images Look Blurry",
+      "translatedText": "പെട്ടെന്നുള്ള ഉത്തരംഃ എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Use imagedownloader.org or the ImageMaster extension with minimum width filtering (800px+), auto-scroll enabled for lazy-loaded galleries, and srcset resolution matching so only full-size originals enter your ZIP archive.",
+      "translatedText": "കുറഞ്ഞ വീതി ഫിൽട്ടറിംഗ് (800പിഎക്സ് +) ഉള്ള imagedownloader.org അല്ലെങ്കിൽ ഇമേജ്മാസ്റ്റർ എക്സ്റ്റെൻഷൻ ഉപയോഗിക്കുക, അലസമായി ലോഡുചെയ്ത ഗാലറികൾക്കായി ഓട്ടോ-സ്ക്രോൾ പ്രവർത്തനക്ഷമമാക്കുക, പൂർണ്ണ വലുപ്പത്തിലുള്ള ഒറിജിനലുകൾ മാത്രം നിങ്ങളുടെ സിപ്പ് ആർക്കൈവിൽ പ്രവേശിക്കുന്നതിന് എസ്ആർസി സെറ്റ് റെസല്യൂഷൻ പൊരുത്തപ്പെടുത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      The main reason ",
+      "translatedText": "\n      പ്രധാന കാരണം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "), a small ",
+      "translatedText": "), ഒരു ചെറിയ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": " is that websites serve compressed delivery derivatives instead of raw master files. Manual saving often grabs a CDN-resized thumbnail (",
+      "translatedText": " വെബ്സൈറ്റുകൾ റോ മാസ്റ്റർ ഫയലുകൾക്ക് പകരം കംപ്രസ് ചെയ്ത ഡെലിവറി ഡെറിവേറ്റീവുകൾ നൽകുന്നു. മാനുവൽ സേവിംഗ് പലപ്പോഴും സിഡിഎൻ-റീസൈസ്ഡ് ലഘുചിത്രം പിടിച്ചെടുക്കുന്നു (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " candidate, a lazy-loading blur placeholder, or a re-encoded social proxy. Check ",
+      "translatedText": " കാൻഡിഡേറ്റ്, അലസമായ-ലോഡിംഗ് ബ്ലർ പ്ലേസ്ഹോൾഡർ, അല്ലെങ്കിൽ റീ-എൻകോഡ് ചെയ്ത സോഷ്യൽ പ്രോക്സി എന്നിവ പരിശോധിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "1. Why Downloaded Images Look Blurry: The 7 Root Causes",
+      "translatedText": "1. ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ട്ഃ 7 അടിസ്ഥാന കാരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": " in DevTools, strip CDN parameters, or extract the largest source via ",
+      "translatedText": " ദേവ്ടൂൾസിൽ, സിഡിഎൻ പാരാമീറ്ററുകൾ സ്ട്രിപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ അതിലൂടെ ഏറ്റവും വലിയ ഉറവിടം എക്സ്ട്രാക്റ്റ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "3. CDN URL Parameters, Responsive ",
+      "translatedText": "3. സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ, പ്രതികരിക്കുന്ന ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "2. Sharp on Screen, Blurry on Disk: CSS Scaling &amp; DPR Illusions",
+      "translatedText": "2. സ്ക്രീനിൽ മൂർച്ചയുള്ളതും ഡിസ്കിൽ മങ്ങിയതുംഃ സിഎസ്എസ് സ്കെയിലിംഗും ഡിപിആർ ഇല്യൂഷനുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": ", and Thumbnail Traps",
+      "translatedText": ", ഒപ്പം തംബ്നെയിലും ട്രാപ്പുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "4. Lazy-Loading Placeholders, Lossy Re-encoding, and Overlays",
+      "translatedText": "4. അലസമായ-ലോഡിംഗ് പ്ലേസ്ഹോൾഡറുകൾ, ലോസി റീ-എൻകോഡിംഗ്, ഓവർലേ എന്നിവ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "5. Diagnose Any Blurry Download in 30 Seconds (DevTools &amp; CLI)",
+      "translatedText": "5. ഏതെങ്കിലും അവ്യക്തമായ ഡൌൺലോഡ് 30 സെക്കൻഡിനുള്ളിൽ കണ്ടെത്തുക (DevTools & CLI)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "6. Step-by-Step: How to Download Sharp Originals Instead of Blurry Copies",
+      "translatedText": "6. ഘട്ടം ഘട്ടമായിഃ മങ്ങിയ പകർപ്പുകൾക്ക് പകരം മൂർച്ചയുള്ള ഒറിജിനലുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "1. Why Downloaded Images Look Blurry: The 7 Root Causes",
+      "translatedText": "1. ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ട്ഃ 7 അടിസ്ഥാന കാരണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "7. Blurry Image Symptoms vs. Root Causes &amp; Exact Fixes",
+      "translatedText": "7. അവ്യക്തമായ പ്രതിച്ഛായ ലക്ഷണങ്ങളും മൂലകാരണങ്ങളും കൃത്യമായ പരിഹാരങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " starts with one rule of web performance engineering: websites deliver aggressively optimized derivatives, not raw studio uploads.\n    ",
+      "translatedText": " വെബ് പെർഫോമൻസ് എഞ്ചിനീയറിംഗിന്റെ ഒരു നിയമത്തിൽ നിന്നാണ് ആരംഭിക്കുന്നത്ഃ വെബ്സൈറ്റുകൾ ആക്രമണാത്മകമായി ഒപ്റ്റിമൈസ് ചെയ്ത ഡെറിവേറ്റീവുകൾ നൽകുന്നു, റോ സ്റ്റുഡിയോ അപ്ലോഡുകളല്ല.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "\n      A product photo or design reference can look razor-sharp inside your browser tab, yet turn soft or pixelated the moment you open the saved file on disk. Understanding ",
+      "translatedText": "\n      ഒരു ഉൽപ്പന്ന ഫോട്ടോ അല്ലെങ്കിൽ ഡിസൈൻ റഫറൻസ് നിങ്ങളുടെ ബ്രൌസർ ടാബിനുള്ളിൽ റേസർ-മൂർച്ചയുള്ളതായി കാണപ്പെടുമെങ്കിലും നിങ്ങൾ ഡിസ്കിൽ സേവ് ചെയ്ത ഫയൽ തുറക്കുന്ന നിമിഷം മൃദുവായതോ പിക്സലേറ്റഡ് ചെയ്തതോ ആകും. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "CDN resize query and path transforms:",
+      "translatedText": "സിഡിഎൻ ചോദ്യത്തിൻറെയും പാതയുടെയും വലിപ്പം മാറ്റുന്നുഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " Parameters like ",
+      "translatedText": " ഇതുപോലുള്ള പാരാമീറ്ററുകൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "\n      To protect Core Web Vitals and cut bandwidth costs, seven technical mechanisms account for nearly every blurry download:\n    ",
+      "translatedText": "\n      കോർ വെബ് വൈറ്റലുകൾ സംരക്ഷിക്കുന്നതിനും ബാൻഡ്വിഡ്ത്ത് ചെലവ് കുറയ്ക്കുന്നതിനും, ഏഴ് സാങ്കേതിക സംവിധാനങ്ങൾ മിക്കവാറും എല്ലാ മങ്ങിയ ഡൌൺലോഡുകൾക്കും കാരണമാകുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " shrink assets on the fly.",
+      "translatedText": " വിമാനത്തിൽ സ്വത്തുക്കൾ ചുരുക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " Your browser downloads a candidate sized for a narrow card or 1x screen, skipping the ",
+      "translatedText": " നിങ്ങളുടെ ബ്രൌസർ ഒരു ഇടുങ്ങിയ കാർഡ് അല്ലെങ്കിൽ 1x സ്ക്രീനിനായി വലിപ്പമുള്ള ഒരു കാൻഡിഡേറ്റ് ഡൌൺലോഡ് ചെയ്യുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "LQIP blur-up placeholders:",
+      "translatedText": "എൽ. ക്യു. ഐ. പി ബ്ലർ-അപ്പ് പ്ലേസ്ഹോൾഡറുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " Lazy loaders render a 20px–60px blurred preview before scroll hydration completes.",
+      "translatedText": " സ്ക്രോൾ ഹൈഡ്രേഷൻ പൂർത്തിയാകുന്നതിന് മുമ്പ് അലസമായ ലോഡറുകൾ 20 പിഎക്സ്-60 പിഎക്സ് മങ്ങിയ പ്രിവ്യൂ നൽകുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "CSS container masking &amp; HiDPI mismatch:",
+      "translatedText": "സിഎസ്എസ് കണ്ടെയ്നർ മാസ്കിംഗും ഹൈഡിപിഐ പൊരുത്തക്കേട്ടുംഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Social &amp; messaging re-compression:",
+      "translatedText": "സോഷ്യൽ & മെസ്സേജിംഗ് റീ-കംപ്രഷൻഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " A 350px thumbnail looks crisp in a 220px card, then turns muddy full-screen.",
+      "translatedText": " ഒരു 350 പിഎക്സ് ലഘുചിത്രം 220 പിഎക്സ് കാർഡിൽ മിനുസമാർന്നതായി കാണപ്പെടുന്നു, തുടർന്ന് ചെളി നിറഞ്ഞ പൂർണ്ണ സ്ക്രീനായി മാറുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": " Platforms strip metadata, apply ",
+      "translatedText": " പ്ലാറ്റ്ഫോമുകൾ മെറ്റാഡാറ്റ നീക്കം ചെയ്യുന്നു, പ്രയോഗിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": " chroma subsampling, and cap long edges.",
+      "translatedText": " ക്രോമ സബ് സാംപ്ലിംഗ്, ക്യാപ് നീളമുള്ള അരികുകൾ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Overlay &amp; canvas traps:",
+      "translatedText": "ഓവർലേ & ക്യാൻവാസ് ട്രാപ്പുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Post-download upscaling:",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്തതിന് ശേഷമുള്ള വർദ്ധനവ്ഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " Right-clicking hits a transparent 1&times;1 GIF or low-res decoy positioned over a deep-zoom viewer.",
+      "translatedText": " റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഒരു ഡീപ്-സൂം വ്യൂവറിന് മുകളിൽ സ്ഥാപിച്ചിരിക്കുന്ന സുതാര്യമായ 1x1 ജിഐഎഫ് അല്ലെങ്കിൽ ലോ-റെസൊല്യൂഷൻ ഡെക്കോയിൽ എത്തുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "2. Sharp on Screen, Blurry on Disk: CSS Scaling &amp; DPR Illusions",
+      "translatedText": "2. സ്ക്രീനിൽ മൂർച്ചയുള്ളതും ഡിസ്കിൽ മങ്ങിയതുംഃ സിഎസ്എസ് സ്കെയിലിംഗും ഡിപിആർ ഇല്യൂഷനുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " Stretching a small saved thumbnail inside a slide deck or editor without resampling headroom.",
+      "translatedText": " ഹെഡ്റൂം പുനർനിർമ്മിക്കാതെ ഒരു സ്ലൈഡ് ഡെക്കിലോ എഡിറ്ററിലോ സൂക്ഷിച്ചിരിക്കുന്ന ഒരു ചെറിയ ലഘുചിത്രം നീക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "CSS rendered dimensions",
+      "translatedText": "CSS റെൻഡർ ചെയ്ത അളവുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "\n      Why does the exact same file look clean on a webpage and terrible in macOS Preview or Windows Photos? The mismatch comes from ",
+      "translatedText": "\n      എന്തുകൊണ്ടാണ് ഒരേ ഫയൽ ഒരു വെബ്പേജിൽ വൃത്തിയുള്ളതും മാക്ഒഎസ് പ്രിവ്യൂവിലോ വിൻഡോസ് ഫോട്ടോകളിലോ മോശമായി കാണപ്പെടുന്നത്? ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " versus ",
+      "translatedText": " എതിർവശത്ത് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "intrinsic pixel dimensions",
+      "translatedText": "ആന്തരിക പിക്സൽ അളവുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": ", multiplied by your display's Device Pixel Ratio (DPR).\n    ",
+      "translatedText": "നിങ്ങളുടെ ഡിസ്പ്ലേയുടെ ഡിവൈസ് പിക്സൽ അനുപാതം (ഡിപിആർ) കൊണ്ട് ഗുണിക്കുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Intrinsic Resolution vs. Layout Box",
+      "translatedText": "ഇൻട്രിൻസിക് റെസല്യൂഷൻ വേഴ്സസ് ലേഔട്ട് ബോക്സ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "\n      When a storefront renders a ",
+      "translatedText": "\n      ഒരു സ്റ്റോർ ഫ്രണ്ട് ഒരു റെൻഡർ ചെയ്യുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " JPEG inside a ",
+      "translatedText": " എയ്ക്കുള്ളിൽ ജെ. പി. ഇ. ജി. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": " card, every CSS pixel maps cleanly to source pixels, hiding compression noise. Open that same ",
+      "translatedText": " കാർഡ്, ഓരോ CSS പിക്സലും സോഴ്സ് പിക്സലുകളിലേക്ക് വൃത്തിയായി മാപ്പ് ചെയ്യുന്നു, കംപ്രഷൻ ശബ്ദം മറയ്ക്കുന്നു. അത് തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Device Pixel Ratio (DPR) &amp; Retina Discrepancies",
+      "translatedText": "ഡിവൈസ് പിക്സൽ അനുപാതം (ഡിപിആർ) & റെറ്റിന വ്യത്യാസങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " file across half of a 1440p desktop monitor, and your viewer invents roughly 10 pixels for every real pixel via bilinear interpolation—producing immediate blur.\n    ",
+      "translatedText": " 1440പി ഡെസ്ക്ടോപ്പ് മോണിറ്ററിന്റെ പകുതിയിലുടനീളം ഫയൽ, നിങ്ങളുടെ വ്യൂവർ ഓരോ യഥാർത്ഥ പിക്സലിനും ഏകദേശം 10 പിക്സലുകൾ ബൈലിനിയർ ഇന്റർപോളേഷൻ ഉൽപ്പാദിപ്പിക്കുന്ന ഉടനടി മങ്ങൽ വഴി കണ്ടുപിടിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": ", meaning a ",
+      "translatedText": ", അർത്ഥം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "\n      HiDPI screens run at ",
+      "translatedText": "\n      ഹൈഡിപിഐ സ്ക്രീനുകൾ പ്രവർത്തിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " CSS slot spans ",
+      "translatedText": " സിഎസ്എസ് സ്ലോട്ട് സ്പാനുകൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "\n      Enlarging a small file afterward only smears pixels further—so review ",
+      "translatedText": "\n      പിന്നീട് ഒരു ചെറിയ ഫയൽ വലുതാക്കുന്നത് പിക്സലുകളെ മാത്രം സ്മിയർ ചെയ്യുന്നു-അതിനാൽ അവലോകനം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": " physical pixels. Browsing on a 1x monitor fetches the 1x asset, which immediately looks soft when opened on a Retina laptop or zoomed into a presentation.\n    ",
+      "translatedText": " ഫിസിക്കൽ പിക്സലുകൾ. 1x മോണിറ്ററിൽ ബ്രൌസ് ചെയ്യുമ്പോൾ 1x അസറ്റ് ലഭിക്കുന്നു, ഇത് റെറ്റിന ലാപ്ടോപ്പിൽ തുറക്കുമ്പോഴോ അവതരണത്തിലേക്ക് സൂം ചെയ്യുമ്പോഴോ പെട്ടെന്ന് മൃദുവായി കാണപ്പെടുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "how to resize an image properly",
+      "translatedText": "ഒരു ചിത്രത്തിന്റെ വലുപ്പം എങ്ങനെ ശരിയായി മാറ്റാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "3. CDN URL Parameters, Responsive ",
+      "translatedText": "3. സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ, പ്രതികരിക്കുന്ന ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": ", and Thumbnail Traps",
+      "translatedText": ", ഒപ്പം തംബ്നെയിലും ട്രാപ്പുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": " and always start from the largest source available.\n    ",
+      "translatedText": " എല്ലായ്പ്പോഴും ലഭ്യമായ ഏറ്റവും വലിയ സ്രോതസ്സിൽ നിന്ന് ആരംഭിക്കുക.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "CDN Query Strings and Path Directives",
+      "translatedText": "സിഡിഎൻ ക്വറി സ്ട്രിംഗുകളും പാത്ത് ഡയറക്റ്റീവുകളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "\n      Over 80% of blurry website downloads trace back to two front-end delivery systems: dynamic image CDNs and HTML responsive image attributes. Both are designed to minimize bytes over the wire, and both quietly hand you small derivatives unless you bypass them.\n    ",
+      "translatedText": "\n      80 ശതമാനത്തിലധികം മങ്ങിയ വെബ്സൈറ്റ് ഡൌൺലോഡുകൾ രണ്ട് ഫ്രണ്ട് എൻഡ് ഡെലിവറി സിസ്റ്റങ്ങളിലേക്ക് തിരിച്ചുപോകുന്നുഃ ഡൈനാമിക് ഇമേജ് സിഡിഎൻ, എച്ച്ടിഎംഎൽ റെസ്പോൺസീവ് ഇമേജ് ആട്രിബ്യൂട്ടുകൾ. ഇവ രണ്ടും വയറിന് മുകളിലുള്ള ബൈറ്റുകൾ കുറയ്ക്കുന്നതിനാണ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്, നിങ്ങൾ അവയെ മറികടക്കുന്നില്ലെങ്കിൽ ഇവ രണ്ടും ചെറിയ ഡെറിവേറ്റീവുകൾ നിങ്ങൾക്ക് നൽകുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "\n      Platforms like Shopify, WordPress, Imgix, Cloudinary, and Cloudflare Images generate thumbnails dynamically from a single master upload by reading instructions inside the URL itself. Notice how different each resize pattern looks:\n    ",
+      "translatedText": "\n      ഷോപ്പിഫൈ, വേർഡ്പ്രസ്സ്, ഇമ്ജിക്സ്, ക്ലൌഡിനറി, ക്ലൌഡ്ഫ്ലെയർ ഇമേജുകൾ തുടങ്ങിയ പ്ലാറ്റ്ഫോമുകൾ യു. ആർ. എല്ലിനുള്ളിലെ നിർദ്ദേശങ്ങൾ വായിച്ച് ഒരൊറ്റ മാസ്റ്റർ അപ്ലോഡിൽ നിന്ന് ചലനാത്മകമായി ലഘുചിത്രങ്ങൾ സൃഷ്ടിക്കുന്നു. ഓരോ വലുപ്പമാറ്റ പാറ്റേണും എത്ര വ്യത്യസ്തമാണെന്ന് ശ്രദ്ധിക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "\n      When you right-click an image and choose ",
+      "translatedText": "\n      നിങ്ങൾ ഒരു ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Save image as",
+      "translatedText": "ചിത്രം ഇങ്ങനെ സേവ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " and our walkthrough on ",
+      "translatedText": " ഒപ്പം ഞങ്ങളുടെ നടത്തവും ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": ", your browser saves the exact transformed URL shown in the DOM. Learning to spot and strip these sizing tokens—covered in detail in our ",
+      "translatedText": "നിങ്ങളുടെ ബ്രൌസർ ഡി. ഒ. എമ്മിൽ കാണിച്ചിരിക്കുന്ന കൃത്യമായ പരിവർത്തനം ചെയ്ത യു. ആർ. എൽ. സംരക്ഷിക്കുന്നു. ഈ വലിപ്പത്തിലുള്ള ടോക്കണുകൾ കണ്ടെത്താനും നീക്കം ചെയ്യാനും പഠിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "—frequently recovers a 4&times; to 10&times; larger original file from the exact same server.\n    ",
+      "translatedText": "ഒരേ സെർവറിൽ നിന്ന് 4x മുതൽ 10x വരെ വലിയ യഥാർത്ഥ ഫയൽ പലപ്പോഴും വീണ്ടെടുക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " Mismatches",
+      "translatedText": " പൊരുത്തക്കേടുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "\n      Even when no query string appears obvious, modern HTML uses ",
+      "translatedText": "\n      ഒരു അന്വേഷണ സ്ട്രിംഗും വ്യക്തമല്ലാത്തപ്പോൾ പോലും, ആധുനിക എച്ച്. ടി. എം. എൽ ഉപയോഗിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": " elements to list half a dozen resolutions inside one tag (for instance, ",
+      "translatedText": " ഒരു ടാഗിനുള്ളിൽ അര ഡസൻ റെസല്യൂഷനുകൾ പട്ടികപ്പെടുത്തുന്നതിനുള്ള ഘടകങ്ങൾ (ഉദാഹരണത്തിന്, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": " file and ignores the ",
+      "translatedText": " ഫയൽ അവഗണിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "). If your browser window is half-screen, zoomed out, or inside a narrow 2-column grid, the browser picks the ",
+      "translatedText": "). നിങ്ങളുടെ ബ്രൌസർ വിൻഡോ പകുതി സ്ക്രീനോ സൂം ഔട്ടോ അല്ലെങ്കിൽ ഇടുങ്ങിയ 2-നിര ഗ്രിഡിനുള്ളിലോ ആണെങ്കിൽ, ബ്രൌസർ അത് തിരഞ്ഞെടുക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": " master. Worse, some legacy scrapers only read the fallback ",
+      "translatedText": " മാസ്റ്റർ. അതിലും മോശമായി, ചില ലെഗസി സ്ക്രാപ്പർമാർ ഫോൾബാക്ക് മാത്രമേ വായിക്കുന്നുള്ളൂ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "responsive images, ",
+      "translatedText": "പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " attribute, which developers intentionally set to the smallest mobile image. See our complete breakdown of ",
+      "translatedText": " ആട്രിബ്യൂട്ട്, ഏത് ഡെവലപ്പർമാർ മനപ്പൂർവ്വം ഏറ്റവും ചെറിയ മൊബൈൽ ചിത്രത്തിലേക്ക് സജ്ജമാക്കി. ഞങ്ങളുടെ പൂർണ്ണമായ ബ്രേക്ക്ഡൌൺ കാണുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " extraction",
+      "translatedText": " വേർതിരിച്ചെടുക്കൽ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "4. Lazy-Loading Placeholders, Lossy Re-encoding, and Overlays",
+      "translatedText": "4. അലസമായ-ലോഡിംഗ് പ്ലേസ്ഹോൾഡറുകൾ, ലോസി റീ-എൻകോഡിംഗ്, ഓവർലേ എന്നിവ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " to always grab the widest candidate.\n    ",
+      "translatedText": " എല്ലായ്പ്പോഴും ഏറ്റവും വിശാലനായ സ്ഥാനാർത്ഥിയെ പിടിക്കാൻ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\n      Not every blurry image is simply small in pixel count. Sometimes a file has respectable dimensions—like ",
+      "translatedText": "\n      എല്ലാ മങ്ങിയ ചിത്രങ്ങളും പിക്സൽ എണ്ണത്തിൽ ചെറുതല്ല. ചിലപ്പോൾ ഒരു ഫയലിന് മാന്യമായ അളവുകൾ ഉണ്ട്. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "—yet still looks smeared, blocky, or out of focus. That points to three distinct mechanisms:\n    ",
+      "translatedText": "- എന്നിട്ടും ഇപ്പോഴും മങ്ങിയതോ തടസ്സപ്പെട്ടതോ ഫോക്കസിന് പുറത്തുള്ളതോ ആയി കാണപ്പെടുന്നു. ഇത് മൂന്ന് വ്യത്യസ്ത സംവിധാനങ്ങളിലേക്ക് വിരൽ ചൂണ്ടുന്നുഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "\n      Frameworks such as Next.js (",
+      "translatedText": "\n      Next.js പോലുള്ള ചട്ടക്കൂടുകൾ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "LQIP Blur-Up Placeholders",
+      "translatedText": "എൽ. ക്യു. ഐ. പി ബ്ലർ-അപ്പ് പ്ലേസ്ഹോൾഡർമാർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " base64 preview or micro-thumbnail in ",
+      "translatedText": " ബേസ്64 പ്രിവ്യൂ അല്ലെങ്കിൽ മൈക്രോ-തംബ്നെയിലിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "), Gatsby, and Shopify themes inline a tiny ",
+      "translatedText": "), ഗാറ്റ്സ്ബി, ഷോപ്പിഫൈ തീമുകൾ എന്നിവ ഒരു ചെറിയ പ്രമേയത്തെ സൂചിപ്പിക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " while JavaScript waits for scroll intersection to swap in the sharp URL from ",
+      "translatedText": " ജാവാസ്ക്രിപ്റ്റ് ഇതിൽ നിന്ന് മൂർച്ചയുള്ള യു. ആർ. എല്ലിൽ മാറാൻ സ്ക്രോൾ ഇന്റർസെക്ഷനായി കാത്തിരിക്കുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": ". If an automated downloader reads the DOM before you scroll—or if your connection stalls mid-swap—you save the literal blur-up preview.\n    ",
+      "translatedText": ". നിങ്ങൾ സ്ക്രോൾ ചെയ്യുന്നതിന് മുമ്പ് ഒരു ഓട്ടോമേറ്റഡ് ഡൌൺലോഡർ ഡി. ഒ. എം വായിക്കുകയാണെങ്കിൽ-അല്ലെങ്കിൽ നിങ്ങളുടെ കണക്ഷൻ ഇടയ്ക്കിടെ മാറുകയാണെങ്കിൽ-നിങ്ങൾ അക്ഷരാർത്ഥത്തിൽ ബ്ലർ-അപ്പ് പ്രിവ്യൂ സേവ് ചെയ്യുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Aggressive Lossy Compression &amp; ",
+      "translatedText": "അഗ്രസീവ് ലോസി കംപ്രഷൻ & ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " Chroma Subsampling",
+      "translatedText": " ക്രോമ സബ് സാംപ്ലിംഗ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": " or lossy WebP with ",
+      "translatedText": " അല്ലെങ്കിൽ ലോസി വെബ്പി ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "\n      Social networks, marketplaces, and messaging apps routinely re-encode user uploads at JPEG quality ",
+      "translatedText": "\n      സോഷ്യൽ നെറ്റ്വർക്കുകൾ, വിപണിസ്ഥലങ്ങൾ, സന്ദേശമയയ്ക്കൽ ആപ്ലിക്കേഷനുകൾ എന്നിവ പതിവായി ജെപിഇജി ഗുണനിലവാരത്തിൽ ഉപയോക്തൃ അപ്ലോഡുകൾ വീണ്ടും എൻകോഡ് ചെയ്യുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Overlay Shields &amp; Tiled Viewers",
+      "translatedText": "ഓവർലേ ഷീൽഡുകളും ടൈൽ ചെയ്ത കാഴ്ചക്കാരും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "\n      Stock agencies, art portfolios, and museum archives sometimes layer a transparent ",
+      "translatedText": "\n      സ്റ്റോക്ക് ഏജൻസികൾ, ആർട്ട് പോർട്ട്ഫോളിയോകൾ, മ്യൂസിയം ആർക്കൈവുകൾ എന്നിവ ചിലപ്പോൾ സുതാര്യമാണ്. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": " chroma subsampling. Chroma subsampling discards 75% of color resolution compared to luminance. On portraits, the blur hides subtly, but on screenshots, UI mockups, red typography, or product labels, edges break into fuzzy color halos and 8&times;8 DCT compression blocks.\n    ",
+      "translatedText": " ക്രോമ സബ് സാംപ്ലിംഗ്. പ്രകാശവുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ ക്രോമ സബ് സാംപ്ലിംഗ് കളർ റെസല്യൂഷന്റെ 75 ശതമാനവും ഉപേക്ഷിക്കുന്നു. പോർട്രെയ്റ്റുകളിൽ, മങ്ങൽ സൂക്ഷ്മമായി മറയ്ക്കുന്നു, പക്ഷേ സ്ക്രീൻഷോട്ടുകൾ, യുഐ മോക്കപ്പുകൾ, ചുവന്ന ടൈപ്പോഗ്രാഫി അല്ലെങ്കിൽ ഉൽപ്പന്ന ലേബലുകൾ എന്നിവയിൽ, അരികുകൾ അവ്യക്തമായ വർണ്ണ ഹാലോകളായും 8x8 ഡിസിടി കംപ്രഷൻ ബ്ലോക്കുകളായും വിഭജിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": " PNG or a heavily watermarked low-res preview directly over a deep-zoom viewer or ",
+      "translatedText": " പിഎൻജി അല്ലെങ്കിൽ ഒരു ഡീപ്-സൂം വ്യൂവർ അല്ലെങ്കിൽ നേരിട്ട് വാട്ടർമാർക്ക് ചെയ്ത ലോ-റെസൊലേഷൻ പ്രിവ്യൂ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "5. Diagnose Any Blurry Download in 30 Seconds (DevTools &amp; CLI)",
+      "translatedText": "5. ഏതെങ്കിലും അവ്യക്തമായ ഡൌൺലോഡ് 30 സെക്കൻഡിനുള്ളിൽ കണ്ടെത്തുക (DevTools & CLI)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " element. Right-clicking saves the decoy layer rather than the rendered tiles underneath.\n    ",
+      "translatedText": " ഘടകം. റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് താഴെയുള്ള റെൻഡർ ചെയ്ത ടൈലുകളേക്കാൾ ഡീകോയ് പാളി സംരക്ഷിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "\n      Before hunting blindly for a better copy, run a quick diagnostic check to see whether the issue is pixel dimensions, ",
+      "translatedText": "\n      ഒരു മികച്ച പകർപ്പിനായി അന്ധമായി വേട്ടയാടുന്നതിനുമുമ്പ്, പ്രശ്നം പിക്സൽ അളവുകളാണോ എന്ന് അറിയാൻ ഒരു ദ്രുത ഡയഗ്നോസ്റ്റിക് പരിശോധന നടത്തുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " selection, or CDN compression.\n    ",
+      "translatedText": " സെലക്ഷൻ, അല്ലെങ്കിൽ സിഡിഎൻ കംപ്രഷൻ.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Browser DevTools Console Audit",
+      "translatedText": "ബ്രൌസർ ഡെവ്ടൂൾസ് കൺസോൾ ഓഡിറ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "\n      Open DevTools with ",
+      "translatedText": "\n      ദേവ്ടൂളുകൾ തുറക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": " on Mac), switch to the ",
+      "translatedText": " മാക്കിൽ), അതിലേക്ക് മാറുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": " and hidden ",
+      "translatedText": " ഒളിപ്പിച്ചുവെക്കുകയും ചെയ്തു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": " tab, and run this read-only audit to compare every image's CSS display size against its true ",
+      "translatedText": " ടാബ് ചെയ്ത് ഓരോ ചിത്രത്തിന്റെയും സി. എസ്. എസ് ഡിസ്പ്ലേ വലുപ്പത്തെ അതിന്റെ യഥാർത്ഥ വലുപ്പവുമായി താരതമ്യം ചെയ്യുന്നതിന് ഈ റീഡ്-ഒൺലി ഓഡിറ്റ് പ്രവർത്തിപ്പിക്കുക. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " candidates:\n    ",
+      "translatedText": " സ്ഥാനാർത്ഥികൾഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": ", or if ",
+      "translatedText": ", അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": " contains width parameters while ",
+      "translatedText": " വീതി പാരാമീറ്ററുകൾ അടങ്ങിയിരിക്കുമ്പോൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": " is ",
+      "translatedText": " ആണ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "CLI Verification with ",
+      "translatedText": "സി. എൽ. ഐ പരിശോധന ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": ", you just confirmed why your saved copy looked soft.\n    ",
+      "translatedText": "നിങ്ങളുടെ സേവ് ചെയ്ത പകർപ്പ് എന്തുകൊണ്ടാണ് മൃദുവായതെന്ന് നിങ്ങൾ സ്ഥിരീകരിച്ചു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": " and ImageMagick",
+      "translatedText": " ഒപ്പം ഇമേജ്മാജിക്കും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "\n      A jump from ",
+      "translatedText": "\n      അതിൽ നിന്ന് ഒരു ചാട്ടം ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": " bytes to ",
+      "translatedText": " ബൈറ്റുകൾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "\n      On the command line, you can inspect a downloaded file's exact dimensions, quality estimate, and subsampling—or verify whether removing a CDN query string yields a larger byte payload:\n    ",
+      "translatedText": "\n      കമാൻഡ് ലൈനിൽ, നിങ്ങൾക്ക് ഡൌൺലോഡ് ചെയ്ത ഫയലിന്റെ കൃത്യമായ അളവുകൾ, ഗുണനിലവാര എസ്റ്റിമേറ്റ്, സബ് സാംപ്ലിംഗ് എന്നിവ പരിശോധിക്കാം-അല്ലെങ്കിൽ ഒരു സിഡിഎൻ ക്വയറി സ്ട്രിംഗ് നീക്കം ചെയ്യുന്നത് വലിയ ബൈറ്റ് പേലോഡ് നൽകുന്നുണ്ടോ എന്ന് പരിശോധിക്കാംഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "6. Step-by-Step: How to Download Sharp Originals Instead of Blurry Copies",
+      "translatedText": "6. ഘട്ടം ഘട്ടമായിഃ മങ്ങിയ പകർപ്പുകൾക്ക് പകരം മൂർച്ചയുള്ള ഒറിജിനലുകൾ എങ്ങനെ ഡൌൺലോഡ് ചെയ്യാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": " bytes proves the master asset is sitting uncropped on the exact same CDN origin.\n    ",
+      "translatedText": " മാസ്റ്റർ അസറ്റ് അതേ സിഡിഎൻ ഉത്ഭവത്തിൽ ക്രാപ് ചെയ്യാതെ ഇരിക്കുകയാണെന്ന് ബൈറ്റുകൾ തെളിയിക്കുന്നു.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "Run a Multi-Attribute Scan:",
+      "translatedText": "ഒരു മൾട്ടി-ആട്രിബ്യൂട്ട് സ്കാൻ പ്രവർത്തിപ്പിക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "\n      Follow this four-step workflow to capture crisp, full-resolution assets consistently:\n    ",
+      "translatedText": "\n      മികച്ചതും പൂർണ്ണ-റെസല്യൂഷനുള്ളതുമായ ആസ്തികൾ സ്ഥിരമായി പിടിച്ചെടുക്കാൻ ഈ നാല് ഘട്ടങ്ങളായുള്ള വർക്ക്ഫ്ലോ പിന്തുടരുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": " sources, ",
+      "translatedText": " സ്രോതസ്സുകൾ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": " Paste any public URL into our ",
+      "translatedText": " ഏതൊരു പൊതു യു. ആർ. എല്ലും ഞങ്ങളിൽ ഒട്ടിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Use an Extension for Lazy &amp; Authenticated Feeds:",
+      "translatedText": "അലസവും ആധികാരികവുമായ ഫീഡുകൾക്കായി ഒരു എക്സ്റ്റൻഷൻ ഉപയോഗിക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": " lazy attributes, and Open Graph tags together so larger candidates surface immediately.",
+      "translatedText": " അലസമായ ആട്രിബ്യൂട്ടുകളും ഓപ്പൺ ഗ്രാഫ് ടാഗുകളും ഒരുമിച്ച് വലിയ സ്ഥാനാർത്ഥികൾ ഉടൻ പ്രത്യക്ഷപ്പെടും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": ". Maximize your window, enable ",
+      "translatedText": ". നിങ്ങളുടെ ജാലകം പരമാവധി വലുതാക്കുക, പ്രവർത്തനക്ഷമമാക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": " For infinite-scroll catalogs or logged-in dashboards, install our ",
+      "translatedText": " അനന്തമായ-സ്ക്രോൾ കാറ്റലോഗുകൾക്കോ ലോഗിൻ ചെയ്ത ഡാഷ്ബോർഡുകൾക്കോ, ഞങ്ങളുടെ ഇൻസ്റ്റാൾ ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": ", and set a minimum width filter of ",
+      "translatedText": "ഏറ്റവും കുറഞ്ഞ വീതി ഫിൽട്ടർ സജ്ജമാക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "+ before ZIP export (batch HD matching is included on our ",
+      "translatedText": "+ സിപ്പ് എക്സ്പോർട്ടിന് മുമ്പ് (ബാച്ച് എച്ച്ഡി മാച്ചിംഗ് ഞങ്ങളുടെ ബാച്ചിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്) ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Strip CDN &amp; Thumbnail Modifiers:",
+      "translatedText": "സ്ട്രിപ്പ് സിഡിഎൻ & തംബ്നെയിലും മോഡിഫയറുകൾഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": " Remove query parameters (",
+      "translatedText": " അന്വേഷണ പാരാമീറ്ററുകൾ നീക്കം ചെയ്യുക (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "), delete WordPress suffixes (",
+      "translatedText": "), വേർഡ്പ്രസ്സ് സഫിക്സുകൾ ഇല്ലാതാക്കുക (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "), or swap ",
+      "translatedText": "), അല്ലെങ്കിൽ സ്വാപ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "Preserve Original Encoding:",
+      "translatedText": "ഒറിജിനൽ എൻകോഡിംഗ് സൂക്ഷിക്കുകഃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Tip 1: Maximize Viewport Width",
+      "translatedText": "നുറുങ്ങ് 1: വ്യൂപോർട്ട് വീതി പരമാവധി വർദ്ധിപ്പിക്കുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": " Avoid chat-app round-trips or screenshot crops that re-encode files at low JPEG quality.",
+      "translatedText": " കുറഞ്ഞ ജെപിഇജി ഗുണനിലവാരത്തിൽ ഫയലുകൾ വീണ്ടും എൻകോഡ് ചെയ്യുന്ന ചാറ്റ്-ആപ്പ് റൌണ്ട് ട്രിപ്പുകളോ സ്ക്രീൻഷോട്ട് ക്രോപ്പുകളോ ഒഴിവാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "Responsive pages choose ",
+      "translatedText": "പ്രതികരിക്കുന്ന പേജുകൾ തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": "Tip 2: Filter Under 15 KB",
+      "translatedText": "നുറുങ്ങ് 2:15 കെബിയിൽ താഴെ ഫിൽട്ടർ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": " sizes based on viewport width. Maximizing your window forces the browser to request larger candidates automatically.",
+      "translatedText": " വ്യൂപോർട്ട് വീതിയെ അടിസ്ഥാനമാക്കിയുള്ള വലുപ്പങ്ങൾ. നിങ്ങളുടെ വിൻഡോ പരമാവധി വലുതാക്കുന്നത് വലിയ കാൻഡിഡേറ്റുകൾ സ്വയമേവ അഭ്യർത്ഥിക്കാൻ ബ്രൌസറിനെ പ്രേരിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Tip 3: Check ",
+      "translatedText": "നുറുങ്ങ് 3: പരിശോധിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": " Tags",
+      "translatedText": " ടാഗുകൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "Tiny base64 blur placeholders, UI icons, and tracking pixels almost always weigh under 15 KB. Exclude small files and narrow dimensions during bulk extraction.",
+      "translatedText": "ചെറിയ ബേസ്64 ബ്ലർ പ്ലേസ്ഹോൾഡറുകൾ, യുഐ ഐക്കണുകൾ, ട്രാക്കിംഗ് പിക്സലുകൾ എന്നിവയുടെ ഭാരം മിക്കവാറും എല്ലായ്പ്പോഴും 15 കെബിയിൽ താഴെയാണ്. ബൾക്ക് എക്സ്ട്രാക്ഷൻ സമയത്ത് ചെറിയ ഫയലുകളും ഇടുങ്ങിയ അളവുകളും ഒഴിവാക്കുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "News articles and blogs often embed a clean ",
+      "translatedText": "വാർത്താ ലേഖനങ്ങളും ബ്ലോഗുകളും പലപ്പോഴും ശുദ്ധമായ ആശയങ്ങൾ ഉൾച്ചേർക്കുന്നു. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": " inside ",
+      "translatedText": " അകത്ത് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "7. Blurry Image Symptoms vs. Root Causes &amp; Exact Fixes",
+      "translatedText": "7. അവ്യക്തമായ പ്രതിച്ഛായ ലക്ഷണങ്ങളും മൂലകാരണങ്ങളും കൃത്യമായ പരിഹാരങ്ങളും",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": " even when the article body serves cropped WebP thumbnails.",
+      "translatedText": " ആർട്ടിക്കിൾ ബോഡി ക്രോപ്പ് ചെയ്ത വെബ്പി ലഘുചിത്രങ്ങൾ നൽകുമ്പോൾ പോലും.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "\n      Use this diagnostic matrix to match what your downloaded file looks like to the technical cause and fastest fix:\n    ",
+      "translatedText": "\n      നിങ്ങളുടെ ഡൌൺലോഡ് ചെയ്ത ഫയൽ എങ്ങനെ കാണപ്പെടുന്നു എന്നതുമായി സാങ്കേതിക കാരണവും വേഗത്തിലുള്ള പരിഹാരവും പൊരുത്തപ്പെടുത്താൻ ഈ ഡയഗ്നോസ്റ്റിക് മാട്രിക്സ് ഉപയോഗിക്കുകഃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Symptom on Disk",
+      "translatedText": "ഡിസ്കിൽ രോഗലക്ഷണങ്ങൾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "Root Technical Cause",
+      "translatedText": "അടിസ്ഥാന സാങ്കേതിക കാരണം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "How to Verify",
+      "translatedText": "എങ്ങനെ പരിശോധിക്കാം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Exact Fix",
+      "translatedText": "കൃത്യമായ പരിഹാരം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Small dimensions (e.g., 320&times;240px)",
+      "translatedText": "ചെറിയ അളവുകൾ (ഉദാഃ 320x240പിഎക്സ്)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "CDN resize query or ",
+      "translatedText": "സിഡിഎൻ വലുപ്പം മാറ്റുക അല്ലെങ്കിൽ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": " mobile candidate",
+      "translatedText": " മൊബൈൽ സ്ഥാനാർത്ഥി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "URL ends in ",
+      "translatedText": "യു. ആർ. എൽ അവസാനിക്കുന്നു ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Strip query/suffix or pick max ",
+      "translatedText": "സ്ട്രിപ്പ് ക്വയറി/സഫിക്സ് അല്ലെങ്കിൽ മാക്സ് തിരഞ്ഞെടുക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": " width",
+      "translatedText": " വീതി",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Uniform Gaussian blur (&lt;50px wide)",
+      "translatedText": "യൂണിഫോം ഗൌസിയൻ ബ്ലർ (<50 പിഎക്സ് വീതി)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "LQIP lazy-loading blur-up placeholder",
+      "translatedText": "എൽ. ക്യു. ഐ. പി ലേസി-ലോഡിംഗ് ബ്ലർ-അപ്പ് പ്ലേസ്ഹോൾഡർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": " is base64 or tiny preview; ",
+      "translatedText": " ബേസ് 64 അല്ലെങ്കിൽ ചെറിയ പ്രിവ്യൂ ആണ്; ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": " holds full URL",
+      "translatedText": " മുഴുവൻ യു. ആർ. എൽ സൂക്ഷിക്കുന്നു",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Large dimensions, blocky text/halos",
+      "translatedText": "വലിയ അളവുകൾ, ബ്ലോക്കി ടെക്സ്റ്റ്/ഹാലോസ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Scroll slowly with Auto-Scroll before extracting",
+      "translatedText": "എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നതിന് മുമ്പ് ഓട്ടോ-സ്ക്രോൾ ഉപയോഗിച്ച് പതുക്കെ സ്ക്രോൾ ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": " subsampling",
+      "translatedText": " ഉപശീർഷകം",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "Low JPEG/WebP quality &amp; ",
+      "translatedText": "കുറഞ്ഞ ജെ. പി. ഇ. ജി/വെബ്ബ്. പി ഗുണനിലവാരം & ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "URL has ",
+      "translatedText": "യു. ആർ. എൽ ഉണ്ട് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": " or social proxy host",
+      "translatedText": " അല്ലെങ്കിൽ സോഷ്യൽ പ്രോക്സി ഹോസ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "Set ",
+      "translatedText": "സെറ്റ് ചെയ്യുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": " or download original non-proxied file",
+      "translatedText": " അല്ലെങ്കിൽ യഥാർത്ഥ നോൺ-പ്രോക്സിഡ് ഫയൽ ഡൌൺലോഡ് ചെയ്യുക",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": "Sharp on mobile, soft on desktop",
+      "translatedText": "മൊബൈലിൽ ഷാർപ്പ്, ഡെസ്ക്ടോപ്പിൽ സോഫ്റ്റ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": " equals 1x CSS width",
+      "translatedText": " 1x CSS വീതിക്ക് തുല്യമാണ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": "1x vs. 2x/3x Retina DPR mismatch",
+      "translatedText": "1x വേഴ്സസ് 2x/3x റെറ്റിന ഡിപിആർ പൊരുത്തക്കേട്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": "Request ",
+      "translatedText": "അഭ്യർത്ഥന ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": " or highest ",
+      "translatedText": " അല്ലെങ്കിൽ ഏറ്റവും ഉയർന്നത് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": " descriptor",
+      "translatedText": " വിവരണകൻ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": "Saved file is 1&times;1 GIF or wrong preview",
+      "translatedText": "സേവ് ചെയ്ത ഫയൽ 1x1 ജി. ഐ. എഫ് അല്ലെങ്കിൽ തെറ്റായ പ്രിവ്യൂ ആണ്.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "Transparent overlay shield above viewer",
+      "translatedText": "കാഴ്ചക്കാരന് മുകളിൽ സുതാര്യമായ ഓവർലേ ഷീൽഡ്",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": " or spacer",
+      "translatedText": " അല്ലെങ്കിൽ സ്പെയ്സർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": "DevTools Inspect hits empty ",
+      "translatedText": "ഡെവ്ടൂൾസ് ഇൻസ്പെക്റ്റ് ഹിറ്റുകൾ ശൂന്യമാണ് ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": " tab or ImageMaster",
+      "translatedText": " ടാബ് അല്ലെങ്കിൽ ഇമേജ്മാസ്റ്റർ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:216": {
+      "id": "text:216",
+      "kind": "text",
+      "sourceText": "Why do downloaded images look blurry even when they looked sharp on the website?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ വെബ്സൈറ്റിൽ മൂർച്ചയുള്ളതായി കാണുമ്പോൾ പോലും മങ്ങിയതായി കാണപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:217": {
+      "id": "text:217",
+      "kind": "text",
+      "sourceText": "Websites often render a small thumbnail inside a constrained CSS card where pixel density hides low resolution. Opening that saved file at full screen forces your viewer to upscale a small naturalWidth and naturalHeight grid, exposing softness and compression blocks.",
+      "translatedText": "വെബ്സൈറ്റുകൾ പലപ്പോഴും പരിമിതമായ സിഎസ്എസ് കാർഡിനുള്ളിൽ ഒരു ചെറിയ ലഘുചിത്രം റെൻഡർ ചെയ്യുന്നു, അവിടെ പിക്സൽ സാന്ദ്രത കുറഞ്ഞ റെസല്യൂഷൻ മറയ്ക്കുന്നു. പൂർണ്ണ സ്ക്രീനിൽ സേവ് ചെയ്ത ഫയൽ തുറക്കുന്നത് നിങ്ങളുടെ കാഴ്ചക്കാരനെ മൃദുത്വവും കംപ്രഷൻ ബ്ലോക്കുകളും തുറന്നുകാട്ടുന്ന ഒരു ചെറിയ സ്വാഭാവിക വീതിയും സ്വാഭാവിക ഉയരവും ഗ്രിഡ് ഉയർത്താൻ പ്രേരിപ്പിക്കുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:218": {
+      "id": "text:218",
+      "kind": "text",
+      "sourceText": "How can I check if a downloaded image is a thumbnail or the full-resolution original?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത ചിത്രം ലഘുചിത്രമാണോ അതോ പൂർണ്ണ റെസല്യൂഷനുള്ള ഒറിജിനലാണോ എന്ന് എനിക്ക് എങ്ങനെ പരിശോധിക്കാം?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:219": {
+      "id": "text:219",
+      "kind": "text",
+      "sourceText": "Check file properties in Explorer, Finder, or ImageMagick identify for true pixel dimensions and byte size. In your browser, open DevTools (F12) and compare img.naturalWidth against the URL resize parameters or srcset width descriptors.",
+      "translatedText": "യഥാർത്ഥ പിക്സൽ അളവുകളും ബൈറ്റ് വലുപ്പവും തിരിച്ചറിയാൻ എക്സ്പ്ലോറർ, ഫൈൻഡർ, അല്ലെങ്കിൽ ഇമേജ്മാജിക് എന്നിവയിൽ ഫയൽ പ്രോപ്പർട്ടികൾ പരിശോധിക്കുക. നിങ്ങളുടെ ബ്രൌസറിൽ, ഡെവ്ടൂൾസ് (എഫ് 12) തുറന്ന് യുആർഎൽ റീസൈസ് പാരാമീറ്ററുകൾ അല്ലെങ്കിൽ എസ്ആർസിസെറ്റ് വിഡ്ത് ഡിസ്ക്രിപ്റ്ററുകൾക്കെതിരെ img.naturalWidth താരതമ്യം ചെയ്യുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:220": {
+      "id": "text:220",
+      "kind": "text",
+      "sourceText": "Why does right-clicking \"Save image as\" save a blurry WebP or low-res JPG?",
+      "translatedText": "\"സേവ് ഇമേജ് ആസ്\" എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഒരു മങ്ങിയ വെബ്പിയോ കുറഞ്ഞ റെസൊലൂഷനുള്ള ജെപിജിയോ സംരക്ഷിക്കുന്നത് എന്തുകൊണ്ട്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:221": {
+      "id": "text:221",
+      "kind": "text",
+      "sourceText": "Right-click saving downloads img.currentSrc—the candidate chosen for your current viewport width and device pixel ratio—or a compressed CDN resize URL. If a transparent overlay or lazy placeholder covers the image, you may save the wrong layer entirely.",
+      "translatedText": "നിങ്ങളുടെ നിലവിലെ വ്യൂപോർട്ട് വീതിയ്ക്കും ഉപകരണ പിക്സൽ അനുപാതത്തിനും വേണ്ടി തിരഞ്ഞെടുത്ത ഡൌൺലോഡുകൾ സംരക്ഷിക്കുന്ന img.currentSrc-the കാൻഡിഡേറ്റിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുക-അല്ലെങ്കിൽ കംപ്രസ് ചെയ്ത സിഡിഎൻ വലുപ്പം മാറ്റുന്ന യുആർഎൽ. ഒരു സുതാര്യമായ ഓവർലേ അല്ലെങ്കിൽ അലസമായ പ്ലേസ്ഹോൾഡർ ചിത്രം ഉൾക്കൊള്ളുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് തെറ്റായ പാളി പൂർണ്ണമായും സംരക്ഷിക്കാം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:222": {
+      "id": "text:222",
+      "kind": "text",
+      "sourceText": "Can I fix a blurry downloaded image after saving it?",
+      "translatedText": "ഡൌൺലോഡ് ചെയ്ത മങ്ങിയ ഒരു ചിത്രം സേവ് ചെയ്തതിനുശേഷം എനിക്ക് അത് ശരിയാക്കാൻ കഴിയുമോ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:223": {
+      "id": "text:223",
+      "kind": "text",
+      "sourceText": "Once detail is discarded by downscaling or lossy compression, standard resampling cannot restore lost pixels. The reliable fix is re-extracting the full-resolution master from the srcset list, data-src attribute, or unparameterized CDN endpoint.",
+      "translatedText": "ഡൌൺസ്കെയിലിംഗ് അല്ലെങ്കിൽ ലോസി കംപ്രഷൻ വഴി വിശദാംശങ്ങൾ ഉപേക്ഷിച്ചുകഴിഞ്ഞാൽ, സ്റ്റാൻഡേർഡ് റീസാംപ്ലിംഗിന് നഷ്ടപ്പെട്ട പിക്സലുകൾ പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല. എസ്ആർസിസെറ്റ് ലിസ്റ്റ്, ഡാറ്റ-എസ്ആർസി ആട്രിബ്യൂട്ട് അല്ലെങ്കിൽ പാരാമീറ്റർ ചെയ്യാത്ത സിഡിഎൻ എൻഡ് പോയിന്റിൽ നിന്ന് പൂർണ്ണ-റെസല്യൂഷൻ മാസ്റ്റർ വീണ്ടും വേർതിരിച്ചെടുക്കുക എന്നതാണ് വിശ്വസനീയമായ പരിഹാരം.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:224": {
+      "id": "text:224",
+      "kind": "text",
+      "sourceText": "How do CDN URL parameters make downloaded images look blurry?",
+      "translatedText": "സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതാക്കുന്നത് എങ്ങനെ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:225": {
+      "id": "text:225",
+      "kind": "text",
+      "sourceText": "Image CDNs such as Imgix, Cloudinary, Shopify, and Cloudflare append sizing and quality tokens like ?width=400&quality=60 or /cdn-cgi/image/w=320/ to the URL. Saving that URL downloads the downscaled derivative instead of the uncompressed master file.",
+      "translatedText": "ഇമേജ് സിഡിഎൻ ആയ ഇമ്ജിക്സ്, ക്ലൌഡിനറി, ഷോപ്പിഫൈ, ക്ലൌഡ്ഫ്ലെയർ എന്നിവ വലിപ്പവും ഗുണനിലവാരവുമുള്ള ടോക്കണുകളായ'വീതി = 400 & ഗുണനിലവാരം = 60 അല്ലെങ്കിൽ/സിഡിഎൻ-സിജിഐ/ചിത്രം/ഡബ്ല്യു = 320/എന്നിവ യുആർഎല്ലിലേക്ക് ചേർക്കുന്നു. ആ യുആർഎൽ സംരക്ഷിക്കുന്നത് കംപ്രസ് ചെയ്യാത്ത മാസ്റ്റർ ഫയലിന് പകരം ഡൌൺസ്കെയിൽ ചെയ്ത ഡെറിവേറ്റീവ് ഡൌൺലോഡ് ചെയ്യുന്നു.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:226": {
+      "id": "text:226",
+      "kind": "text",
+      "sourceText": "What is the fastest way to avoid blurry thumbnails when downloading multiple images?",
+      "translatedText": "ഒന്നിലധികം ചിത്രങ്ങൾ ഡൌൺലോഡ് ചെയ്യുമ്പോൾ മങ്ങിയ ലഘുചിത്രങ്ങൾ ഒഴിവാക്കാനുള്ള ഏറ്റവും വേഗതയേറിയ മാർഗം ഏതാണ്?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:227": {
+      "id": "text:227",
+      "kind": "text",
+      "sourceText": "Use imagedownloader.org or the ImageMaster extension with minimum width filtering (800px+), auto-scroll enabled for lazy-loaded galleries, and srcset resolution matching so only full-size originals enter your ZIP archive.",
+      "translatedText": "കുറഞ്ഞ വീതി ഫിൽട്ടറിംഗ് (800പിഎക്സ് +) ഉള്ള imagedownloader.org അല്ലെങ്കിൽ ഇമേജ്മാസ്റ്റർ എക്സ്റ്റെൻഷൻ ഉപയോഗിക്കുക, അലസമായി ലോഡുചെയ്ത ഗാലറികൾക്കായി ഓട്ടോ-സ്ക്രോൾ പ്രവർത്തനക്ഷമമാക്കുക, പൂർണ്ണ വലുപ്പത്തിലുള്ള ഒറിജിനലുകൾ മാത്രം നിങ്ങളുടെ സിപ്പ് ആർക്കൈവിൽ പ്രവേശിക്കുന്നതിന് എസ്ആർസി സെറ്റ് റെസല്യൂഷൻ പൊരുത്തപ്പെടുത്തുക.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": "Use DevTools Network ",
+      "translatedText": "DevTools നെറ്റ്വർക്ക് ഉപയോഗിക്കുക ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

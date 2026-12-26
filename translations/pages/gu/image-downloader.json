@@ -1,0 +1,1852 @@
+{
+  "routePath": "/image-downloader",
+  "sourceFile": "image-downloader.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "gu",
+  "sourceHash": "3be7ac01f9430c9642c2700182da614c99bc131e743aabe09c4c7500be974307",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-26",
+  "createdAt": "2026-12-26T06:46:02.401Z",
+  "updatedAt": "2026-12-26T06:52:52.130Z",
+  "segments": {
+    "jsonld:1.step[2].name": {
+      "id": "jsonld:1.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Bulk Download",
+      "translatedText": "જથ્થાબંધ ડાઉનલોડ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].name": {
+      "id": "jsonld:2.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "છબી ડાઉનલોડર શું છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "સામગ્રી પર જાઓ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org લોગો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "ઘરગથ્થુ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "છબી ડાઉનલોડર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "એક્સ્ટેન્શન્સ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ફાયરફોક્સ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ધાર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "બહાદુર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ઓપેરા એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "મોબાઇલ એપ્લિકેશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "કિંમત નિર્ધારણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "બ્લોગ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "વિશે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "પ્રો મેળવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Fast &amp; Free",
+      "translatedText": "ઝડપી અને મફત",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Bulk Download",
+      "translatedText": "જથ્થાબંધ ડાઉનલોડ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "High Quality",
+      "translatedText": "ઉચ્ચ ગુણવત્તા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "No Signup",
+      "translatedText": "કોઈ નોંધણી નથી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:placeholder:1": {
+      "id": "attr:placeholder:1",
+      "kind": "attr",
+      "sourceText": "Paste website URL here (e.g., example.com)",
+      "translatedText": "વેબસાઇટ URL અહીં પેસ્ટ કરો (દા. ત., example.com)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Website URL",
+      "translatedText": "વેબસાઇટ URL",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "\n                  Extract Images\n                ",
+      "translatedText": "\n                  છબીઓ કાઢો\n                ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "Download All Images",
+      "translatedText": "તમામ છબીઓ ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Filter by Size",
+      "translatedText": "કદ પ્રમાણે ફિલ્ટર કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Save as ZIP",
+      "translatedText": "ઝીપ તરીકે સાચવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Choose &amp; Download",
+      "translatedText": "પસંદ કરો અને ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Fetching webpage and parsing assets...",
+      "translatedText": "વેબપૃષ્ઠ મેળવવું અને અસ્કયામતો પદચ્છેદન કરવું...",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Search / Filter by Name",
+      "translatedText": "નામ દ્વારા શોધો/ફિલ્ટર કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:placeholder:3": {
+      "id": "attr:placeholder:3",
+      "kind": "attr",
+      "sourceText": "Filter by keyword...",
+      "translatedText": "મુખ્ય શબ્દ દ્વારા ફિલ્ટર કરો...",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "Min Width: ",
+      "translatedText": "લઘુતમ પહોળાઈઃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0 પી. એક્સ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "Min Height: ",
+      "translatedText": "લઘુતમ ઊંચાઈઃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "0px",
+      "translatedText": "0 પી. એક્સ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "Filter by Format",
+      "translatedText": "ફોર્મેટ દ્વારા ફિલ્ટર કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Showing 0 images",
+      "translatedText": "0 છબીઓ બતાવવામાં આવી રહી છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "બધા પસંદ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Deselect All",
+      "translatedText": "બધાને નાપસંદ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Download Selected ZIP (0)",
+      "translatedText": "પસંદ કરેલ ઝીપ (0) ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "How Our Image Downloader Works",
+      "translatedText": "આપણું ઈમેજ ડાઉનલોડર કેવી રીતે કામ કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Extract Images",
+      "translatedText": "છબીઓ કાઢો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Select All",
+      "translatedText": "બધા પસંદ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Image Downloader: Online Tool vs Browser Extension",
+      "translatedText": "છબી ડાઉનલોડરઃ ઓનલાઇન ટૂલ વિ બ્રાઉઝર એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Feature Comparison",
+      "translatedText": "લાક્ષણિકતાઓની સરખામણી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "\n              Install Chrome Extension\n            ",
+      "translatedText": "\n              ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": "\n              Get Firefox Addon\n            ",
+      "translatedText": "\n              ફાયરફોક્સ એડન મેળવો\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime � $9.99",
+      "translatedText": "પ્રો લાઇફટાઇમ $9.99 મેળવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "What is an image downloader?",
+      "translatedText": "છબી ડાઉનલોડર શું છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": "How do I download images from a URL?",
+      "translatedText": "હું યુ. આર. એલ. માંથી છબીઓ કેવી રીતે ડાઉનલોડ કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "Downloading: 0 of 0 images (0%)",
+      "translatedText": "ડાઉનલોડ કરી રહ્યા છીએઃ 0 માંથી 0 છબીઓ (0%)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:4": {
+      "id": "attr:alt:4",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org લોગો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:5": {
+      "id": "attr:aria-label:5",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:6": {
+      "id": "attr:alt:6",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "તેને ગૂગલ પ્લે પર મેળવો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "એક્સ્ટેન્શન્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ફાયરફોક્સ એડન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ધાર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "બહાદુર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ઓપેરા એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "કાયદાકીય",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "ગોપનીયતા નીતિ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "સેવાની શરતો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "ટેકો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "અમારા વિશે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "સંપર્ક આધાર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "પ્રો કિંમત નિર્ધારણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "એક્સ્ટેંશન સ્થાપિત થયેલ છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "છબી ડાઉનલોડ કરનાર મફત ઓનલાઇન છબી ડાઉનલોડ કરનાર સાધન (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Download images from any website for free. Our image downloader extracts, filters, and saves images as ZIP. Works on Chrome, Firefox & Edge. No signup.",
+      "translatedText": "કોઈપણ વેબસાઇટ પરથી મફતમાં છબીઓ ડાઉનલોડ કરો. અમારું છબી ડાઉનલોડર છબીઓને બહાર કાઢે છે, ફિલ્ટર કરે છે અને ઝીપ તરીકે સાચવે છે. ક્રોમ, ફાયરફોક્સ અને એજ પર કામ કરે છે. કોઈ સાઇનઅપ નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "છબી ડાઉનલોડ કરનાર મફત ઓનલાઇન છબી ડાઉનલોડ કરનાર સાધન (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader, free image downloader, image downloader online, download images from website, image downloader tool, photo downloader, image saver",
+      "translatedText": "ઈમેજ ડાઉનલોડર, ફ્રી ઈમેજ ડાઉનલોડર, ઈમેજ ડાઉનલોડર ઓનલાઇન, વેબસાઇટ પરથી ઈમેજ ડાઉનલોડ કરો, ઈમેજ ડાઉનલોડર ટૂલ, ફોટો ડાઉનલોડર, ઈમેજ સેવર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader � Free Online Image Downloader Tool (2026)",
+      "translatedText": "છબી ડાઉનલોડ કરનાર મફત ઓનલાઇન છબી ડાઉનલોડ કરનાર સાધન (2026)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Free image downloader tool. Paste any URL to download images from any website instantly. Filter by size and format, save as ZIP. No signup needed.",
+      "translatedText": "મફત છબી ડાઉનલોડ કરનાર સાધન. કોઈપણ વેબસાઇટ પરથી તરત જ છબીઓ ડાઉનલોડ કરવા માટે કોઈપણ યુ. આર. એલ. પેસ્ટ કરો. કદ અને બંધારણ પ્રમાણે ફિલ્ટર કરો, ઝીપ તરીકે સાચવો. કોઈ સાઇનઅપની જરૂર નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Download images from any website for free. Paste any URL to extract, filter, and save images as ZIP instantly. No signup required.",
+      "translatedText": "કોઈપણ વેબસાઇટ પરથી મફતમાં છબીઓ ડાઉનલોડ કરો. તરત જ ઝીપ તરીકે છબીઓ કાઢવા, ફિલ્ટર કરવા અને સાચવવા માટે કોઈપણ URL પેસ્ટ કરો. કોઈ સાઇનઅપની જરૂર નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader � imagedownloader.org",
+      "translatedText": "છબી ડાઉનલોડર imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.name": {
+      "id": "jsonld:1.name",
+      "kind": "jsonld",
+      "sourceText": "How to Use Our Free Image Downloader",
+      "translatedText": "અમારા મફત છબી ડાઉનલોડરનો ઉપયોગ કેવી રીતે કરવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "Free online image downloader tool to extract, filter, and save website images in bulk as a ZIP archive.",
+      "translatedText": "ઝીપ આર્કાઇવ તરીકે મોટા જથ્થામાં વેબસાઇટ છબીઓ કાઢવા, ફિલ્ટર કરવા અને સાચવવા માટે મફત ઓનલાઇન ઇમેજ ડાઉનલોડર ટૂલ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].name": {
+      "id": "jsonld:1.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Paste Webpage Link",
+      "translatedText": "વેબપૃષ્ઠ કડી પેસ્ટ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step guide on how to extract, filter, and download images from any URL or webpage online.",
+      "translatedText": "કોઈપણ યુઆરએલ અથવા વેબપૃષ્ઠ પરથી ઑનલાઇન છબીઓ કેવી રીતે કાઢવી, ફિલ્ટર કરવી અને ડાઉનલોડ કરવી તે અંગે પગલું-દર-પગલા માર્ગદર્શિકા.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].name": {
+      "id": "jsonld:1.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Filter Media Files",
+      "translatedText": "મીડિયા ફાઇલોને ફિલ્ટર કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[0].text": {
+      "id": "jsonld:1.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Copy the website address (URL) containing the photos you want, paste it into the search box, and click Extract Images.",
+      "translatedText": "તમે ઇચ્છો છો તે ફોટા ધરાવતું વેબસાઇટ સરનામું (યુઆરએલ) નકલ કરો, તેને શોધ બૉક્સમાં પેસ્ટ કરો અને છબીઓ કાઢો પર ક્લિક કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[1].text": {
+      "id": "jsonld:1.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Adjust the width and height sliders to screen out small layout elements and select your desired image formats.",
+      "translatedText": "નાના લેઆઉટ ઘટકોને સ્ક્રીન કરવા અને તમારા ઇચ્છિત છબી બંધારણોને પસંદ કરવા માટે પહોળાઈ અને ઊંચાઈ સ્લાઇડર્સને વ્યવસ્થિત કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.step[2].text": {
+      "id": "jsonld:1.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Choose 'Select All' or select specific checkboxes, then click 'Download Selected ZIP' to save all graphics in one go.",
+      "translatedText": "'સિલેક્ટ ઓલ'પસંદ કરો અથવા ચોક્કસ ચેકબોક્સ પસંદ કરો, પછી એક જ વારમાં તમામ ગ્રાફિક્સ સેવ કરવા માટે'ડાઉનલોડ સિલેક્ટેડ ઝીપ'પર ક્લિક કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].name": {
+      "id": "jsonld:2.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "How can I download all images from a website at once?",
+      "translatedText": "હું વેબસાઇટ પરથી બધી છબીઓ એક જ સમયે કેવી રીતે ડાઉનલોડ કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "An image downloader is a digital tool that scans a webpage's source code, identifies all visual assets, and lets users download them simultaneously in a single package instead of saving them one by one.",
+      "translatedText": "ઇમેજ ડાઉનલોડર એ એક ડિજિટલ સાધન છે જે વેબપૃષ્ઠના સ્રોત કોડને સ્કેન કરે છે, તમામ દ્રશ્ય અસ્કયામતોને ઓળખે છે અને વપરાશકર્તાઓને એક પછી એક સાચવવાને બદલે તેમને એક જ પેકેજમાં એક સાથે ડાઉનલોડ કરવા દે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].name": {
+      "id": "jsonld:2.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Does this image downloader require installing software?",
+      "translatedText": "શું આ ઈમેજ ડાઉનલોડરને સોફ્ટવેર સ્થાપિત કરવાની જરૂર છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "By using our free image downloader tool. Simply enter the webpage link, filter the photos by size, and export them together as a packed ZIP archive.",
+      "translatedText": "અમારા મફત ઇમેજ ડાઉનલોડર ટૂલનો ઉપયોગ કરીને. ફક્ત વેબપૃષ્ઠની લિંક દાખલ કરો, કદ પ્રમાણે ફોટાને ફિલ્ટર કરો અને તેમને પેક કરેલા ઝીપ આર્કાઇવ તરીકે એકસાથે નિકાસ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "No. Our web application runs completely online in your web browser. We also offer optional browser extensions for advanced local extraction.",
+      "translatedText": "ના. અમારી વેબ એપ્લિકેશન તમારા વેબ બ્રાઉઝરમાં સંપૂર્ણપણે ઓનલાઇન ચાલે છે. અમે અદ્યતન સ્થાનિક નિષ્કર્ષણ માટે વૈકલ્પિક બ્રાઉઝર એક્સ્ટેંશન પણ પ્રદાન કરીએ છીએ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].name": {
+      "id": "jsonld:2.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Is my privacy protected when using this tool?",
+      "translatedText": "શું આ સાધનનો ઉપયોગ કરતી વખતે મારી ગોપનીયતા સુરક્ષિત છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].name": {
+      "id": "jsonld:2.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Can I download images from Instagram or Pinterest?",
+      "translatedText": "શું હું ઇન્સ્ટાગ્રામ અથવા Pinterest પરથી છબીઓ ડાઉનલોડ કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, our tool processes images client-side within your browser. We do not store, view, or log any URLs or images that you process.",
+      "translatedText": "હા, અમારું સાધન તમારા બ્રાઉઝરમાં ક્લાયન્ટ બાજુની છબીઓ પર પ્રક્રિયા કરે છે. અમે તમે પ્રક્રિયા કરો છો તે કોઈપણ URL અથવા છબીઓને સંગ્રહિત, જોઈ અથવા લૉગ કરતા નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "\n          Professional Web Asset Extractor\n        ",
+      "translatedText": "\n          વ્યવસાયિક વેબ એસેટ એક્સટ્રેક્ટર\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Free Image Downloader � Extract & Save Images ",
+      "translatedText": "મફત છબી ડાઉનલોડર છબીઓ બહાર કાઢે છે અને સાચવે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:2.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Our online tool handles standard websites. For complex social media feeds like Instagram and Pinterest that block public scraping, we suggest using our desktop browser extension.",
+      "translatedText": "અમારું ઓનલાઈન ટૂલ પ્રમાણભૂત વેબસાઇટ્સને સંભાળે છે. ઇન્સ્ટાગ્રામ અને Pinterest જેવા જટિલ સોશિયલ મીડિયા ફીડ માટે કે જે જાહેર સ્ક્રેપિંગને અવરોધિત કરે છે, અમે અમારા ડેસ્કટોપ બ્રાઉઝર એક્સ્ટેંશનનો ઉપયોગ કરવાનું સૂચન કરીએ છીએ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "from Any Website",
+      "translatedText": "કોઈપણ વેબસાઇટ પરથી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "What Is an Image Downloader?",
+      "translatedText": "છબી ડાઉનલોડર શું છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "An ",
+      "translatedText": "એ. એન. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "The ultimate free online image downloader tool. Paste any website URL below to fetch, inspect, filter, and bulk download all webpage photos, vector icons, and graphics instantly as a compiled ZIP archive.",
+      "translatedText": "અંતિમ મફત ઓનલાઇન છબી ડાઉનલોડ કરનાર સાધન. સંકલિત ઝીપ સંગ્રહ તરીકે તરત જ તમામ વેબપૃષ્ઠ ફોટા, વેક્ટર ચિહ્નો અને ગ્રાફિક્સ મેળવવા, નિરીક્ષણ કરવા, ફિલ્ટર કરવા અને જથ્થાબંધ ડાઉનલોડ કરવા માટે નીચેની કોઈપણ વેબસાઇટ URL પેસ્ટ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "image downloader",
+      "translatedText": "છબી ડાઉનલોડર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " is a highly specialized web utility or browser software extension engineered to automate the process of scraping, isolating, and downloading visual content from webpages. In the early days of the web, downloading an image was as simple as right-clicking on a photo and choosing \"Save Image As...\". However, modern websites employ advanced layout protocols, JavaScript scripts, and complex style configurations. This means that a standard right-click download is often disabled or technically impossible.",
+      "translatedText": " એક અત્યંત વિશિષ્ટ વેબ ઉપયોગિતા અથવા બ્રાઉઝર સોફ્ટવેર એક્સ્ટેંશન છે જે વેબપૃષ્ઠોમાંથી દ્રશ્ય સામગ્રીને સ્ક્રેપ કરવા, અલગ કરવા અને ડાઉનલોડ કરવાની પ્રક્રિયાને સ્વચાલિત કરવા માટે એન્જિનિયર્ડ છે. વેબના શરૂઆતના દિવસોમાં, છબી ડાઉનલોડ કરવી એ ફોટો પર જમણું-ક્લિક કરવા અને \"છબી તરીકે સાચવો\" પસંદ કરવા જેટલું સરળ હતું.... જો કે, આધુનિક વેબસાઇટ્સ અદ્યતન લેઆઉટ પ્રોટોકોલ, જાવાસ્ક્રિપ્ટ સ્ક્રિપ્ટ્સ અને જટિલ શૈલી રૂપરેખાંકનોને નિયુક્ત કરે છે. આનો અર્થ એ છે કે પ્રમાણભૂત જમણી-ક્લિક ડાઉનલોડ ઘણીવાર અક્ષમ અથવા તકનીકી રીતે અશક્ય હોય છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "A modern image downloader bypasses these barriers. It reads the underlying Document Object Model (DOM) of a webpage, identifies image tags, parses CSS style blocks for hidden background assets, extracts responsive srcsets, and displays all these files in a unified gallery. From there, users can instantly select which items they want and pack them into a compressed ZIP file or download them individually. This tool is essential for graphic designers, frontend developers, digital marketers, and academics who rely on bulk media collection.",
+      "translatedText": "આધુનિક ઈમેજ ડાઉનલોડર આ અવરોધોને અવગણે છે. તે વેબપેજના અંતર્ગત ડોક્યુમેન્ટ ઓબ્જેક્ટ મોડલ (ડીઓએમ) ને વાંચે છે, ઈમેજ ટેગને ઓળખે છે, છુપાયેલી પૃષ્ઠભૂમિ અસ્કયામતો માટે સીએસએસ શૈલી બ્લોકનું વિશ્લેષણ કરે છે, પ્રતિભાવશીલ એસઆરસીસેટ કાઢે છે અને આ બધી ફાઇલોને એકીકૃત ગેલેરીમાં પ્રદર્શિત કરે છે. ત્યાંથી, વપરાશકર્તાઓ તરત જ તેઓ કઈ વસ્તુઓ ઇચ્છે છે તે પસંદ કરી શકે છે અને તેમને કોમ્પ્રેસ્ડ ઝીપ ફાઇલમાં પેક કરી શકે છે અથવા તેમને વ્યક્તિગત રીતે ડાઉનલોડ કરી શકે છે. આ સાધન ગ્રાફિક ડિઝાઇનર્સ, ફ્રન્ટએન્ડ ડેવલપર્સ, ડિજિટલ માર્કેટર્સ અને વિદ્વાનો માટે જરૂરી છે જેઓ બલ્ક મીડિયા સંગ્રહ પર આધાર રાખે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": "Paste the Webpage Link",
+      "translatedText": "વેબપૃષ્ઠની કડી પેસ્ટ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Our online image downloader is designed to make bulk extraction incredibly straightforward. You don't need any technical coding background or programming skills. The system handles all the scraping logic client-side. Here is a step-by-step breakdown of how the process works:",
+      "translatedText": "અમારું ઓનલાઈન ઇમેજ ડાઉનલોડર જથ્થાબંધ નિષ્કર્ષણને અવિશ્વસનીય રીતે સરળ બનાવવા માટે રચાયેલ છે. તમારે કોઈ તકનીકી કોડિંગ પૃષ્ઠભૂમિ અથવા પ્રોગ્રામિંગ કુશળતાની જરૂર નથી. સિસ્ટમ તમામ સ્ક્રેપિંગ લોજિક ક્લાયન્ટ-બાજુને સંભાળે છે. અહીં પ્રક્રિયા કેવી રીતે કાર્ય કરે છે તેનું પગલું-દર-પગલા વિરામ છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "Filter Layout Artifacts",
+      "translatedText": "લેઆઉટ કલાકૃતિઓને ફિલ્ટર કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Locate the target webpage containing the graphics you want. Copy its full URL address from your browser's address bar, paste it into the extraction input above, and click ",
+      "translatedText": "તમે ઇચ્છો છો તે ગ્રાફિક્સ ધરાવતું લક્ષ્ય વેબપૃષ્ઠ શોધો. તમારા બ્રાઉઝરની સરનામાં પટ્ટીમાંથી તેના સંપૂર્ણ URL સરનામાંની નકલ કરો, તેને ઉપરના નિષ્કર્ષણ ઇનપુટમાં પેસ્ટ કરો અને ક્લિક કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "One-Click Bulk Download",
+      "translatedText": "એક-ક્લિક બલ્ક ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Once you've isolated the images, click ",
+      "translatedText": "એકવાર તમે છબીઓને અલગ કરી લો, પછી ક્લિક કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Webpages are full of tiny icons, tracking trackers, and spacers. Use our real-time resolution filters (width and height sliders) and format tags to hide unwanted layout files and pinpoint exact assets.",
+      "translatedText": "વેબપૃષ્ઠો નાના ચિહ્નો, ટ્રેકિંગ ટ્રેકર્સ અને સ્પેસર્સથી ભરેલા હોય છે. અનિચ્છનીય લેઆઉટ ફાઇલોને છુપાવવા અને ચોક્કસ અસ્કયામતોને નિર્ધારિત કરવા માટે અમારા વાસ્તવિક-સમયના રીઝોલ્યુશન ફિલ્ટર્સ (પહોળાઈ અને ઊંચાઈ સ્લાઇડર્સ) અને ફોર્મેટ ટૅગ્સનો ઉપયોગ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " or check individual images. Press ",
+      "translatedText": " અથવા વ્યક્તિગત છબીઓ તપાસો. દબાવો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Download Selected ZIP",
+      "translatedText": "પસંદ કરેલ ઝીપ ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " to package all files into a single ZIP file instantly.",
+      "translatedText": " બધી ફાઇલોને તરત જ એક જ ઝીપ ફાઇલમાં પેક કરવા.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": ") into absolute pathways (like ",
+      "translatedText": ") સંપૂર્ણ માર્ગોમાં (જેમ કે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Behind the scenes, our extractor script acts as a browser simulator. It crawls the HTML elements, resolves relative URLs (like ",
+      "translatedText": "પડદા પાછળ, આપણી એક્સ્ટ્રેક્ટર સ્ક્રિપ્ટ બ્રાઉઝર સિમ્યુલેટર તરીકે કામ કરે છે. તે એચટીએમએલ ઘટકોને ક્રોલ કરે છે, સંબંધિત યુઆરએલનું નિરાકરણ કરે છે (જેમ કે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": "Key Features of Our Image Downloader",
+      "translatedText": "અમારા ઈમેજ ડાઉનલોડરની મુખ્ય લાક્ષણિકતાઓ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "), and handles cross-origin (CORS) image rendering requests to let you compile resources cleanly.",
+      "translatedText": "), અને તમને સંસાધનોને સ્વચ્છ રીતે સંકલિત કરવા દેવા માટે ક્રોસ-ઓરિજિન (સી. ઓ. આર. એસ.) ઇમેજ રેન્ડરિંગ વિનંતીઓનું સંચાલન કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Client-Side Processing & Privacy:",
+      "translatedText": "ક્લાયન્ટ-સાઇડ પ્રોસેસિંગ અને ગોપનીયતા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Our tool is packed with advanced features that place it ahead of typical online copy-paste scraper scripts. Here is what you get for free:",
+      "translatedText": "અમારું સાધન અદ્યતન સુવિધાઓથી ભરેલું છે જે તેને લાક્ષણિક ઓનલાઇન કોપી-પેસ્ટ સ્ક્રેપર સ્ક્રિપ્ટ્સથી આગળ રાખે છે. અહીં તમને મફતમાં મળે છે તે અહીં છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Multi-Format Image Identification:",
+      "translatedText": "મલ્ટી-ફોર્મેટ ઈમેજ ઓળખઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " Unlike other tools that route your requested pages and images through remote databases (which poses severe privacy risks), our tool renders and packs files directly inside your local web browser. Your data never leaves your system.",
+      "translatedText": " દૂરસ્થ ડેટાબેઝ (જે ગંભીર ગોપનીયતા જોખમો ઉભા કરે છે) દ્વારા તમારા વિનંતી કરેલા પૃષ્ઠો અને છબીઓને રૂટ કરતા અન્ય સાધનોથી વિપરીત, અમારું સાધન ફાઇલોને સીધા તમારા સ્થાનિક વેબ બ્રાઉઝરની અંદર રેન્ડર કરે છે અને પેક કરે છે. તમારો ડેટા તમારી સિસ્ટમને ક્યારેય છોડતો નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " We scan and support all modern visual formats, including JPEG, PNG, high-performance WebP, vector SVGs, animated GIFs, BMP, and website ICO files.",
+      "translatedText": " અમે જેપીઇજી, પીએનજી, ઉચ્ચ પ્રદર્શન વેબપી, વેક્ટર એસવીજી, એનિમેટેડ જીઆઇએફ, બીએમપી અને વેબસાઇટ આઇસીઓ ફાઇલો સહિત તમામ આધુનિક વિઝ્યુઅલ ફોર્મેટને સ્કેન અને સપોર્ટ કરીએ છીએ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Real-Time Size Filtering:",
+      "translatedText": "વાસ્તવિક સમયનું કદ ગાળણઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Alt-Tag Search Indexing:",
+      "translatedText": "ઓલ્ટ-ટેગ શોધ અનુક્રમણિકાઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": " Eliminate background noises. Adjust our min-width and min-height sliders dynamically to exclude standard UI icons (e.g., shopping carts, social logos) and isolate only high-resolution content photos.",
+      "translatedText": " પૃષ્ઠભૂમિ અવાજો દૂર કરો. પ્રમાણભૂત UI ચિહ્નો (દા. ત., શોપિંગ કાર્ટ, સામાજિક લોગો) ને બાકાત રાખવા માટે અમારા લઘુતમ-પહોળાઈ અને લઘુતમ-ઊંચાઈ સ્લાઇડરોને ગતિશીલ રીતે વ્યવસ્થિત કરો અને માત્ર ઉચ્ચ-રીઝોલ્યુશન સામગ્રી ફોટાને અલગ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": " Can't find a specific image in a huge grid of 500 files? Type keywords in the search box. Our tool searches through filenames and HTML image ",
+      "translatedText": " 500 ફાઇલોના વિશાળ ગ્રિડમાં ચોક્કસ છબી શોધી શકાતી નથી? શોધ બૉક્સમાં કીવર્ડ્સ લખો. અમારું સાધન ફાઇલના નામો અને એચટીએમએલ છબી દ્વારા શોધે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Batch ZIP Archiving:",
+      "translatedText": "બેચ ઝીપ આર્કાઇવિંગઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " description attributes instantly to highlight matches.",
+      "translatedText": " મેચોને પ્રકાશિત કરવા માટે તરત જ વર્ણન વિશેષતાઓ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": " Avoid the hassle of clicking \"Save\" fifty times. Select your items and let our script compile them together into a light ZIP folder for immediate local storage.",
+      "translatedText": " પચાસ વખત \"સાચવો\" ક્લિક કરવાની મુશ્કેલી ટાળો. તમારી વસ્તુઓ પસંદ કરો અને તાત્કાલિક સ્થાનિક સંગ્રહ માટે અમારી સ્ક્રિપ્ટને તેમને હળવા ઝીપ ફોલ્ડરમાં એકસાથે સંકલિત કરવા દો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Depending on your media collection needs, you can choose between our quick online tool and our advanced browser extensions. Below is a comparison to help you choose the best option:",
+      "translatedText": "તમારા મીડિયા સંગ્રહની જરૂરિયાતોને આધારે, તમે અમારા ઝડપી ઓનલાઇન સાધન અને અમારા અદ્યતન બ્રાઉઝર એક્સ્ટેન્શન્સ વચ્ચે પસંદગી કરી શકો છો. શ્રેષ્ઠ વિકલ્પ પસંદ કરવામાં તમારી મદદ માટે નીચે સરખામણી છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Online Extractor (Web Tool)",
+      "translatedText": "ઓનલાઈન એક્સટ્રેક્ટર (વેબ ટૂલ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "ImageMaster Extension (Free)",
+      "translatedText": "ઇમેજમાસ્ટર એક્સ્ટેંશન (મફત)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro ($9.99)",
+      "translatedText": "ઇમેજમાસ્ટર પ્રો ($9.99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "No Installation Required",
+      "translatedText": "કોઈ સ્થાપન જરૂરી નથી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": " Yes, instant web access",
+      "translatedText": " હા, ત્વરિત વેબ ઍક્સેસ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " Requires browser install",
+      "translatedText": " બ્રાઉઝરને સ્થાપિત કરવાની જરૂર છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": " Requires browser install",
+      "translatedText": " બ્રાઉઝરને સ્થાપિત કરવાની જરૂર છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Protected & Auth Pages (Logins)",
+      "translatedText": "સંરક્ષિત અને ઑથ પૃષ્ઠો (પ્રવેશો)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": " Cannot crawl behind logins",
+      "translatedText": " પ્રવેશો પાછળ ક્રોલ કરી શકાતી નથી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": " Yes, scrapes active tab",
+      "translatedText": " હા, સક્રિય ટેબને સ્ક્રેપ કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " Yes, scrapes active tab",
+      "translatedText": " હા, સક્રિય ટેબને સ્ક્રેપ કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " Subject to server headers",
+      "translatedText": " સર્વર હેડરને આધીન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Bypass CORS Content Blocks",
+      "translatedText": "બાયપાસ સી. ઓ. આર. એસ. સામગ્રી બ્લોક",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " Yes, runs in local context",
+      "translatedText": " હા, સ્થાનિક સંદર્ભમાં ચાલે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " Yes, runs in local context",
+      "translatedText": " હા, સ્થાનિક સંદર્ભમાં ચાલે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": " Thumbnails only",
+      "translatedText": " માત્ર થંબનેલ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": " Thumbnails only",
+      "translatedText": " માત્ર થંબનેલ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "E-Commerce & Social HD Resolvers",
+      "translatedText": "ઇ-કોમર્સ અને સોશિયલ એચડી રિઝોલ્વર્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " Resolves full high-res files",
+      "translatedText": " સંપૂર્ણ ઉચ્ચ-રીઝોલ્યુશન ફાઇલોનું નિરાકરણ કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Auto-Scroll Lazy Loader",
+      "translatedText": "સ્વયં-સ્ક્રોલ આળસુ લોડર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": " Static snapshot only",
+      "translatedText": " માત્ર સ્થિર સ્નેપશોટ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": " Manual scrolling required",
+      "translatedText": " મેન્યુઅલ સ્ક્રોલિંગ જરૂરી છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " Automatic page scroll trigger",
+      "translatedText": " આપોઆપ પાનું સ્ક્રોલ ટ્રિગર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "WebP to PNG/JPG Format Converter",
+      "translatedText": "વેબપીથી પી. એન. જી./જે. પી. જી. ફોર્મેટ કન્વર્ટર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " Save format as-is",
+      "translatedText": " ફોર્મેટ જેમ છે તેમ સાચવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " Save format as-is",
+      "translatedText": " ફોર્મેટ જેમ છે તેમ સાચવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " Converts formats in-flight",
+      "translatedText": " વિમાનમાં બંધારણોને રૂપાંતરિત કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Common Image Downloader Use Cases",
+      "translatedText": "સામાન્ય છબી ડાઉનલોડર ઉપયોગના કિસ્સાઓ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Frontend Developers:",
+      "translatedText": "ફ્રન્ટએન્ડ ડેવલપર્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Our visual asset extractor is utilized daily by thousands of professionals across multiple digital industries. Some of the most common applications include:",
+      "translatedText": "અમારા વિઝ્યુઅલ એસેટ એક્સટ્રેક્ટરનો ઉપયોગ બહુવિધ ડિજિટલ ઉદ્યોગોમાં હજારો વ્યાવસાયિકો દ્વારા દરરોજ કરવામાં આવે છે. કેટલીક સૌથી સામાન્ય એપ્લિકેશનોમાં નીચેનાનો સમાવેશ થાય છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Graphic & UX/UI Designers:",
+      "translatedText": "ગ્રાફિક અને યુએક્સ/યુઆઈ ડિઝાઇનર્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": " When cloning mockups, migrating legacy websites, or developing responsive CMS themes, developers use our tool to gather original asset files (logos, backgrounds, team headshots) in bulk.",
+      "translatedText": " મૉકઅપ્સની ક્લોનિંગ કરતી વખતે, વારસાગત વેબસાઇટ્સને સ્થાનાંતરિત કરતી વખતે અથવા પ્રતિભાવશીલ CMS થીમ્સ વિકસાવતી વખતે, વિકાસકર્તાઓ અમારા ટૂલનો ઉપયોગ મૂળ એસેટ ફાઇલો (લોગો, બેકગ્રાઉન્ડ, ટીમ હેડશોટ) જથ્થાબંધ એકત્રિત કરવા માટે કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": " Designers use it to extract reference design elements, compile mood boards, review layout wireframes, and gather typographic or vector assets from inspiring websites.",
+      "translatedText": " ડિઝાઇનર્સ તેનો ઉપયોગ સંદર્ભ ડિઝાઇન ઘટકો કાઢવા, મૂડ બોર્ડનું સંકલન કરવા, લેઆઉટ વાયરફ્રેમ્સની સમીક્ષા કરવા અને પ્રેરણાદાયક વેબસાઇટ્સમાંથી ટાઇપોગ્રાફિક અથવા વેક્ટર અસ્કયામતો એકત્રિત કરવા માટે કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Content Creators & Copywriters:",
+      "translatedText": "સામગ્રી નિર્માતાઓ અને કૉપિરાઇટરઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "E-Commerce Professionals:",
+      "translatedText": "ઇ-કોમર્સ પ્રોફેશનલ્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": " When writing guides, product reviews, or social media updates, creators download brand assets or product photographs in high resolution.",
+      "translatedText": " માર્ગદર્શિકાઓ, ઉત્પાદન સમીક્ષાઓ અથવા સોશિયલ મીડિયા અપડેટ્સ લખતી વખતે, સર્જકો ઉચ્ચ રીઝોલ્યુશનમાં બ્રાન્ડ અસ્કયામતો અથવા ઉત્પાદન ફોટોગ્રાફ્સ ડાઉનલોડ કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Data Scientists & Researchers:",
+      "translatedText": "ડેટા વૈજ્ઞાનિકો અને સંશોધકોઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " Dropshippers and shop owners use the Pro extension to extract original high-res product photos and lifestyle pictures directly from manufacturer URLs or supplier pages to format their store galleries.",
+      "translatedText": " ડ્રોપશીપર્સ અને દુકાન માલિકો પ્રો એક્સ્ટેંશનનો ઉપયોગ તેમની દુકાનની ગેલેરીઓને ફોર્મેટ કરવા માટે સીધા ઉત્પાદક યુઆરએલ અથવા સપ્લાયર પૃષ્ઠોમાંથી મૂળ ઉચ્ચ-રીઝોલ્યુશન ઉત્પાદન ફોટા અને જીવનશૈલી ચિત્રો કાઢવા માટે કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Supported Platforms",
+      "translatedText": "સમર્થિત પ્લેટફોર્મ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": " Machine learning developers download image sets in bulk to train computer vision models, classify objects, and build training datasets.",
+      "translatedText": " મશીન લર્નિંગ ડેવલપર્સ કમ્પ્યુટર વિઝન મોડેલ્સને તાલીમ આપવા, ઓબ્જેક્ટ્સનું વર્ગીકરણ કરવા અને તાલીમ ડેટાસેટ્સ બનાવવા માટે જથ્થાબંધ છબી સમૂહો ડાઉનલોડ કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro Extension",
+      "translatedText": "ઇમેજમાસ્ટર પ્રો એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Our online bulk image downloader is capable of parsing standard public HTML sites, blogs, portfolios, and news sites. For major secure networks, our ",
+      "translatedText": "અમારું ઓનલાઈન બલ્ક ઇમેજ ડાઉનલોડર પ્રમાણભૂત જાહેર એચટીએમએલ સાઇટ્સ, બ્લોગ્સ, પોર્ટફોલિયોઝ અને સમાચાર સાઇટ્સને પદચ્છેદન કરવામાં સક્ષમ છે. મુખ્ય સુરક્ષિત નેટવર્ક્સ માટે, અમારું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": " provides custom HD extraction rules for the following platforms:",
+      "translatedText": " નીચેના પ્લેટફોર્મ્સ માટે કસ્ટમ એચડી નિષ્કર્ષણ નિયમો પૂરા પાડે છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": "Pinterest Boards",
+      "translatedText": "Pinterest બોર્ડ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": "Save full-quality pins",
+      "translatedText": "સંપૂર્ણ ગુણવત્તાની પિન સાચવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": "Instagram Feeds",
+      "translatedText": "ઇન્સ્ટાગ્રામ ફીડ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": "Extract posts & profiles",
+      "translatedText": "પોસ્ટ્સ અને રૂપરેખાઓ બહાર કાઢો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": "Amazon Products",
+      "translatedText": "એમેઝોન પ્રોડક્ટ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": "Shopify Stores",
+      "translatedText": "શોપિફાઈ સ્ટોર્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Fetch original HD zoom pics",
+      "translatedText": "મૂળ એચ. ડી. ઝૂમ ચિત્રો મેળવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": "Download product graphics",
+      "translatedText": "ઉત્પાદન ગ્રાફિક્સ ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": "Get the Image Downloader Browser Extension",
+      "translatedText": "છબી ડાઉનલોડર બ્રાઉઝર એક્સ્ટેંશન મેળવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": "Image Downloader � Frequently Asked Questions",
+      "translatedText": "છબી ડાઉનલોડર વારંવાર પૂછાતા પ્રશ્નો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": "Here are answers to some of the most common questions digital creators ask about downloading images from websites.",
+      "translatedText": "ડિજિટલ સર્જકો વેબસાઇટ્સ પરથી છબીઓ ડાઉનલોડ કરવા વિશે પૂછતા કેટલાક સૌથી સામાન્ય પ્રશ્નોના જવાબો અહીં છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "Is this online image downloader free to use?",
+      "translatedText": "શું આ ઓનલાઈન ઈમેજ ડાઉનલોડર વાપરવા માટે મફત છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": "Want to download images behind login portals, bypass server CORS restrictions, auto-scroll pages to trigger lazy-loading, and extract full-resolution source images from social media or e-commerce sites? Install our free extension or upgrade to Pro for just $9.99 lifetime.",
+      "translatedText": "લોગિન પોર્ટલ પાછળની છબીઓ ડાઉનલોડ કરવા માંગો છો, સર્વર સી. ઓ. આર. એસ. પ્રતિબંધોને બાયપાસ કરો, આળસુ-લોડિંગને ટ્રિગર કરવા માટે ઓટો-સ્ક્રોલ પૃષ્ઠો, અને સોશિયલ મીડિયા અથવા ઇ-કોમર્સ સાઇટ્સમાંથી પૂર્ણ-રીઝોલ્યુશન સ્રોત છબીઓ કાઢો? અમારું મફત એક્સ્ટેંશન ઇન્સ્ટોલ કરો અથવા માત્ર $9.99 જીવનકાળ માટે પ્રોમાં અપગ્રેડ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "Why did some images fail to load or download?",
+      "translatedText": "શા માટે કેટલીક છબીઓ લોડ અથવા ડાઉનલોડ કરવામાં નિષ્ફળ રહી?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "Yes. The web extraction tool on imagedownloader.org is 100% free, requires no signup, and has no rate limits on the number of pages you scrape or files you download.",
+      "translatedText": "હા. imagedownloader.org પર વેબ એક્સટ્રેક્શન ટૂલ 100% મફત છે, તેને સાઇનઅપની જરૂર નથી, અને તમે કેટલા પૃષ્ઠો ઉઝરડા કરો છો અથવા તમે ડાઉનલોડ કરો છો તે ફાઇલોની સંખ્યા પર કોઈ દર મર્યાદા નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "Can I download images that require logging in?",
+      "translatedText": "શું હું એવી છબીઓ ડાઉનલોડ કરી શકું કે જેમાં લોગ ઇન કરવાની જરૂર હોય?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": "This is usually due to Cross-Origin Resource Sharing (CORS) security headers set by the host website. If their server blocks third-party resource loading, our online proxy can't fetch them. To bypass this, simply install our browser extension, which downloads files locally from your browser tab, bypassing CORS policies.",
+      "translatedText": "આ સામાન્ય રીતે યજમાન વેબસાઇટ દ્વારા સેટ કરાયેલ ક્રોસ-ઓરિજિન રિસોર્સ શેરિંગ (સી. ઓ. આર. એસ.) સુરક્ષા હેડરને કારણે થાય છે. જો તેમનું સર્વર તૃતીય-પક્ષ સંસાધન લોડિંગને અવરોધે છે, તો અમારું ઓનલાઇન પ્રોક્સી તેમને મેળવી શકતું નથી. આને બાયપાસ કરવા માટે, ફક્ત અમારા બ્રાઉઝર એક્સ્ટેંશનને ઇન્સ્ટોલ કરો, જે તમારા બ્રાઉઝર ટેબમાંથી સ્થાનિક રીતે ફાઇલોને ડાઉનલોડ કરે છે, જે સી. ઓ. આર. એસ. નીતિઓને બાયપાસ કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "An image downloader is a digital tool that scans a webpage's source code, identifies all visual assets, and lets users download them simultaneously in a single package instead of saving them one by one.",
+      "translatedText": "ઇમેજ ડાઉનલોડર એ એક ડિજિટલ સાધન છે જે વેબપૃષ્ઠના સ્રોત કોડને સ્કેન કરે છે, તમામ દ્રશ્ય અસ્કયામતોને ઓળખે છે અને વપરાશકર્તાઓને એક પછી એક સાચવવાને બદલે તેમને એક જ પેકેજમાં એક સાથે ડાઉનલોડ કરવા દે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": "The online web tool cannot access pages that require password login, as it cannot authenticate sessions. However, our browser extensions run inside your active tab. This means if you are logged in and can see the images on your screen, the extension can extract and save them.",
+      "translatedText": "ઓનલાઈન વેબ ટૂલ એવા પૃષ્ઠોને ઍક્સેસ કરી શકતું નથી કે જેને પાસવર્ડ લૉગિનની જરૂર હોય, કારણ કે તે સત્રોને પ્રમાણિત કરી શકતું નથી. જો કે, અમારા બ્રાઉઝર એક્સ્ટેન્શન્સ તમારા સક્રિય ટેબમાં ચાલે છે. આનો અર્થ એ છે કે જો તમે લૉગ ઇન છો અને તમારી સ્ક્રીન પર છબીઓ જોઈ શકો છો, તો એક્સ્ટેંશન તેમને બહાર કાઢી શકે છે અને સાચવી શકે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": "Paste the webpage URL into the input field above and click \"Extract Images\". Once the preview grid loads, select the images you want and click \"Download Selected ZIP\" to save them all to your device.",
+      "translatedText": "વેબપૃષ્ઠ URL ને ઉપરના ઇનપુટ ક્ષેત્રમાં પેસ્ટ કરો અને \"છબીઓ કાઢો\" પર ક્લિક કરો. એકવાર પૂર્વાવલોકન ગ્રીડ લોડ થઈ જાય, પછી તમે ઇચ્છો તે છબીઓ પસંદ કરો અને તે બધાને તમારા ઉપકરણમાં સાચવવા માટે \"પસંદ કરેલ ઝીપ ડાઉનલોડ કરો\" પર ક્લિક કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": "How does the resolution filter work?",
+      "translatedText": "રિઝોલ્યુશન ફિલ્ટર કેવી રીતે કામ કરે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": "Can I convert WebP images to JPG format?",
+      "translatedText": "શું હું વેબપી છબીઓને જે. પી. જી. ફોર્મેટમાં રૂપાંતરિત કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "Yes, but this requires our ",
+      "translatedText": "હા, પરંતુ આ માટે આપણી જરૂર છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "ImageMaster Pro Extension",
+      "translatedText": "ઇમેજમાસ્ટર પ્રો એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": "The width and height sliders allow you to filter out images smaller than a specific pixel threshold. For example, setting the width slider to 200px will instantly hide all tiny site icons, social media widgets, and tracking pixels from your gallery grid.",
+      "translatedText": "પહોળાઈ અને ઊંચાઈ સ્લાઈડર તમને ચોક્કસ પિક્સેલ થ્રેશોલ્ડ કરતાં નાની છબીઓને ફિલ્ટર કરવાની મંજૂરી આપે છે. ઉદાહરણ તરીકે, પહોળાઈ સ્લાઈડરને 200 પીએક્સ પર સેટ કરવાથી તમારી ગેલેરી ગ્રીડમાંથી તમામ નાના સાઇટ ચિહ્નો, સોશિયલ મીડિયા વિજેટ્સ અને ટ્રેકિંગ પિક્સેલ્સ તરત છુપાઈ જશે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": "Is there a limit to the size of ZIP files I can create?",
+      "translatedText": "શું હું બનાવી શકું તેવી ઝીપ ફાઇલોના કદની કોઈ મર્યાદા છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": ". It features an integrated in-flight format converter that changes WebP files to standard JPG or PNG images on the fly during the download process.",
+      "translatedText": "તેમાં એક સંકલિત ઇન-ફ્લાઇટ ફોર્મેટ કન્વર્ટર છે જે ડાઉનલોડ પ્રક્રિયા દરમિયાન વેબપી ફાઇલોને પ્રમાણભૂત જે. પી. જી. અથવા પી. એન. જી. છબીઓમાં બદલે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "No strict limit exists. However, compiling archives containing hundreds of high-resolution images can temporarily consume a significant amount of browser memory and take a few seconds to compile before the browser triggers the download dialog.",
+      "translatedText": "કોઈ કડક મર્યાદા અસ્તિત્વમાં નથી. જો કે, સેંકડો ઉચ્ચ-રીઝોલ્યુશન છબીઓ ધરાવતા આર્કાઇવ્સને સંકલન કરવું અસ્થાયી રૂપે બ્રાઉઝર મેમરીની નોંધપાત્ર માત્રાનો વપરાશ કરી શકે છે અને બ્રાઉઝર ડાઉનલોડ સંવાદને ચાલુ કરે તે પહેલાં સંકલન કરવામાં થોડી સેકંડ લાગી શકે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader � a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે જે વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન છે જે ડિઝાઇનર્સ, ડેવલપર્સ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે છે. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવેલ છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

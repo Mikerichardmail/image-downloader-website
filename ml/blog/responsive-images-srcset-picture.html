@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset &amp; ചിത്രംഃ പൂർണ്ണ സാങ്കേതിക ഗൈഡ് | imagedownloader.org</title>
+  <meta name="description" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്ആർസിസെറ്റ്, ചിത്ര ടാഗുകൾ എന്നിവയിൽ പ്രാവീണ്യം നേടുകഃ സെലക്ഷൻ കണക്ക്, ആർട്ട് ഡയറക്ഷൻ, എവിഐഎഫ് ഫോൾബാക്കുകൾ, ഫുൾ-റെസൊല്യൂഷൻ എക്സ്ട്രാക്ഷൻ. സൌജന്യമായി imagedownloader.org പരീക്ഷിക്കുക!" />
+  <meta name="keywords" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ എസ്ആർസി സെറ്റ് ചിത്രം, എച്ച്. ടി. എം. എൽ. എസ്ആർസി സെറ്റ് വലുപ്പങ്ങൾ, ചിത്ര മൂലക കലയുടെ ദിശ, ഐഎംജി കറന്റ്എസ്ആർസി, പ്രതികരിക്കുന്ന ചിത്രം വേർതിരിച്ചെടുക്കൽ, എവിഫ് വെബ്ബ് ഫോൾബാക്ക്" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/responsive-images-srcset-picture" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset &amp; ചിത്രംഃ സമ്പൂർണ്ണ സാങ്കേതിക ഗൈഡ്" />
+  <meta property="og:description" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്ആർസിസെറ്റ്, ചിത്ര ടാഗുകൾ എന്നിവയിൽ പ്രാവീണ്യം നേടുകഃ സെലക്ഷൻ കണക്ക്, ആർട്ട് ഡയറക്ഷൻ, എവിഐഎഫ് ഫോൾബാക്കുകൾ, ഫുൾ-റെസൊല്യൂഷൻ എക്സ്ട്രാക്ഷൻ. സൌജന്യമായി imagedownloader.org പരീക്ഷിക്കുക!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/responsive-images-srcset-picture.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/responsive-images-srcset-picture" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset &amp; ചിത്രംഃ സമ്പൂർണ്ണ സാങ്കേതിക ഗൈഡ്" />
+  <meta name="twitter:description" content="പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്ആർസിസെറ്റ്, ചിത്ര ടാഗുകൾ എന്നിവയിൽ പ്രാവീണ്യം നേടുകഃ സെലക്ഷൻ കണക്ക്, ആർട്ട് ഡയറക്ഷൻ, എവിഐഎഫ് ഫോൾബാക്കുകൾ, ഫുൾ-റെസൊല്യൂഷൻ എക്സ്ട്രാക്ഷൻ. സൌജന്യമായി imagedownloader.org പരീക്ഷിക്കുക!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/responsive-images-srcset-picture.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "പ്രതികരിക്കുന്ന ചിത്രങ്ങൾഃ srcset & ചിത്രം ഗൈഡ്",
+        "item": "https://imagedownloader.org/blog/responsive-images-srcset-picture"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset & ചിത്രംഃ സമ്പൂർണ്ണ സാങ്കേതിക ഗൈഡ്",
+    "description": "പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്ആർസിസെറ്റ്, ചിത്ര ടാഗുകൾ എന്നിവയിൽ പ്രാവീണ്യം നേടുകഃ സെലക്ഷൻ കണക്ക്, ആർട്ട് ഡയറക്ഷൻ, എവിഐഎഫ് ഫോൾബാക്കുകൾ, ഫുൾ-റെസൊല്യൂഷൻ എക്സ്ട്രാക്ഷൻ. സൌജന്യമായി imagedownloader.org പരീക്ഷിക്കുക!",
+    "image": "https://imagedownloader.org/og/responsive-images-srcset-picture.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "എസ്. ആർ. സി. സെറ്റും ചിത്രവും ഉപയോഗിച്ച് പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ എങ്ങനെ നടപ്പാക്കാം, ഡീബഗ് ചെയ്യാം",
+    "description": "പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്ആർസിസെറ്റ്, ചിത്ര ടാഗുകൾ എന്നിവയിൽ പ്രാവീണ്യം നേടുകഃ സെലക്ഷൻ കണക്ക്, ആർട്ട് ഡയറക്ഷൻ, എവിഐഎഫ് ഫോൾബാക്കുകൾ, ഫുൾ-റെസൊല്യൂഷൻ എക്സ്ട്രാക്ഷൻ. സൌജന്യമായി imagedownloader.org പരീക്ഷിക്കുക!",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "എസ്. ആർ. സി. സെറ്റ് റെസല്യൂഷൻ സ്വിച്ചിംഗിനും ചിത്രകലയുടെ ദിശയ്ക്കും ഇടയിൽ തിരഞ്ഞെടുക്കുക.",
+        "text": "വ്യൂപോർട്ടുകളിലുടനീളം പിക്സൽ റെസല്യൂഷൻ മാത്രം മാറുമ്പോൾ വലുപ്പമുള്ള ഐഎംജി എസ്ആർസിസെറ്റ് ഉപയോഗിക്കുക, കൂടാതെ വീക്ഷണ അനുപാതങ്ങൾ, വിളകൾ അല്ലെങ്കിൽ എവിഐഎഫ്, വെബ്ബി പോലുള്ള മൈം തരങ്ങൾ മാറ്റുമ്പോൾ സോഴ്സ് ടാഗുകളുള്ള ചിത്രം ഉപയോഗിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "വീതി വിവരണങ്ങളും കൃത്യമായ വലുപ്പങ്ങളും നിർവചിക്കുക മീഡിയ വ്യവസ്ഥകൾ",
+        "text": "കൃത്യമായ വലുപ്പത്തിലുള്ള ബ്രേക്ക് പോയിന്റുകളുമായി ജോടിയാക്കിയ മൾട്ടി-വിഡ്ത്ത് ഡബ്ല്യു ഡിസ്ക്രിപ്റ്ററുകൾ നൽകുക, അതിനാൽ ബ്രൌസർ പ്രീലോഡ് സ്കാനർ ഡൌൺലോഡ് ചെയ്യുന്നതിന് മുമ്പ് സിഎസ്എസ് സ്ലോട്ട് വീതിയെ ഡിവൈസ് പിക്സൽ റേഷിയോ കൊണ്ട് ഗുണിക്കുന്നു."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ഓർഡർ ചിത്ര സ്രോതസ്സ് ഘടകങ്ങൾ ഏറ്റവും നിർദ്ദിഷ്ടമായത് ആദ്യം",
+        "text": "ചിത്ര ടാഗിന്റെ മുകളിൽ എവിഐഎഫും മൊബൈൽ മീഡിയ-ക്വറി സോഴ്സ് ഘടകങ്ങളും സ്ഥാപിക്കുക, ഓരോ വിളയ്ക്കും ആന്തരിക വീതിയും ഉയരവും ആട്രിബ്യൂട്ടുകൾ ചേർക്കുക, നിർബന്ധിത ഐഎംജി ഫോൾബാക്ക് ഉപയോഗിച്ച് പൂർത്തിയാക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "സജീവമായ ഉദ്യോഗാർത്ഥികളെ ഓഡിറ്റ് ചെയ്യുകയും പൂർണ്ണ വലുപ്പത്തിലുള്ള മാസ്റ്റേഴ്സ് എക്സ്ട്രാക്റ്റ് ചെയ്യുകയും ചെയ്യുക",
+        "text": "ഡെവ്ടൂളുകളിലെ ക്ലയന്റ്വിഡ്ത്തിനെതിരെ img.currentSrc ഉം നാച്ചുറൽവിഡ്ത്തും താരതമ്യം ചെയ്യുക, കർൾ ഉപയോഗിച്ച് ഹെഡറുകൾ സ്വീകരിക്കുക, അല്ലെങ്കിൽ imagedownloader.org ഉപയോഗിച്ച് ഏറ്റവും ഉയർന്ന റെസല്യൂഷനുള്ള srcset യുആർഎല്ലുകൾ ബാച്ച്-എക്സ്ട്രാക്റ്റ് ചെയ്യുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "പ്രതികരിക്കുന്ന ചിത്രങ്ങളിലെ എസ്ആർസിസെറ്റും ചിത്ര ഘടകവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒരേ വിള നിലനിർത്തുമ്പോൾ വ്യൂപോർട്ടിനും ഡിപിആറിനും ഏറ്റവും മികച്ച വീതി തിരഞ്ഞെടുക്കാൻ ബ്രൌസറിനെ അനുവദിക്കുന്ന റെസല്യൂഷൻ സ്വിച്ചിംഗിനായി ഒരു ഐഎംജി ടാഗിൽ എസ്ആർസിസെറ്റും വലുപ്പങ്ങളും ഉപയോഗിക്കുക. ആർട്ട് ദിശയ്ക്കായി ചിത്രം ഉപയോഗിക്കുക (ബ്രേക്ക്പോയിന്റുകളിലുടനീളം വിളകൾ മാറ്റുക) അല്ലെങ്കിൽ ഫോർമാറ്റ് ഫോൾബാക്ക് (എവിഐഎഫും വെബ്പിയും ജെപിഇജിയിലേക്ക്) ഉപയോഗിക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എന്തുകൊണ്ടാണ് ബ്രൌസർ ചിലപ്പോൾ ഡെവ്ടൂൾസിലെ എന്റെ ചെറിയ എസ്ആർസിസെറ്റ് കാൻഡിഡേറ്റിനെ അവഗണിക്കുന്നത്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ബ്രൌസറുകൾ സ്ലോട്ട് വീതിയെ ഡിവൈസ് പിക്സൽ അനുപാതം (ഡിപിആർ) കൊണ്ട് ഗുണിക്കുന്നു, അതിനാൽ ഒരു 2x ഡിസ്പ്ലേയിലെ 400പിഎക്സ് സിഎസ്എസ് സ്ലോട്ടിന് കുറഞ്ഞത് ഒരു 800ഡബ്ല്യു ഫയൽ ആവശ്യമാണ്. ഒരു വലിയ കാൻഡിഡേറ്റ് (1600ഡബ്ല്യു പോലെ) ഇതിനകം എച്ച്ടിടിപി കാഷെയിൽ ഉണ്ടെങ്കിൽ, ബ്രൌസറുകൾ ചെറിയ വലിപ്പം ഡൌൺലോഡ് ചെയ്യുന്നതിനുപകരം അത് വീണ്ടും ഉപയോഗിക്കുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എനിക്ക് ഒരേ എസ്ആർസിസെറ്റ് ആട്രിബ്യൂട്ടിനുള്ളിൽ വീതി വിവരണകൾ (ഡബ്ല്യു), സാന്ദ്രത വിവരണകൾ (എക്സ്) എന്നിവ കലർത്താൻ കഴിയുമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഇല്ല. ഒരു എസ്ആർസിസെറ്റ് മൂല്യത്തിൽ ഡബ്ല്യു, എക്സ് ഡിസ്ക്രിപ്റ്ററുകൾ കലർത്തുന്നത് എച്ച്ടിഎംഎൽ സ്പെക്ക് വിലക്കുന്നു. നിങ്ങൾ ഡബ്ല്യു ഡിസ്ക്രിപ്റ്ററുകൾ ഉപയോഗിക്കുമ്പോഴെല്ലാം, ബ്രൌസറിന് ലേഔട്ട് വീതി അറിയാൻ ഒരു സൈസ് ആട്രിബ്യൂട്ട് (അല്ലെങ്കിൽ വലുപ്പങ്ങൾ = \"ഓട്ടോ\" ലോഡിംഗ് = \"ലേസി\") നൽകുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ഒരു ചിത്ര ടാഗിനുള്ളിലെ ഉറവിട ഘടകങ്ങളുടെ ക്രമം പ്രധാനമാണോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ, മൂല്യനിർണ്ണയം കർശനമായി ഫസ്റ്റ്-മാച്ച്-വിൻസ് ആണ്. ഏറ്റവും പുതിയ കോഡെക് (ടൈപ്പ് = \"ഇമേജ്/അവിഫ്\") അല്ലെങ്കിൽ ഏറ്റവും കർശനമായ മീഡിയ ക്വറി ആദ്യം സ്ഥാപിക്കുക, തുടർന്ന് വെബ്പിയും വിശാലമായ ബ്രേക്ക് പോയിന്റുകളും, ചുവടെ നിർബന്ധിത ഐഎംജി ഫോൾബാക്ക്."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "പ്രതികരിക്കുന്ന പേജിലെ സേവ് ഇമേജ് എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഒരു ചെറിയ അല്ലെങ്കിൽ വെബ്പി ഫയൽ ഡൌൺലോഡ് ചെയ്യുന്നത് എന്തുകൊണ്ട്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒരു ഇമേജ് സേവ് ചെയ്യുന്നത് നിങ്ങളുടെ നിലവിലെ വ്യൂപോർട്ടിനും ആക്സെപ്റ്റ് ഹെഡറിനും വേണ്ടി തിരഞ്ഞെടുത്ത img.currentSrc-the കാൻഡിഡേറ്റ് ഡൌൺലോഡ് ചെയ്യുന്നു. പൂർണ്ണ വലുപ്പത്തിലുള്ള ജെപിഇജി അല്ലെങ്കിൽ പിഎൻജി ഒറിജിനലുകൾ വലിയ എസ്ആർസിസെറ്റ് ഡിസ്ക്രിപ്റ്ററുകളിലോ ഫോൾബാക്ക് ടാഗുകളിലോ ഇരിക്കുന്നു, അത് imagedownloader.org യാന്ത്രികമായി എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ആധുനിക ബ്രൌസറുകളിൽ വലുപ്പങ്ങൾ = \"ഓട്ടോ\" ലോഡിംഗ് = \"അലസമായി\" എങ്ങനെ പ്രവർത്തിക്കുന്നു?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒരു ഐഎംജി ലോഡിംഗ് = \"അലസൻ\", വലുപ്പങ്ങൾ = \"ഓട്ടോ\" എന്നിവ ഉപയോഗിക്കുമ്പോൾ, ലേഔട്ട് ജ്യാമിതി റെൻഡർ ചെയ്ത വീതി കണക്കാക്കുന്നതുവരെ ബ്രൌസറുകൾ ഇമേജ് സെലക്ഷൻ മാറ്റിവയ്ക്കുന്നു. ക്യുമുലേറ്റീവ് ലേഔട്ട് ഷിഫ്റ്റ് തടയുന്നതിന് എല്ലായ്പ്പോഴും വീതിയും ഉയരവും ആട്രിബ്യൂട്ടുകൾ സജ്ജമാക്കുക."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/responsive-images-srcset-picture" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/responsive-images-srcset-picture" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/ml/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/responsive-images-srcset-picture" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/responsive-images-srcset-picture" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/responsive-images-srcset-picture" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/responsive-images-srcset-picture" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/responsive-images-srcset-picture" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/responsive-images-srcset-picture" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ടെക്നിക്കൽ ഡീപ് ഡൈവ് • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, <code>srcset</code>, കൂടാതെ <code>&lt;picture&gt;</code>: സമ്പൂർണ്ണ സാങ്കേതിക ഗൈഡ്</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്. ആർ. സി. സെറ്റ്, ചിത്രം</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      എച്ച്. ടി. എം. എല്ലിൽ <strong>പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്. ആർ. സി. സെറ്റ്, ചിത്രം</strong> വ്യത്യസ്ത റോളുകൾ സേവിക്കുകഃ ഉപയോഗിക്കുക <code>&lt;img srcset="..." sizes="..."&gt;</code> അതിനു വേണ്ടി <strong>റെസല്യൂഷൻ സ്വിച്ചിംഗ്</strong> അതിനാൽ ബ്രൌസറുകൾ സ്ക്രീനിന്റെ വ്യൂപോർട്ടിനും ഡിപിആറിനും അനുയോജ്യമായ പിക്സൽ വീതി തിരഞ്ഞെടുത്ത് ഉപയോഗിക്കുന്നു. <code>&lt;picture&gt;</code> കൂടെ <code>&lt;source&gt;</code> ടാഗുകൾ <strong>കലാസംവിധാനം</strong> (വ്യത്യസ്ത വിളകൾ) അല്ലെങ്കിൽ <strong>മൈം ഫോർമാറ്റ് ഫോൾബാക്കുകൾ</strong> (എവിഐഎഫ്/വെബ്പി മുതൽ ജെപിഇജി വരെ). ഏറ്റവും ഉയർന്ന റെസല്യൂഷൻ പരിശോധിക്കുന്നതിനോ ബാച്ച്-എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നതിനോ <code>srcset</code> ഏതെങ്കിലും പേജിൽ നിന്നുള്ള യുആർഎല്ലുകൾ, ഉപയോഗിക്കുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-responsive-images-work" style="color: #06b6d4; text-decoration: none;">1. പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നുഃ റെസല്യൂഷൻ സ്വിച്ചിംഗ് വേഴ്സസ് ആർട്ട് ഡയറക്ഷൻ</a></li>
+      <li><a href="#srcset-descriptors-selection-math" style="color: #06b6d4; text-decoration: none;">2. ഡീകോഡിംഗ് എസ്ആർസിസെറ്റ് ഡിസ്ക്രിപ്റ്ററുകൾ (ഡബ്ല്യു വേഴ്സസ് എക്സ്), ബ്രൌസർ സെലക്ഷൻ കണക്ക്</a></li>
+      <li><a href="#picture-element-art-direction" style="color: #06b6d4; text-decoration: none;">3. കലാസംവിധാനത്തിലും ഫോർമാറ്റ് ഫോൾബാക്കിലും പ്രാവീണ്യം നേടുക</a></li>
+      <li><a href="#srcset-vs-picture-comparison" style="color: #06b6d4; text-decoration: none;">4. താരതമ്യംഃ srcset ഉം &lt;ചിത്രം&gt; ഉം CSS ഇമേജ് സെറ്റും ()</a></li>
+      <li><a href="#inspecting-extracting-full-size" style="color: #06b6d4; text-decoration: none;">5. എസ്. ആർ. സി. സെറ്റിൽ നിന്ന് പൂർണ്ണ വലുപ്പത്തിലുള്ള ആസ്തികൾ പരിശോധിക്കുകയും വേർതിരിച്ചെടുക്കുകയും ചെയ്യുക</a></li>
+      <li><a href="#common-pitfalls-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. സാധാരണ പിഴവുകൾ, സി. എൽ. എസ്. പിഴവുകൾ, പ്രശ്നപരിഹാരം</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="how-responsive-images-work" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നുഃ റെസല്യൂഷൻ സ്വിച്ചിംഗ് വേഴ്സസ് ആർട്ട് ഡയറക്ഷൻ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഓരോ സന്ദർശകനും ഒരു 2400 പിഎക്സ് ഹീറോ ഫോട്ടോ അയയ്ക്കുന്നത് മൊബൈൽ ബാൻഡ്വിഡ്ത്ത് പാഴാക്കുകയും ഏറ്റവും വലിയ ഉള്ളടക്ക പെയിന്റിനെ (എൽസിപി) വേദനിപ്പിക്കുകയും ചെയ്യുന്നു, അതേസമയം ഒരു നിശ്ചിത 480 പിഎക്സ് അസറ്റ് നൽകുന്നത് റെറ്റിന ഡിസ്പ്ലേകളിൽ മങ്ങിയതായി കാണപ്പെടുന്നു. <strong>പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset ചിത്രം</strong> മാർക്ക്അപ്പ് ബ്രൌസറിന്റെ എച്ച്. ടി. എം. എല്ലിനെ അനുവദിക്കുന്നു <strong>പ്രീലോഡ് സ്കാനർ</strong> ബാഹ്യ സിഎസ്എസ് ലോഡുകൾക്ക് മുമ്പ് വ്യൂപോർട്ട് വീതി, പിക്സൽ സാന്ദ്രത, പിന്തുണയ്ക്കുന്ന കോഡെക്കുകൾ എന്നിവ വിലയിരുത്തുക.
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>റെസല്യൂഷൻ സ്വിച്ചിംഗ് (<code>srcset</code> + <code>sizes</code>):</strong> പിക്സൽ വീതി സ്കെയിൽ ചെയ്യുമ്പോൾ അതേ വിള നിലനിർത്തുന്നു (<code>400w</code>, <code>800w</code>, <code>1600w</code>). ലേഔട്ട് വീതിയെ അടിസ്ഥാനമാക്കി ബ്രൌസർ മതിയായ ഏറ്റവും ചെറിയ ഫയൽ തിരഞ്ഞെടുക്കുന്നു, <code>devicePixelRatio</code>, കൂടാതെ കാഷെ അവസ്ഥയും.</li>
+      <li><strong>കലയുടെ ദിശയും ഫോർമാറ്റ് സ്വിച്ചിംഗും (<code>&lt;picture&gt;</code> + <code>&lt;source&gt;</code>):</strong> വ്യക്തമായ ബ്രേക്ക്പോയിന്റ് വിളകൾ (4:5 മൊബൈൽ പോർട്രെയിറ്റ് വേഴ്സസ് 16:9 ഡെസ്ക്ടോപ്പ് ലാൻഡ്സ്കേപ്പ്) അല്ലെങ്കിൽ മൈം ഫോൾബാക്കുകൾ (<code>image/avif</code>, <code>image/webp</code> ജെ. പി. ഇ. ജിയിലേക്ക്).</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ഫോട്ടോകൾ നേരിട്ട് സേവ് ചെയ്യുന്നത് നിരാശപ്പെടുത്തുന്നത് എന്തുകൊണ്ടാണെന്നും ഈ വിഭജനം വിശദീകരിക്കുന്നുഃ <a href="/ml/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്</a>, റൈറ്റ് ക്ലിക്ക് സേവ് ചെയ്യുന്നത് മാസ്റ്റർ അസറ്റിന് പകരം ആക്റ്റീവ് വിൻഡോ കാൻഡിഡേറ്റ് മാത്രം പിടിച്ചെടുക്കുന്നു.
+    </p>
+  </section>
+
+  <section id="srcset-descriptors-selection-math" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ഡീകോഡിംഗ് എസ്ആർസിസെറ്റ് ഡിസ്ക്രിപ്റ്ററുകൾ (ഡബ്ല്യു വേഴ്സസ് എക്സ്), ബ്രൌസർ സെലക്ഷൻ കണക്ക്</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ദി. <code>srcset</code> ആട്രിബ്യൂട്ട് കാൻഡിഡേറ്റ് സ്ട്രിംഗുകളുടെ ഒരു കോമ-വേർതിരിച്ച ലിസ്റ്റ് സ്വീകരിക്കുന്നു, അവിടെ ഓരോ എൻട്രിയും ഒരു യുആർഎല്ലുമായി ജോടിയാക്കുന്നു <strong>പിക്സൽ ഡെൻസിറ്റി ഡിസ്ക്രിപ്റ്റർ</strong> (<code>1x</code>, <code>2x</code>, <code>3x</code>) അല്ലെങ്കിൽ <strong>വീതി വിവരണം</strong> (<code>400w</code>, <code>1200w</code>). വാട്ട് ഡബ്ല്യു. ജി. എച്ച്. ടി. എം. എൽ. സ്പെസിഫിക്കേഷൻ അനുസരിച്ച്, നിങ്ങൾക്ക് സംയോജിപ്പിക്കാൻ കഴിയില്ല. <code>x</code> ഒപ്പം <code>w</code> അതേ ഉള്ളിലെ വിവരണകൾ <code>srcset</code> ആട്രിബ്യൂട്ട്; അങ്ങനെ ചെയ്യുന്നത് സ്ഥാനാർത്ഥി പട്ടിക അസാധുവാക്കുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">പിക്സൽ ഡെൻസിറ്റി ഡിസ്ക്രിപ്റ്ററുകൾ (1x, 2x, 3x)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      സ്ഥിര-വീതിയുള്ള യുഐ ആസ്തികൾക്ക് <code>48&times;48</code> അവതാരം അല്ലെങ്കിൽ ലോഗോ, യുആർഎല്ലുകൾ ഇതുമായി ജോടിയാക്കുക <code>x</code> മൾട്ടിപ്ലയറുകൾ എതിർവശത്ത് <code>window.devicePixelRatio</code> (സൂക്ഷിക്കുക. <code>src</code> ലെഗസി ഫാൾബാക്ക് എന്ന നിലയിൽ):
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>&lt;img
+  src="/avatars/author-48.jpg"
+  srcset="/avatars/author-48.jpg 1x,
+          /avatars/author-96.jpg 2x,
+          /avatars/author-144.jpg 3x"
+  alt="Author portrait"
+  width="48" height="48" decoding="async"
+/&gt;</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">വീതി വിവരണങ്ങളും (ഡബ്ല്യു) വലുപ്പങ്ങളും കണക്കുകൂട്ടൽ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ദ്രാവക ഗ്രിഡുകളും ഹീറോ ബാനറുകളും വ്യൂപോർട്ടുകളിലുടനീളം വീതി മാറ്റുന്നു. വീതി വിവരണങ്ങൾ ഓരോ ഫയലുകളുടെയും ആന്തരിക പിക്സൽ വീതി പ്രഖ്യാപിക്കുന്നു (<code>800w</code> = 800പിഎക്സ്), അതേസമയം <code>sizes</code> മീഡിയ കണ്ടീഷൻ അനുസരിച്ച് പ്രീലോഡ് സ്കാനറിന് CSS സ്ലോട്ട് വീതി നൽകുന്നുഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>&lt;img
+  src="/media/camera-800.jpg"
+  srcset="/media/camera-400.jpg 400w,
+          /media/camera-800.jpg 800w,
+          /media/camera-1200.jpg 1200w,
+          /media/camera-1800.jpg 1800w"
+  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 720px"
+  alt="Mirrorless camera on desk"
+  width="1800" height="1200" fetchpriority="high"
+/&gt;</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ബ്രൌസറുകൾ വിജയിക്കുന്ന സ്ഥാനാർത്ഥിയെ നാല് ഘട്ടങ്ങളിലൂടെ പരിഹരിക്കുന്നുഃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>വിലയിരുത്തുക. <code>sizes</code> മുകളിൽ നിന്ന് താഴേക്ക്ഃ</strong> ആദ്യ പൊരുത്തപ്പെടുത്തൽ വ്യവസ്ഥ വിജയിക്കുന്നു. എ <code>390px</code> ഫോൺ പൊരുത്തങ്ങൾ <code>100vw</code> (<code>390px</code>); എ <code>900px</code> ടാബ്ലറ്റ് പൊരുത്തങ്ങൾ <code>50vw</code> (<code>450px</code>); ഡെസ്ക്ടോപ്പുകൾ തിരികെ വരുന്നു <code>720px</code>.</li>
+      <li><strong>ഡിപിആർ കൊണ്ട് ഗുണിക്കുകഃ</strong> എ. <code>3x</code> ഫോൺ ആവശ്യങ്ങൾ <code>390 &times; 3 = 1170</code> ഫിസിക്കൽ പിക്സലുകൾ, അതേസമയം a <code>1x</code> ഡെസ്ക്ടോപ്പ് മോണിറ്ററിന്റെ ആവശ്യങ്ങൾ <code>720</code> പിക്സലുകൾ.</li>
+      <li><strong>ഏറ്റവും ചെറുത് തിരഞ്ഞെടുക്കുക <code>w</code>:</strong> ടാർഗെറ്റ് പിക്സലുകളുമായി സ്ഥാനാർത്ഥികളെ താരതമ്യം ചെയ്യുന്നു, <code>800w</code> ജയത്തിൽ <code>1x</code> ഡെസ്ക്ടോപ്പും <code>1200w</code> ജയത്തിൽ <code>3x</code> ഫോൺ.</li>
+      <li><strong>കാഷെ, നെറ്റ്വർക്ക് നിയമങ്ങൾ പ്രയോഗിക്കുകഃ</strong> ഉണ്ടെങ്കിൽ <code>1800w</code> ഇതിനകം കാഷെ ചെയ്തിരിക്കുന്നു, ബ്രൌസറുകൾ അത് വീണ്ടും ഉപയോഗിക്കുന്നു; താഴെ <code>Save-Data: on</code>, അവർ ഒരു നിര താഴേക്ക് ഇറങ്ങിയേക്കാം.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      മടക്കിനു താഴെയുള്ള ചിത്രങ്ങൾക്ക് <code>loading="lazy"</code>ആധുനിക ബ്രൌസറുകളും പിന്തുണയ്ക്കുന്നു <code>sizes="auto"</code>മാനുവൽ ബ്രേക്ക് പോയിന്റുകൾ ആവശ്യപ്പെടുന്നതിനുപകരം ലേഔട്ട് ജ്യാമിതിക്കായി കാത്തിരിക്കുന്നു (എല്ലായ്പ്പോഴും ഉൾപ്പെടുന്നു) <code>width</code> ഒപ്പം <code>height</code>).
+    </p>
+  </section>
+
+  <section id="picture-element-art-direction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. പ്രാവീണ്യം <code>&lt;picture&gt;</code> കലാസംവിധാനത്തിനും ഫോർമാറ്റ് ഫോൾബാക്കുകൾക്കുമായി</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      അതേസമയം <code>srcset</code> അന്തിമ തിരഞ്ഞെടുപ്പ് ബ്രൌസർ ഹ്യൂറിസ്റ്റിക്സിലേക്ക് വിടുന്നു, <code>&lt;picture&gt;</code> നിർണ്ണായകവും നിയമങ്ങൾ അടിസ്ഥാനമാക്കിയുള്ളതുമായ ശാഖകൾ നൽകുന്നു. ബ്രൌസർ കുട്ടിയെ സ്കാൻ ചെയ്യുന്നു. <code>&lt;source&gt;</code> പ്രമാണ ക്രമത്തിലുള്ള ഘടകങ്ങൾ, തിരഞ്ഞെടുക്കുന്നു <strong>ആദ്യം</strong> ആ ഘടകം <code>media</code> അന്വേഷണവും <code>type</code> മൈം സ്ട്രിംഗ് പൊരുത്തപ്പെടുകയും ആ റിസോഴ്സ് അകത്തേക്ക് നൽകുകയും ചെയ്യുന്നു <code>&lt;img&gt;</code>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ബ്രേക്ക് പോയിന്റ് വിളകളും അളവുകളും ഉള്ള കലാസംവിധാനം</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      16: 9 വീതിയുള്ള ബാനറുകൾ പലപ്പോഴും മൊബൈൽ വിഷയങ്ങളെ നിയമവിരുദ്ധമാക്കുന്നു. മൊബൈൽ (4:5), ഡെസ്ക്ടോപ്പ് (16:9) എന്നിവയുടെ ജോഡി അകത്ത് വിളയുന്നു. <code>&lt;picture&gt;</code> വ്യക്തതയോടെ <code>width</code> ഒപ്പം <code>height</code> ഓരോന്നിലും <code>&lt;source&gt;</code> ബ്രേക്ക് പോയിന്റുകളിലുടനീളം ക്യുമുലേറ്റീവ് ലേഔട്ട് ഷിഫ്റ്റ് (സിഎൽഎസ്) തടയുന്നുഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>&lt;picture&gt;
+  &lt;source media="(max-width: 767px)" srcset="/hero-m-600.avif 600w, /hero-m-1200.avif 1200w" sizes="100vw" type="image/avif" width="1200" height="1500" /&gt;
+  &lt;source media="(max-width: 767px)" srcset="/hero-m-600.jpg 600w, /hero-m-1200.jpg 1200w" sizes="100vw" width="1200" height="1500" /&gt;
+  &lt;source srcset="/hero-d-1280.avif 1280w, /hero-d-2400.avif 2400w" sizes="100vw" type="image/avif" width="2400" height="1350" /&gt;
+  &lt;img src="/hero-d-1280.jpg" srcset="/hero-d-1280.jpg 1280w, /hero-d-2400.jpg 2400w" sizes="100vw" alt="Studio workspace" width="2400" height="1350" fetchpriority="high" /&gt;
+&lt;/picture&gt;</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">മൈം-ടൈപ്പ് നെഗോഷ്യേഷൻഃ എവിഐഎഫ്, വെബ്ബ്, ജെപിഇജി ഫോൾബാക്ക്സ്</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      സ്റ്റാക്ക് <code>type="image/avif"</code> ആദ്യം, <code>type="image/webp"</code> രണ്ടാമത്തേത്, ഒരു ജെ. പി. ഇ. ജി/പി. എൻ. ജി. <code>&lt;img&gt;</code> അവസാനത്തേത്. നമ്മുടെ ചിത്രത്തിൽ കാണിച്ചിരിക്കുന്നതുപോലെ <a href="/ml/blog/jpg-vs-png-vs-webp" style="color: #38bdf8;">ജെപിജി വേഴ്സസ് പിഎൻജി വേഴ്സസ് വെബ്പി ഗൈഡ്</a>ആധുനിക കോഡെക്കുകൾ പേലോഡുകൾ 25%-50% കൊണ്ട് ചുരുക്കുന്നു. അത് ഓർക്കുക <code>&lt;picture&gt;</code> നോ ബോക്സ് സെൽഫ്-കീപ്പ് റെൻഡർ ചെയ്യുന്നു <code>alt</code>, ക്ലാസുകൾ, കൂടാതെ <code>fetchpriority</code> അകത്ത് <code>&lt;img&gt;</code>.
+    </p>
+  </section>
+
+  <section id="srcset-vs-picture-comparison" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. താരതമ്യംഃ srcset ഉം &lt;ചിത്രം&gt; ഉം CSS ഇമേജ് സെറ്റും ()</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ടീമുകൾ പലപ്പോഴും എച്ച്. ടി. എം. എല്ലിനെ ആശയക്കുഴപ്പത്തിലാക്കുന്നു. <code>srcset</code>, <code>&lt;picture&gt;</code>, കൂടാതെ സി. എസ്. എസ്. <code>image-set()</code>ഓരോ യുഐ സ്ലോട്ടിനും ശരിയായ പ്രിമിറ്റീവ് തിരഞ്ഞെടുക്കാൻ ഈ സാങ്കേതിക താരതമ്യ മാട്രിക്സ് ഉപയോഗിക്കുകഃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 16px; margin-bottom: 16px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">മെക്കാനിസം</th>
+            <th style="padding: 13px 16px;">ബെസ്റ്റ് യൂസ് കേസ്</th>
+            <th style="padding: 13px 16px;">കലാസംവിധാനം</th>
+            <th style="padding: 13px 16px;">ഫോർമാറ്റ് ഫോൾബാക്ക്</th>
+            <th style="padding: 13px 16px;">സ്കാനർ മുൻകൂട്ടി ലോഡുചെയ്യുക</th>
+            <th style="padding: 13px 16px;">സംരക്ഷിക്കുക എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുക</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;"><code>&lt;img srcset sizes&gt;</code></td>
+            <td style="padding: 12px 16px;">ഒരേ വിള, ഒന്നിലധികം പിക്സൽ വീതികൾ</td>
+            <td style="padding: 12px 16px;">ഇല്ല (ബ്രൌസർ തീരുമാനിക്കുന്നു)</td>
+            <td style="padding: 12px 16px;">സിഡിഎൻ വഴി <code>Accept</code> തലക്കെട്ട്</td>
+            <td style="padding: 12px 16px;">അതെ (ഉടനടി)</td>
+            <td style="padding: 12px 16px;">സജീവമായി സൂക്ഷിക്കുന്നു <code>currentSrc</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;"><code>&lt;picture&gt;</code> + <code>&lt;source&gt;</code></td>
+            <td style="padding: 12px 16px;">ബ്രേക്ക്പോയിന്റ് വിളകൾ &amp; എവിഐഎഫ്/വെബ്ബ്</td>
+            <td style="padding: 12px 16px;">അതെ (കർശനമായി) <code>media</code>)</td>
+            <td style="padding: 12px 16px;">അതെ (<code>type</code> കാസ്കേഡ്)</td>
+            <td style="padding: 12px 16px;">അതെ (ഉടനടി)</td>
+            <td style="padding: 12px 16px;">സേവ്സ് പൊരുത്തപ്പെട്ടു <code>&lt;source&gt;</code></td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">സി. എസ്. എസ്. <code>image-set()</code></td>
+            <td style="padding: 12px 16px;">അലങ്കാര CSS പശ്ചാത്തലങ്ങൾ</td>
+            <td style="padding: 12px 16px;">വഴി <code>@media</code> നിയമങ്ങൾ</td>
+            <td style="padding: 12px 16px;">അതെ (<code>type()</code>)</td>
+            <td style="padding: 12px 16px;">ഇല്ല (സി. എസ്. എസ്. ഒ. എമ്മിനായി കാത്തിരിക്കുന്നു)</td>
+            <td style="padding: 12px 16px;">നേരിട്ട് സംരക്ഷിക്കാൻ കഴിയില്ല</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      റിസർവ് സിഎസ്എസ് <code>image-set()</code> അത്യാവശ്യമല്ലാത്ത അലങ്കാര ടെക്സ്ചറുകൾക്കോ സൂക്ഷ്മമായ പശ്ചാത്തല ഗ്രേഡിയന്റുകൾക്കോ കർശനമായി. പ്രാഥമിക ഉൽപ്പന്ന ഫോട്ടോകളോ ഹീറോ വിഷ്വലുകളോ സിഎസ്എസിൽ സ്ഥാപിക്കുന്നത് പ്രീലോഡ് കണ്ടെത്തലിനെ തടയുന്നു, എൽസിപി സ്കോറുകളെ തരംതാഴ്ത്തുന്നു, നേറ്റീവ് നീക്കം ചെയ്യുന്നു <code>alt</code> ആക്സസിബിലിറ്റി, കൂടാതെ സ്റ്റാൻഡേർഡ് ബ്രൌസറിനെ തടയുകയും മെനുകൾ പ്രവർത്തിക്കുന്നതിൽ നിന്ന് സംരക്ഷിക്കുകയും ചെയ്യുന്നു.
+    </p>
+  </section>
+
+  <section id="inspecting-extracting-full-size" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. എസ്. ആർ. സി. സെറ്റിൽ നിന്ന് പൂർണ്ണ വലുപ്പത്തിലുള്ള ആസ്തികൾ പരിശോധിക്കുകയും വേർതിരിച്ചെടുക്കുകയും ചെയ്യുക. <code>&lt;picture&gt;</code></h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഡിസൈനർമാർക്കും ക്യുഎ എഞ്ചിനീയർമാർക്കും ഗവേഷകർക്കും, <strong>പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ srcset ചിത്രം</strong> നടപ്പാക്കലുകൾ ഒരു സാധാരണ എക്സ്ട്രാക്ഷൻ ഘർഷണം സൃഷ്ടിക്കുന്നുഃ ഒരു ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ലാഭിക്കുന്നു <code>img.currentSrc</code>, ഇത് പലപ്പോഴും ഒരു ഇന്റർമീഡിയറ്റ് ആണ് <code>640w</code> അൺക്രോപ്പ്ഡ് എന്നതിന് പകരം വെബ്പി ഡെറിവേറ്റീവ് <code>2400w</code> മാർക്ക്അപ്പിനുള്ളിൽ ഇരിക്കുന്ന ജെപിഇജി മാസ്റ്റർ.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">സജീവമായ ഉദ്യോഗാർത്ഥികളും പാഴ്സ് കോമകളും ദേവ്ടൂളുകളിൽ സുരക്ഷിതമായി ഓഡിറ്റ് ചെയ്യുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ഇഷ്ടാനുസൃത സ്ക്രാപ്പറുകൾ എഴുതുമ്പോൾ ഒരു സൂക്ഷ്മമായ കെണി വിളിക്കുന്നു <code>srcset.split(',')</code>ക്ലൌഡിനറി, ക്ലൌഡ്ഫ്ലെയർ ഇമേജ് റീസൈസിംഗ്, ഇമ്ജിക്സ് തുടങ്ങിയ ഇമേജ് സിഡിഎൻകൾ യുആർഎൽ പരിവർത്തന പാതകളിൽ നേരിട്ട് കോമകളെ ഉൾച്ചേർക്കുന്നു (ഉദാഹരണത്തിന്, <code>/w_1200,q_auto,f_auto/photo.jpg 1200w</code>), അതിനാൽ നിഷ്കളങ്കമായ കോമാ വിഭജനം ഓരോ യു. ആർ. എല്ലിനെയും ദുഷിപ്പിക്കുന്നു. പകരം, യു. ആർ. എൽ-പ്ലസ്-ഡിസ്ക്രിപ്റ്റർ ജോഡികളെ വൃത്തിയായി പൊരുത്തപ്പെടുത്തുക അല്ലെങ്കിൽ സജീവമായ ഡി. ഒ. എം ഘടകങ്ങൾ ഈ ഡെവ്ടൂൾസ് കൺസോൾ സ്നിപ്പെറ്റുമായി ഓഡിറ്റ് ചെയ്യുകഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>const parseSrcset = (val = '') =&gt;
+  [...val.matchAll(/(S+)s+(d+w|d+(?:.d+)?x)(?=,|s*$)/g)]
+    .map(([, url, desc]) =&gt; ({ url, desc, score: parseFloat(desc) || 0 }))
+    .sort((a, b) =&gt; b.score - a.score);
+
+const audit = [...document.querySelectorAll('img')].map(img =&gt; {
+  const pic = img.closest('picture');
+  const allCandidates = [
+    ...parseSrcset(img.srcset || img.getAttribute('data-srcset') || ''),
+    ...(pic ? [...pic.querySelectorAll('source')].flatMap(s =&gt; parseSrcset(s.srcset)) : [])
+  ].sort((a, b) =&gt; b.score - a.score);
+
+  return {
+    activeSrc: img.currentSrc || img.src,
+    natural: img.naturalWidth + 'x' + img.naturalHeight,
+    rendered: img.clientWidth + 'x' + img.clientHeight,
+    highestCandidate: allCandidates[0]?.url || img.src
+  };
+});
+console.table(audit);</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      താരതമ്യം ചെയ്യുന്നു. <code>natural</code> എതിർത്ത് <code>rendered</code> തകർന്നത് ഉടൻ തുറന്നുകാട്ടുന്നു <code>sizes</code> നിയമങ്ങൾഃ ഉണ്ടെങ്കിൽ <code>naturalWidth</code> അതിനെക്കാൾ ചെറുതാണ് <code>clientWidth * devicePixelRatio</code>, പേജ് മങ്ങിയ അപ്സ്കെയിൽ ചെയ്ത ലഘുചിത്രങ്ങൾ നൽകുന്നു. ഏറ്റവും ഉയർന്ന കാൻഡിഡേറ്റ് ഇപ്പോഴും വീതിയുടെ പാരാമീറ്ററുകൾ വഹിക്കുന്നുണ്ടെങ്കിൽ <code>?w=1200</code>, നിങ്ങൾക്ക് പലപ്പോഴും ഞങ്ങളുടെ സെയിൽ ഉപയോഗിച്ച് അൺസെയിൽ ചെയ്ത മാസ്റ്റർ അൺലോക്ക് ചെയ്യാൻ കഴിയും <a href="/ml/blog/image-cdn-url-parameters" style="color: #38bdf8;">ഇമേജ് സിഡിഎൻ യുആർഎൽ പാരാമീറ്ററുകൾ റഫറൻസ്</a> ഒപ്പം <a href="/ml/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">പൂർണ്ണ വലുപ്പത്തിലുള്ള ഇമേജ് എക്സ്ട്രാക്ഷൻ ഗൈഡ്</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">സിഡിഎൻ ഉള്ളടക്ക ചർച്ചയും ബൾക്ക് എക്സ്പോർട്ടും imagedownloader.org ഉപയോഗിച്ച് പരിശോധിക്കുക</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      നിരവധി സിഡിഎൻകൾ ബൈപാസ് ചെയ്യുന്നു. <code>&lt;picture&gt;</code> മൊത്തത്തിൽ ടാഗുകൾ നൽകുകയും എവിഐഎഫ് അല്ലെങ്കിൽ വെബ്പിയെ സുതാര്യമായി സേവിക്കുകയും ചെയ്യുന്നു <code>.jpg</code> ബ്രൌസർ അയയ്ക്കുമ്പോഴെല്ലാം യു. ആർ. എൽ. <code>Accept: image/avif,image/webp,*/*</code>കമാൻഡ് ലൈനിൽ നിന്നുള്ള രണ്ട് പ്രതികരണങ്ങളും പരിശോധിക്കുക <code>curl</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -sI -H "Accept: image/avif,image/webp,*/*" "https://example.com/media/camera-1800.jpg" | grep -iE "content-type|vary|content-length"
+curl -sI -H "Accept: image/jpeg,image/png,*/*" "https://example.com/media/camera-1800.jpg" | grep -iE "content-type|vary|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      മൾട്ടി-ഇമേജ് പേജുകൾക്കും ഇ-കൊമേഴ്സ് ഗാലറികൾക്കും, കൺസോൾ സ്ക്രിപ്റ്റുകൾ സ്വമേധയാ പ്രവർത്തിപ്പിക്കുന്നത് മന്ദഗതിയിലാണ്. ഏതെങ്കിലും പൊതു യു. ആർ. എൽ. അതിൽ ഒട്ടിക്കുക. <a href="/ml/image-downloader" style="color: #38bdf8;">ഓൺലൈൻ ഇമേജ് ഡൌൺലോഡർ</a> അതിൽ <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>, അല്ലെങ്കിൽ ഞങ്ങളെ ഇൻസ്റ്റാൾ ചെയ്യുക <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് ആഡൺ</a> ആധികാരികമായതോ അനന്തമായതോ ആയ സ്ക്രോൾ ടാബുകൾ പരിശോധിക്കാൻ. രണ്ടും യാന്ത്രികമായി കോമാ-സേഫ് പാഴ്സ് ചെയ്യുന്നു <code>srcset</code> പട്ടികകൾ, <code>&lt;picture&gt;</code> ഉറവിടങ്ങളും അലസമായ-ലോഡ് ആട്രിബ്യൂട്ടുകളും, പിക്സൽ അളവുകൾ അനുസരിച്ച് ചെറിയ ഐക്കണുകൾ ഫിൽട്ടർ ചെയ്യുകയും ശുദ്ധമായ സിപ്പ് ആർക്കൈവുകൾ കയറ്റുമതി ചെയ്യുകയും ചെയ്യുന്നു-ഉയർന്ന ബാച്ച് പരിധികൾ ലഭ്യമാണ് <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയം</a>.
+    </p>
+  </section>
+
+  <section id="common-pitfalls-troubleshooting" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. സാധാരണ പിഴവുകൾ, സി. എൽ. എസ്. പിഴവുകൾ, പ്രശ്നപരിഹാരം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പരിചയസമ്പന്നരായ എഞ്ചിനീയറിംഗ് ടീമുകൾ പോലും ഷിപ്പിംഗ് സമയത്ത് സൂക്ഷ്മമായ റിഗ്രഷനുകൾ നേരിടുന്നു <strong>പ്രതികരിക്കുന്ന ചിത്രങ്ങൾ, എസ്. ആർ. സി. സെറ്റ്, ചിത്രം</strong> ഉൽപ്പാദനത്തിലെ ഘടകങ്ങൾ. ഈ അഞ്ച് സാധാരണ പിഴവുകൾക്കെതിരെ നിങ്ങളുടെ ടെംപ്ലേറ്റുകൾ പരിശോധിക്കുകഃ
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">പ്രോ ടിപ്പ്ഃ ഡബ്ല്യു ഡിസ്ക്രിപ്റ്ററുകൾ ഉപയോഗിക്കുമ്പോൾ ഒരിക്കലും വലുപ്പങ്ങൾ ഒഴിവാക്കരുത്</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        നിങ്ങൾ വിതരണം ചെയ്യുകയാണെങ്കിൽ <code>w</code> ഒരു ഇല്ലാതെ വിവരണകൾ <code>sizes</code> ആട്രിബ്യൂട്ട്, ബ്രൌസറുകൾ സ്ഥിരസ്ഥിതിയായി <code>sizes="100vw"</code>ഒരു 1440 പിഎക്സ് കണ്ടെയ്നറിനുള്ളിലെ 4-കോളം ഉൽപ്പന്ന ഗ്രിഡിൽ, ഓരോ 320 പിഎക്സ് ലഘുചിത്ര കാർഡും ആവശ്യമുള്ളതിനേക്കാൾ 1440 പിഎക്സ് വ്യൂപോർട്ട് ഡൌൺലോഡ് ചെയ്യുന്ന 3x മുതൽ 4x വരെ കൂടുതൽ ഇമേജ് ബൈറ്റുകൾ വ്യാപിപ്പിക്കുന്നതായി നടിക്കുന്നു.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>തിരിഞ്ഞുനോക്കി. <code>&lt;source&gt;</code> ഓർഡർ ചെയ്യുക <code>&lt;picture&gt;</code>:</strong> ഉപാധികളില്ലാതെ സ്ഥാപിക്കുക <code>&lt;source&gt;</code> അല്ലെങ്കിൽ <code>image/webp</code> മുകളിലുള്ള എൻട്രി <code>image/avif</code> എവിഐഎഫ് ഒരിക്കലും ലോഡ് ചെയ്യാതിരിക്കാൻ കാസ്കേഡ് ഷോർട്ട് സർക്യൂട്ട് ചെയ്യുന്നു.</li>
+      <li><strong>കാണാതായവർ. <code>width</code> ഒപ്പം <code>height</code> അതിൽ <code>&lt;source&gt;</code> ഘടകങ്ങൾഃ</strong> മൊബൈൽ വിളകൾ 4:5 ഉം ഡെസ്ക്ടോപ്പ് വിളകൾ 16:9 ഉം ആയിരിക്കുമ്പോൾ, ഡെസ്ക്ടോപ്പ് അളവുകൾ മാത്രം സ്ഥാപിക്കുന്നു <code>&lt;img&gt;</code> ഓരോ തവണയും മൊബൈൽ ക്യുമുലേറ്റീവ് ലേഔട്ട് ഷിഫ്റ്റിന് കാരണമാകുന്നു <code>&lt;source&gt;</code> അതിന്റേതായ ആന്തരിക അളവുകൾ പ്രഖ്യാപിക്കുന്നു.</li>
+      <li><strong>അലസമായി ലോഡുചെയ്യുന്ന എൽസിപി ഹീറോ ചിത്രങ്ങൾ <code>data-srcset</code>:</strong> യഥാർത്ഥ സ്ഥാനാർത്ഥികളെ മറച്ചുവെക്കുന്നു <code>data-srcset</code> പ്രീലോഡ് സ്കാനർ തടയുകയും എൽ. സി. പിയെ വേദനിപ്പിക്കുകയും ചെയ്യുന്നു; നേറ്റീവ് ഉപയോഗിക്കുക <code>srcset</code> കൂടെ <code>fetchpriority="high"</code> ഇരട്ടകൾക്ക് മുകളിലുള്ള നായകർക്കായി.</li>
+      <li><strong>കാണാതായവർ. <code>Vary: Accept</code> ഡൈനാമിക് സിഡിഎൻ കാഷെകളിൽഃ</strong> നിങ്ങളുടെ ഉത്ഭവം വെബ്പിക്കോ എവിഐഎഫിനോ സേവനം നൽകുന്നുണ്ടെങ്കിൽ <code>.jpg</code> മടങ്ങാതെ എൻഡ് പോയിൻ്റ് <code>Vary: Accept</code>ഇന്റർമീഡിയറ്റ് കാഷുകൾ സഫാരി അല്ലെങ്കിൽ ജെപിഇജി അഭ്യർത്ഥിച്ച ലെഗസി ക്ലയന്റുകൾക്ക് എവിഐഎഫ് ബൈറ്റുകൾ നൽകിയേക്കാം.</li>
+      <li><strong>ബ്രൌസർ കാഷെ ഉപയോഗിച്ച് പ്രതികരിക്കുന്ന ബ്രേക്ക്പോയിന്റുകൾ പരീക്ഷിക്കുന്നത് പ്രവർത്തനക്ഷമമാക്കിഃ</strong> ഡെവ്ടൂളുകൾ 1440പിഎക്സിൽ നിന്ന് 375പിഎക്സിലേക്ക് ചുരുങ്ങുന്നത് അപൂർവ്വമായി ചെറുതാകാൻ കാരണമാകുന്നു. <code>srcset</code> കിട്ടുന്നില്ലെങ്കിൽ <strong>കാഷെ അപ്രാപ്തമാക്കുക</strong> ബ്രൌസറുകൾ ഇതിനകം കാഷെ ചെയ്ത ഉയർന്ന റെസല്യൂഷൻ വേരിയന്റുകൾ സമർത്ഥമായി വീണ്ടും ഉപയോഗിക്കുന്നതിനാൽ നെറ്റ്വർക്ക് പാനലിൽ ഇത് പരിശോധിക്കുന്നു.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>പ്രതികരിക്കുന്ന ചിത്രങ്ങളിലെ എസ്ആർസിസെറ്റും ചിത്ര ഘടകവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?</summary>
+        <p>ഒരേ വിള നിലനിർത്തുമ്പോൾ വ്യൂപോർട്ടിനും ഡിപിആറിനും ഏറ്റവും മികച്ച വീതി തിരഞ്ഞെടുക്കാൻ ബ്രൌസറിനെ അനുവദിക്കുന്ന റെസല്യൂഷൻ സ്വിച്ചിംഗിനായി ഒരു ഐഎംജി ടാഗിൽ എസ്ആർസിസെറ്റും വലുപ്പങ്ങളും ഉപയോഗിക്കുക. ആർട്ട് ദിശയ്ക്കായി ചിത്രം ഉപയോഗിക്കുക (ബ്രേക്ക്പോയിന്റുകളിലുടനീളം വിളകൾ മാറ്റുക) അല്ലെങ്കിൽ ഫോർമാറ്റ് ഫോൾബാക്ക് (എവിഐഎഫും വെബ്പിയും ജെപിഇജിയിലേക്ക്) ഉപയോഗിക്കുക.</p>
+      </details>
+      
+      <details>
+        <summary>എന്തുകൊണ്ടാണ് ബ്രൌസർ ചിലപ്പോൾ ഡെവ്ടൂൾസിലെ എന്റെ ചെറിയ എസ്ആർസിസെറ്റ് കാൻഡിഡേറ്റിനെ അവഗണിക്കുന്നത്?</summary>
+        <p>ബ്രൌസറുകൾ സ്ലോട്ട് വീതിയെ ഡിവൈസ് പിക്സൽ അനുപാതം (ഡിപിആർ) കൊണ്ട് ഗുണിക്കുന്നു, അതിനാൽ ഒരു 2x ഡിസ്പ്ലേയിലെ 400പിഎക്സ് സിഎസ്എസ് സ്ലോട്ടിന് കുറഞ്ഞത് ഒരു 800ഡബ്ല്യു ഫയൽ ആവശ്യമാണ്. ഒരു വലിയ കാൻഡിഡേറ്റ് (1600ഡബ്ല്യു പോലെ) ഇതിനകം എച്ച്ടിടിപി കാഷെയിൽ ഉണ്ടെങ്കിൽ, ബ്രൌസറുകൾ ചെറിയ വലിപ്പം ഡൌൺലോഡ് ചെയ്യുന്നതിനുപകരം അത് വീണ്ടും ഉപയോഗിക്കുന്നു.</p>
+      </details>
+      
+      <details>
+        <summary>എനിക്ക് ഒരേ എസ്ആർസിസെറ്റ് ആട്രിബ്യൂട്ടിനുള്ളിൽ വീതി വിവരണകൾ (ഡബ്ല്യു), സാന്ദ്രത വിവരണകൾ (എക്സ്) എന്നിവ കലർത്താൻ കഴിയുമോ?</summary>
+        <p>ഇല്ല. ഒരു എസ്ആർസിസെറ്റ് മൂല്യത്തിൽ ഡബ്ല്യു, എക്സ് ഡിസ്ക്രിപ്റ്ററുകൾ കലർത്തുന്നത് എച്ച്ടിഎംഎൽ സ്പെക്ക് വിലക്കുന്നു. നിങ്ങൾ ഡബ്ല്യു ഡിസ്ക്രിപ്റ്ററുകൾ ഉപയോഗിക്കുമ്പോഴെല്ലാം, ബ്രൌസറിന് ലേഔട്ട് വീതി അറിയാൻ ഒരു സൈസ് ആട്രിബ്യൂട്ട് (അല്ലെങ്കിൽ വലുപ്പങ്ങൾ = "ഓട്ടോ" ലോഡിംഗ് = "ലേസി") നൽകുക.</p>
+      </details>
+      
+      <details>
+        <summary>ഒരു ചിത്ര ടാഗിനുള്ളിലെ ഉറവിട ഘടകങ്ങളുടെ ക്രമം പ്രധാനമാണോ?</summary>
+        <p>അതെ, മൂല്യനിർണ്ണയം കർശനമായി ഫസ്റ്റ്-മാച്ച്-വിൻസ് ആണ്. ഏറ്റവും പുതിയ കോഡെക് (ടൈപ്പ് = "ഇമേജ്/അവിഫ്") അല്ലെങ്കിൽ ഏറ്റവും കർശനമായ മീഡിയ ക്വറി ആദ്യം സ്ഥാപിക്കുക, തുടർന്ന് വെബ്പിയും വിശാലമായ ബ്രേക്ക് പോയിന്റുകളും, ചുവടെ നിർബന്ധിത ഐഎംജി ഫോൾബാക്ക്.</p>
+      </details>
+      
+      <details>
+        <summary>പ്രതികരിക്കുന്ന പേജിലെ സേവ് ഇമേജ് എന്നതിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുന്നത് ഒരു ചെറിയ അല്ലെങ്കിൽ വെബ്പി ഫയൽ ഡൌൺലോഡ് ചെയ്യുന്നത് എന്തുകൊണ്ട്?</summary>
+        <p>ഒരു ഇമേജ് സേവ് ചെയ്യുന്നത് നിങ്ങളുടെ നിലവിലെ വ്യൂപോർട്ടിനും ആക്സെപ്റ്റ് ഹെഡറിനും വേണ്ടി തിരഞ്ഞെടുത്ത img.currentSrc-the കാൻഡിഡേറ്റ് ഡൌൺലോഡ് ചെയ്യുന്നു. പൂർണ്ണ വലുപ്പത്തിലുള്ള ജെപിഇജി അല്ലെങ്കിൽ പിഎൻജി ഒറിജിനലുകൾ വലിയ എസ്ആർസിസെറ്റ് ഡിസ്ക്രിപ്റ്ററുകളിലോ ഫോൾബാക്ക് ടാഗുകളിലോ ഇരിക്കുന്നു, അത് imagedownloader.org യാന്ത്രികമായി എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നു.</p>
+      </details>
+      
+      <details>
+        <summary>ആധുനിക ബ്രൌസറുകളിൽ വലുപ്പങ്ങൾ = "ഓട്ടോ" ലോഡിംഗ് = "അലസമായി" എങ്ങനെ പ്രവർത്തിക്കുന്നു?</summary>
+        <p>ഒരു ഐഎംജി ലോഡിംഗ് = "അലസൻ", വലുപ്പങ്ങൾ = "ഓട്ടോ" എന്നിവ ഉപയോഗിക്കുമ്പോൾ, ലേഔട്ട് ജ്യാമിതി റെൻഡർ ചെയ്ത വീതി കണക്കാക്കുന്നതുവരെ ബ്രൌസറുകൾ ഇമേജ് സെലക്ഷൻ മാറ്റിവയ്ക്കുന്നു. ക്യുമുലേറ്റീവ് ലേഔട്ട് ഷിഫ്റ്റ് തടയുന്നതിന് എല്ലായ്പ്പോഴും വീതിയും ഉയരവും ആട്രിബ്യൂട്ടുകൾ സജ്ജമാക്കുക.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

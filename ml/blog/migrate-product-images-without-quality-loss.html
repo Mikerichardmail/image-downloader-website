@@ -299,7 +299,7 @@
 
     <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ടയർ എഃ ഒറിജിൻ സ്റ്റോറേജ് &amp; അഡ്മിൻ എപിഐ കയറ്റുമതി</h3>
     <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
-      <li><strong>ഷോപ്പിഫൈഃ</strong> അഡ്മിൻ ഗ്രാഫ്ക്യുഎല്ലിനോട് ചോദിക്കുക (<code>MediaImage.image.url</code> ആർഗ്യുമെന്റുകൾ പരിവർത്തനം ചെയ്യാതെ) അല്ലെങ്കിൽ സിഡിഎൻ സ്ട്രിപ്പ് ചെയ്യുക CSV കയറ്റുമതിയിൽ നിന്നുള്ള ഫ്ലാഗുകളുടെ വലുപ്പം മാറ്റുക <a href="/blog/shopify-image-backup-guide" style="color: #38bdf8;">ഷോപ്പിഫൈ ഇമേജ് ബാക്കപ്പ് ഗൈഡ്</a>.</li>
+      <li><strong>ഷോപ്പിഫൈഃ</strong> അഡ്മിൻ ഗ്രാഫ്ക്യുഎല്ലിനോട് ചോദിക്കുക (<code>MediaImage.image.url</code> ആർഗ്യുമെന്റുകൾ പരിവർത്തനം ചെയ്യാതെ) അല്ലെങ്കിൽ സിഡിഎൻ സ്ട്രിപ്പ് ചെയ്യുക CSV കയറ്റുമതിയിൽ നിന്നുള്ള ഫ്ലാഗുകളുടെ വലുപ്പം മാറ്റുക <a href="/ml/blog/shopify-image-backup-guide" style="color: #38bdf8;">ഷോപ്പിഫൈ ഇമേജ് ബാക്കപ്പ് ഗൈഡ്</a>.</li>
       <li><strong>വൂ കൊമേഴ്സ്/വേർഡ്പ്രസ്സ്ഃ</strong> സമന്വയിപ്പിക്കുക <code>wp-content/uploads/</code> വഴി <code>rsync</code>, ജനറേറ്റുചെയ്ത ലഘുചിത്ര പൊരുത്തപ്പെടുത്തൽ ഒഴികെ <code>-[0-9]+x[0-9]+\.(jpg|png|webp)$</code>ഇതിൽ അവസാനിക്കുന്ന ഫയലുകൾക്ക് <code>-scaled.jpg</code> (വേർഡ്പ്രസ്സിൻറെ 2560പിഎക്സ് ക്യാപ്), ഡിസ്കിൽ ഉള്ളപ്പോൾ സീൽ ചെയ്യാത്ത സഹോദരങ്ങളുടെ ഫയൽ എടുക്കുക.</li>
       <li><strong>മാഗെൻ്റോ 2/ഓപ്പൺകാർട്ട്ഃ</strong> ആർക്കൈവ് <code>pub/media/catalog/product/</code> ഒഴിവാക്കുമ്പോൾ <code>pub/media/catalog/product/cache/</code>, ഇത് പുനർരൂപകൽപ്പന ചെയ്തതും വാട്ടർമാർക്ക് ചെയ്തതുമായ ഡെറിവേറ്റീവുകൾ കൈവശം വയ്ക്കുന്നു.</li>
     </ul>
@@ -451,7 +451,7 @@ add_filter('big_image_size_threshold', fn() =&gt; 4096);</code></pre>
   <section id="post-migration-qa-verification" style="margin-bottom: 40px;">
     <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ഘട്ടം 4: ഓട്ടോമേറ്റഡ് വെരിഫിക്കേഷൻ, റീഡയറക്ട്, സിഡിഎൻ കാഷെ ചെക്കുകൾ</h2>
     <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
-      ഒരു പിടി പേജുകൾ സ്പോട്ട് ചെക്ക് ചെയ്യുന്നത് ലോംഗ്-ടെയിൽ എസ്. കെ. യുവുകളിൽ നിശബ്ദമായ ഡൌൺസ്കെയിലിംഗ് നഷ്ടപ്പെടുത്തുന്നു. സ്റ്റേജിംഗിന് എതിരെ ഒരു ഓട്ടോമേറ്റഡ് പിക്സൽ-ആൻഡ്-ഹെഡർ ഓഡിറ്റ് നടത്തുകയും ഞങ്ങളുടെ വെബ്സൈറ്റ് പൂർത്തിയാക്കുകയും ചെയ്യുക. <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">വെബ്സൈറ്റ് മൈഗ്രേഷൻ ഇമേജ് ക്യുഎ ചെക്ക്ലിസ്റ്റ്</a> ഡിഎൻഎസ് ഫ്ലിപ്പുചെയ്യുന്നതിന് മുമ്പ്.
+      ഒരു പിടി പേജുകൾ സ്പോട്ട് ചെക്ക് ചെയ്യുന്നത് ലോംഗ്-ടെയിൽ എസ്. കെ. യുവുകളിൽ നിശബ്ദമായ ഡൌൺസ്കെയിലിംഗ് നഷ്ടപ്പെടുത്തുന്നു. സ്റ്റേജിംഗിന് എതിരെ ഒരു ഓട്ടോമേറ്റഡ് പിക്സൽ-ആൻഡ്-ഹെഡർ ഓഡിറ്റ് നടത്തുകയും ഞങ്ങളുടെ വെബ്സൈറ്റ് പൂർത്തിയാക്കുകയും ചെയ്യുക. <a href="/ml/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">വെബ്സൈറ്റ് മൈഗ്രേഷൻ ഇമേജ് ക്യുഎ ചെക്ക്ലിസ്റ്റ്</a> ഡിഎൻഎസ് ഫ്ലിപ്പുചെയ്യുന്നതിന് മുമ്പ്.
     </p>
     <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>node -e "
 import('sharp').then(async ({ default: sharp }) =&gt; {

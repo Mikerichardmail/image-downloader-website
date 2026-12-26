@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Malayalam (ml) | status: needs_review | humanReviewed: false -->
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാം (ഫുൾ-റെസല്യൂഷൻ ഗൈഡ്) | imagedownloader.org</title>
+  <meta name="description" content="- WxH,-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്തുകൊണ്ട് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാമെന്ന് മനസിലാക്കുക, REST API-കൾ അന്വേഷിക്കുക, ഫയലുകൾ പരിശോധിക്കുക. ഇന്ന് ഞങ്ങളുടെ സൌജന്യ ഉപകരണം പരീക്ഷിക്കുക." />
+  <meta name="keywords" content="യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക, വേർഡ്പ്രസ്സ് ഫുൾ സൈസ് ഇമേജ് യുആർഎൽ, സ്കെയിൽ ചെയ്ത സഫിക്സ് വേർഡ്പ്രസ്സ് നീക്കം ചെയ്യുക, ഡബ്ല്യുപി-ഉള്ളടക്കം യഥാർത്ഥ ചിത്രം അപ്ലോഡ് ചെയ്യുന്നു, വേർഡ്പ്രസ്സ് റെസ്റ്റ് എപിഐ മീഡിയ" />
+  <link rel="canonical" href="https://imagedownloader.org/ml/blog/recover-original-wordpress-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാം (ഫുൾ റെസല്യൂഷൻ ഗൈഡ്)" />
+  <meta property="og:description" content="- WxH,-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്തുകൊണ്ട് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാമെന്ന് മനസിലാക്കുക, REST API-കൾ അന്വേഷിക്കുക, ഫയലുകൾ പരിശോധിക്കുക. ഇന്ന് ഞങ്ങളുടെ സൌജന്യ ഉപകരണം പരീക്ഷിക്കുക." />
+  <meta property="og:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ml/blog/recover-original-wordpress-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാം (ഫുൾ റെസല്യൂഷൻ ഗൈഡ്)" />
+  <meta name="twitter:description" content="- WxH,-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്തുകൊണ്ട് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാമെന്ന് മനസിലാക്കുക, REST API-കൾ അന്വേഷിക്കുക, ഫയലുകൾ പരിശോധിക്കുക. ഇന്ന് ഞങ്ങളുടെ സൌജന്യ ഉപകരണം പരീക്ഷിക്കുക." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "വീട്",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ബ്ലോഗ്",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക",
+        "item": "https://imagedownloader.org/blog/recover-original-wordpress-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാം (ഫുൾ റെസല്യൂഷൻ ഗൈഡ്)",
+    "description": "- WxH,-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്തുകൊണ്ട് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാമെന്ന് മനസിലാക്കുക, REST API-കൾ അന്വേഷിക്കുക, ഫയലുകൾ പരിശോധിക്കുക. ഇന്ന് ഞങ്ങളുടെ സൌജന്യ ഉപകരണം പരീക്ഷിക്കുക.",
+    "image": "https://imagedownloader.org/og/recover-original-wordpress-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ml/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ എങ്ങനെ വീണ്ടെടുക്കാം",
+    "description": "യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ വീണ്ടെടുക്കുന്നതിനുള്ള ഘട്ടം ഘട്ടമായുള്ള സാങ്കേതിക ഗൈഡ്-WxH,-സ്കെയിൽ ചെയ്ത സഫിക്സുകൾ നീക്കം ചെയ്യുക, സിഡിഎൻകൾ അഴിച്ചുവിടുക, WP REST API അന്വേഷിക്കുക, WP-CLI വഴി കയറ്റുമതി ചെയ്യുക.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "എഡ്ജ് സിഡിഎൻ, ഒപ്റ്റിമൈസർ യുആർഎല്ലുകൾ എന്നിവ അൺവ്രാപ്പ് ചെയ്യുക",
+        "text": "ജെറ്റ്പാക്ക് ഫോട്ടോൺ പ്രിഫിക്സുകൾ (i0.wp.com), ക്ലൌഡ്ഫ്ലെയർ/cdn-cgi/ഇമേജ്/സെഗ്മെന്റുകൾ, ഷോർട്ട് പിക്സൽ/സ്പായ്/പാതകൾ, ട്രെയ്ലിംഗ്. വെബ് എക്സ്റ്റെൻഷനുകൾ എന്നിവ നീക്കം ചെയ്യുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "വേർഡ്പ്രസ്സ് അളവുകളും-സ്കെയിൽ ചെയ്ത സഫിക്സുകളും സ്ട്രിപ്പ് ചെയ്യുക",
+        "text": "- 1 പോലുള്ള കൂട്ടിയിടി കൌണ്ടറുകൾ സൂക്ഷിക്കുമ്പോൾ ഫയൽ വിപുലീകരണത്തിന് മുമ്പുള്ള ട്രെയിലിംഗ്-WxH അളവുകൾ,-സ്കെയിൽഡ്,-റോട്ടേറ്റഡ് അല്ലെങ്കിൽ-e എപോച്ച് എഡിറ്റർ ടാഗുകൾ ഇല്ലാതാക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "വേർഡ്പ്രസ്സ് റെസ്റ്റ് എപിഐ അല്ലെങ്കിൽ സെർവർ പോസ്റ്റ്മെറ്റയെ ചോദ്യം ചെയ്യുക",
+        "text": "പൊതു സൈറ്റുകളിൽ media_details.original_image-നായി/WP-JSN/WP/v2/മീഡിയ പരിശോധിക്കുക, അല്ലെങ്കിൽ നിങ്ങൾക്ക് സെർവർ ആക്സസ് ഉള്ളപ്പോൾ WP-CLI വഴി WP _ Get _ Original _ ഇമേജ് _ പാത്ത് () പ്രവർത്തിപ്പിക്കുക."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "എച്ച്ടിടിപി തലക്കെട്ടുകളും ബൾക്ക് എക്സ്പോർട്ടും പരിശോധിക്കുക",
+        "text": "എച്ച്ടിടിപി 200, ഇമേജ്/* കണ്ടന്റ്-ടൈപ്പ്, വലിയ ബൈറ്റ് സൈസ് എന്നിവ സ്ഥിരീകരിക്കുന്നതിന് എച്ച്ടിടിപി ഹെഡ് ചെക്കുകൾ പ്രവർത്തിപ്പിക്കുക, അല്ലെങ്കിൽ പൂർണ്ണ-റെസല്യൂഷൻ ഗാലറികൾ സിപ്പായി ഫിൽട്ടർ ചെയ്യാനും ഡൌൺലോഡ് ചെയ്യാനും imagedownloader.org എക്സ്റ്റെൻഷനുകൾ ഉപയോഗിക്കുക."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ലഘുചിത്ര യു. ആർ. എല്ലിൽ നിന്ന് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ എനിക്ക് എങ്ങനെ വീണ്ടെടുക്കാനാകും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഫയൽ എക്സ്റ്റെൻഷന് തൊട്ടുമുമ്പ്-300x200 അല്ലെങ്കിൽ-1024x683 പോലുള്ള ട്രെയിലിംഗ് ഡൈമെൻഷൻ സഫിക്സ് നീക്കം ചെയ്യുക. തത്ഫലമായുണ്ടാകുന്ന ഫയലിന്റെ പേര് ഇപ്പോഴും-സ്കെയിലിൽ അവസാനിക്കുകയാണെങ്കിൽ, ഒറിജിൻ സെർവറിൽ നിന്ന് പൂർണ്ണമായി അൺക്രോപ്പ് ചെയ്ത അപ്ലോഡ് അഭ്യർത്ഥിക്കാൻ-സ്കെയിലും നീക്കം ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "'-സ്കെയിൽ'നീക്കം ചെയ്യുന്നത് ചിലപ്പോൾ'404 നോട്ട് ഫൌണ്ട്'പിശക് നൽകുന്നത് എന്തുകൊണ്ട്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "വേർഡ്പ്രസ്സ് 5.3 +-സ്കെയിൽഡ് ഡെറിവേറ്റീവിനൊപ്പം അൺസെയിൽഡ് മാസ്റ്ററെ സ്ഥിരസ്ഥിതിയായി നിലനിർത്തുമ്പോൾ, ഇംസാനിറ്റി അല്ലെങ്കിൽ ഹോസ്റ്റ് ക്ലീൻഅപ്പ് സ്ക്രിപ്റ്റുകൾ പോലുള്ള ഡിസ്ക്-സേവിംഗ് പ്ലഗിനുകൾ പലപ്പോഴും യഥാർത്ഥ അപ്ലോഡ് ഇല്ലാതാക്കുന്നു. അങ്ങനെയാണെങ്കിൽ, സെർവറിൽ ഒപ്റ്റിമൈസർ ബാക്കപ്പ് നിലവിലില്ലെങ്കിൽ-സ്കെയിൽഡ് 2560പിഎക്സ് ഫയലാണ് ഇപ്പോഴും ഹോസ്റ്റുചെയ്തിരിക്കുന്ന ഏറ്റവും ഉയർന്ന റെസല്യൂഷൻ."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ജെറ്റ്പാക്ക് അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ യുആർഎൽ പരിഷ്ക്കരിക്കുമ്പോൾ എനിക്ക് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ എങ്ങനെ കണ്ടെത്താനാകും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "പ്രോക്സി പ്രിഫിക്സുകളായ https://i0.wp.com/ സ്ട്രിപ്പ് ചെയ്യുക, ജെറ്റ്പാക്കിനായി'റീസൈസ് = അല്ലെങ്കിൽ'ഫിറ്റ് ='പോലുള്ള ക്വയറി പാരാമീറ്ററുകൾ, അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ ഇമേജ് റീസൈസിംഗിനായി/സിഡിഎൻ-സിജിഐ/ഇമേജ് /.../സെഗ്മെന്റുകൾ നീക്കം ചെയ്യുക. നിങ്ങൾക്ക് ക്ലീൻ/ഡബ്ല്യുപി-ഉള്ളടക്കം/അപ്ലോഡുകൾ/യുആർഎൽ ലഭിച്ചുകഴിഞ്ഞാൽ, ഏതെങ്കിലും-ഡബ്ല്യുഎക്സ്എച്ച് അല്ലെങ്കിൽ-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്യുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "വേർഡ്പ്രസ്സ് റെസ്റ്റ് എ. പി. ഐ. ക്ക് സീൽ ചെയ്യാത്ത യഥാർത്ഥ ഫയൽനാമം വെളിപ്പെടുത്താൻ കഴിയുമോ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "അതെ. പൊതു അറ്റാച്ച്മെന്റുകൾക്കായി സോഴ്സ് _ യുആർഎൽ, മീഡിയ _ വിശദാംശങ്ങൾ എന്നിവ ചോദിക്കുന്നു. വേർഡ്പ്രസ്സ് ഒരു സ്കെയിൽ ചെയ്ത പകർപ്പ് സൃഷ്ടിക്കുമ്പോൾ, media_details.original_image ഫീൽഡ് അതേ അപ്ലോഡ് ഡയറക്ടറിക്കുള്ളിൽ സീൽ ചെയ്യാത്ത മാസ്റ്ററുടെ കൃത്യമായ ഫയൽനാമം സംഭരിക്കുന്നു."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "വേർഡ്പ്രസ്സ് സെർവർ ബാക്കപ്പ് അല്ലെങ്കിൽ മൈഗ്രേഷൻ സമയത്ത് ലഘുചിത്ര വിളകൾ ഡൌൺലോഡ് ചെയ്യുന്നത് ഞാൻ എങ്ങനെ ഒഴിവാക്കും?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "_ wp _ അറ്റാച്ച്മെന്റ് _ മെറ്റാഡാറ്റയിൽ ട്രാക്ക് ചെയ്ത രജിസ്റ്റേർഡ് ഒറിജിനൽ ഫയലുകൾ മാത്രം എക്സ്പോർട്ട് ചെയ്യുന്നതിന്, അല്ലെങ്കിൽ പുതിയ ഹോസ്റ്റിൽ-WxH,-സ്കെയിൽഡ്,-റൊട്ടേറ്റഡ് എന്നിവയുമായി പൊരുത്തപ്പെടുന്ന ഫയൽനാമങ്ങൾ ഒഴിവാക്കുന്നതിന് ഒരു സ്റ്റാറ്റിക് ബാക്കപ്പ് ഫിൽറ്റർ ചെയ്യുന്നതിന്, പുതിയ ഹോസ്റ്റിൽ-WxH,-സ്കെയിൽഡ്,-റൊട്ടേറ്റഡ് എന്നിവ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ്, Wp _ ഗെറ്റ് _ ഒറിജിനൽ _ ഇമേജ് _ പാത്ത് () ഉപയോഗിച്ച് WP-CLI ഉപയോഗിക്കുക."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "എന്തുകൊണ്ടാണ് ഒരു വേർഡ്പ്രസ്സ്. ജെപിജി യുആർഎൽ എന്റെ ബ്രൌസറിൽ ഒരു വെബ്പി ഫയലായി സേവ് ചെയ്യുന്നത്?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ഒപ്റ്റിമൈസേഷൻ പ്ലഗിനുകൾ സ്വീകരിക്കുക എന്ന അഭ്യർത്ഥനയുടെ തലക്കെട്ട് പരിശോധിക്കുന്നതിനും യഥാർത്ഥ. ജെ. പി. ജി യു. ആർ. എല്ലിന് കീഴിൽ വെബ്ബ് പി ബൈറ്റുകൾ നൽകുന്നതിനും എൻജിൻക്സ് അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ ക്രമീകരിക്കുന്നു. നിങ്ങൾക്ക് യഥാർത്ഥ ജെ. പി. ഇ. ജി ബൈനറി വീണ്ടെടുക്കാൻ കഴിയുംഃ ഇമേജ്/ജെ. പി. ഇ. ജി, ഇമേജ്/പി. എൻ. ജി, */* എന്നിവ സി. യു. ആർ. എല്ലിൽ അയയ്ക്കുകയോ അല്ലെങ്കിൽ എക്സ്പോർട്ടിൽ <ഐ. ഡി. 1> ഉപയോഗിച്ച് പരിവർത്തനം ചെയ്യുകയോ ചെയ്യാം."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ml_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ml/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ml/">വീട്</a></li>
+        <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+        <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+        <li><a href="/ml/pricing">വിലനിർണ്ണയം</a></li>
+        <li><a href="/ml/blog">ബ്ലോഗ്</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>ML</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/recover-original-wordpress-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/recover-original-wordpress-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/recover-original-wordpress-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/recover-original-wordpress-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/recover-original-wordpress-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/recover-original-wordpress-images" hreflang="ml" class="active">മലയാളം (ML)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        <a href="/ml/pricing" class="btn btn-outline-cyan">പ്രോ നേടുക</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">CMS &amp; റിക്കവറി imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">യഥാർത്ഥ വേർഡ്പ്രസ്സ് ഇമേജുകൾ എങ്ങനെ വീണ്ടെടുക്കാം (ഫുൾ റെസല്യൂഷൻ ഗൈഡ്)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ടീം</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>2026 ഡിസംബറിൽ അപ്ഡേറ്റുചെയ്തു</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 മിനിറ്റ് വായിക്കുക</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">പെട്ടെന്നുള്ള ഉത്തരംഃ യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ടു. <strong>യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക</strong>, സ്ട്രിപ്പ് ജനറേറ്റുചെയ്ത സൈസ് സഫിക്സുകൾ <code>-300x200</code>, <code>-1024x683</code>, അല്ലെങ്കിൽ <code>-scaled</code> ഫയൽ വിപുലീകരണത്തിന് മുമ്പ് <code>/wp-content/uploads/</code>, പോലുള്ള സിഡിഎൻ പ്രോക്സികൾ അൺറാപ് ചെയ്യുക <code>i0.wp.com</code>, അല്ലെങ്കിൽ ചോദ്യം <code>/wp-json/wp/v2/media</code> അതിനു വേണ്ടി <code>original_image</code> മെറ്റാഡാറ്റ. മുഴുവൻ ഗാലറികൾക്കോ കുടിയേറ്റങ്ങൾക്കോ, പൂർണ്ണ വലുപ്പത്തിലുള്ള ആസ്തികൾ സ്കാൻ ചെയ്ത് കയറ്റുമതി ചെയ്യുക <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ഉള്ളടക്ക പട്ടിക</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-wordpress-stores-image-variants" style="color: #06b6d4; text-decoration: none;">1. വേർഡ്പ്രസ്സ് എങ്ങനെ ഇമേജ് ഡെറിവേറ്റീവുകൾ സൃഷ്ടിക്കുകയും സംഭരിക്കുകയും ചെയ്യുന്നു</a></li>
+      <li><a href="#strip-wordpress-filename-suffixes" style="color: #06b6d4; text-decoration: none;">2. സ്ട്രിപ്പ് ഡൈമെൻഷൻ,-സ്കെയിൽഡ്, സിഡിഎൻ സഫിക്സുകൾ സുരക്ഷിതം</a></li>
+      <li><a href="#query-wp-rest-api-and-sitemaps" style="color: #06b6d4; text-decoration: none;">3. വേർഡ്പ്രസ്സ് റെസ്റ്റ് എപിഐ, സൈറ്റ്മാപ്പുകൾ എന്നിവയിലൂടെ മാസ്റ്റർ യുആർഎല്ലുകൾ വേർതിരിച്ചെടുക്കുക.</a></li>
+      <li><a href="#recover-wordpress-images-server-side" style="color: #06b6d4; text-decoration: none;">4. ബാക്കപ്പുകൾ, ഡബ്ല്യു. പി-സി. എൽ. ഐ, പോസ്റ്റ്മെറ്റ എന്നിവയിൽ നിന്ന് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക.</a></li>
+      <li><a href="#bulk-recovery-and-verification-workflow" style="color: #06b6d4; text-decoration: none;">5. ബൾക്ക് വെരിഫിക്കേഷൻ, ടൂളിംഗ്, രീതി താരതമ്യം</a></li>
+      <li><a href="#troubleshooting-missing-originals" style="color: #06b6d4; text-decoration: none;">6. കാണാതായ ഒറിജിനലുകൾ, 404കൾ, വെബ്ബ് പി റിറൈറ്റുകൾ എന്നിവയുടെ പ്രശ്നപരിഹാരം</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</a></li>
+    </ul>
+  </div>
+
+  <section id="how-wordpress-stores-image-variants" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. വേർഡ്പ്രസ്സ് എങ്ങനെ ഇമേജ് ഡെറിവേറ്റീവുകൾ സൃഷ്ടിക്കുകയും സംഭരിക്കുകയും ചെയ്യുന്നു</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങൾ വേർഡ്പ്രസ്സ് മീഡിയ ലൈബ്രറിയിൽ ഒരു ഉയർന്ന റെസല്യൂഷനുള്ള ഫോട്ടോ അപ്ലോഡ് ചെയ്യുമ്പോൾ, പോസ്റ്റ് ഉള്ളടക്കത്തിനുള്ളിൽ സിഎംഎസ് അപൂർവ്വമായി ആ കൃത്യമായ ബൈനറി നൽകുന്നു. പകരം, അത് ഒന്നിലധികം വലുപ്പത്തിലുള്ള ഡെറിവേറ്റീവുകൾ എഴുതുന്നു. <code>/wp-content/uploads/YYYY/MM/</code> പ്രതികരിക്കുന്നവ ഉൾപ്പെടുത്തുന്നു <code>srcset</code> ചെറിയ വിളകളിലേക്ക് വിരൽ ചൂണ്ടുന്ന മാർക്ക്അപ്പ്. <strong>യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക</strong> ഇൻജക്ഷൻ, എഡിറ്റിംഗ് സമയത്ത് വേർഡ്പ്രസ്സ് സൃഷ്ടിക്കുന്ന ഓരോ ഫയൽ നെയിം കൺവെൻഷനും മനസിലാക്കുന്നതിൽ നിന്നാണ് ആരംഭിക്കുന്നത്.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ഒരു സ്റ്റാൻഡേർഡ് ഇൻസ്റ്റാളേഷനിൽ, പേരുള്ള ഒരൊറ്റ അപ്ലോഡ് <code>product-shot.jpg</code> (ഉദാഹരണത്തിന്, 4000x3000 പിക്സലുകൾ) ഡിസ്കിൽ നിരവധി വ്യത്യസ്ത ഫയലുകൾ നിർമ്മിക്കുന്നുഃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>കോർ ഇന്റർമീഡിയറ്റ് വലുപ്പങ്ങൾഃ</strong> വേർഡ്പ്രസ്സ് സൃഷ്ടിക്കുന്നു <code>thumbnail</code> (<code>-150x150</code>), <code>medium</code> (<code>-300x225</code>), <code>medium_large</code> (<code>-768x576</code>), കൂടാതെ <code>large</code> (<code>-1024x768</code>), പ്ലസ് <code>1536x1536</code> ഒപ്പം <code>2048x2048</code> പ്രതികരിക്കുന്ന വലുപ്പങ്ങൾ.</li>
+      <li><strong>പ്രമേയവും വൂ കൊമേഴ്സ് വിളകളുംഃ</strong> തീമുകൾ ഇഷ്ടാനുസൃത വലുപ്പങ്ങൾ ഇതിലൂടെ രജിസ്റ്റർ ചെയ്യുന്നു <code>add_image_size()</code>, ഇതുപോലുള്ള പ്രത്യയങ്ങൾ ചേർക്കുന്നു <code>-600x600</code> അല്ലെങ്കിൽ <code>-1200x630</code>.</li>
+      <li><strong>വേർഡ്പ്രസ്സ് 5.3 + <code>-scaled</code> പരിധിഃ</strong> 2560പിഎക്സിൽ കൂടുതലുള്ള ചിത്രങ്ങളുടെ വലിപ്പം കുറയ്ക്കുന്നു. <code>product-shot-scaled.jpg</code> പൊതു "പൂർണ്ണ" യുആർഎൽ ആയി, അതേസമയം <code>product-shot.jpg</code> ഡിസ്കിൽ ലിങ്ക് ചെയ്യാതെ നിൽക്കുന്നു.</li>
+      <li><strong>എഡിറ്ററും റൊട്ടേഷൻ ടോക്കണുകളുംഃ</strong> മീഡിയ ലൈബ്രറി എഡിറ്റുകൾ ഇതുപോലുള്ള ഒരു യുഗ ടാഗ് ചേർക്കുന്നു <code>-e1733619204112</code>EXIF ഓറിയന്റേഷൻ പരിഹാരങ്ങൾ ഒരു സൃഷ്ടിക്കുന്നു <code>-rotated</code> ഫയൽ.</li>
+      <li><strong>കൂട്ടിയിടി കൌണ്ടറുകൾഃ</strong> ഫയലുകളുടെ പേരുകൾ കൂട്ടിച്ചേർക്കുക <code>-1</code> ഡൈമെൻഷൻ സഫിക്സുകൾക്ക് മുമ്പ് (<code>product-shot-1-300x225.jpg</code>), നിർമ്മിക്കുന്നു <code>product-shot-1.jpg</code> അടിസ്ഥാന ഫയൽ.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ഒരു ബ്ലോഗ് ഫോട്ടോയിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്താൽ ഒരു സോഫ്റ്റ് 768 പിഎക്സ് ഫയൽ സേവ് ചെയ്യുകയാണെങ്കിൽ, അവലോകനം ചെയ്യുക <a href="/ml/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">എന്തുകൊണ്ടാണ് ഡൌൺലോഡ് ചെയ്ത ചിത്രങ്ങൾ മങ്ങിയതായി കാണപ്പെടുന്നത്</a> ഞങ്ങളുടെ വിശാലമായ മാർഗ്ഗനിർദ്ദേശവും <a href="/ml/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">ലഘുചിത്രങ്ങൾക്ക് പകരം പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രങ്ങൾ കണ്ടെത്തുക</a> ചുവടെയുള്ള വേർഡ്പ്രസ്സ്-നിർദ്ദിഷ്ട വേർതിരിച്ചെടുക്കലിലേക്ക് കടക്കുന്നതിന് മുമ്പ്.
+    </p>
+  </section>
+
+  <section id="strip-wordpress-filename-suffixes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. സ്ട്രിപ്പ് ഡൈമെൻഷൻ,-സ്കെയിൽഡ്, സിഡിഎൻ സഫിക്സുകൾ സുരക്ഷിതം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഏകദേശം 80 ശതമാനം പൊതു വേർഡ്പ്രസ്സ് സൈറ്റുകളിലും, ക്രോപ്പ് ചെയ്യാത്ത മാസ്റ്റർ റെൻഡർ ചെയ്ത ലഘുചിത്രത്തിന്റെ അതേ ഡയറക്ടറിയിൽ ഇരിക്കുന്നു. യുആർഎൽ പരിവർത്തനം റിവേഴ്സ് ചെയ്യുന്നത് അഡ്മിൻ ആക്സസ് ഇല്ലാതെ നിങ്ങളുടെ ബ്രൌസറിലോ ടെർമിനലിലോ നേരിട്ട് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കാൻ നിങ്ങളെ അനുവദിക്കുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">വീണ്ടും എഴുതുന്നു-WxH,-സ്കെയിൽ ചെയ്തതും-തിരിഞ്ഞതുമായ ഫയൽനാമങ്ങൾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      DevTools: turning-ലെ യു. ആർ. എൽ പരിശോധിക്കുക. <code>studio-desk-1024x683.jpg</code> അകത്തേക്ക് <code>studio-desk.jpg</code> അല്ലെങ്കിൽ നീക്കം ചെയ്യുക <code>-scaled</code> അതിൽ നിന്ന് <code>studio-desk-scaled.jpg</code> പലപ്പോഴും 2560പിഎക്സ് പരിധിയിൽ നിന്ന് കേടുകൂടാത്ത എക്സിഫ് ഡാറ്റയോടുകൂടിയ 5000പിഎക്സ് + അപ്ലോഡിലേക്ക് മടങ്ങുന്നു.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      രണ്ട് എഡ്ജ് കേസുകൾ കാണുകഃ ഒരിക്കലും കൂട്ടിയിടി കൌണ്ടറുകൾ സ്ട്രിപ്പ് ചെയ്യരുത് <code>-1</code>, നീക്കംചെയ്യുന്നത് മാത്രം ശ്രദ്ധിക്കുക <code>-768x512</code> അതിൽ നിന്ന് <code>photo-e1733619204112-768x512.jpg</code> സ്ട്രിപ്പിംഗ് ചെയ്യുമ്പോൾ എഡിറ്റ് ചെയ്ത മാസ്റ്റർ ലഭിക്കുന്നു <code>-e1733619204112-768x512</code> പ്രീ-എഡിറ്റ് അപ്ലോഡ് ലക്ഷ്യമിടുന്നു.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ജെറ്റ്പാക്ക് ഫോട്ടോൺ, ക്ലൌഡ്ഫ്ലെയർ, ഒപ്റ്റിമൈസർ സിഡിഎൻ എന്നിവ അൺവ്രാപ്പ് ചെയ്യുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      പെർഫോമൻസ് പ്ലഗിനുകൾ വേർഡ്പ്രസ്സ് അപ്ലോഡ് പാതകൾ എഡ്ജ് പ്രോക്സി യു. ആർ. എല്ലുകൾക്കുള്ളിൽ പൊതിയുന്നു. അളവ് സഫിക്സുകൾ നീക്കം ചെയ്യുന്നതിന് മുമ്പ് ഈ പാളികൾ അൺറാപ് ചെയ്യുകഃ
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>ജെറ്റ്പാക്ക് സൈറ്റ് ആക്സിലറേറ്റർ (<code>i0.wp.com</code> - <code>i3.wp.com</code>):</strong> നീക്കം ചെയ്യുക <code>https://i0.wp.com/</code> പ്രിഫിക്സ്, സ്ട്രിപ്പ് ക്വയറി പാരാമീറ്ററുകൾ <code>?fit=1200%2C800&amp;ssl=1</code> അല്ലെങ്കിൽ <code>?resize=600%2C400</code> ഒറിജിൻ HTTPS URL പുനർനിർമ്മിക്കാൻ.</li>
+        <li><strong>ക്ലൌഡ്ഫ്ലെയർ ഇമേജിൻറെ വലുപ്പം മാറ്റുകഃ</strong> നീക്കം ചെയ്യുക <code>/cdn-cgi/image/width=800,format=auto,quality=80/</code> തൊട്ടുമുമ്പുള്ള പാത വിഭാഗം <code>wp-content/uploads/...</code>.</li>
+        <li><strong>ഹ്രസ്വ പിക്സൽ അഡാപ്റ്റീവ് ചിത്രങ്ങൾ (<code>cdn.shortpixel.ai</code>):</strong> പാരാമീറ്റർ ബ്ലോക്ക് പിന്തുടർന്ന് ഒറിജിൻ യു. ആർ. എൽ എക്സ്ട്രാക്റ്റ് ചെയ്യുക (ഉദാഹരണത്തിന്, അതിനുശേഷം) <code>/spai/w_800+q_glossy+ret_img+to_webp/</code>).</li>
+        <li><strong>EWWW/വെബ്ബ് പി എക്സ്പ്രസ് ഇരട്ട എക്സ്റ്റൻഷനുകൾഃ</strong> ഒരു യു. ആർ. എൽ അവസാനിക്കുകയാണെങ്കിൽ <code>photo-768x512.jpg.webp</code> അല്ലെങ്കിൽ <code>photo-768x512.png.webp</code>, രണ്ടും ഡ്രോപ്പ് ചെയ്യുക <code>.webp</code> കൂടാതെ <code>-768x512</code> പരിശോധനയ്ക്കുള്ള പ്രത്യയം <code>photo.jpg</code>.</li>
+      </ul>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      സജീവമായ പേജിലെ എല്ലാ വേർഡ്പ്രസ്സ് അപ്ലോഡ് യുആർഎല്ലുകളും വേർതിരിച്ചെടുക്കുന്നതിനും വൃത്തിയുള്ള കാൻഡിഡേറ്റ് ഒറിജിനൽ യുആർഎല്ലുകൾ യാന്ത്രികമായി സൃഷ്ടിക്കുന്നതിനും ക്രോം അല്ലെങ്കിൽ ഫയർഫോക്സ് ഡെവ്ടൂൾസ് കൺസോളിൽ ഈ റീഡ്-ഒൺലി സ്നിപ്പെറ്റ് പ്രവർത്തിപ്പിക്കുകഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>const candidates = new Set();
+const normalizeWpUrl = (raw) =&gt; {
+  try {
+    let clean = raw.replace(/^https?://i[0-3].wp.com//i, 'https://');
+    clean = clean.replace(//cdn-cgi/image/[^/]+//i, '/');
+    clean = clean.replace(/^https?://cdn.shortpixel.ai/spai/[^/]+//i, '');
+    const u = new URL(clean, location.href);
+    u.search = '';
+    u.pathname = u.pathname
+      .replace(/(.(?:jpe?g|png|gif)).webp$/i, '$1')
+      .replace(/(?:-d+xd+|-scaled|-rotated|-ed{10,14})+(?=.[a-z0-9]+$)/gi, '');
+    return u.href;
+  } catch { return null; }
+};
+document.querySelectorAll('img, source, a[href*="/wp-content/uploads/"]').forEach(el =&gt; {
+  const vals = [el.src, el.href, el.dataset?.src, el.dataset?.large_image, el.srcset];
+  vals.filter(Boolean).flatMap(v =&gt; v.split(',').map(s =&gt; s.trim().split(/s+/)[0])).forEach(url =&gt; {
+    if (url.includes('/wp-content/uploads/')) {
+      const orig = normalizeWpUrl(url);
+      if (orig) candidates.add(orig);
+    }
+  });
+});
+console.table([...candidates]);</code></pre>
+  </section>
+
+  <section id="query-wp-rest-api-and-sitemaps" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. വേർഡ്പ്രസ്സ് റെസ്റ്റ് എപിഐ, സൈറ്റ്മാപ്പുകൾ എന്നിവയിലൂടെ മാസ്റ്റർ യുആർഎല്ലുകൾ വേർതിരിച്ചെടുക്കുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഫ്രണ്ട്-എൻഡ് ടെംപ്ലേറ്റുകൾ പലപ്പോഴും ക്രോപ്പ് ചെയ്യാത്ത ഫയൽനാമങ്ങൾ മറയ്ക്കുകയോ അലസമായ സ്ലൈഡറുകൾ വഴി ചിത്രങ്ങൾ ലോഡ് ചെയ്യുകയോ ചെയ്യുന്നു. എച്ച്. ടി. എം. എൽ പോസ്റ്റ് ഓരോ പോസ്റ്റായി സ്ക്രാപ്പ് ചെയ്യുന്നതിനുപകരം, സിഎംഎസ് കാറ്റലോഗിൽ നിന്ന് നേരിട്ട് പൂർണ്ണ-റെസല്യൂഷൻ മീഡിയ കണക്കാക്കാൻ വേർഡ്പ്രസ്സിൻറെ ബിൽറ്റ്-ഇൻ ജെഎസ്ഒഎൻ എൻഡ് പോയിന്റുകളും എക്സ്എംഎൽ സൈറ്റ്മാപ്പുകളും അന്വേഷിക്കുക.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">സോഴ്സ് _ യുആർഎല്ലിനും ഒറിജിനൽ _ ഇമേജിനും വേണ്ടി/ഡബ്ല്യുപി-ജെസൺ/ഡബ്ല്യുപി/വി2/മീഡിയ അന്വേഷിക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      മിക്ക പൊതു വേർഡ്പ്രസ്സ് ഇൻസ്റ്റാളേഷനുകളും ഇവിടെ REST API തുറന്നുകാട്ടുന്നു <code>/wp-json/wp/v2/media</code>ജെ. എസ്. ഒ. എൻ ശ്രേണിയിലെ ഓരോ ഇനത്തിലും അടങ്ങിയിരിക്കുന്നു. <code>source_url</code> (സാധാരണയായി പൂർണ്ണ അല്ലെങ്കിൽ <code>-scaled</code> യുആർഎൽ) പ്ലസ് എ <code>media_details</code> ഒബ്ജക്റ്റ്. വേർഡ്പ്രസ്സ് 5.3 + ഒരു സൃഷ്ടിച്ചപ്പോൾ <code>-scaled</code> പതിപ്പ്, <code>media_details.original_image</code> അതേ അപ്ലോഡ് ഫോൾഡറിനുള്ളിൽ സീൽ ചെയ്യാത്ത കൃത്യമായ ഫയൽനാമം രേഖപ്പെടുത്തുന്നു.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -s "https://example.com/wp-json/wp/v2/media?per_page=100&amp;page=1"   | jq -r '.[] | .source_url as $src | if .media_details.original_image then ($src | sub("[^/]+$"; .media_details.original_image)) else $src end'</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      പരിശോധിക്കുക <code>X-WP-TotalPages</code> വലിയ ലൈബ്രറികൾ പേജിനേറ്റ് ചെയ്യുന്നതിനുള്ള തലക്കെട്ട്, അല്ലെങ്കിൽ ഉപയോഗിച്ച് ഫിൽട്ടർ ചെയ്യുക <code>?parent=POST_ID</code> ഒരു ലേഖനത്തിൻറെ മീഡിയയ്ക്കായി. REST ആക്സസ് HTTP 401 അല്ലെങ്കിൽ 403 നൽകുന്നുവെങ്കിൽ, പകരം XML എൻഡ് പോയിന്റുകൾ ഉപയോഗിക്കുക.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">എക്സ്എംഎൽ സൈറ്റ്മാപ്പുകൾ, അറ്റാച്ച്മെന്റ് പേജുകൾ, ആർഎസ്എസ് ഫീഡുകൾ എന്നിവ പരിശോധിക്കുന്നു</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>വേർഡ്പ്രസ്സ് കോർ, എസ്. ഇ. ഒ സൈറ്റ്മാപ്പുകൾഃ</strong> പരിശോധിക്കുക. <code>/wp-sitemap.xml</code> അല്ലെങ്കിൽ <code>/sitemap_index.xml</code> (യോസ്റ്റ് എസ്. ഇ. ഒയും റാങ്ക് മാത്തും). പോസ്റ്റ് സൈറ്റ്മാപ്പുകളിൽ ഇടയ്ക്കിടെ ഉൾപ്പെടുന്നു <code>&lt;image:loc&gt;</code> ക്രോപ്പ് ചെയ്യാത്ത ഫീച്ചർ ചെയ്ത ചിത്രങ്ങളിലേക്ക് വിരൽ ചൂണ്ടുന്ന ടാഗുകൾ, അതേസമയം <code>attachment-sitemap.xml</code> ഒറ്റപ്പെട്ട മാധ്യമ പേജുകൾ പട്ടികപ്പെടുത്തുന്നു.</li>
+      <li><strong>അറ്റാച്ച്മെന്റ് പെർമാലിങ്കുകൾഃ</strong> സന്ദർശനം <code>https://example.com/?attachment_id=1234</code> പലപ്പോഴും ഒരു അൺക്രോപ്പ്ഡ് റെൻഡർ ചെയ്യുന്നു <code>&lt;a href&gt;</code> ലിങ്ക് അല്ലെങ്കിൽ <code>og:image</code> മാസ്റ്റർ ഫയലിലേക്ക് നേരിട്ട് വിരൽ ചൂണ്ടുന്ന മെറ്റാ ടാഗ്.</li>
+      <li><strong>ആർഎസ്എസ്, ആറ്റം ഫീഡുകൾഃ</strong> കൂട്ടിച്ചേർക്കുക. <code>/feed/</code> ഏതെങ്കിലും പോസ്റ്റിലേക്കോ വിഭാഗത്തിലെ യു. ആർ. എല്ലിലേക്കോ; സിൻഡിക്കേഷൻ ഫീഡുകൾ പലപ്പോഴും പൂർണ്ണ വലുപ്പത്തിലുള്ള ഫയലുകൾ ഇതിൽ ഉൾച്ചേർക്കുന്നു. <code>&lt;media:content&gt;</code> അല്ലെങ്കിൽ <code>&lt;enclosure&gt;</code> വെബ് തീം അവയെ ആക്രമണാത്മകമായി ക്രോപ്പ് ചെയ്യുമ്പോൾ പോലും ടാഗുകൾ.</li>
+    </ul>
+  </section>
+
+  <section id="recover-wordpress-images-server-side" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ബാക്കപ്പുകൾ, ഡബ്ല്യു. പി-സി. എൽ. ഐ, പോസ്റ്റ്മെറ്റ എന്നിവയിൽ നിന്ന് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കുക.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ഒരു റെസ്ക്യൂ അല്ലെങ്കിൽ മൈഗ്രേഷൻ സമയത്ത് നിങ്ങൾ സെർവറിനെ നിയന്ത്രിക്കുമ്പോൾ, യുആർഎല്ലുകൾ ഊഹിക്കുന്നതിനുപകരം മാസ്റ്റേഴ്സ് സെർവർ സൈഡ് എക്സ്ട്രാക്റ്റ് ചെയ്യുക. <a href="/ml/blog/website-image-inventory" style="color: #38bdf8;">വെബ്സൈറ്റ് ഇമേജ് ഇൻവെന്ററി ഗൈഡ്</a> ഒപ്പം <a href="/ml/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">വെബ്സൈറ്റ് മൈഗ്രേഷൻ ഇമേജ് ക്യുഎ ചെക്ക്ലിസ്റ്റ്</a> വിക്ഷേപണത്തിന് മുമ്പ്.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">WP-CLI വഴി ചോദ്യംചെയ്യൽ _ wp _ അറ്റാച്ച്മെന്റ് _ മെറ്റാഡാറ്റയും കയറ്റുമതി ഒറിജിനലുകളും</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      വേർഡ്പ്രസ്സ് അകത്തുള്ള ഓരോ അപ്ലോഡും ട്രാക്കുചെയ്യുന്നു <code>wp_postmeta</code> രണ്ട് താക്കോലുകൾ ഉപയോഗിക്കുകഃ <code>_wp_attached_file</code> (പ്രാഥമികത്തിലേക്കുള്ള ആപേക്ഷിക പാത അല്ലെങ്കിൽ <code>-scaled</code> ഫയൽ) കൂടാതെ <code>_wp_attachment_metadata</code> (അടങ്ങിയിരിക്കുന്ന ഒരു സീരിയലൈസ്ഡ് പിഎച്ച്പി ശ്രേണി <code>file</code>, <code>original_image</code>, എല്ലാം രജിസ്റ്റർ ചെയ്തു <code>sizes</code>). എസ്എസ്എച്ച്, ഡബ്ല്യുപി-സിഎൽഐ ആക്സസ് ഉപയോഗിച്ച്, ഇടത്തരം വിളകൾ പകർത്തുന്നതിനുപകരം നിങ്ങൾക്ക് യഥാർത്ഥ യഥാർത്ഥ പാതകൾ വൃത്തിയായി പട്ടികപ്പെടുത്താംഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Print true original file path for every image attachment via WP-CLI
+wp eval '
+$ids = get_posts(["post_type" =&gt; "attachment", "post_mime_type" =&gt; "image", "posts_per_page" =&gt; -1, "fields" =&gt; "ids"]);
+foreach ($ids as $id) {
+  $meta = wp_get_attachment_metadata($id);
+  $orig = function_exists("wp_get_original_image_path") ? wp_get_original_image_path($id) : get_attached_file($id);
+  if ($orig &amp;&amp; file_exists($orig)) echo $orig . PHP_EOL;
+}
+' &gt; original-images.txt</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      നിങ്ങൾക്ക് ഒരു സ്റ്റാറ്റിക് ബാക്കപ്പിലേക്ക് റോ ഷെൽ ആക്സസ് മാത്രമേ ഉള്ളൂവെങ്കിൽ <code>wp-content/uploads/</code> പിഎച്ച്പി അല്ലെങ്കിൽ മൈഎസ്ക്യുഎൽ ഇല്ലാതെ, ആർക്കൈവ് ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങൾക്ക് ജനറേറ്റുചെയ്ത ലഘുചിത്രങ്ങളും സ്കെയിൽ ചെയ്ത തനിപ്പകർപ്പുകളും ഒഴിവാക്കാം. <code>find</code> ഒപ്പം <code>rsync</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>find wp-content/uploads -type f -regextype posix-extended   -iregex '.*.(jpe?g|png|gif|webp|avif)$'   ! -iregex '.*-([0-9]+x[0-9]+|scaled|rotated|e[0-9]{10,14}).(jpe?g|png|gif|webp|avif)$'   &gt; filtered-originals.txt</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ഒപ്റ്റിമൈസർ ബാക്കപ്പ് ഡയറക്ടറികളും വെബ് ആർക്കൈവുകളും പരിശോധിക്കുന്നു</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ലോസി ഒപ്റ്റിമൈസറുകൾ പലപ്പോഴും പ്രീ-കംപ്രസ് ചെയ്ത ഫയലുകൾ അകത്ത് സൂക്ഷിക്കുന്നു <code>ShortpixelBackups/</code>, <code>ew-backup/</code>, <code>backup-originals/</code>, അല്ലെങ്കിൽ അപ്ഡ്രാഫ്റ്റ് പ്ലസ് <code>uploads.zip</code> ആർക്കൈവുകൾ. ഒറിജിനലുകൾ വർഷങ്ങൾക്ക് മുമ്പ് വൃത്തിയാക്കിയിട്ടുണ്ടെങ്കിൽ, വേബാക്ക് മെഷീൻ സിഡിഎക്സ് എപിഐ (<code>web.archive.org/cdx/search/cdx?url=example.com/wp-content/uploads/*&amp;output=json</code>) ആർക്കൈവുചെയ്ത അൺക്രോപ്പ് ചെയ്ത പകർപ്പുകൾക്കായി.
+    </p>
+  </section>
+
+  <section id="bulk-recovery-and-verification-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ബൾക്ക് വെരിഫിക്കേഷൻ, ടൂളിംഗ്, രീതി താരതമ്യം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കാൻഡിഡേറ്റ് യുആർഎല്ലുകൾ ശേഖരിച്ച ശേഷം, പ്രാദേശിക ഫോൾഡറുകൾ തിരുത്തിയെഴുതുന്നതിനോ പുതിയ സിഎംഎസിലേക്ക് ഇറക്കുമതി ചെയ്യുന്നതിനോ മുമ്പ് ഓരോ ഫയലും പരിശോധിക്കുക. എച്ച്ടിടിപി അയയ്ക്കുക <code>HEAD</code> സ്ഥിരീകരിക്കാനുള്ള അഭ്യർത്ഥനകൾ <code>HTTP 200</code> പദവി, ഒരു <code>image/*</code> <code>Content-Type</code>, കൂടാതെ കർശനമായി വലുതും <code>Content-Length</code> ലഘുചിത്രത്തേക്കാൾഃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk-scaled.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      സ്ക്രിപ്റ്റുകളില്ലാതെ ഒന്നിലധികം പേജുകളിലുടനീളം യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ വീണ്ടെടുക്കാൻ, ഏതെങ്കിലും പൊതു യുആർഎല്ലുകൾ അതിൽ ഒട്ടിക്കുക. <a href="/ml/image-downloader" style="color: #38bdf8;">ഇമേജ് ഡൌൺലോഡർ ടൂൾ</a> അതിൽ <a href="/ml/" style="color: #38bdf8;">imagedownloader.org</a> മിനിമം പിക്സൽ വീതി ഉപയോഗിച്ച് ഫിൽട്ടർ ചെയ്യുക. ആധികാരിക സൈറ്റുകൾക്കോ വൂകോംമേഴ്സ് കാറ്റലോഗുകൾക്കോ, ഞങ്ങളുടെ സൈറ്റ് ഉപയോഗിക്കുക <a href="/ml/chrome-extension" style="color: #38bdf8;">ക്രോം എക്സ്റ്റൻഷൻ</a> അല്ലെങ്കിൽ <a href="/ml/firefox-extension" style="color: #38bdf8;">ഫയർഫോക്സ് ആഡൺ</a> ഡി. ഒ. എം/പരിഹരിക്കാൻ<code>srcset</code> യുആർഎല്ലുകളും കയറ്റുമതിയും ഒരു സിപ്പ് (ഉയർന്ന ബാച്ച് പരിധികൾ) <a href="/ml/pricing" style="color: #38bdf8;">പ്രോ വിലനിർണ്ണയം</a>).
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">വീണ്ടെടുക്കൽ രീതി</th>
+            <th style="padding: 13px 16px;">പ്രവേശനം ആവശ്യമാണ്</th>
+            <th style="padding: 13px 16px;">ബൈപാസുകൾ <code>-scaled</code></th>
+            <th style="padding: 13px 16px;">ബെസ്റ്റ് യൂസ് കേസ്</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">സഫിക്സ് &amp; സിഡിഎൻ സ്ട്രിപ്പിംഗ്</td>
+            <td style="padding: 12px 16px;">പൊതു യു. ആർ. എൽ മാത്രം</td>
+            <td style="padding: 12px 16px;">അതെ (ഉത്ഭവം കേടുകൂടാതെയാണെങ്കിൽ)</td>
+            <td style="padding: 12px 16px;">വ്യക്തിഗത ബ്ലോഗ് പോസ്റ്റുകളും ജെറ്റ്പാക്ക് സൈറ്റുകളും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">WP REST API (<code>/wp/v2/media</code>)</td>
+            <td style="padding: 12px 16px;">പബ്ലിക് ജെ. എസ്. ഒ. എൻ എൻഡ് പോയിൻ്റ്</td>
+            <td style="padding: 12px 16px;">അതെ (<code>original_image</code>)</td>
+            <td style="padding: 12px 16px;">സൈറ്റിലുടനീളമുള്ള മാധ്യമ ഓഡിറ്റുകളും സ്ക്രിപ്റ്റുകളും</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഡബ്ല്യു. പി-സി. എൽ. ഐ &amp; പോസ്റ്റ്മെറ്റ</td>
+            <td style="padding: 12px 16px;">എസ്എസ്എച്ച്/ഡിബി അഡ്മിൻ</td>
+            <td style="padding: 12px 16px;">100% ആധികാരികം</td>
+            <td style="padding: 12px 16px;">കുടിയേറ്റം, ശുചീകരണം, പൂർണ്ണ ബാക്കപ്പുകൾ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ഒപ്റ്റിമൈസർ ബാക്കപ്പ് ഫോൾഡറുകൾ</td>
+            <td style="padding: 12px 16px;">എസ്എഫ്ടിപി/സെർവർ ഡിസ്ക്</td>
+            <td style="padding: 12px 16px;">പ്രീ-ലോസി മാസ്റ്റർ പുനഃസ്ഥാപിക്കുന്നു</td>
+            <td style="padding: 12px 16px;">അമിതമായി കംപ്രസ് ചെയ്ത ഷോർട്ട് പിക്സൽ/ഇമാജിഫൈ സൈറ്റുകൾ</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org വിപുലീകരണം</td>
+            <td style="padding: 12px 16px;">ബ്രൌസർ സെഷൻ</td>
+            <td style="padding: 12px 16px;">ഏറ്റവും വലിയ ഡി. ഒ. എം/യു. ആർ. എൽ. പരിഹരിക്കുന്നു</td>
+            <td style="padding: 12px 16px;">ആധികാരികമായ ഗാലറികളും ബൾക്ക് സിപ്പുകളും</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-missing-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. കാണാതായ ഒറിജിനലുകൾ, 404കൾ, വെബ്ബ് പി റിറൈറ്റുകൾ എന്നിവയുടെ പ്രശ്നപരിഹാരം</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      കൃത്യമായ റെജെക്സ് നിയമങ്ങൾ ഉണ്ടെങ്കിലും, സെർവർ കോൺഫിഗറേഷനുകൾക്കും ക്ലീൻഅപ്പ് പ്ലഗിനുകൾക്കും വീണ്ടെടുക്കലിനെ തടസ്സപ്പെടുത്താൻ കഴിയും. ഈ നാല് പരാജയ രീതികൾക്കായി ശ്രദ്ധിക്കുകഃ
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">പ്രോ നുറുങ്ങ്ഃ എപ്പോൾ <code>-scaled</code> അതിജീവിച്ച ഒരേയൊരു ഫയൽ</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        ഇംസാനിറ്റി, ഷോർട്ട് പിക്സൽ അല്ലെങ്കിൽ ഇഷ്ടാനുസൃത പ്ലഗിനുകൾ <code>big_image_size_threshold</code> ഡിസ്ക് സ്പേസ് ലാഭിക്കാൻ ഫിൽട്ടറുകൾക്ക് സീൽ ചെയ്യാത്ത മാസ്റ്ററെ തിരുത്തിയെഴുതാനോ വൃത്തിയാക്കാനോ കഴിയും. നീക്കം ചെയ്യുകയാണെങ്കിൽ <code>-scaled</code> തിരിച്ചുവരവ് <code>HTTP 404</code>, എന്നിലേക്ക് മടങ്ങുക <code>-scaled</code> (2560പിഎക്സ്) അല്ലെങ്കിൽ <code>-2048x...</code> സ്വത്ത് ഉപേക്ഷിക്കുന്നതിനുപകരം, അത് ഒരു സോഫ്റ്റ്-404 എച്ച്ടിഎംഎൽ റീഡയറക്ട് റിട്ടേണിംഗ് സ്റ്റാറ്റസ് അല്ലെന്ന് പരിശോധിക്കുക. <code>200</code>.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong><code>.jpg</code> യു. ആർ. എൽ. വെബ്ബ് പി ബൈറ്റുകൾ ഡൌൺലോഡ് ചെയ്യുന്നുഃ</strong> എൻജിൻക്സ് അല്ലെങ്കിൽ അപ്പാച്ചെ തിരുത്തിയെഴുതൽ നിയമങ്ങൾ ബ്രൌസറിന്റെ പ്രവർത്തനം പരിശോധിക്കുന്നു. <code>Accept: image/avif,image/webp,*/*</code> തലക്കെട്ട് നൽകി നിശ്ശബ്ദമായി ഒരു വെബ്പി പേലോഡ് മാറ്റിസ്ഥാപിക്കുക. യഥാർത്ഥ ജെപിഇജി അല്ലെങ്കിൽ പിഎൻജിയെ സിയുആർഎല്ലിൽ നിർബന്ധിക്കുക <code>-H "Accept: image/jpeg,image/png,*/*"</code>.</li>
+      <li><strong>HTTP 403 ഹോട്ട്ലിങ്ക് പരിരക്ഷഃ</strong> നിയന്ത്രിത വേർഡ്പ്രസ്സ് ഹോസ്റ്റുകൾ പൊരുത്തപ്പെടാത്ത നേരിട്ടുള്ള അഭ്യർത്ഥനകൾ തടയുന്നു <code>Referer</code> തലക്കെട്ട്. പാസ് ചെയ്യുക. <code>-e "https://target-site.com/"</code> നിങ്ങളുടെ സജീവ ബ്രൌസർ സെഷനിൽ cURL അല്ലെങ്കിൽ ഡൌൺലോഡ് ചെയ്യുക.</li>
+      <li><strong>ഓഫ്ലോഡ് ചെയ്ത S3 അല്ലെങ്കിൽ R2 മീഡിയ ബക്കറ്റുകൾഃ</strong> WP ഓഫ്ലോഡ് മീഡിയ പോലുള്ള പ്ലഗിനുകൾ ഇതിൽ നിന്ന് ഫയലുകൾ നീക്കുന്നു <code>/wp-content/uploads/</code> ക്ലൌഡ്ഫ്രണ്ട്, ആമസോൺ എസ്3, അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ ആർ2 എന്നിവയിലേക്കും ഇത് പ്രയോഗിക്കുക. <code>-WxH</code> ഒപ്പം <code>-scaled</code> ക്ലൌഡ്ഫ്രണ്ട് ക്വയറി സ്ട്രിംഗുകളിൽ ഒപ്പിട്ടില്ലെങ്കിൽ ബക്കറ്റ് പാതയിലേക്ക് നിയമങ്ങൾ നീക്കംചെയ്യുന്നു (<code>?Signature=</code>) എഡിറ്റുകൾ തടയുക.</li>
+      <li><strong>ഇഷ്ടാനുസൃത അപ്ലോഡ് പാതകൾഃ</strong> സെക്യൂരിറ്റി കടുപ്പമുള്ള വേർഡ്പ്രസ്സ് സൈറ്റുകളുടെ പേര് മാറ്റുന്നു <code>wp-content/uploads</code> എന്നതിലേക്ക് <code>/media/</code> അല്ലെങ്കിൽ <code>/assets/</code> വഴി <code>UPLOADS</code> സ്ഥിരാങ്കങ്ങൾ; ബന്ധുവിനെ പരിശോധിക്കുക <code>YYYY/MM/filename</code> ഫോൾഡറിന്റെ പേരിനെ കർശനമായി ആശ്രയിക്കുന്നതിനുപകരം പാറ്റേൺ.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>ലഘുചിത്ര യു. ആർ. എല്ലിൽ നിന്ന് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ എനിക്ക് എങ്ങനെ വീണ്ടെടുക്കാനാകും?</summary>
+        <p>ഫയൽ എക്സ്റ്റെൻഷന് തൊട്ടുമുമ്പ്-300x200 അല്ലെങ്കിൽ-1024x683 പോലുള്ള ട്രെയിലിംഗ് ഡൈമെൻഷൻ സഫിക്സ് നീക്കം ചെയ്യുക. തത്ഫലമായുണ്ടാകുന്ന ഫയലിന്റെ പേര് ഇപ്പോഴും-സ്കെയിലിൽ അവസാനിക്കുകയാണെങ്കിൽ, ഒറിജിൻ സെർവറിൽ നിന്ന് പൂർണ്ണമായി അൺക്രോപ്പ് ചെയ്ത അപ്ലോഡ് അഭ്യർത്ഥിക്കാൻ-സ്കെയിലും നീക്കം ചെയ്യുക.</p>
+      </details>
+
+      <details>
+        <summary>'-സ്കെയിൽ'നീക്കം ചെയ്യുന്നത് ചിലപ്പോൾ'404 നോട്ട് ഫൌണ്ട്'പിശക് നൽകുന്നത് എന്തുകൊണ്ട്?</summary>
+        <p>വേർഡ്പ്രസ്സ് 5.3 +-സ്കെയിൽഡ് ഡെറിവേറ്റീവിനൊപ്പം അൺസെയിൽഡ് മാസ്റ്ററെ സ്ഥിരസ്ഥിതിയായി നിലനിർത്തുമ്പോൾ, ഇംസാനിറ്റി അല്ലെങ്കിൽ ഹോസ്റ്റ് ക്ലീൻഅപ്പ് സ്ക്രിപ്റ്റുകൾ പോലുള്ള ഡിസ്ക്-സേവിംഗ് പ്ലഗിനുകൾ പലപ്പോഴും യഥാർത്ഥ അപ്ലോഡ് ഇല്ലാതാക്കുന്നു. അങ്ങനെയാണെങ്കിൽ, സെർവറിൽ ഒപ്റ്റിമൈസർ ബാക്കപ്പ് നിലവിലില്ലെങ്കിൽ-സ്കെയിൽഡ് 2560പിഎക്സ് ഫയലാണ് ഇപ്പോഴും ഹോസ്റ്റുചെയ്തിരിക്കുന്ന ഏറ്റവും ഉയർന്ന റെസല്യൂഷൻ.</p>
+      </details>
+
+      <details>
+        <summary>ജെറ്റ്പാക്ക് അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ യുആർഎൽ പരിഷ്ക്കരിക്കുമ്പോൾ എനിക്ക് യഥാർത്ഥ വേർഡ്പ്രസ്സ് ചിത്രങ്ങൾ എങ്ങനെ കണ്ടെത്താനാകും?</summary>
+        <p>പ്രോക്സി പ്രിഫിക്സുകളായ https://i0.wp.com/ സ്ട്രിപ്പ് ചെയ്യുക, ജെറ്റ്പാക്കിനായി'റീസൈസ് = അല്ലെങ്കിൽ'ഫിറ്റ് ='പോലുള്ള ക്വയറി പാരാമീറ്ററുകൾ, അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ ഇമേജ് റീസൈസിംഗിനായി/സിഡിഎൻ-സിജിഐ/ഇമേജ് /.../സെഗ്മെന്റുകൾ നീക്കം ചെയ്യുക. നിങ്ങൾക്ക് ക്ലീൻ/ഡബ്ല്യുപി-ഉള്ളടക്കം/അപ്ലോഡുകൾ/യുആർഎൽ ലഭിച്ചുകഴിഞ്ഞാൽ, ഏതെങ്കിലും-ഡബ്ല്യുഎക്സ്എച്ച് അല്ലെങ്കിൽ-സ്കെയിൽഡ് സഫിക്സുകൾ നീക്കം ചെയ്യുക.</p>
+      </details>
+
+      <details>
+        <summary>വേർഡ്പ്രസ്സ് റെസ്റ്റ് എ. പി. ഐ. ക്ക് സീൽ ചെയ്യാത്ത യഥാർത്ഥ ഫയൽനാമം വെളിപ്പെടുത്താൻ കഴിയുമോ?</summary>
+        <p>അതെ. പൊതു അറ്റാച്ച്മെന്റുകൾക്കായി സോഴ്സ് _ യുആർഎൽ, മീഡിയ _ വിശദാംശങ്ങൾ എന്നിവ ചോദിക്കുന്നു. വേർഡ്പ്രസ്സ് ഒരു സ്കെയിൽ ചെയ്ത പകർപ്പ് സൃഷ്ടിക്കുമ്പോൾ, media_details.original_image ഫീൽഡ് അതേ അപ്ലോഡ് ഡയറക്ടറിക്കുള്ളിൽ സീൽ ചെയ്യാത്ത മാസ്റ്ററുടെ കൃത്യമായ ഫയൽനാമം സംഭരിക്കുന്നു.</p>
+      </details>
+
+      <details>
+        <summary>വേർഡ്പ്രസ്സ് സെർവർ ബാക്കപ്പ് അല്ലെങ്കിൽ മൈഗ്രേഷൻ സമയത്ത് ലഘുചിത്ര വിളകൾ ഡൌൺലോഡ് ചെയ്യുന്നത് ഞാൻ എങ്ങനെ ഒഴിവാക്കും?</summary>
+        <p>_ wp _ അറ്റാച്ച്മെന്റ് _ മെറ്റാഡാറ്റയിൽ ട്രാക്ക് ചെയ്ത രജിസ്റ്റേർഡ് ഒറിജിനൽ ഫയലുകൾ മാത്രം എക്സ്പോർട്ട് ചെയ്യുന്നതിന്, അല്ലെങ്കിൽ പുതിയ ഹോസ്റ്റിൽ-WxH,-സ്കെയിൽഡ്,-റൊട്ടേറ്റഡ് എന്നിവയുമായി പൊരുത്തപ്പെടുന്ന ഫയൽനാമങ്ങൾ ഒഴിവാക്കുന്നതിന് ഒരു സ്റ്റാറ്റിക് ബാക്കപ്പ് ഫിൽറ്റർ ചെയ്യുന്നതിന്, പുതിയ ഹോസ്റ്റിൽ-WxH,-സ്കെയിൽഡ്,-റൊട്ടേറ്റഡ് എന്നിവ പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ്, Wp _ ഗെറ്റ് _ ഒറിജിനൽ _ ഇമേജ് _ പാത്ത് () ഉപയോഗിച്ച് WP-CLI ഉപയോഗിക്കുക.</p>
+      </details>
+
+      <details>
+        <summary>എന്തുകൊണ്ടാണ് ഒരു വേർഡ്പ്രസ്സ്. ജെപിജി യുആർഎൽ എന്റെ ബ്രൌസറിൽ ഒരു വെബ്പി ഫയലായി സേവ് ചെയ്യുന്നത്?</summary>
+        <p>ഒപ്റ്റിമൈസേഷൻ പ്ലഗിനുകൾ സ്വീകരിക്കുക എന്ന അഭ്യർത്ഥനയുടെ തലക്കെട്ട് പരിശോധിക്കുന്നതിനും യഥാർത്ഥ. ജെ. പി. ജി യു. ആർ. എല്ലിന് കീഴിൽ വെബ്ബ് പി ബൈറ്റുകൾ നൽകുന്നതിനും എൻജിൻക്സ് അല്ലെങ്കിൽ ക്ലൌഡ്ഫ്ലെയർ ക്രമീകരിക്കുന്നു. നിങ്ങൾക്ക് യഥാർത്ഥ ജെ. പി. ഇ. ജി ബൈനറി വീണ്ടെടുക്കാൻ കഴിയുംഃ ഇമേജ്/ജെ. പി. ഇ. ജി, ഇമേജ്/പി. എൻ. ജി, */* എന്നിവ സി. യു. ആർ. എല്ലിൽ അയയ്ക്കുകയോ അല്ലെങ്കിൽ എക്സ്പോർട്ടിൽ &lt;ഐ. ഡി. 1&gt; ഉപയോഗിച്ച് പരിവർത്തനം ചെയ്യുകയോ ചെയ്യാം.</p>
+      </details>
+
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">നൂറുകണക്കിന് യുആർഎല്ലുകളിൽ നിന്ന് ബൾക്ക് ഡൌൺലോഡ് ചെയ്യേണ്ടതുണ്ടോ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ഫുൾ റെസല്യൂഷൻ ഫോട്ടോകൾ എക്സ്ട്രാക്റ്റ് ചെയ്യുക, റൈറ്റ് ക്ലിക്ക് ചെയ്ത് അപ്രാപ്തമാക്കുക, സെക്കന്റുകൾക്കുള്ളിൽ ആയിരക്കണക്കിന് ചിത്രങ്ങൾ ക്ലീൻ സിപ്പ് ഫയലുകളായി ഡൌൺലോഡ് ചെയ്യുക.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ml/" class="btn btn-primary" style="padding: 12px 28px;">സൌജന്യ ഓൺലൈൻ ഉപകരണം ഉപയോഗിക്കുക</a>
+          <a href="/ml/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ക്രോം എക്സ്റ്റൻഷൻ ഇൻസ്റ്റാൾ ചെയ്യുക</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ml/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ലോഗോ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ഒരു സൌജന്യ ഇമേജ് ഡൌൺലോഡറാണ്-ഡിസൈനർമാർക്കും ഡവലപ്പർമാർക്കും ഗവേഷകർക്കും ഏത് വെബ്സൈറ്റിൽ നിന്നും ചിത്രങ്ങൾ ബൾക്ക് ഡൌൺലോഡ് ചെയ്യുന്നതിനുള്ള ഒരു വെബ് ഉപകരണവും ബ്രൌസർ എക്സ്റ്റെൻഷനും. കൺവെർട്ടർ വേർഡ് ടു പിഡിഎഫ് ലാബുകൾ സൃഷ്ടിച്ചതാണ്.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ഗൂഗിൾ പ്ലേയിൽ ഇമേജ് ഡൌൺലോഡർ ഡൌൺലോഡ് ചെയ്യുക">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ഇത് ഗൂഗിൾ പ്ലേയിൽ ലഭിക്കും." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">വിപുലീകരണങ്ങൾ</div>
+          <ul>
+            <li><a href="/ml/chrome-extension">ക്രോം എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/firefox-extension">ഫയർഫോക്സ് ആഡൺ</a></li>
+            <li><a href="/ml/edge-extension">എഡ്ജ് എക്സ്റ്റൻഷൻ</a></li>
+            <li><a href="/ml/brave-extension">ധീരമായ വിപുലീകരണം</a></li>
+            <li><a href="/ml/opera-extension">ഓപ്പറ എക്സ്റ്റൻഷൻ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">നിയമപരമായി</div>
+          <ul>
+            <li><a href="/ml/privacy-policy">സ്വകാര്യത നയം</a></li>
+            <li><a href="/ml/terms-of-service">സേവന നിബന്ധനകൾ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">പിന്തുണ</div>
+          <ul>
+            <li><a href="/ml/about">ഞങ്ങളെക്കുറിച്ച്</a></li>
+            <li><a href="/ml/contact">കോൺടാക്റ്റ് പിന്തുണ</a></li>
+            <li><a href="/ml/pricing">പ്രോ വിലനിർണ്ണയം</a></li>
+            <li><a href="/install">വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+            <li><a href="/uninstall">എക്സ്റ്റെൻഷൻ അൺഇൻസ്റ്റാൾ ചെയ്തു</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തമാണ്.</p>
+        <p>സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്. ട്രാക്കറുകളില്ല.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
