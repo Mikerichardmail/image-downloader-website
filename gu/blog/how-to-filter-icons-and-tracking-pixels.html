@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Gujarati (gu) | status: needs_review | humanReviewed: false -->
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>બલ્ક એક્સટ્રેક્શન દરમિયાન ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવું | imagedownloader.org</title>
+  <meta name="description" content="પરિમાણ નિયમો, એમ. આઈ. એમ. ઈ. ફિલ્ટર્સ, દેવટૂલ્સ અને સી. એલ. આઈ. સ્ક્રિપ્ટ્સનો ઉપયોગ કરીને મોટા પ્રમાણમાં વેબસાઇટ છબીઓ ડાઉનલોડ કરતી વખતે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલ્સને ટ્રેક કરવા તે શીખો. મફતમાં પ્રયાસ કરો!" />
+  <meta name="keywords" content="ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવું, ટ્રેકિંગ પિક્સેલ્સને જથ્થાબંધ ડાઉનલોડને ફિલ્ટર કરવું, વેબસાઇટ ચિહ્નો છબી ડાઉનલોડરને બાકાત રાખવું, 1x1 ટ્રેકિંગ પિક્સેલ્સને દૂર કરવું, છબી નિષ્કર્ષણને સાફ કરવું" />
+  <link rel="canonical" href="https://imagedownloader.org/gu/blog/how-to-filter-icons-and-tracking-pixels" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="બલ્ક એક્સટ્રેક્શન દરમિયાન ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા" />
+  <meta property="og:description" content="પરિમાણ નિયમો, એમ. આઈ. એમ. ઈ. ફિલ્ટર્સ, દેવટૂલ્સ અને સી. એલ. આઈ. સ્ક્રિપ્ટ્સનો ઉપયોગ કરીને મોટા પ્રમાણમાં વેબસાઇટ છબીઓ ડાઉનલોડ કરતી વખતે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલ્સને ટ્રેક કરવા તે શીખો. મફતમાં પ્રયાસ કરો!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta property="og:url" content="https://imagedownloader.org/gu/blog/how-to-filter-icons-and-tracking-pixels" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="બલ્ક એક્સટ્રેક્શન દરમિયાન ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા" />
+  <meta name="twitter:description" content="પરિમાણ નિયમો, એમ. આઈ. એમ. ઈ. ફિલ્ટર્સ, દેવટૂલ્સ અને સી. એલ. આઈ. સ્ક્રિપ્ટ્સનો ઉપયોગ કરીને મોટા પ્રમાણમાં વેબસાઇટ છબીઓ ડાઉનલોડ કરતી વખતે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલ્સને ટ્રેક કરવા તે શીખો. મફતમાં પ્રયાસ કરો!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ઘરગથ્થુ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "બ્લોગ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા",
+        "item": "https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "બલ્ક એક્સટ્રેક્શન દરમિયાન ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા",
+    "description": "પરિમાણ નિયમો, એમ. આઈ. એમ. ઈ. ફિલ્ટર્સ, દેવટૂલ્સ અને સી. એલ. આઈ. સ્ક્રિપ્ટ્સનો ઉપયોગ કરીને મોટા પ્રમાણમાં વેબસાઇટ છબીઓ ડાઉનલોડ કરતી વખતે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલ્સને ટ્રેક કરવા તે શીખો. મફતમાં પ્રયાસ કરો!",
+    "image": "https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/gu/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "બલ્ક ઈમેજ એક્સટ્રેક્શન દરમિયાન ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા",
+    "description": "પરિમાણ નિયમો, એમ. આઈ. એમ. ઈ. ફિલ્ટર્સ, દેવટૂલ્સ અને સી. એલ. આઈ. સ્ક્રિપ્ટ્સનો ઉપયોગ કરીને મોટા પ્રમાણમાં વેબસાઇટ છબીઓ ડાઉનલોડ કરતી વખતે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલ્સને ટ્રેક કરવા તે શીખો.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "આળસુ-લોડેડ ઈમેજ પ્લેસહોલ્ડર્સને ઉકેલવા માટે સ્ક્રોલ કરો",
+        "text": "પૃષ્ઠને સ્ક્રોલ કરો જેથી 1x1 બેઝ64 આળસુ-લોડ સ્ટબ્સ કોઈપણ કદ ફિલ્ટર ચાલે તે પહેલાં પૂર્ણ-રીઝોલ્યુશન યુઆરએલમાં અદલાબદલી કરે."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "લઘુતમ આંતરિક પહોળાઈ અને ઊંચાઈના નિયમો લાગુ કરો",
+        "text": "1x1 બેકોન અને 16x-64x નેવિગેશન ચિહ્નોને દૂર કરવા માટે નેચરલવિડ્થ અને નેચરલ હાઈટ મિનિમમને ઓછામાં ઓછા 150x થી 200px પર સેટ કરો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ફાઇલ-સાઈઝ ફ્લોર અને એસ્પેક્ટ-રેશિયો કેપ લાગુ કરો",
+        "text": "રેટિના યુઆઈ બેજેસ અને 1 પીએક્સ ડિવાઇડર સ્ટ્રીપ્સને છોડવા માટે છબી દીઠ ઓછામાં ઓછા 10 કે. બી. ની જરૂર છે અને 8:1 થી ઉપરના આત્યંતિક પાસાના ગુણોત્તરને નકારી કાઢો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "એમઆઇએમઇ પ્રકાર, ફાઇલ એક્સ્ટેંશન અને ટ્રેકર બ્લોકલિસ્ટ દ્વારા ફિલ્ટર કરો",
+        "text": ". ico ફાઇલો, 1x1 GIFs, નાના ઇનલાઇન SVGs, અને google-analytics.com, doubleclick.net, અને facebook.com/tr જેવા એનાલિટિક્સ યજમાનનામોને બાકાત રાખો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ડેવ ટૂલ્સ, પ્લેરાઇટ અથવા પાયથોનમાં આપોઆપ સફાઇ કરો",
+        "text": "સ્વચ્છ છબી સંગ્રહને નિકાસ કરવા માટે ક્રોમ ડેવ ટૂલ્સ 10k કરતાં મોટા ગાળકો, પ્લેરાઇટ વિનંતી અવરોધન અથવા ઓશીકું પ્રક્રિયા પછીની સ્ક્રિપ્ટનો ઉપયોગ કરો."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "કયા ન્યૂનતમ છબી પરિમાણો વેબસાઇટ ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને શ્રેષ્ઠ રીતે ફિલ્ટર કરે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "લઘુત્તમ કુદરતી પહોળાઈ અને લઘુત્તમ કુદરતી ઊંચાઈ બંનેને 150 પી. એક્સ.-200 પી. એક્સ. પર સુયોજિત કરવાથી તમામ 1x1 ટ્રેકિંગ પિક્સેલ્સ, 16 પી. એક્સ.-48 પી. એક્સ. નેવિગેશન ચિહ્નો અને નાના રેટિંગ બેજેસ દૂર થાય છે જ્યારે સંપાદકીય થંબનેલ અને ઉત્પાદન ફોટોગ્રાફી અકબંધ રહે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "છબીઓ ડાઉનલોડ કરતા પહેલા હું 1x1 ટ્રેકિંગ પિક્સેલને કેવી રીતે ઓળખી શકું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ડી. ઓ. એમ. માં છબીની કુદરતી પહોળાઈ અને કુદરતી ઊંચાઈ તપાસો (બંને સમાન 1 અથવા 0), દેવટૂલ નેટવર્કમાં પ્રતિસાદ કદની તપાસ કરો (સામાન્ય રીતે 1 KB હેઠળ), અને વિશ્લેષણાત્મક અંતિમ બિંદુઓ માટે જુઓ જેમ કે/tr,/એકત્રિત કરો, doubleclick.net, અથવા google-analytics.com."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "આળસુ-લોડ કરેલી વેબસાઇટ્સ માત્ર 1x1 પ્લેસહોલ્ડર GIF જેવી જ કેમ દેખાય છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ઘણી સાઇટો src એટ્રિબ્યુટમાં 1x1 Bas64 GIF સ્ટબ મૂકે છે અને ડેટા-src અથવા ઇન્ટરસેક્શન ઓબ્ઝર્વર કોલબેક્સની અંદર વાસ્તવિક ઉચ્ચ-રીઝોલ્યુશન URLને મોકૂફ રાખે છે. હંમેશા પૃષ્ઠ પર સ્ક્રોલ કરો અથવા તમારા પરિમાણ ફિલ્ટરને ચલાવતા પહેલા આળસુ એટ્રિબ્યુટને હાઇડ્રેટ કરો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું હું મોટા SVG ચિત્રો અથવા લોગો રાખતી વખતે ચિહ્નોને ફિલ્ટર કરી શકું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "હા. રેન્ડર બાઉન્ડિંગ-બોક્સ પરિમાણો દ્વારા ઇનલાઇન અને બાહ્ય એસવીજીને માપો (ઉદાહરણ તરીકે, એસવીજી> = 200 પીએક્સ પહોળા રાખીને) અને બટન, એનએવી અથવા એરિયા-હિડન યુઆઈ કન્ટેનરની અંદર સ્થિત વેક્ટરને બાકાત રાખો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "હું એક્સ્ટેંશન વિના ક્રોમ ડેવ ટૂલ્સ નેટવર્કમાં ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે બાકાત રાખી શકું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "નેટવર્ક પેનલ ખોલો, આઇએમજી ફિલ્ટર પર ક્લિક કરો અને નાના બેકોન્સ અને ટેલીમેટ્રી વિનંતીઓને છુપાવવા માટે-ડોમેનઃ *. ગૂગલ-analytics.com-ડોમેનઃ www.facebook.com જેવા નકારાત્મક ડોમેન ફિલ્ટર્સ સાથે 10k કરતા મોટું ટાઇપ કરો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું ફાઇલના કદ દ્વારા ફિલ્ટરિંગ કરવાથી જ બધા UI ચિહ્નો દૂર થાય છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "સામાન્ય રીતે, નાના 1 KB-4 KB ચિહ્નો માટે હા, પરંતુ ઉચ્ચ-રીઝોલ્યુશન PNG સ્પ્રાઇટ શીટ્સ અથવા અસંકુચિત 3x રેટિના બેજેસ 15 KB થી વધી શકે છે. 10 KB ફાઇલ-કદના માળને 200x200px પરિમાણ થ્રેશોલ્ડ અને URL પાથ બાકાત સાથે જોડવાથી વધુ સ્વચ્છ પરિણામો મળે છે."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="gu_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/gu/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/gu/">ઘરગથ્થુ</a></li>
+        <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+        <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+        <li><a href="/gu/pricing">કિંમત નિર્ધારણ</a></li>
+        <li><a href="/blog">બ્લોગ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>GU</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-filter-icons-and-tracking-pixels" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-filter-icons-and-tracking-pixels" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-filter-icons-and-tracking-pixels" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-filter-icons-and-tracking-pixels" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-filter-icons-and-tracking-pixels" hreflang="gu" class="active">ગુજરાતી (GU)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">એક્સ્ટેંશન સ્થાપિત કરો</a>
+        <a href="/gu/pricing" class="btn btn-outline-cyan">પ્રો મેળવો</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">વર્કફ્લો ઓપ્ટિમાઇઝેશન imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવાઃ સ્વચ્છ બલ્ક છબી નિષ્કર્ષણ માર્ગદર્શિકા</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ટીમ દ્વારા</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>સુધારેલ ડિસેમ્બર 2026</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 મિનિટ વાંચન</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">ઝડપી જવાબઃ ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સેલનું ટ્રેકિંગ કેવી રીતે કરવું</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      શીખવું <strong>ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા</strong> ત્રણ સ્તરના નિયમો નીચે આવે છેઃ લઘુતમ કુદરતી પરિમાણો લાગુ કરો (<code>&gt;= 150&times;150px</code> અથવા <code>200&times;200px</code>), ફાઇલ-કદનો માળ સુયોજિત કરો (<code>&gt;= 10 KB</code>), અને બ્લોક કરો <code>.ico</code> ફાઇલો, <code>1&times;1</code> બેઝ64 GIFs અને એનાલિટિક્સ ડોમેન્સ. આ ગાળકોને તેમાં સ્વચાલિત કરો <a href="/gu/" style="color: #38bdf8;">imagedownloader.org</a>, અમારા <a href="/gu/image-downloader" style="color: #38bdf8;">છબી ડાઉનલોડર કાર્યસ્થળ</a>, દેવ ટૂલ્સ, અથવા પ્લેરાઇટ.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">સામગ્રીનું કોષ્ટક</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-noise-pollutes-exports" style="color: #06b6d4; text-decoration: none;">1. શા માટે UI ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સ પ્રદૂષિત જથ્થાબંધ ડાઉનલોડ્સ</a></li>
+      <li><a href="#extension-and-online-filtering" style="color: #06b6d4; text-decoration: none;">2. એક્સ્ટેંશન અને ઓનલાઈન સાધનો સાથે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સલનું ટ્રેકિંગ કેવી રીતે કરવું</a></li>
+      <li><a href="#devtools-console-filter-script" style="color: #06b6d4; text-decoration: none;">3. ક્રોમ ડિવટૂલ્સ મારફતે લાઇવ ડીઓએમ અને નેટવર્ક સ્તરને ફિલ્ટર કરી રહ્યા છીએ.</a></li>
+      <li><a href="#cli-and-playwright-filtering" style="color: #06b6d4; text-decoration: none;">4. સી. એલ. આઈ. પાઈપલાઈનમાં સ્વચાલિત ગાળણઃ પ્લેરાઇટ અને પાયથોન</a></li>
+      <li><a href="#filtering-rules-comparison" style="color: #06b6d4; text-decoration: none;">5. ગાળણ નિયમો અને પદ્ધતિની સરખામણી મેટ્રિક્સ</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. આડઅસરો અને મુશ્કેલીનિવારણના ખોટા હકારાત્મક પાસાઓ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. વારંવાર પૂછાતા પ્રશ્નો</a></li>
+    </ul>
+  </div>
+
+  <section id="why-noise-pollutes-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. શા માટે UI ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સ પ્રદૂષિત જથ્થાબંધ ડાઉનલોડ્સ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ઇ-કોમર્સ કેટલોગ, સાસ ઉતરાણ પૃષ્ઠો અને સમાચાર સાઇટ્સ પર, વાસ્તવિક સામગ્રી ફોટોગ્રાફી ઘણીવાર લોડ કરેલી છબી વિનંતીઓના 25 ટકાથી ઓછી હોય છે. પૂર્વ-નિકાસ નિયમો વિના, જથ્થાબંધ ઝીપ આર્કાઇવ બેકોન્સ, નેવિગેશન ક્રોમ અને પ્લેસહોલ્ડર સ્ટબ્સથી ભરે છે.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      દ્રશ્ય અવાજની ચાર શ્રેણીઓ લગભગ તમામ નિષ્કર્ષણ અવ્યવસ્થાનું કારણ બને છેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>1 × 1 ટ્રેકિંગ પિક્સેલ્સ અને બેકોન્સઃ</strong> મેટા પિક્સેલ, ગૂગલ એનાલિટિક્સ, લિન્ક્ડઇન ઇનસાઇટ ટેગ અને જાહેરાત નેટવર્ક અદ્રશ્ય ફાયર કરે છે. <code>1&times;1</code> GIF અથવા PNG વિનંતીઓ (દા. ત., <code>/tr?id=...</code> અથવા <code>/collect</code>) છાપ નોંધાવવા માટે.</li>
+      <li><strong>UI માઇક્રો-ચિહ્નો અને ક્રોમઃ</strong> શેવરોન, સ્ટાર રેટિંગ્સ, સોશિયલ શેર બટન્સ અને પેમેન્ટ બેજેસ સામાન્ય રીતે વિસ્તરે છે. <code>12&times;12px</code> માટે <code>48&times;48px</code>, અથવા સુધી <code>128&times;128px</code> રેટિના પ્રકારો માટે.</li>
+      <li><strong>આળસુ-લોડ શિમર્સ અને સ્પેસર્સઃ</strong> માળખું ઘણીવાર 1 × 1 બેઝ64 GIF મૂકે છે (<code>R0lGODlhAQABAIAAAAAAAP...</code>) અથવા અંદર નાના ઝાંખા SVG <code>src</code> વાસ્તવિક યુ. આર. એલ. માં સ્ક્રોલિંગ અદલાબદલી પહેલાં.</li>
+      <li><strong>ફેવિકન્સ અને સ્પ્રિટ્સઃ</strong> બ્રાઉઝર <code>.ico</code> ફાઇલો, એપલ ટચ ચિહ્નો, અને સી. એસ. એસ. સ્પ્રાઇટ શીટ્સ મેટાડેટા અને સ્ટાઇલશીટમાં બેસે છે. જો તમે ઇરાદાપૂર્વક તેના બદલે બ્રાન્ડ ચિહ્નો ઇચ્છતા હોવ, તો અમારી માર્ગદર્શિકા વાંચો <a href="/gu/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">વેબસાઇટ લોગો, ફેવિકોન અને સામાજિક છબીઓ ડાઉનલોડ કરી રહ્યા છીએ</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કારણ કે બ્રાઉઝર્સ એક મેળવે છે <code>1&times;1</code> બીકન અને એ <code>4000&times;3000</code> એ જ છબી પાઇપલાઇન દ્વારા હીરો ફોટો, જાણીને <strong>ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે ફિલ્ટર કરવા</strong> અપફ્રન્ટ અવ્યવસ્થિત નિકાસને અટકાવે છે.
+    </p>
+  </section>
+
+  <section id="extension-and-online-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. એક્સ્ટેંશન અને ઓનલાઈન સાધનો સાથે ચિહ્નોને કેવી રીતે ફિલ્ટર કરવા અને પિક્સલનું ટ્રેકિંગ કેવી રીતે કરવું</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ડાઉનલોડ કરેલા સેંકડો થંબનેલ્સને જાતે સૉર્ટ કરવાથી સમયનો બગાડ થાય છે. સ્માર્ટ એક્સ્ટ્રેક્ટરનો ઉપયોગ કરવાથી તમે તમારી ઝીપ બનાવતા પહેલા મેમરીમાં UI ક્રોમ અને બેકોનને નકારી શકો છો.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">પગલું 1: કુદરતી પરિમાણ અને ફાઇલ-કદની મર્યાદાને લાગુ કરો</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      અમારી સાથે લક્ષ્ય પૃષ્ઠ ખોલો <a href="/gu/chrome-extension" style="color: #38bdf8;">ક્રોમ એક્સ્ટેંશન</a> અથવા <a href="/gu/firefox-extension" style="color: #38bdf8;">ફાયરફોક્સ એક્સ્ટેંશન</a>, અથવા તેમાં જાહેર યુ. આર. એલ. પેસ્ટ કરો <a href="/gu/" style="color: #38bdf8;">imagedownloader.org</a>ત્રણ ગાળકો લાગુ કરો.
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>લઘુતમ પહોળાઈ અને ઊંચાઈ (150 પી. એક્સ.-200 પી. એક્સ.):</strong> આંતરિક રીતે ફિલ્ટર કરો <code>naturalWidth</code> અને <code>naturalHeight</code>સી. એસ. એસ. કદ નહીં. એ. <code>200&times;200px</code> ફ્લોર 1 × 1 પિક્સેલ્સ, 16 × 16 ગ્લિફ્સ અને નાના અવતારોને દૂર કરે છે.</li>
+      <li><strong>10 KB ફાઇલ-કદ લઘુત્તમઃ</strong> રેટિના <code>2x</code> ચિહ્નો ઘણીવાર અહીં મોકલવામાં આવે છે <code>128&times;128px</code> અથવા <code>192&times;192px</code>નીચા પિક્સેલ કટઓફને બાયપાસ કરી રહ્યા છીએ. કારણ કે સપાટ UI ચિહ્નો ચુસ્ત રીતે સંકોચાય છે, a <code>10 KB</code> બાઇટે મિનિમમ તેમને ફોટાને સ્પર્શ કર્યા વિના કાપી નાખે છે.</li>
+      <li><strong>પાસા-ગુણોત્તર કેપઃ</strong> ઉપરના ગુણોત્તરને નકારી રહ્યા છીએ <code>8:1</code> 1 પી. એક્સ. આડી વિભાજક અને પાતળા ઢાળ પટ્ટીઓ ઘટી જાય છે.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">પગલું 2: એમ. આઈ. એમ. ઇ. પ્રકાર, ફોર્મેટ અને યુ. આર. એલ. પાથ દ્વારા ફિલ્ટર કરો</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      આગળ, અંદર ફોર્મેટ ટોગલ્સને રિફાઇન કરો <a href="/gu/image-downloader" style="color: #38bdf8;">છબી ડાઉનલોડર કાર્યસ્થળ</a>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ICO અને નાના GIF ને નિષ્ક્રિય કરો.</strong> બાકાત રાખો <code>.ico</code> ફેવિકન્સ બિનશરતી અને અનચેક <code>.gif</code> જ્યાં સુધી એનિમેશન કેપ્ચર ન થાય ત્યાં સુધી, કારણ કે લેગસી ટ્રેકર્સ હજુ પણ 1×1 GIFની સેવા આપે છે.</li>
+      <li><strong>એસ. વી. જી. નિષ્કર્ષણને નિયંત્રિત કરો</strong> બંધ કરો <code>SVG</code> માત્ર ફોટો નિકાસ માટે, અથવા નાના બટન ચિહ્નો છોડતી વખતે મોટા આકૃતિઓ રાખવા માટે બાઉન્ડિંગ બોક્સ દ્વારા SVG ને ફિલ્ટર કરો.</li>
+      <li><strong>UI પાથ કીવર્ડ્સને અવરોધિત કરો</strong> સમાવતી URL ને બાકાત રાખો <code>/icons/</code>, <code>/favicon</code>, <code>/sprites/</code>, <code>/pixel</code>, અથવા <code>/analytics</code>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">બૅચ ટીપઃ મલ્ટી-યુઆરએલ નોકરીઓમાં સ્વચ્છ ગાળકોને સાચવવું</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">મોટી સૂચિઓ કાઢતી ટીમો અમારી સમીક્ષા કરી શકે છે <a href="/gu/pricing" style="color: #38bdf8;">પ્રો કિંમત યોજનાઓ</a> બૅચ યુ. આર. એલ. માં સાચવેલા ફિલ્ટર પ્રીસેટ્સ માટે-અથવા તેના પરની અમારી વ્યાપક માર્ગદર્શિકા વાંચો <a href="/gu/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">વેબસાઇટ્સ પરથી અસ્કયામતો કેવી રીતે ડાઉનલોડ કરવી</a>.</span>
+    </div>
+  </section>
+
+  <section id="devtools-console-filter-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ક્રોમ ડિવટૂલ્સ મારફતે લાઇવ ડીઓએમ અને નેટવર્ક સ્તરને ફિલ્ટર કરી રહ્યા છીએ.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      હઠીલા સિંગલ-પેજ એપ્લિકેશન્સને ડીબગ કરતી વખતે અથવા તૃતીય-પક્ષ ટ્રેકર્સનું જાતે ઓડિટ કરતી વખતે, બ્રાઉઝર ડેવલપર ટૂલ્સ તમને નેટવર્ક અને ડીઓએમ સીમાઓ પર જ ઇમેજ પેલોડનું નિરીક્ષણ કરવા અને ફિલ્ટર કરવા દે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">પદ્ધતિ A: નેટવર્ક પેનલમાં નકારાત્મક ડોમેન અને કદના ઓપરેટરો</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      પ્રેસ કરો <code>F12</code> (<code>Cmd+Option+I</code> macOS પર), ખોલો <strong>નેટવર્ક</strong> ટેબ, સક્રિય કરો <strong>કેશ નિષ્ક્રિય કરો</strong>, પસંદ કરો <strong>આઈ. એમ. જી.</strong> ગોળીને ફિલ્ટર કરો અને પૃષ્ઠને ફરીથી લોડ કરો. નીચેના ફિલ્ટર અભિવ્યક્તિને સીધા નેટવર્ક શોધ પટ્ટીમાં પેસ્ટ કરો.
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>larger-than:10k -domain:*.google-analytics.com -domain:*.doubleclick.net -domain:www.facebook.com -domain:px.ads.linkedin.com -.ico -.svg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ક્રોમ ડેવ ટૂલ્સ મૂળ રૂપે મૂલ્યાંકન કરે છે <code>larger-than:10k</code> ટ્રાન્સફર કરેલા રિસ્પોન્સ બાઇટ્સ સામે, તરત જ 43-બાઈટ ટ્રેકિંગ GIFs, 1 × 1 PNG પિક્સેલ્સ અને નાના UI સ્પ્રિટ્સ છુપાવો. <code>-domain:</code> બાકાત જાહેરાત-નેટવર્ક બેકોન્સને દૃશ્યની બહાર રાખે છે, પછી ભલે તે ફૂલેલા ટ્રેકિંગ પેલોડ પરત કરે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">પદ્ધતિ B: સ્વચ્છ છબી શોધ માટે DevTools કન્સોલ સ્ક્રિપ્ટ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ચિહ્નો, ઇનલાઇન બેઝ64 સ્પેસર્સ અને ટ્રેકર એન્ડપોઇન્ટ્સને હટાવતી વખતે પ્રસ્તુત કરેલ ડી. ઓ. એમ. માંથી સામગ્રી છબીઓની સ્વચ્છ, અનુમાનિત સૂચિ બહાર કાઢવા માટે, આ સ્નિપેટને નીચે ચલાવો. <strong>કન્સોલ</strong>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const MIN_WIDTH = 180;
+  const MIN_HEIGHT = 180;
+  const MIN_BYTES = 8192; // 8 KB when Timing-Allow-Origin exposes size
+  const TRACKER_RE = /(google-analytics|doubleclick|facebook.com/tr|linkedin.com/px|bat.bing|analytics|beacon|pixel|1x1)/i;
+  const ICON_PATH_RE = /(/icons?/|/sprites?/|favicon|apple-touch-icon|.ico($|?))/i;
+
+  const sizeMap = new Map(
+    performance.getEntriesByType('resource').map((r) =&gt; [r.name, r.decodedBodySize || r.encodedBodySize || 0])
+  );
+
+  const clean = new Map();
+
+  for (const img of document.querySelectorAll('img')) {
+    const src = img.currentSrc || img.src;
+    if (!src || src.startsWith('data:')) continue;
+    if (TRACKER_RE.test(src) || ICON_PATH_RE.test(src)) continue;
+
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    if (w &lt; MIN_WIDTH || h &lt; MIN_HEIGHT) continue;
+
+    const ratio = w / h;
+    if (ratio &gt; 8 || ratio &lt; 0.125) continue;
+
+    const bytes = sizeMap.get(src) || 0;
+    if (bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES) continue;
+
+    clean.set(src, { width: w, height: h, kb: bytes ? (bytes / 1024).toFixed(1) : 'CORS-hidden' });
+  }
+
+  console.table([...clean.entries()].map(([url, meta]) =&gt; ({ url, ...meta })));
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      તપાસ કરી રહ્યા છે <code>bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES</code> નિર્ણાયક છેઃ ક્રોસ-ઓરિજિન CDNs વગર <code>Timing-Allow-Origin</code> હેડર રીટર્ન <code>0</code> માટે <code>decodedBodySize</code>, તેથી શૂન્ય મૂલ્યો છોડવાથી માન્ય તૃતીય-પક્ષ ફોટોનું રક્ષણ થાય છે.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. સી. એલ. આઈ. પાઈપલાઈનમાં સ્વચાલિત ગાળણઃ પ્લેરાઇટ અને પાયથોન</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      અનુસૂચિત એસેટ બેકઅપ ચલાવતી અથવા સ્વચ્છ દ્રશ્ય ડેટાસેટ્સ બનાવતી ઇજનેરી ટીમો માટે, HTTP પ્રતિસાદ અને દ્વિસંગી હેડર સ્તરો પર ગાળણ એ ખાતરી આપે છે કે શૂન્ય UI ક્લટર ડિસ્ક સુધી પહોંચે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">પ્લેરાઇટમાં ટ્રેકર્સ અને ફિલ્ટરિંગ રિસ્પોન્સનો ત્યાગ કરવો</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      હેડલેસ પ્લેરાઇટમાં, આઉટગોઇંગ વિનંતીઓને આ રીતે અટકાવો <code>page.route()</code> જાણીતા ટેલીમેટ્રી ડોમેન્સ બેન્ડવિડ્થનો ઉપયોગ કરે તે પહેલાં તેને રદ કરવા માટે, પછી અંદરની છબીના એમ. આઈ. એમ. ઇ. પ્રકારો અને પેલોડ બાઈટ લંબાઈને માન્ય કરો. <code>response</code> સાંભળનારઃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const BLOCKED_HOSTS = ['google-analytics.com', 'doubleclick.net', 'facebook.com', 'ads.linkedin.com', 'clarity.ms'];
+const MIN_BYTES = 10240; // 10 KB minimum
+const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+
+const outDir = './clean-images';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+await page.route('**/*', (route) =&gt; {
+  const url = route.request().url();
+  if (BLOCKED_HOSTS.some((host) =&gt; url.includes(host))) {
+    return route.abort();
+  }
+  return route.continue();
+});
+
+page.on('response', async (res) =&gt; {
+  if (res.status() !== 200 || res.request().resourceType() !== 'image') return;
+  const mime = (res.headers()['content-type'] || '').split(';')[0].trim().toLowerCase();
+  if (!ALLOWED_MIME.has(mime)) return;
+
+  const body = await res.body();
+  if (body.length &lt; MIN_BYTES) return; // Drops 1x1 pixels and tiny UI icons
+
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  const base = path.basename(new URL(res.url()).pathname).replace(/[^a-zA-Z0-9._-]/g, '_') || 'image';
+  const filename = base.endsWith('.' + ext) ? base : `${base}.${ext}`;
+  fs.writeFileSync(path.join(outDir, filename), body);
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ડાઉનલોડ પછી પાયથોન અને ઓશીકું વડે સફાઇ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      જો તમે પહેલેથી જ ડિરેક્ટરીને પ્રતિબિંબિત કરી છે <code>wget</code> અથવા અનફિલ્ટર્ડ સ્ક્રેપ વારસામાં મળ્યું હોય, તો તેનો ઉપયોગ કરીને ટૂંકી પાયથોન સ્ક્રિપ્ટ ચલાવો. <code>Pillow</code> તેનાથી નાની કોઈપણ ડાઉનલોડ કરેલી ફાઇલને અલગ રાખવા માટે <code>200&times;200px</code> અથવા <code>10 KB</code>- અને એક બનાવવા પર અમારી માર્ગદર્શિકા તપાસો <a href="/blog/website-image-inventory" style="color: #38bdf8;">વેબસાઇટ ઈમેજ ઇન્વેન્ટરી</a> જે બાકી છે તેનું ઓડિટ કરવા માટેઃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, UnidentifiedImageError
+
+src_dir = Path('./raw-images')
+junk_dir = Path('./filtered-junk')
+junk_dir.mkdir(exist_ok=True)
+
+for file in src_dir.iterdir():
+    if not file.is_file():
+        continue
+    if file.suffix.lower() in {'.ico', '.cur'} or file.stat().st_size &lt; 10240:
+        file.rename(junk_dir / file.name)
+        continue
+    try:
+        with Image.open(file) as img:
+            w, h = img.size
+            if w &lt; 200 or h &lt; 200 or max(w / h, h / w) &gt; 8:
+                file.rename(junk_dir / file.name)
+    except UnidentifiedImageError:
+        file.rename(junk_dir / file.name)</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કચરાને ક્વૉરેન્ટાઇન કરી રહ્યા છીએ <code>./filtered-junk</code> તરત જ કાઢી નાખવાને બદલે જો જરૂરી હોય તો તમે કોઈપણ નાના કાયદેસર બેજ પુનઃપ્રાપ્ત કરી શકો છો.
+    </p>
+  </section>
+
+  <section id="filtering-rules-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ગાળણ નિયમો અને પદ્ધતિની સરખામણી મેટ્રિક્સ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      દરેક ચિહ્ન, સ્પ્રાઇટ અને ટ્રેકિંગ બીકનને કોઈ એક પણ હ્યુરિસ્ટિક બરાબર પકડી શકતું નથી. દરેક ફિલ્ટરિંગ સ્તર કેવી રીતે વર્તે છે તેની સરખામણી કરો જેથી તમે તમારા સ્ટૅક માટે યોગ્ય નિયમોને જોડી શકોઃ
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ગાળણનો નિયમ</th>
+            <th style="padding: 14px 16px;">ઘોંઘાટ દૂર કરાયો</th>
+            <th style="padding: 14px 16px;">ખોટું હકારાત્મક જોખમ</th>
+            <th style="padding: 14px 16px;">ઇનલાઇન એસવીજી મેળવે છે?</th>
+            <th style="padding: 14px 16px;">શ્રેષ્ઠ સ્તર</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">આંતરિક પરિમાણો (<code>&gt;= 200px</code>)</td>
+            <td style="padding: 12px 16px;">1 × 1 પિક્સેલ્સ, 16-64 px UI ચિહ્નો, ફેવિકન્સ</td>
+            <td style="padding: 12px 16px;">નીચા (નાના અવતારોને અવગણી શકે છે)</td>
+            <td style="padding: 12px 16px;">મારફતે <code>getBoundingClientRect()</code></td>
+            <td style="padding: 12px 16px;">વિસ્તરણ/ડી. ઓ. એમ.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ફાઇલ-કદ માળ (<code>&gt;= 10 KB</code>)</td>
+            <td style="padding: 12px 16px;">રેટિના 2x ચિહ્નો, 43-બાઈટ GIF બેકોન્સ</td>
+            <td style="padding: 12px 16px;">નિમ્ન-મધ્યમ (નાના વેબપી લોગો)</td>
+            <td style="padding: 12px 16px;">ના (શ્રેણીબદ્ધ લંબાઈ વાપરો)</td>
+            <td style="padding: 12px 16px;">નેટવર્ક/CLI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ડોમેન અને પાથ બ્લોકલિસ્ટ</td>
+            <td style="padding: 12px 16px;">જાહેરાત પિક્સેલ્સ, <code>/icons/</code>, <code>/sprites/</code></td>
+            <td style="padding: 12px 16px;">ખૂબ નીચું</td>
+            <td style="padding: 12px 16px;">ના.</td>
+            <td style="padding: 12px 16px;">નાટ્યલેખક/નેટવર્ક</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">એમ. આઈ. એમ. ઈ. અને ફોર્મેટ મંજૂરી યાદી</td>
+            <td style="padding: 12px 16px;"><code>.ico</code>, <code>.cur</code>, ટ્રેકિંગ GIFs, SVGs</td>
+            <td style="padding: 12px 16px;">નીચું (જો બાકાત રાખવામાં આવે તો વેક્ટર આર્ટ ઘટે છે)</td>
+            <td style="padding: 12px 16px;">હા (બ્લોક) <code>svg+xml</code>)</td>
+            <td style="padding: 12px 16px;">વિસ્તરણ/CLI</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">પાસાનો ગુણોત્તર અને ડી. ઓ. એમ. સંદર્ભ</td>
+            <td style="padding: 12px 16px;">1 પી. એક્સ. વિભાજક, <code>&lt;button&gt;</code> &amp; <code>&lt;nav&gt;</code> ચિહ્નો</td>
+            <td style="padding: 12px 16px;">નીચું (પેનોરેમા માટે ગોઠવો)</td>
+            <td style="padding: 12px 16px;">હા.</td>
+            <td style="padding: 12px 16px;">ડીઓએમ/કન્સોલ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. આડઅસરો અને મુશ્કેલીનિવારણના ખોટા હકારાત્મક પાસાઓ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      આયકન અને પિક્સેલ ફિલ્ટર્સને ટ્યુનિંગ કરતી વખતે આ ચાર ઉત્પાદન મુશ્કેલીઓ માટે જુઓઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>આળસુ-લોડ થયેલ <code>1&times;1</code> થાંભલાઓઃ</strong> જો કોઈ છબી બેઝ64 GIF મૂકે છે <code>src</code> અને વાસ્તવિક યુઆરએલને વિલંબિત કરે છે <code>data-src</code>સ્ક્રોલિંગ પહેલાં ફિલ્ટર કરવાથી વાસ્તવિક ફોટા પડી જાય છે. પહેલા સ્ક્રોલ કરો અથવા ઉપયોગ કરો <a href="/gu/chrome-extension" style="color: #38bdf8;">અમારું બ્રાઉઝર એક્સ્ટેંશન</a> વિલંબિત URL ને ઉકેલવા માટે.</li>
+      <li><strong>મોટી CSS સ્પ્રાઇટ શીટ્સઃ</strong> મલ્ટી-આયકન સ્પ્રાઇટ પી. એન. જી. માપી શકે છે <code>480&times;240px</code> અને વજન <code>35 KB</code>. માટે ફાઇલનામ બાકાત ઉમેરો <code>sprite</code> અને <code>icon-set</code>.</li>
+      <li><strong>આંતરિક કદ વિના ઇનલાઇન SVG:</strong> ઇનલાઇન માપો <code>&lt;svg&gt;</code> સાથે ઘટકો <code>getBoundingClientRect()</code> અને અંદર વેક્ટર છોડો <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code>, અથવા <code>aria-hidden="true"</code>.</li>
+      <li><strong>અલ્ટ્રા-વાઇડ હીરો બેનર્સઃ</strong> વિહંગમ હેડર એક કરતાં વધી શકે છે <code>6:1</code> ગુણોત્તર; તમારા પાસા-ગુણોત્તરની મર્યાદાને વધારીને <code>8:1</code> અથવા <code>10:1</code> જ્યારે સંપૂર્ણ લોહીવાળા બેનરોને સંગ્રહિત કરી રહ્યા હોય.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ભલામણ કરેલ ડિફોલ્ટ પ્રીસેટ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ભેગું કરો <code>minWidth &gt;= 200px</code>, <code>minHeight &gt;= 200px</code>, અને <code>minFileSize &gt;= 10 KB</code>, અવરોધિત કરતી વખતે <code>.ico</code>, <code>data:</code> યુ. આર. આઇ. અને એનાલિટિક્સ યજમાન કરે છે. આ 98 ટકા + યુ. આઇ. ક્રોમ અને ટ્રેકિંગ પિક્સેલ્સને સ્વચ્છ રીતે દૂર કરે છે.</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. વારંવાર પૂછાતા પ્રશ્નો</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>કયા ન્યૂનતમ છબી પરિમાણો વેબસાઇટ ચિહ્નો અને ટ્રેકિંગ પિક્સેલ્સને શ્રેષ્ઠ રીતે ફિલ્ટર કરે છે?</summary>
+        <p>લઘુત્તમ કુદરતી પહોળાઈ અને લઘુત્તમ કુદરતી ઊંચાઈ બંનેને 150 પી. એક્સ.-200 પી. એક્સ. પર સુયોજિત કરવાથી તમામ 1x1 ટ્રેકિંગ પિક્સેલ્સ, 16 પી. એક્સ.-48 પી. એક્સ. નેવિગેશન ચિહ્નો અને નાના રેટિંગ બેજેસ દૂર થાય છે જ્યારે સંપાદકીય થંબનેલ અને ઉત્પાદન ફોટોગ્રાફી અકબંધ રહે છે.</p>
+      </details>
+      <details>
+        <summary>છબીઓ ડાઉનલોડ કરતા પહેલા હું 1x1 ટ્રેકિંગ પિક્સેલને કેવી રીતે ઓળખી શકું?</summary>
+        <p>ડી. ઓ. એમ. માં છબીની કુદરતી પહોળાઈ અને કુદરતી ઊંચાઈ તપાસો (બંને સમાન 1 અથવા 0), દેવટૂલ નેટવર્કમાં પ્રતિસાદ કદની તપાસ કરો (સામાન્ય રીતે 1 KB હેઠળ), અને વિશ્લેષણાત્મક અંતિમ બિંદુઓ માટે જુઓ જેમ કે/tr,/એકત્રિત કરો, doubleclick.net, અથવા google-analytics.com.</p>
+      </details>
+      <details>
+        <summary>આળસુ-લોડ કરેલી વેબસાઇટ્સ માત્ર 1x1 પ્લેસહોલ્ડર GIF જેવી જ કેમ દેખાય છે?</summary>
+        <p>ઘણી સાઇટો src એટ્રિબ્યુટમાં 1x1 Bas64 GIF સ્ટબ મૂકે છે અને ડેટા-src અથવા ઇન્ટરસેક્શન ઓબ્ઝર્વર કોલબેક્સની અંદર વાસ્તવિક ઉચ્ચ-રીઝોલ્યુશન URLને મોકૂફ રાખે છે. હંમેશા પૃષ્ઠ પર સ્ક્રોલ કરો અથવા તમારા પરિમાણ ફિલ્ટરને ચલાવતા પહેલા આળસુ એટ્રિબ્યુટને હાઇડ્રેટ કરો.</p>
+      </details>
+      <details>
+        <summary>શું હું મોટા SVG ચિત્રો અથવા લોગો રાખતી વખતે ચિહ્નોને ફિલ્ટર કરી શકું?</summary>
+        <p>હા. રેન્ડર બાઉન્ડિંગ-બોક્સ પરિમાણો દ્વારા ઇનલાઇન અને બાહ્ય એસવીજીને માપો (ઉદાહરણ તરીકે, એસવીજી&gt; = 200 પીએક્સ પહોળા રાખીને) અને બટન, એનએવી અથવા એરિયા-હિડન યુઆઈ કન્ટેનરની અંદર સ્થિત વેક્ટરને બાકાત રાખો.</p>
+      </details>
+      <details>
+        <summary>હું એક્સ્ટેંશન વિના ક્રોમ ડેવ ટૂલ્સ નેટવર્કમાં ટ્રેકિંગ પિક્સેલ્સને કેવી રીતે બાકાત રાખી શકું?</summary>
+        <p>નેટવર્ક પેનલ ખોલો, આઇએમજી ફિલ્ટર પર ક્લિક કરો અને નાના બેકોન્સ અને ટેલીમેટ્રી વિનંતીઓને છુપાવવા માટે-ડોમેનઃ *. ગૂગલ-analytics.com-ડોમેનઃ www.facebook.com જેવા નકારાત્મક ડોમેન ફિલ્ટર્સ સાથે 10k કરતા મોટું ટાઇપ કરો.</p>
+      </details>
+      <details>
+        <summary>શું ફાઇલના કદ દ્વારા ફિલ્ટરિંગ કરવાથી જ બધા UI ચિહ્નો દૂર થાય છે?</summary>
+        <p>સામાન્ય રીતે, નાના 1 KB-4 KB ચિહ્નો માટે હા, પરંતુ ઉચ્ચ-રીઝોલ્યુશન PNG સ્પ્રાઇટ શીટ્સ અથવા અસંકુચિત 3x રેટિના બેજેસ 15 KB થી વધી શકે છે. 10 KB ફાઇલ-કદના માળને 200x200px પરિમાણ થ્રેશોલ્ડ અને URL પાથ બાકાત સાથે જોડવાથી વધુ સ્વચ્છ પરિણામો મળે છે.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">સેંકડો યુઆરએલમાંથી જથ્થાબંધ ડાઉનલોડ કરવાની જરૂર છે?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">પૂર્ણ-રીઝોલ્યુશન ફોટાઓ કાઢો, નિષ્ક્રિય કરવા માટે જમણું-ક્લિક કરો અને સેકન્ડોમાં હજારો છબીઓને સ્વચ્છ ઝીપ ફાઇલો તરીકે ડાઉનલોડ કરો.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/gu/" class="btn btn-primary" style="padding: 12px 28px;">મફત ઓનલાઇન સાધનનો ઉપયોગ કરો</a>
+          <a href="/gu/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/gu/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે-ડિઝાઇનર્સ, વિકાસકર્તાઓ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે એક વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવ્યું છે.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="તેને ગૂગલ પ્લે પર મેળવો." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">એક્સ્ટેન્શન્સ</div>
+          <ul>
+            <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+            <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+            <li><a href="/gu/edge-extension">ધાર વિસ્તરણ</a></li>
+            <li><a href="/gu/brave-extension">બહાદુર વિસ્તરણ</a></li>
+            <li><a href="/gu/opera-extension">ઓપેરા એક્સ્ટેંશન</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">કાયદાકીય</div>
+          <ul>
+            <li><a href="/gu/privacy-policy">ગોપનીયતા નીતિ</a></li>
+            <li><a href="/gu/terms-of-service">સેવાની શરતો</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ટેકો</div>
+          <ul>
+            <li><a href="/gu/about">અમારા વિશે</a></li>
+            <li><a href="/gu/contact">સંપર્ક આધાર</a></li>
+            <li><a href="/gu/pricing">પ્રો કિંમત નિર્ધારણ</a></li>
+            <li><a href="/install">એક્સ્ટેંશન સ્થાપિત થયેલ છે</a></li>
+            <li><a href="/uninstall">એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.</p>
+        <p>ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

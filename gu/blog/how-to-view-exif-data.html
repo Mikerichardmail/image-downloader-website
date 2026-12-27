@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Gujarati (gu) | status: needs_review | humanReviewed: false -->
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>કોઈપણ ઉપકરણ (વિન્ડોઝ, મેક, મોબાઇલ અને CLI) પર EXIF ડેટા કેવી રીતે જોવો | imagedownloader.org</title>
+  <meta name="description" content="વિન્ડોઝ, મેક, આઇફોન, એન્ડ્રોઇડ અને એક્ઝિટૂલ CLI પર EXIF ડેટા કેવી રીતે જોવો તે જાણો. આજે સુરક્ષિત રીતે કેમેરા સેટિંગ્સ, GPS ટેગ્સ અને છુપાયેલા મેટાડેટાનું નિરીક્ષણ કરો." />
+  <meta name="keywords" content="એક્ઝીફ ડેટા કેવી રીતે જોવો, એક્ઝીફ મેટાડેટા કેવી રીતે જોવો, ઇમેજ મેટાડેટા કેવી રીતે તપાસો, એક્ઝીફટૂલ આદેશો, ફોટો જી. પી. એસ. ડેટાનું નિરીક્ષણ કેવી રીતે કરવું, જે. પી. ઈ. જી. એક્ઝીફ કેવી રીતે વાંચવું" />
+  <link rel="canonical" href="https://imagedownloader.org/gu/blog/how-to-view-exif-data" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="કોઈપણ ઉપકરણ (વિન્ડોઝ, મેક, મોબાઇલ અને CLI) પર EXIF ડેટા કેવી રીતે જોવો" />
+  <meta property="og:description" content="વિન્ડોઝ, મેક, આઇફોન, એન્ડ્રોઇડ અને એક્ઝિટૂલ CLI પર EXIF ડેટા કેવી રીતે જોવો તે જાણો. આજે સુરક્ષિત રીતે કેમેરા સેટિંગ્સ, GPS ટેગ્સ અને છુપાયેલા મેટાડેટાનું નિરીક્ષણ કરો." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta property="og:url" content="https://imagedownloader.org/gu/blog/how-to-view-exif-data" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="કોઈપણ ઉપકરણ (વિન્ડોઝ, મેક, મોબાઇલ અને CLI) પર EXIF ડેટા કેવી રીતે જોવો" />
+  <meta name="twitter:description" content="વિન્ડોઝ, મેક, આઇફોન, એન્ડ્રોઇડ અને એક્ઝિટૂલ CLI પર EXIF ડેટા કેવી રીતે જોવો તે જાણો. આજે સુરક્ષિત રીતે કેમેરા સેટિંગ્સ, GPS ટેગ્સ અને છુપાયેલા મેટાડેટાનું નિરીક્ષણ કરો." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ઘરગથ્થુ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "બ્લોગ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "EXIF ડેટા કેવી રીતે જોવો",
+        "item": "https://imagedownloader.org/blog/how-to-view-exif-data"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "કોઈપણ ઉપકરણ (વિન્ડોઝ, મેક, મોબાઇલ અને CLI) પર EXIF ડેટા કેવી રીતે જોવો",
+    "description": "વિન્ડોઝ, મેક, આઇફોન, એન્ડ્રોઇડ અને એક્ઝિટૂલ CLI પર EXIF ડેટા કેવી રીતે જોવો તે જાણો. આજે સુરક્ષિત રીતે કેમેરા સેટિંગ્સ, GPS ટેગ્સ અને છુપાયેલા મેટાડેટાનું નિરીક્ષણ કરો.",
+    "image": "https://imagedownloader.org/og/how-to-view-exif-data.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/gu/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ડેસ્કટોપ, મોબાઇલ અને કમાન્ડ લાઇન પર EXIF ડેટા કેવી રીતે જોવો",
+    "description": "જેપીઇજી, પીએનજી, વેબપી, એચઇઆઇસી અને આરએડબલ્યુ ઇમેજ ફાઇલોની અંદર કેમેરા, લેન્સ, ઓરિએન્ટેશન અને જીપીએસ મેટાડેટાનું નિરીક્ષણ કરવા માટે પગલું-દર-પગલા સૂચનો.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ડેસ્કટોપ પર બિલ્ટ-ઇન OS મેટાડેટાનું નિરીક્ષણ કરો",
+        "text": "વિન્ડોઝ 11 પર, ફાઇલ પ્રોપર્ટીઝ ખોલો અને વિગતો ટેબ પર સ્વિચ કરો. macOS પર, પૂર્વાવલોકનમાં છબી ખોલો, આદેશ + I દબાવો, અને Exif અને GPS ટૅબ્સ પસંદ કરો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "આઇફોન અથવા એન્ડ્રોઇડ પર ફોટો માહિતી તપાસો",
+        "text": "એપલ ફોટોઝ અથવા ગૂગલ ફોટોઝમાં છબી ખોલો અને કેમેરા મોડેલ, શટર સ્પીડ, આઇએસઓ, રિઝોલ્યુશન અને જીપીએસ સ્થાન જોવા માટે ઉપર સ્વાઇપ કરો અથવા (i) માહિતી બટન દબાવો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "સંપૂર્ણ આઇ. એફ. ડી. અને મેકરનોટ નિરીક્ષણ માટે એક્ઝિટૂલ ચલાવો",
+        "text": "દરેક પ્રમાણભૂત EXIF, XMP, IPTC, ICC પ્રોફાઇલ અને પ્રોપરાઇટરી મેકરનોટ ટેગને વાંચવા માટે તમારા ટર્મિનલમાં exiftool-a-u-g1 photo.jpg ચલાવો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "સ્ટ્રીપ કરેલા હેડરો માટે ડાઉનલોડ કરેલી વેબ એસેટ્સનું ઓડિટ કરો",
+        "text": "imagedownloader.org અથવા બ્રાઉઝર એક્સ્ટેંશન દ્વારા પૂર્ણ-રીઝોલ્યુશન મૂળ ફાઇલોને બહાર કાઢો, પછી ચકાસો કે શું CDN તોડેલા EXIF હેડરોને રૂપાંતરિત કરે છે અથવા સંરક્ષિત મૂળ મેટાડેટા."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "સોફ્ટવેર ઇન્સ્ટોલ કર્યા વિના EXIF ડેટા જોવાની સૌથી ઝડપી રીત કઈ છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "વિન્ડોઝ પર, ફાઇલ પર જમણું-ક્લિક કરો, ગુણધર્મો ખોલો અને વિગતો ટેબ તપાસો. macOS પર, પૂર્વાવલોકનમાં છબી ખોલો અને Exif અને GPS ટેબ માટે કમાન્ડ + I દબાવો. આઇફોન અથવા એન્ડ્રોઇડ પર, ફોટામાં ફોટો ખોલો અને ઉપર સ્વાઇપ કરો અથવા માહિતી ચિહ્નને ટેપ કરો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "વેબસાઇટ પરથી ડાઉનલોડ કરેલી છબીમાં કોઈ EXIF ડેટા કેમ નથી?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "મોટા ભાગના સી. ડી. એન., સોશિયલ નેટવર્ક્સ અને મેસેજિંગ એપ્સ અપલોડ અથવા ડિલિવરી દરમિયાન EXIF APP1 સેગમેન્ટ્સને છીનવી લે છે જેથી પેલોડમાં ઘટાડો થાય અને ગોપનીયતા સુરક્ષિત રહે. કેમેરા મેટાડેટા ત્યારે જ ટકી રહે છે જ્યારે તમે સીધા જ મૂળ સર્વરમાંથી અનસ્ટ્રિપ્ડ માસ્ટર ફાઇલ ડાઉનલોડ કરો છો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું PNG, વેબપી અને HEIC ફાઇલો EXIF મેટાડેટા સંગ્રહિત કરી શકે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "હા. HEIC EXIFને ISO બેઝ મીડિયા એક્ઝીફ બોક્સની અંદર સંગ્રહિત કરે છે, વેબપી RIFF EXIF હિસ્સાનો ઉપયોગ કરે છે, અને PNG વારસાગત tEXt અને XMP પેકેટોની સાથે 2017માં ઉમેરાયેલા પ્રમાણિત EXIF હિસ્સાને ટેકો આપે છે-જોકે સ્ક્રીનશોટ અને વેબ નિકાસ સામાન્ય રીતે કેમેરા ટેગને બાકાત રાખે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "હું છુપાયેલા મેકરનોટ્સ, લેન્સ સીરીયલ નંબરો અને શટર કાઉન્ટ કેવી રીતે જોઈ શકું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "બિલ્ટ-ઇન OS દર્શકો માલિકીની મેકરનોટ્સ છુપાવે છે. લેન્સ ID, શટર ગણતરીઓ અને એમ્બેડેડ થંબનેઇલ સહિત તમામ જૂથબદ્ધ ટૅગ્સ દર્શાવવા માટે ટર્મિનલમાં exiftool-a-u-g1 image.jpg ચલાવો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું EXIF ડેટા જોવાથી છબી ફાઇલ અથવા ગુણવત્તામાં ફેરફાર થાય છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ના. EXIF વાંચવું એ ફાઇલ હેડરો અને IFD ડિરેક્ટરીઓ પર ફક્ત વાંચવા માટેની કામગીરી છે. જ્યાં સુધી તમે સ્પષ્ટ રીતે છબીને ફરીથી સાચવતા નથી ત્યાં સુધી કોમ્પ્રેસ્ડ પિક્સેલ પેલોડ ક્યારેય ડીકોડ અથવા ફરીથી એન્કોડ કરવામાં આવતું નથી."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ફોટો શેર કરતા પહેલા હું કેવી રીતે ચકાસી શકું કે તેમાં હજુ પણ GPS કોઓર્ડિનેટ્સ છે કે કેમ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "macOS પૂર્વાવલોકનમાં GPS ટેબ તપાસો, નકશાની પિન માટે એપલ અથવા ગૂગલ ફોટોઝમાં ઉપર સ્વાઇપ કરો, અથવા exftool-GPS: all image.jpg ચલાવો. જો કોઓર્ડિનેટ્સ દેખાય, તો તેને પ્રકાશિત કરતા પહેલા તેને સ્ટ્રિપ કરો."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="gu_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-view-exif-data" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/gu/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/gu/">ઘરગથ્થુ</a></li>
+        <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+        <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+        <li><a href="/gu/pricing">કિંમત નિર્ધારણ</a></li>
+        <li><a href="/blog">બ્લોગ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>GU</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-view-exif-data" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-view-exif-data" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-view-exif-data" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-view-exif-data" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-view-exif-data" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-view-exif-data" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-view-exif-data" hreflang="gu" class="active">ગુજરાતી (GU)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">એક્સ્ટેંશન સ્થાપિત કરો</a>
+        <a href="/gu/pricing" class="btn btn-outline-cyan">પ્રો મેળવો</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ગોપનીયતા અને મેટાડેટા imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">કોઈપણ ઉપકરણ (વિન્ડોઝ, મેક, મોબાઇલ અને CLI) પર EXIF ડેટા કેવી રીતે જોવો</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ટીમ દ્વારા</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>સુધારેલ ડિસેમ્બર 2026</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 મિનિટ વાંચન</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ઝડપી જવાબઃ EXIF ડેટા કેવી રીતે જોવો</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      શીખવા માટે <strong>EXIF ડેટા કેવી રીતે જોવો</strong> વધારાના સોફ્ટવેર વિના સેકન્ડોમાંઃ ચાલુ <strong>વિન્ડોઝ</strong>, ફાઇલ પર જમણું-ક્લિક કરો → <em>ગુણધર્મો</em> &rarr; <em>વિગતો</em>; પર <strong>મેકોસ</strong>તેને પૂર્વાવલોકનમાં ખોલો અને દબાવો <code>Cmd + I</code>; પર <strong>આઇફોન અથવા એન્ડ્રોઇડ</strong>ફોટામાં ઉપર સ્વાઇપ કરો. સંપૂર્ણ કેમેરા ટૅગ્સ, GPS કોઓર્ડિનેટ્સ અને મેકરનોટ્સ માટે ચલાવો. <code>exiftool -a -u -g1 photo.jpg</code> ટર્મિનલમાં.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">સામગ્રીનું કોષ્ટક</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-is-exif-data" style="color: #06b6d4; text-decoration: none;">1. EXIF ડેટા શું છે અને તે ઈમેજ કન્ટેનરની અંદર ક્યાં રહે છે?</a></li>
+      <li><a href="#how-to-view-exif-data-desktop" style="color: #06b6d4; text-decoration: none;">2. વિન્ડોઝ 11 અને macOS પર EXIF માહિતી કેવી રીતે જોવી</a></li>
+      <li><a href="#how-to-view-exif-data-mobile" style="color: #06b6d4; text-decoration: none;">3. આઇફોન (આઈ. ઓ. એસ.) અને એન્ડ્રોઇડ પર EXIF માહિતી કેવી રીતે જોવી</a></li>
+      <li><a href="#command-line-exif-tools" style="color: #06b6d4; text-decoration: none;">4. વિકાસકર્તા કાર્યપ્રવાહઃ એક્ઝિટૂલ, ઈમેજમેજિક અને જાવાસ્ક્રિપ્ટ દ્વિસંગી પાર્સિંગ</a></li>
+      <li><a href="#view-exif-data-online-images" style="color: #06b6d4; text-decoration: none;">5. ડાઉનલોડ કરેલી વેબ છબીઓ પર EXIF માહિતી તપાસવી</a></li>
+      <li><a href="#exif-troubleshooting-and-privacy" style="color: #06b6d4; text-decoration: none;">6. ગુમ થયેલ ટૅગ્સ, પરિભ્રમણ ભૂલો અને ગોપનીયતા જોખમોનું નિવારણ</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">7. EXIF દર્શક સરખામણી કોષ્ટક</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. વારંવાર પૂછાતા પ્રશ્નો</a></li>
+    </ul>
+  </div>
+
+  <section id="what-is-exif-data" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. EXIF ડેટા શું છે અને તે ઈમેજ કન્ટેનરની અંદર ક્યાં રહે છે?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જાણવું <strong>EXIF ડેટા કેવી રીતે જોવો</strong> પિક્સેલ્સની બાજુમાં ફાઇલમાં કેમેરા શું લખે છે તે સમજવાથી શરૂ થાય છે. <strong>EXIF</strong> (વિનિમયક્ષમ ઈમેજ ફાઇલ ફોર્મેટ) એ જે. ઈ. આઈ. ટી. એ. મેટાડેટા ધોરણ છે જે કેમેરા ટેલીમેટ્રી, ટાઇમસ્ટેમ્પ્સ અને વૈકલ્પિક જી. પી. એસ. કોઓર્ડિનેટ્સને સીધા હેડરમાં એમ્બેડ કરે છે.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કારણ કે EXIF કોમ્પ્રેસ્ડ પિક્સેલ બિટસ્ટ્રીમને બદલે સ્ટ્રક્ચર્ડ હેડર હિસ્સામાં રહે છે, તેને વાંચવું લોસલેસ છે. <a href="/gu/blog/image-file-formats-explained" style="color: #06b6d4; text-decoration: underline;">છબી ફાઇલ બંધારણો માર્ગદર્શિકા</a>મેટાડેટા ચોક્કસ દ્વિસંગી પરબિડીયુંમાં રહે છેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>જે. પી. ઈ. જી./જે. એફ. આઈ. એફ.:</strong> માં સંગ્રહિત <code>APP1</code> માર્કર (<code>0xFFE1</code>) છબીની શરૂઆત પછી (<code>0xFFD8</code>) થી શરૂ થાય છે. <code>Exif\0\0</code> અને TIFF ઈમેજ ફાઇલ ડિરેક્ટરી (IFD).</li>
+      <li><strong>HEIC/HEIF અને AVIF:</strong> આઇ. એસ. ઓ. આધાર માધ્યમોમાં સમાવિષ્ટ <code>Exif</code> અંદર આઇટમ બોક્સ <code>meta</code> કન્ટેનર.</li>
+      <li><strong>વેબપીઃ</strong> આર. આઇ. એફ. એફ. ની અંદર સંગ્રહિત <code>EXIF</code> વૈકલ્પિકની સાથે ચંક <code>ICCP</code> અને <code>XMP</code> ટુકડાઓ.</li>
+      <li><strong>પી. એન. જી.:</strong> પ્રમાણિતમાં સંગ્રહિત <code>eXIf</code> ચંક (2017 માં ઉમેરવામાં આવ્યું) અથવા વારસો <code>tEXt</code>/<code>iTXt</code> XMP પેકેટો.</li>
+      <li><strong>આર. ઓ. ડબલ્યુ. (સી. આર. 3, એન. ઇ. એફ., એ. આર. ડબલ્યુ., ડી. એન. જી.):</strong> મોટા વિક્રેતા મેકરનોટ બ્લોક સાથે TIFF-વ્યુત્પન્ન IFD માં મૂળ રૂપે જડિત.</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">પ્રમાણભૂત EXIF, GPS, IPTC અને XMP બ્લોક</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      ચાર અલગ મેટાડેટા સ્તરો ઘણીવાર એક ફોટોમાં સહઅસ્તિત્વ ધરાવે છે. <strong>EXIF IFD</strong> ટૅગ્સ રેકોર્ડ એક્સપોઝર (<code>ExposureTime</code>, <code>FNumber</code>, <code>ISOSpeedRatings</code>, <code>FocalLength</code>), કેપ્ચર ટાઇમ (<code>DateTimeOriginal</code>), અને <code>Orientation</code> ધ્વજ (<code>1</code>–<code>8</code>) નો સમાવેશ થાય છે. <strong>GPS IFD</strong> તે અક્ષાંશ, રેખાંશ અને ઊંચાઈ ધરાવે છે; <strong>આઇ. પી. ટી. સી./એક્સ. એમ. પી.</strong> પેકેટોમાં કૉપિરાઇટ્સ અને લાઈટરૂમ સંપાદન ઇતિહાસ હોય છે; અને <strong>મેકરનોટ્સ</strong> શટર કાઉન્ટ અને લેન્સ સીરીયલ નંબર જેવા માલિકીના વિક્રેતા ક્ષેત્રો સ્ટોર કરો.
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-desktop" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. વિન્ડોઝ 11 અને macOS પર EXIF માહિતી કેવી રીતે જોવી</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      રોજિંદા તપાસ માટે-કેમેરા સેટિંગ્સની પુષ્ટિ, કેપ્ચર તારીખો અથવા એમ્બેડેડ જીપીએસ કોઓર્ડિનેટ્સ-તમારા ડેસ્કટોપ ઓએસમાં પહેલેથી જ સક્ષમ બિલ્ટ-ઇન ઇન્સ્પેક્ટરનો સમાવેશ થાય છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">વિન્ડોઝ 11: ફાઇલ એક્સપ્લોરર વિગતો અને ફોટા એપ્લિકેશન</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>ફાઇલ એક્સપ્લોરરમાં છબી પર જમણું-ક્લિક કરો અને ક્લિક કરો <strong>ગુણધર્મો</strong> (અથવા દબાવો <code>Alt + Enter</code>).</li>
+      <li>ખોલો <strong>વિગતો</strong> તપાસ કરવા માટેનું ટેબ <strong>મૂળ</strong> (તારીખ લેવામાં આવી છે), <strong>છબી</strong> (પરિમાણો, થોડી ઊંડાઈ), <strong>કેમેરા</strong> (મોડેલ, એફ-સ્ટોપ, એક્સપોઝર, આઇએસઓ, ફોકલ લંબાઈ), અને <strong>જીપીએસ</strong> કોઓર્ડિનેટ્સ.</li>
+      <li>માં તા. <strong>વિન્ડોઝ ફોટાઓ</strong> એપ્લિકેશન, દબાવો <code>Alt + Enter</code> અથવા ક્લિક કરો <strong>(i)</strong> કેપ્ચર ટાઇમ, કેમેરા પ્રોફાઇલ અને મેપ પિન સાથે સાઇડબાર જોવા માટેનું ચિહ્ન.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>મર્યાદાઃ</strong> વિન્ડોઝ એક્સપ્લોરર માલિકીની મેકરનોટ્સ, વિગતવાર આઇસીસી પ્રોફાઇલ્સ અને એક્સએમપી સંપાદન લોગ્સને બાકાત રાખે છે, અને ઘણીવાર વેબપી અથવા એવીઆઈએફ કન્ટેનરની અંદર એક્ઝીફને છુપાવે છે. બાહ્ય દ્વિસંગી વગર વિન્ડોઝ પર સ્ક્રિપ્ટીંગ માટે, પાવરશેલ મૂળભૂત સંપત્તિ વસ્તુઓને તેના દ્વારા પણ વાંચી શકે છે. <code>System.Drawing.Image</code> અથવા વિન્ડોઝ ઇમેજ એક્વિઝિશન (WIA) COM ઓબ્જેક્ટ્સ, જોકે ExifTool વધુ સંપૂર્ણ રહે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">macOS: નિરીક્ષકનું પૂર્વાવલોકન કરો અને શોધક માહિતી મેળવો</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>છબીને અંદર ખોલો <strong>પૂર્વાવલોકન</strong> (અથવા દબાવો <code>Cmd + I</code> મૂળભૂત માટે શોધકમાં <em>વધુ માહિતી</em> ટૅગ્સ).</li>
+      <li>પ્રેસ કરો <code>Cmd + I</code> અંદરનું પૂર્વાવલોકન (<strong>સાધનો → ઇન્સ્પેક્ટર બતાવો</strong>).</li>
+      <li>પસંદ કરો <strong>(1) વધુ માહિતી</strong> અલગ બ્રાઉઝ કરવા માટેનું ટેબ <strong>જનરલ</strong>, <strong>એક્ઝીફ</strong>, <strong>જીપીએસ</strong> (ઇન્ટરેક્ટિવ નકશા સાથે), <strong>TIFF</strong>, અને <strong>આઈ. પી. ટી. સી.</strong> પેટા ટેબ્સ.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      જો પૂર્વાવલોકન કોઈ એક્ઝીફ અથવા જી. પી. એસ. પેટા-ટેબ્સ બિલકુલ દેખાતું નથી, તો ફાઇલમાં શૂન્ય એમ્બેડેડ એક્ઝીફ બ્લોક્સ હોય છે-જે પુષ્ટિ કરે છે કે મેટાડેટા પહેલેથી જ અપસ્ટ્રીમમાંથી છીનવી લેવામાં આવ્યો હતો અથવા કેમેરા સેન્સર દ્વારા ક્યારેય લખવામાં આવ્યો ન હતો.
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-mobile" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. આઇફોન (આઈ. ઓ. એસ.) અને એન્ડ્રોઇડ પર EXIF માહિતી કેવી રીતે જોવી</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      સ્માર્ટફોન કેમેરા કોમ્પ્યુટેશનલ લેન્સ ID, સમકક્ષ ફોકલ લંબાઈ અને મીટર-સચોટ GPS કોઓર્ડિનેટ્સ સહિત સમૃદ્ધ EXIF ડેટાને એમ્બેડ કરે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">આઇફોન અને આઈપેડ (એપલ ફોટો અને ફાઇલો)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કોઈપણ ફોટો ખોલો <strong>એપલ ફોટાઓ</strong> અને ઉપર સ્વાઇપ કરો અથવા ટેપ કરો <strong>(i)</strong> ચિહ્ન. આઇ. ઓ. એસ. કેપ્ચર સમય, ઉપકરણ મોડેલ, લેન્સ દર્શાવે છે (દા. ત., <em>મુખ્ય કેમેરા-24 મીમી એફ/1.78</em>), ISO, શટર ઝડપ, બંધારણ (<code>HEIF</code>, <code>JPEG</code>, અથવા <code>DNG</code>), અને નકશાની પિન. <strong>ફાઇલો</strong> એપ્લિકેશન, ફાઇલને લાંબા સમય સુધી દબાવો <strong>માહિતી મેળવો</strong> &rarr; <strong>વધુ બતાવો</strong>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">એન્ડ્રોઇડ (ગૂગલ ફોટોઝ અને સેમસંગ ગેલેરી)</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      માં તા. <strong>ગૂગલ ફોટોઝ</strong>, છિદ્ર, સંપર્ક, ફોકલ લંબાઈ, ISO, રીઝોલ્યુશન અને GPS નકશો જોવા માટે ઉપર સ્વાઇપ કરો (અથવા ત્રણ-બિંદુ મેનુમાં ટેપ કરો). <strong>સેમસંગ ગેલેરી</strong>, ઉપર સ્વાઇપ કરો અને ટેપ કરો <strong>વિગતો</strong>જ્યાં તમે સ્થાનની માહિતી સીધી છીનવી શકો છો. વ્હોટ્સઅપ અથવા ઇન્સ્ટાગ્રામ પરથી સાચવેલા ફોટા માત્ર પરિમાણો અને ડાઉનલોડ તારીખ દર્શાવે છે કારણ કે મેસેજિંગ એપ્સ કેમેરા હેડર છીનવી લે છે.
+    </p>
+  </section>
+
+  <section id="command-line-exif-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. વિકાસકર્તા કાર્યપ્રવાહઃ એક્ઝિટૂલ, ઈમેજમેજિક અને જાવાસ્ક્રિપ્ટ દ્વિસંગી પાર્સિંગ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જ્યારે OS દર્શકો વિક્રેતા ટૅગ્સને છુપાવે છે અથવા તમારે ફોલ્ડર્સનું પ્રોગ્રામિક રીતે ઓડિટ કરવાની જરૂર હોય છે, ત્યારે કમાન્ડ-લાઇન ટૂલ્સ અને બાઈનરી સ્ક્રિપ્ટ્સ દરેક બાઈટને છતી કરે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ExifTool સાથે દરેક ટેગની તપાસ કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      <strong>ExifTool</strong> ફોટોગ્રાફી ફોરેન્સિક્સ અને ડીએએમ પાઇપલાઇન્સ, ડીકોડિંગ મેકરનોટ્સ, ડુપ્લિકેટ ટેગ્સ, આઇસીસી પ્રોફાઇલ્સ અને એમ્બેડેડ પૂર્વાવલોકન થંબનેલ્સ માટે પ્રમાણભૂત છેઃ
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># 1. Show ALL tags including duplicates (-a), unknown (-u), grouped by IFD (-g1)
+exiftool -a -u -g1 IMG_4821.HEIC
+
+# 2. Print decimal GPS coordinates and orientation flag (-n)
+exiftool -n -GPSLatitude -GPSLongitude -Orientation photo.jpg
+
+# 3. Export a folder audit to CSV
+exiftool -csv -r -FileName -MIMEType -ImageSize -Make -Model -GPSPosition ./downloads &gt; audit.csv
+
+# 4. Extract embedded EXIF thumbnail (check if uncropped!)
+exiftool -b -ThumbnailImage photo.jpg &gt; embedded-thumb.jpg</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      આદેશ #4 માટે સાવચેત રહોઃ કેટલાક સંપાદકો એક અનક્રોપ્ડ છોડી દે છે <code>160&times;120</code> તમે મુખ્ય છબીને કાપ્યા પછી પણ EXIF બ્લોકની અંદર પૂર્વાવલોકન કરો.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ઇમેજમૅજિક અને બ્રાઉઝર જાવાસ્ક્રિપ્ટ તપાસો</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ઝડપી શેલ ફિલ્ટરિંગ અથવા શૂન્ય-નિર્ભરતા માટે ઈમેજમેજિકનો ઉપયોગ કરો. <code>DataView</code> જે. પી. ઇ. જી. ને શોધવા માટે Node.js અથવા બ્રાઉઝર DevTools માં પદચ્છેદન <code>APP1</code> સ્થાનિક રીતે Exif મથાળાઓઃ
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># ImageMagick: print EXIF tags cleanly
+magick identify -format "%[EXIF:*]" photo.jpg
+
+# JS DataView: detect JPEG APP1 (0xFFE1) "Exif" marker without uploads
+async function hasJpegExifHeader(fileOrBlob) {
+  const buf = await fileOrBlob.slice(0, 65536).arrayBuffer();
+  const view = new DataView(buf);
+  if (view.getUint16(0) !== 0xffd8) return { isJpeg: false, hasExif: false };
+  let offset = 2;
+  while (offset + 4 &lt;= view.byteLength) {
+    const marker = view.getUint16(offset);
+    if (marker === 0xffe1 &amp;&amp; view.getUint32(offset + 4) === 0x45786966) {
+      return { isJpeg: true, hasExif: true, app1Offset: offset };
+    }
+    if ((marker &amp; 0xff00) !== 0xff00 || marker === 0xffda) break;
+    offset += 2 + view.getUint16(offset + 2);
+  }
+  return { isJpeg: true, hasExif: false };
+}</code></pre>
+    </div>
+  </section>
+
+  <section id="view-exif-data-online-images" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ડાઉનલોડ કરેલી વેબ છબીઓ પર EXIF માહિતી તપાસવી</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જો ડાઉનલોડ કરેલી વેબ છબી ખાલી કૅમેરા ક્ષેત્રો દર્શાવે છે, તો સર્વર ડિલિવરી પહેલાં મેટાડેટા છીનવી લે છેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>છબી સી. ડી. એન.:</strong> ક્લાઉડફ્લેયર, ઇમજિક્સ, ક્લાઉડિનરી અને શોપિફાય જેવા કદ બદલવાના પરિમાણો લાગુ કરતી વખતે આપમેળે EXIF ભાગોને છોડી દે છે. <code>?w=800</code>.</li>
+      <li><strong>સામાજિક મંચોઃ</strong> ઇન્સ્ટાગ્રામ, એક્સ, ફેસબુક અને રેડિટ અપલોડને ફરીથી એન્કોડ કરે છે અને મૂળભૂત રીતે કેમેરા અને જીપીએસ ટેગને સાફ કરે છે.</li>
+      <li><strong>કેનવાસ નિકાસઃ</strong> કોઈપણ બ્રાઉઝર <code>canvas.toBlob()</code> કોલ બિન-પિક્સેલ હિસ્સાને કાઢી નાખે છે.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      સંપૂર્ણ EXIF અને IPTC ટૅગ્સ હજુ પણ સીધી મૂળ ફાઇલો-અનક્રોપ્ડ વર્ડપ્રેસ અપલોડ, પ્રેસ કિટ અને કાચા પર અસ્તિત્વ ધરાવે છે. <code>srcset</code> માસ્ટર. કદ બદલાયેલ સીડીએન થંબનેલ સાચવવાથી તમારી પાસે મેટાડેટા ખૂટે છે અને રિઝોલ્યુશન ઓછું છે (જુઓ <a href="/blog/why-downloaded-images-look-blurry" style="color: #06b6d4; text-decoration: underline;">શા માટે ડાઉનલોડ કરેલી છબીઓ ઝાંખી દેખાય છે</a>). અમારી સાથે URL સ્કેન કરો <a href="/gu/image-downloader" style="color: #06b6d4; text-decoration: underline;">ઓનલાઈન છબી ડાઉનલોડર</a>, અથવા તેનો ઉપયોગ કરીને સંપૂર્ણ કદની અસ્કયામતો કાઢે છે <a href="/gu/chrome-extension" style="color: #06b6d4; text-decoration: underline;">ક્રોમ એક્સ્ટેંશન</a> અથવા <a href="/gu/firefox-extension" style="color: #06b6d4; text-decoration: underline;">ફાયરફોક્સ એડ-ઓન</a> (અમારા પર બલ્ક એચડી મેચિંગ સાથે <a href="/gu/pricing" style="color: #06b6d4; text-decoration: underline;">પ્રો પ્લાન</a>). જો તમે પછીથી અસ્કયામતોના કદમાં ફેરફાર કરો છો, તો તેની સમીક્ષા કરો. <a href="/gu/blog/how-to-resize-an-image" style="color: #06b6d4; text-decoration: underline;">છબીનું કદ કેવી રીતે બદલવું</a> ગુણવત્તાની જાળવણી કરવી.
+    </p>
+  </section>
+
+  <section id="exif-troubleshooting-and-privacy" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ગુમ થયેલ ટૅગ્સ, પરિભ્રમણ ભૂલો અને ગોપનીયતા જોખમોનું નિવારણ</h2>
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ઓરિએન્ટેશન ટેગ દ્વારા સાઇડવે ફોટાને ઠીક કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ફોન સેન્સર પિક્સેલ્સને આડા લખે છે અને EXIF સંગ્રહિત કરે છે <code>Orientation</code> ધ્વજ (<code>1</code> = સામાન્ય, <code>3</code> = ફેરવાયેલ 180 &amp; ડિગ્રી;, <code>6</code> = ફેરવાયેલ 90 &amp; ડિગ્રી; સી. ડબલ્યુ., <code>8</code> = રોટેટેડ 90 &amp; ડિગ્રી; CCW). પિક્સેલ મેટ્રિક્સ પર તે પરિભ્રમણ લાગુ કરતા પહેલા EXIF ને સ્ટ્રિપ કરવાથી વારસાગત દર્શકોમાં બાજુની બાજુએ અપલોડ થાય છે-હંમેશા નિરીક્ષણ <code>exiftool -Orientation</code> પ્રથમ, અથવા ઓટો-ઓરિએન્ટ પિક્સેલ્સ સાથે <code>magick mogrify -auto-orient photo.jpg</code> હેડર કાઢતાં પહેલાં.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ઓડિટિંગ ગોપનીયતા પ્રકાશન પહેલાં લીક થાય છે</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 20px;">
+      મૂળ કેમેરા ફાઇલો ઘરે GPS કોઓર્ડિનેટ્સ, ટાઇમસ્ટેમ્પ્સ અને સીરીયલ નંબરો લીક કરી શકે છે. જો તમારી તપાસ સંવેદનશીલ ટૅગ્સ દર્શાવે છે, તો અમારી માર્ગદર્શિકાને અનુસરો <a href="/gu/blog/how-to-remove-metadata-from-photos" style="color: #06b6d4; text-decoration: underline;">ફોટાઓમાંથી મેટાડેટા કેવી રીતે દૂર કરવી</a> સુરક્ષિત રીતે.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 16px;">
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ટીપ 1: ICC રૂપરેખાઓ રાખો</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">દોડો. <code>exiftool -all= --icc_profile:all</code> ફોટા સાફ કરતી વખતે ડિસ્પ્લે પી3 રંગો બદલાતા નથી.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ટીપ 2: ઓફલાઇનનું નિરીક્ષણ કરો</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">રેન્ડમ ઓનલાઇન EXIF ટૂલ્સ-OS દર્શકો અને સ્થાનિક રીતે ExifTool રન 100% પર ક્યારેય ખાનગી દસ્તાવેજો અપલોડ કરશો નહીં.</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ટીપ 3: મૂળ URL તપાસો</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">સીડીએન ક્વેરી પેરામને સ્ટ્રિપ કરો અથવા તેના દ્વારા અનક્રોપ્ડ માસ્ટરને પકડો <a href="/gu/" style="color: #06b6d4; text-decoration: underline;">imagedownloader.org</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. EXIF દર્શક સરખામણી કોષ્ટક</h2>
+    <div style="overflow-x: auto; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">પદ્ધતિ/સાધન</th>
+            <th style="padding: 14px 16px;">પ્લેટફોર્મ</th>
+            <th style="padding: 14px 16px;">મેટાડેટા ઊંડાઈ</th>
+            <th style="padding: 14px 16px;">બેચ અને સી. એલ. આઈ.</th>
+            <th style="padding: 14px 16px;">શ્રેષ્ઠ ઉપયોગ કેસ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ફાઇલ એક્સપ્લોરર ગુણધર્મો</td>
+            <td style="padding: 12px 16px;">વિન્ડોઝ 10/11</td>
+            <td style="padding: 12px 16px;">મૂળભૂત EXIF અને GPS</td>
+            <td style="padding: 12px 16px;">સિંગલ/GUI</td>
+            <td style="padding: 12px 16px;">જે. પી. ઇ. જી. પર ઝડપી સંપર્ક અથવા જી. પી. એસ. તપાસો</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">પૂર્વાવલોકન નિરીક્ષક (<code>Cmd + I</code>)</td>
+            <td style="padding: 12px 16px;">મેકોસ</td>
+            <td style="padding: 12px 16px;">EXIF, GPS નકશો, TIFF, IPTC</td>
+            <td style="padding: 12px 16px;">સિંગલ/GUI</td>
+            <td style="padding: 12px 16px;">જે. પી. ઇ. જી., પી. એન. જી., એચ. ઇ. આઇ. સી., આર. એ. ડબલ્યુ. માં ડેસ્કટોપ ઓડિટ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">એપલ/ગૂગલ ફોટોઝ</td>
+            <td style="padding: 12px 16px;">આઇઓએસ અને એન્ડ્રોઇડ</td>
+            <td style="padding: 12px 16px;">કેમેરા, લેન્સ, ફોર્મેટ, નકશો</td>
+            <td style="padding: 12px 16px;">સિંગલ/મોબાઇલ</td>
+            <td style="padding: 12px 16px;">વહેંચણી કરતા પહેલાં ઉપકરણ પર તપાસો</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ઇમેજમૅજિક <code>identify</code></td>
+            <td style="padding: 12px 16px;">વિન/મેક/લિનક્સ</td>
+            <td style="padding: 12px 16px;">પ્રમાણભૂત EXIF અને ICC</td>
+            <td style="padding: 12px 16px;">હા (સી. એલ. આઈ.)</td>
+            <td style="padding: 12px 16px;">પરિમાણો તપાસતી સ્ક્રિપ્ટો + EXIF બનાવો</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">જાવાસ્ક્રિપ્ટ <code>DataView</code></td>
+            <td style="padding: 12px 16px;">બ્રાઉઝર/Node.js</td>
+            <td style="padding: 12px 16px;">કસ્ટમ એ. પી. પી. 1/આઇ. એફ. ડી. પદચ્છેદન</td>
+            <td style="padding: 12px 16px;">હા (કોડ)</td>
+            <td style="padding: 12px 16px;">ઝીરો-અપલોડ બ્રાઉઝર હેડર તપાસો</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ExifTool (<code>exiftool</code>)</td>
+            <td style="padding: 12px 16px;">વિન/મેક/લિનક્સ</td>
+            <td style="padding: 12px 16px;">સંપૂર્ણ EXIF, XMP, IPTC, મેકરનોટ્સ</td>
+            <td style="padding: 12px 16px;">હા (સી. એસ. વી./જે. એસ. ઓ. એન.)</td>
+            <td style="padding: 12px 16px;">ફોરેન્સિક્સ, બેચ ઓડિટ, સિલેક્ટિવ સ્ટ્રીપિંગ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. વારંવાર પૂછાતા પ્રશ્નો</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>સોફ્ટવેર ઇન્સ્ટોલ કર્યા વિના EXIF ડેટા જોવાની સૌથી ઝડપી રીત કઈ છે?</summary>
+        <p>વિન્ડોઝ પર, ફાઇલ પર જમણું-ક્લિક કરો, ગુણધર્મો ખોલો અને વિગતો ટેબ તપાસો. macOS પર, પૂર્વાવલોકનમાં છબી ખોલો અને Exif અને GPS ટેબ માટે કમાન્ડ + I દબાવો. આઇફોન અથવા એન્ડ્રોઇડ પર, ફોટામાં ફોટો ખોલો અને ઉપર સ્વાઇપ કરો અથવા માહિતી ચિહ્નને ટેપ કરો.</p>
+      </details>
+      <details>
+        <summary>વેબસાઇટ પરથી ડાઉનલોડ કરેલી છબીમાં કોઈ EXIF ડેટા કેમ નથી?</summary>
+        <p>મોટા ભાગના સી. ડી. એન., સોશિયલ નેટવર્ક્સ અને મેસેજિંગ એપ્સ અપલોડ અથવા ડિલિવરી દરમિયાન EXIF APP1 સેગમેન્ટ્સને છીનવી લે છે જેથી પેલોડમાં ઘટાડો થાય અને ગોપનીયતા સુરક્ષિત રહે. કેમેરા મેટાડેટા ત્યારે જ ટકી રહે છે જ્યારે તમે સીધા જ મૂળ સર્વરમાંથી અનસ્ટ્રિપ્ડ માસ્ટર ફાઇલ ડાઉનલોડ કરો છો.</p>
+      </details>
+      <details>
+        <summary>શું PNG, વેબપી અને HEIC ફાઇલો EXIF મેટાડેટા સંગ્રહિત કરી શકે છે?</summary>
+        <p>હા. HEIC EXIFને ISO બેઝ મીડિયા એક્ઝીફ બોક્સની અંદર સંગ્રહિત કરે છે, વેબપી RIFF EXIF હિસ્સાનો ઉપયોગ કરે છે, અને PNG વારસાગત tEXt અને XMP પેકેટોની સાથે 2017માં ઉમેરાયેલા પ્રમાણિત EXIF હિસ્સાને ટેકો આપે છે-જોકે સ્ક્રીનશોટ અને વેબ નિકાસ સામાન્ય રીતે કેમેરા ટેગને બાકાત રાખે છે.</p>
+      </details>
+      <details>
+        <summary>હું છુપાયેલા મેકરનોટ્સ, લેન્સ સીરીયલ નંબરો અને શટર કાઉન્ટ કેવી રીતે જોઈ શકું?</summary>
+        <p>બિલ્ટ-ઇન OS દર્શકો માલિકીની મેકરનોટ્સ છુપાવે છે. લેન્સ ID, શટર ગણતરીઓ અને એમ્બેડેડ થંબનેઇલ સહિત તમામ જૂથબદ્ધ ટૅગ્સ દર્શાવવા માટે ટર્મિનલમાં exiftool-a-u-g1 image.jpg ચલાવો.</p>
+      </details>
+      <details>
+        <summary>શું EXIF ડેટા જોવાથી છબી ફાઇલ અથવા ગુણવત્તામાં ફેરફાર થાય છે?</summary>
+        <p>ના. EXIF વાંચવું એ ફાઇલ હેડરો અને IFD ડિરેક્ટરીઓ પર ફક્ત વાંચવા માટેની કામગીરી છે. જ્યાં સુધી તમે સ્પષ્ટ રીતે છબીને ફરીથી સાચવતા નથી ત્યાં સુધી કોમ્પ્રેસ્ડ પિક્સેલ પેલોડ ક્યારેય ડીકોડ અથવા ફરીથી એન્કોડ કરવામાં આવતું નથી.</p>
+      </details>
+      <details>
+        <summary>ફોટો શેર કરતા પહેલા હું કેવી રીતે ચકાસી શકું કે તેમાં હજુ પણ GPS કોઓર્ડિનેટ્સ છે કે કેમ?</summary>
+        <p>macOS પૂર્વાવલોકનમાં GPS ટેબ તપાસો, નકશાની પિન માટે એપલ અથવા ગૂગલ ફોટોઝમાં ઉપર સ્વાઇપ કરો, અથવા exftool-GPS: all image.jpg ચલાવો. જો કોઓર્ડિનેટ્સ દેખાય, તો તેને પ્રકાશિત કરતા પહેલા તેને સ્ટ્રિપ કરો.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">સેંકડો યુઆરએલમાંથી જથ્થાબંધ ડાઉનલોડ કરવાની જરૂર છે?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">પૂર્ણ-રીઝોલ્યુશન ફોટાઓ કાઢો, નિષ્ક્રિય કરવા માટે જમણું-ક્લિક કરો અને સેકન્ડોમાં હજારો છબીઓને સ્વચ્છ ઝીપ ફાઇલો તરીકે ડાઉનલોડ કરો.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/gu/" class="btn btn-primary" style="padding: 12px 28px;">મફત ઓનલાઇન સાધનનો ઉપયોગ કરો</a>
+          <a href="/gu/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/gu/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે-ડિઝાઇનર્સ, વિકાસકર્તાઓ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે એક વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવ્યું છે.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="તેને ગૂગલ પ્લે પર મેળવો." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">એક્સ્ટેન્શન્સ</div>
+          <ul>
+            <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+            <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+            <li><a href="/gu/edge-extension">ધાર વિસ્તરણ</a></li>
+            <li><a href="/gu/brave-extension">બહાદુર વિસ્તરણ</a></li>
+            <li><a href="/gu/opera-extension">ઓપેરા એક્સ્ટેંશન</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">કાયદાકીય</div>
+          <ul>
+            <li><a href="/gu/privacy-policy">ગોપનીયતા નીતિ</a></li>
+            <li><a href="/gu/terms-of-service">સેવાની શરતો</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ટેકો</div>
+          <ul>
+            <li><a href="/gu/about">અમારા વિશે</a></li>
+            <li><a href="/gu/contact">સંપર્ક આધાર</a></li>
+            <li><a href="/gu/pricing">પ્રો કિંમત નિર્ધારણ</a></li>
+            <li><a href="/install">એક્સ્ટેંશન સ્થાપિત થયેલ છે</a></li>
+            <li><a href="/uninstall">એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.</p>
+        <p>ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Gujarati (gu) | status: needs_review | humanReviewed: false -->
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી (DevTools, JS અને એક્સ્ટેંશન માર્ગદર્શિકા) | imagedownloader.org</title>
+  <meta name="description" content="ડેવ ટૂલ્સ, જાવાસ્ક્રિપ્ટ, પ્લેરાઇટ અથવા એક્સ્ટેન્શન્સનો ઉપયોગ કરીને બ્લોબ અને ડેટા URL ઈમેજ કેવી રીતે ડાઉનલોડ કરવી તે જાણો. બેઝ64 અને બ્લોબઃ એસેટ્સને ઝડપથી અમારા ટૂલનો પ્રયાસ કરો." />
+  <meta name="keywords" content="બ્લોબ અને ડેટા યુઆરએલ ઈમેજ કેવી રીતે ડાઉનલોડ કરવી, બ્લોબ ઈમેજ કેવી રીતે ડાઉનલોડ કરવી, ડેટા યુઆરએલ ઈમેજ કેવી રીતે સેવ કરવી, બેઝ64 ઈમેજ કેવી રીતે કાઢવી, બ્લોબ યુઆરએલ ઈમેજ ડાઉનલોડર કેવી રીતે, કેનવાસ બ્લોબ ઈમેજ કેવી રીતે કાઢવી" />
+  <link rel="canonical" href="https://imagedownloader.org/gu/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી (DevTools, JS અને એક્સ્ટેંશન માર્ગદર્શિકા)" />
+  <meta property="og:description" content="ડેવ ટૂલ્સ, જાવાસ્ક્રિપ્ટ, પ્લેરાઇટ અથવા એક્સ્ટેન્શન્સનો ઉપયોગ કરીને બ્લોબ અને ડેટા URL ઈમેજ કેવી રીતે ડાઉનલોડ કરવી તે જાણો. બેઝ64 અને બ્લોબઃ એસેટ્સને ઝડપથી અમારા ટૂલનો પ્રયાસ કરો." />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/gu/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી (DevTools, JS અને એક્સ્ટેંશન માર્ગદર્શિકા)" />
+  <meta name="twitter:description" content="ડેવ ટૂલ્સ, જાવાસ્ક્રિપ્ટ, પ્લેરાઇટ અથવા એક્સ્ટેન્શન્સનો ઉપયોગ કરીને બ્લોબ અને ડેટા URL ઈમેજ કેવી રીતે ડાઉનલોડ કરવી તે જાણો. બેઝ64 અને બ્લોબઃ એસેટ્સને ઝડપથી અમારા ટૂલનો પ્રયાસ કરો." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ઘરગથ્થુ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "બ્લોગ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી (DevTools, JS અને એક્સ્ટેંશન માર્ગદર્શિકા)",
+    "description": "ડેવ ટૂલ્સ, જાવાસ્ક્રિપ્ટ, પ્લેરાઇટ અથવા એક્સ્ટેન્શન્સનો ઉપયોગ કરીને બ્લોબ અને ડેટા URL ઈમેજ કેવી રીતે ડાઉનલોડ કરવી તે જાણો. બેઝ64 અને બ્લોબઃ એસેટ્સને ઝડપથી અમારા ટૂલનો પ્રયાસ કરો.",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/gu/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી",
+    "description": "ડેવ ટૂલ્સ, જાવાસ્ક્રિપ્ટ, પ્લેરાઇટ અથવા એક્સ્ટેન્શન્સનો ઉપયોગ કરીને બ્લોબ અને ડેટા URL ઈમેજ કેવી રીતે ડાઉનલોડ કરવી તે જાણો. બેઝ64 અને બ્લોબઃ એસેટ્સને ઝડપથી અમારા ટૂલનો પ્રયાસ કરો.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "છબી સ્રોત યોજનાનું નિરીક્ષણ કરો",
+        "text": "બ્રાઉઝર DevTools ખોલો અને તપાસો કે શું ટાર્ગેટ ઈમેજ src અથવા CSS બેકગ્રાઉન્ડ ઇન-મેમરી બ્લોબઃ પોઇન્ટર અથવા ઇનલાઇન ડેટાઃ ઈમેજ/* પેલોડનો ઉપયોગ કરે છે કે કેમ."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "નેટવર્ક ટેબમાં અપસ્ટ્રીમ પેલોડને કેપ્ચર કરો",
+        "text": "DevTools નેટવર્ક ટેબમાં સાચવો લોગ સક્ષમ કરો, પૃષ્ઠને ફરીથી લોડ કરો, અને બ્લોબ બનાવતા પહેલા સ્રોત બાઇટ્સને શોધવા માટે IMG અથવા Fetch/XHR પ્રતિસાદોનું નિરીક્ષણ કરો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ઇન-પેજ એક્સટ્રેક્શન સ્ક્રિપ્ટ અથવા એક્સ્ટેંશન ચલાવો",
+        "text": "સક્રિય બ્લોબ મેળવોઃ યુઆરએલ અથવા ડીકોડ ડેટાઃ ડેવ ટૂલ્સ કન્સોલ અથવા imagedownloader.org બ્રાઉઝર એક્સ્ટેંશનનો ઉપયોગ કરીને સમાન મૂળ સંદર્ભમાં શબ્દમાળાઓ."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "રીવોક્ડ બ્લોબ્સ માટે હૂક ક્રિએટઓબ્જેક્ટયુઆરએલ",
+        "text": "જો સાઇટ રેન્ડરિંગ પછી તરત જ બ્લોબ યુઆરએલને રદ કરે છે, તો ગેલેરીને લોડ કરતા પહેલા URL.createObjectURL લપેટી લો જેથી અંતર્ગત બ્લોબ સુલભ રહે."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "યોગ્ય એમ. આઈ. એમ. ઈ. વિસ્તરણ સાથે ડીકોડેડ અસ્કયામતો સાચવો",
+        "text": "દરેક બ્લોબ એમ. આઈ. એમ. ઇ. પ્રકારને તેના મેળ ખાતા વિસ્તરણ (. png,. જે. પી. જી.,. વેબ. પી.,. એસ. વી. જી.,. એ. વી. આઈ. એફ.) પર મેપ કરો અને વ્યક્તિગત રીતે ડાઉનલોડ કરો અથવા એક જ ઝીપ ફાઇલ તરીકે પેકેજ કરો."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "હું શા માટે કર્લ અથવા નવા બ્રાઉઝર ટેબનો ઉપયોગ કરીને બ્લોબઃ ઈમેજ યુઆરએલ ડાઉનલોડ કરી શકતો નથી?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "બ્લોબઃ યુ. આર. એલ. એ URL.createObjectURL () દ્વારા બનાવેલ ઓરિજિન-સ્કોપ્ડ પોઇન્ટર છે જે સક્રિય ટેબની મેમરીમાં દ્વિસંગી ડેટાનો સંદર્ભ આપે છે. તે ચોક્કસ બ્રાઉઝર સત્ર અને ઓરિજિનની બહાર, પોઇન્ટર શૂન્યને ઉકેલે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "બ્લોબઃયુઆરએલ અને ડેટાઃયુઆરએલ છબી વચ્ચે શું તફાવત છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ડેટાઃ યુઆરએલ ઇમેજ પેલોડને સીધા એચટીએમએલ અથવા સીએસએસ (સામાન્ય રીતે બેઝ64 અથવા યુટીએફ-8 એસવીજી ટેક્સ્ટ) ની અંદર એમ્બેડ કરે છે. બ્લોબઃ યુઆરએલ એ વર્તમાન દસ્તાવેજની માલિકીના ઇન-મેમરી બ્લોબ અથવા ફાઇલ ઓબ્જેક્ટનો સંદર્ભ આપતો ટૂંકો નિર્દેશક છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "હું નેટ કેવી રીતે ઠીક કરી શકુંઃ: ERR _ FILE _ NOT _ FOUND જ્યારે બ્લોબઃ URL લાવું છું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "તે ભૂલનો અર્થ એ છે કે રેન્ડર કર્યા પછી URL.revokeObjectURL () નામનું પાનું. મૂળ પ્રતિસાદને DevTools નેટવર્ક ટેબમાં કેપ્ચર કરો, અથવા છબી લોડ કરવા પહેલાં URL.createObjectURL હૂક કરો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું બ્રાઉઝર એક્સ્ટેંશન મોટા જથ્થામાં બ્લોબ અને ડેટા યુઆરએલ છબીઓ ડાઉનલોડ કરી શકે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "હા. સામગ્રી સ્ક્રિપ્ટો સક્રિય ટેબના મૂળની અંદર ચાલે છે, જે એક્સ્ટેન્શન્સને ડેટા વાંચવા દે છેઃ યુઆરઆઈ, સક્રિય બ્લોબઃ યુઆરએલને બફરમાં લાવવા દે છે, અને કાઢેલી ફાઇલોને ઝીપ આર્કાઇવમાં પેકેજ કરે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શા માટે canvas.toBlob () કેટલીક વેબસાઇટ્સ પર સુરક્ષા ભૂલ કરે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "સી. ઓ. આર. એસ. હેડર વગર ક્રોસ-ઓરિજિન ઈમેજ દોરવાથી એચ. ટી. એમ. એલ. 5 કેનવાસને કલંકિત કરે છે. સમાન-ઓરિજિન પોલિસી બ્લોકથી'બ્લોક'() અને'ટુડેટા યુઆરએલ'() પિક્સેલ વાંચે છે, તેથી તેના બદલે નેટવર્ક ટેબમાંથી મૂળ સંપત્તિને બહાર કાઢો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું બેઝ64 ડેટા યુઆરએલ ઈમેજ પ્રમાણભૂત ઈમેજ ફાઈલોની સરખામણીમાં ખોટ વગરની છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "હા. બેઝ64 એ દ્વિસંગી-થી-લખાણ એન્કોડિંગ યોજના છે, લોસી કમ્પ્રેશન નહીં. બેઝ64 ડેટાને ડીકોડિંગ કરવુંઃ છબી/પીએનજી અથવા ડેટાઃ છબી/વેબપી સ્ટ્રિંગ ચોક્કસ મૂળ બાઇટ્સને પુનઃસ્થાપિત કરે છે."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="gu_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/gu/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/gu/">ઘરગથ્થુ</a></li>
+        <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+        <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+        <li><a href="/gu/pricing">કિંમત નિર્ધારણ</a></li>
+        <li><a href="/blog">બ્લોગ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>GU</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-blob-and-data-url-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-download-blob-and-data-url-images" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-download-blob-and-data-url-images" hreflang="gu" class="active">ગુજરાતી (GU)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">એક્સ્ટેંશન સ્થાપિત કરો</a>
+        <a href="/gu/pricing" class="btn btn-outline-cyan">પ્રો મેળવો</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ટેકનિકલ નિષ્કર્ષણ • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવીઃ સંપૂર્ણ તકનીકી માર્ગદર્શિકા</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ટીમ દ્વારા</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>સુધારેલ ડિસેમ્બર 2026</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 મિનિટ વાંચન</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ઝડપી જવાબઃ બ્લૉબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ઉકેલવા માટે <strong>બ્લોબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી</strong>બાહ્ય મેળવનારને યુ. આર. એલ. મોકલવાને બદલે તેમને સક્રિય ટેબના મૂળમાંથી બહાર કાઢો. DevTools ખોલો (<code>F12</code>) તપાસ કરવા માટે <code>data:</code> નેટવર્કમાં એલિમેન્ટ્સ અથવા અપસ્ટ્રીમ બાઇટ્સમાં પેલોડ, ચલાવો <code>fetch(blobUrl)</code> કન્સોલમાં, અથવા તેનો ઉપયોગ કરો <a href="/gu/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ક્રોમ એક્સ્ટેંશન</a> બેઝ64 ને ડીકોડ કરવા અને જીવંત કેપ્ચર કરવા માટે <code>blob:</code> જથ્થાબંધ સંપત્તિ.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">સામગ્રીનું કોષ્ટક</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. શા માટે બ્લૉબ અને ડેટા URL છબીઓ પ્રમાણભૂત ડાઉનલોડરોને તોડી નાખે છે?</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. પદ્ધતિ 1: બ્રાઉઝર DevTools સાથે બ્લોક અને ડેટા URL ને બહાર કાઢવું</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. પદ્ધતિ 2: જથ્થાબંધ નિષ્કર્ષણ માટે ઇન-પેજ જાવાસ્ક્રિપ્ટ કન્સોલ સ્ક્રિપ્ટ્સ</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">4. પદ્ધતિ 3: બ્રાઉઝર એક્સ્ટેન્શન્સ સાથે ઓટોમેટેડ એક્સટ્રેક્શન</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">5. પદ્ધતિ 4: Node.js, પાયથોન અને પ્લેરાઇટ ઓટોમેશન</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. સરખામણીઃ યોગ્ય નિષ્કર્ષણ કાર્યપ્રવાહ પસંદ કરવો.</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. સમસ્યાનું નિવારણ રદ કરાયેલા બ્લોબ્સ, દૂષિત કેનવાસ અને બેચની મર્યાદાઓ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. વારંવાર પૂછાતા પ્રશ્નો</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. શા માટે બ્લૉબ અને ડેટા URL છબીઓ પ્રમાણભૂત ડાઉનલોડરોને તોડી નાખે છે?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      AI જનરેટર, ક્લાઉડ ફોટો એડિટર્સ અને રિએક્ટ ગેલેરીઓ સહિત આધુનિક વેબ એપ્સ ઘણીવાર રેન્ડર કરે છે. <code>src="blob:https://example.com/9f8c2a1b-..."</code> અથવા <code>src="data:image/webp;base64,UklGR..."</code> સ્થિર HTTPS લિંક્સને બદલે. સમજણ <strong>બ્લોબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી</strong> શા માટે તે જાણવાની શરૂઆત કરો <code>curl</code> અને સર્વર-સાઇડ સ્ક્રેપર્સ બંને યોજનાઓ પર નિષ્ફળ જાય છે.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      એ. <code>blob:</code> યુઆરએલ (ડબલ્યુ3સી ફાઇલ એપીઆઈ) એ નેટવર્કનો અંતિમ બિંદુ નથી. એનક્રિપ્ટેડ બાઇટ્સ લાવ્યા પછી અથવા નિકાસ કર્યા પછી <code>&lt;canvas&gt;</code>, જાવાસ્ક્રિપ્ટ કૉલ્સ <code>URL.createObjectURL(blob)</code> ઓરિજિન-બાઉન્ડ મેમરી પોઇન્ટર બનાવવા માટે. ટેબ બંધ કરવું અથવા કૉલ કરવો <code>URL.revokeObjectURL()</code> તેનો નાશ કરે છે, તેથી તે બ્રાઉઝર સત્રની બહારના બાહ્ય સાધનો પ્રોટોકોલ ભૂલો મેળવે છે.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      એ. <code>data:</code> યુ. આર. એલ. (આર. એફ. સી. 2397) મારફતે સમગ્ર પેલોડ ઇનલાઇનને એમ્બેડ કરે છે. <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>. મોટા બેઝ64 શબ્દમાળાઓ સેંકડો કિલોબાઇટ્સ સુધી ફેલાઈ શકે છે, જેના કારણે નિષ્કપટ સ્ક્રેપર્સ યુઆરએલને કાપી શકે છે અથવા યુટીએફ-8 ઇનલાઇન એસવીજીને અવગણી શકે છે. વ્યાપક સ્ક્રેપિંગ વિરોધી સંરક્ષણ માટે, અમારી માર્ગદર્શિકા જુઓ <a href="/gu/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">સંરક્ષિત વેબસાઇટ્સ પરથી છબીઓ ડાઉનલોડ કરી રહ્યા છે</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. પદ્ધતિ 1: બ્રાઉઝર DevTools સાથે બ્લોક અને ડેટા URL ને બહાર કાઢવું</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જ્યારે તમને માત્ર અમુક ચોક્કસ અસ્કયામતોની જરૂર હોય અને શૂન્ય તૃતીય-પક્ષ સાધનોની જરૂર હોય, ત્યારે ક્રોમિયમ ડેવ ટૂલ્સ અથવા ફાયરફોક્સ ડેવલપર ટૂલ્સ કાચા મેમરી અને નેટવર્ક પેલોડનું સીધું નિરીક્ષણ કરી શકે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">બ્લૉબ યુ. આર. એલ. પાછળનો સ્રોત પેલોડ કેપ્ચર કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કારણ કે દરેક <code>blob:</code> છબી ક્યાંકથી ઉદ્ભવેલી હોવી જોઈએ-એક API પ્રતિસાદ, વેબસોકેટ ફ્રેમ અથવા ક્લાયન્ટ-સાઇડ રેન્ડરિંગ-ડેવ ટૂલ્સ નેટવર્ક પેનલ સામાન્ય રીતે અપસ્ટ્રીમ દ્વિસંગી પ્રવાહને ક્યારેય ઓબ્જેક્ટ URL બને તે પહેલાં મેળવે છેઃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>પ્રેસ કરો <strong>F12</strong> (વિન્ડોઝ/લિનક્સ) અથવા <strong>CMD + વિકલ્પ + I</strong> (macOS) DevTools ખોલવા માટે, પછી પસંદ કરો <strong>નેટવર્ક</strong> ટેબ.</li>
+      <li>તપાસો <strong>લોગ સાચવો</strong> અને કેશને અસ્થાયી રૂપે નિષ્ક્રિય કરે છે જેથી બ્રાઉઝર ફરીથી લોડ કરવા પર નવા પેલોડની વિનંતી કરે.</li>
+      <li>પૃષ્ઠને ફરીથી લોડ કરો અથવા ગેલેરી ક્રિયાને ટ્રિગર કરો (જેમ કે ઉચ્ચ-રીઝોલ્યુશન પૂર્વાવલોકનમાં ઝૂમ કરવું).</li>
+      <li>દ્વારા ફિલ્ટર કરો <strong>આઈ. એમ. જી.</strong> પ્રથમ; જો સાઇટ બ્લૉબને એસેમ્બલ કરતા પહેલા એનક્રિપ્ટેડ અથવા દ્વિસંગી હિસ્સાને ડાઉનલોડ કરે છે, તો ફિલ્ટરને આના પર સ્વિચ કરો <strong>લાવો/XHR</strong> અથવા <strong>બધા</strong> અને તેના દ્વારા ગોઠવો <strong>કદ.</strong>.</li>
+      <li>મોટી એન્ટ્રી પર ક્લિક કરો, ખોલો <strong>પૂર્વાવલોકન</strong> અથવા <strong>પ્રતિસાદ</strong> તે તમારી છબી છે તે ચકાસવા માટે ટેબ કરો, પછી વિનંતી પર જમણું-ક્લિક કરો અને પસંદ કરો <strong>નવી ટેબમાં ખોલો</strong> અથવા <strong>બધાને HAR તરીકે સાચવો</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">એલિમેન્ટ્સ પેનલમાંથી ઇનલાઇન ડેટા URL છબીઓ સાચવી રહ્યા છે</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      માટે <code>data:image/*</code> એચ. ટી. એમ. એલ. ટૅગ્સ અથવા સી. એસ. એસ. માં સમાવિષ્ટ અસ્કયામતો <code>background-image</code> નિયમો, ખોલો <strong>ઘટકો</strong> (અથવા <strong>ઇન્સ્પેક્ટર</strong>) ટેબ કરો અને દ્રશ્ય છબીને ક્લિક કરવા માટે તત્વ પસંદ કરનારનો ઉપયોગ કરો. જમણું-ક્લિક કરો <code>data:...</code> વિશેષતા મૂલ્ય, પસંદ કરો <strong>નવી ટેબમાં ખોલો</strong>, અને દબાવો <strong>સી. ટી. આર. એલ. + એસ.</strong> (અથવા <strong>સી. એમ. ડી. + એસ.</strong>) ડીકોડ કરેલી ફાઇલને તેના યોગ્ય એક્સ્ટેંશન સાથે સાચવવા માટે.
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. પદ્ધતિ 2: જથ્થાબંધ નિષ્કર્ષણ માટે ઇન-પેજ જાવાસ્ક્રિપ્ટ કન્સોલ સ્ક્રિપ્ટ્સ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ડઝનેક વસ્તુઓ ધરાવતી ગેલેરીઓ પર મેન્યુઅલ બચત ઝડપથી તૂટી જાય છે <code>blob:</code> લઘુચિત્રો અથવા બેઝ64 પૂર્વાવલોકન. DevTools માં ટૂંકી સ્ક્રિપ્ટ ચલાવો <strong>કન્સોલ</strong> સક્રિય ઓબ્જેક્ટ URL ને ઉકેલવા અને બેઝ64 શબ્દમાળાઓને દ્વિસંગીમાં ડીકોડ કરવા માટે જાવાસ્ક્રિપ્ટને સંપૂર્ણ પરવાનગી આપીને, પૃષ્ઠના સમાન મૂળ સંદર્ભમાં ચલાવવામાં આવે છે. <code>Blob</code> ડાઉનલોડ કરો.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">બ્લોક, ડેટા યુઆરએલ અને કેનવાસ ઈમેજ માટે યુનિફાઇડ કન્સોલ સ્ક્રિપ્ટ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      નીચેના ES6 સ્નિપેટ સ્કેન દૃશ્યમાન છે <code>&lt;img&gt;</code> ઘટકો અને CSS <code>background-image</code> બન્ને માટે મૂલ્યો <code>blob:</code> અને <code>data:</code> યોજનાઓ, શોધાયેલ એમઆઇએમઇ પ્રકારને સચોટ ફાઇલ એક્સ્ટેંશનમાં મેપ કરે છે, અને ડાઉનલોડ્સની કતારો અચંબિત કરે છે જેથી બ્રાઉઝર એક સાથે બચત ન કરેઃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">બ્લોક રદ કરતા પહેલા હૂકિંગ URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ગોપનીયતા-કેન્દ્રિત દર્શકો ક્યારેક ફોન કરે છે <code>URL.revokeObjectURL(url)</code> તરત જ અંદર <code>img.onload</code> હેન્ડલર. જ્યારે આવું થાય, ત્યારે દોડો <code>fetch(blobUrl)</code> પાછળથી નિષ્ફળ જાય છે <code>ERR_FILE_NOT_FOUND</code>. તમે આ હળવા વજનના હૂકને કન્સોલ (અથવા યુઝરસ્ક્રિપ્ટ) માં ચોંટાડીને સર્જન સમયે બ્લોબ્સને અટકાવી શકો છો. <em>પહેલાં</em> ગેલેરીમાં સ્ક્રોલિંગ અથવા ક્લિક કરવુંઃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">પ્રો ટીપઃ હૂકિંગ પછી કેપ્ચર કરેલા બ્લોબ્સની નિકાસ કરવી</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        કારણ કે <code>window.__capturedBlobs</code> અંતર્ગત સીધો સંદર્ભ જાળવી રાખે છે <code>Blob</code> મેમરીમાં ઑબ્જેક્ટ, યુઆરએલ સ્ટ્રિંગને રદ કરવાથી છબી બાઇટ્સનો નાશ થતો નથી. એકવાર તમે બ્રાઉઝિંગ પૂર્ણ કરી લો, પછી પુનરાવર્તન કરો <code>window.__capturedBlobs</code> અને દરેકને પાસ કરો <code>item.blob</code> તાજગીમાં <code>URL.createObjectURL(item.blob)</code> તેને સ્વચ્છ રીતે સાચવવા માટે ફોન કરો.
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. પદ્ધતિ 3: બ્રાઉઝર એક્સ્ટેન્શન્સ સાથે ઓટોમેટેડ એક્સટ્રેક્શન</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      DevTools માં સ્ક્રિપ્ટ્સને ચોંટાડવાથી સ્વયં-XSS ચેતવણીઓ ચાલુ થાય છે અને બહુવિધ પાનાનું કામ ધીમું પડે છે. સમર્પિત એક્સ્ટેન્શન્સ ઉકેલ લાવે છે <strong>બ્લોબ અને ડેટા URL છબીઓ કેવી રીતે ડાઉનલોડ કરવી</strong> એમઆઇએમઇ મેપિંગ, પરિમાણ ફિલ્ટર્સ અને ઝીપ પેકેજિંગને આપમેળે હેન્ડલ કરવા માટે સક્રિય ટેબમાં અલગ સામગ્રી સ્ક્રિપ્ટ ચલાવીને.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      સાથે તા. <a href="/gu/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ક્રોમ એક્સ્ટેંશન</a> અથવા <a href="/gu/firefox-extension" style="color: #38bdf8; text-decoration: underline;">ફાયરફોક્સ એડ-ઓન</a>, તમે 1x1 ને બાકાત રાખી શકો છો <code>data:image/gif</code> ટ્રેકર્સ અને ઝીપ તરીકે જીવંત અસ્કયામતો નિકાસ કરો. પ્રમાણભૂત જાહેર યુઆરએલ માટે, અમારો પ્રયાસ કરો <a href="/gu/" style="color: #38bdf8; text-decoration: underline;">મફત ઓનલાઇન એક્સટ્રેક્ટર</a> અથવા તા. <a href="/gu/image-downloader" style="color: #38bdf8; text-decoration: underline;">છબી ડાઉનલોડ કરનાર સાધનસામગ્રી</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ડાયનેમિક ફીડ્સ પર, એક્સ્ટેંશન સ્કેનને અમારી માર્ગદર્શિકા સાથે જોડો <a href="/gu/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">અનંત સ્ક્રોલ ગેલેરીઓમાંથી છબીઓ ડાઉનલોડ કરી રહ્યા છે</a>, અથવા જુઓ <a href="/gu/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org પ્રો યોજનાઓ</a> ઉચ્ચ વોલ્યુમ બેચ ઓટોમેશન માટે.
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. પદ્ધતિ 4: Node.js, પાયથોન અને પ્લેરાઇટ ઓટોમેશન</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      આર્કાઇવલ પાઈપલાઈન અથવા ક્યુએ વિઝ્યુઅલ-રીગ્રેસન સ્ક્રેપર્સ બનાવતા ઇજનેરોને ઘણીવાર જાતે ક્લિક કરવાને બદલે પુનરાવર્તિત કરી શકાય તેવા કમાન્ડ-લાઇન વર્કફ્લોની જરૂર પડે છે. તે પૃષ્ઠ ઇનલાઇનનો ઉપયોગ કરે છે કે કેમ તેના પર આધાર રાખે છે. <code>data:</code> યુ. આર. આઇ. અથવા રનટાઇમ <code>blob:</code> યુઆરએલ, તમારી સાધનસામગ્રીની પસંદગી મહત્વની છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js માં બેઝ64 અને SVG ડેટા URL ને ડીકોડિંગ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જો તમારું એચ. ટી. એમ. એલ. સ્ક્રેપર પહેલેથી જ કાચા કાઢવામાં આવ્યું હોય <code>data:</code> શબ્દમાળાઓ, તમારે બ્રાઉઝરની બિલકુલ જરૂર નથી. એમઆઇએમઇ પ્રકારને અલગ કરવા માટે હેડરનું વિશ્લેષણ કરો અને પેલોડમાંથી ફ્લેગને એન્કોડિંગ કરો, પછી બેઝ64 બાઇટ્સ અથવા ટકા-એન્કોડેડ યુટીએફ-8 એસવીજી માર્કઅપને ડીકોડ કરો.
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">પ્લેરાઇટ સાથે લાઇવ બ્લૉબ URL કેપ્ચર કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      કારણ કે <code>blob:</code> યુઆરએલ ફક્ત જાવાસ્ક્રિપ્ટ રનટાઇમની અંદર જ અસ્તિત્વ ધરાવે છે, પ્લેરાઇટ જેવા હેડલેસ ટૂલ્સે બ્રાઉઝર સંદર્ભમાં રૂપાંતર કાર્યનું મૂલ્યાંકન કરવું જોઈએ અને પરિણામી બાઇટ્સને Node.js (અથવા પાયથોન) પર શ્રેણીબદ્ધ કરવા જોઈએઃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      છબીઓની સાથે ફોન્ટ્સ, સ્ટાઇલશીટ્સ અને મીડિયાને આવરી લેતા વ્યાપક એસેટ હાર્વેસ્ટિંગ વર્કફ્લો માટે, અમારું ટેકનિકલ વૉકથ્રૂ જુઓ <a href="/gu/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">વેબસાઇટ્સ પરથી અસ્કયામતો કેવી રીતે ડાઉનલોડ કરવી</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. સરખામણીઃ યોગ્ય નિષ્કર્ષણ કાર્યપ્રવાહ પસંદ કરવો.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જુદા જુદા પૃષ્ઠોને જુદા જુદા નિષ્કર્ષણ સ્તરોની જરૂર પડે છે. તમારા દૃશ્યને સૌથી ઝડપી વિશ્વસનીય પદ્ધતિ સાથે મેળ કરવા માટે નીચે આપેલા મેટ્રિક્સનો ઉપયોગ કરો.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">પદ્ધતિ</th>
+            <th style="padding: 14px 16px;">હેન્ડલ <code>blob:</code></th>
+            <th style="padding: 14px 16px;">હેન્ડલ <code>data:</code></th>
+            <th style="padding: 14px 16px;">રદ કરાયેલ બ્લૉબ ફિક્સ</th>
+            <th style="padding: 14px 16px;">માટે શ્રેષ્ઠ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools નેટવર્ક/ઘટકો</td>
+            <td style="padding: 12px 16px;">અપસ્ટ્રીમ પ્રતિસાદ દ્વારા</td>
+            <td style="padding: 12px 16px;">હા (માર્ગદર્શિકા)</td>
+            <td style="padding: 12px 16px;">હા (જો નોંધાયેલ હોય તો)</td>
+            <td style="padding: 12px 16px;">1 થી 5 સુરક્ષિત અથવા ગતિશીલ ફાઇલો</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools કન્સોલ JS</td>
+            <td style="padding: 12px 16px;">હા (સક્રિય URL)</td>
+            <td style="padding: 12px 16px;">હા (બેચ)</td>
+            <td style="padding: 12px 16px;">સાથે <code>createObjectURL</code> હૂક</td>
+            <td style="padding: 12px 16px;">વિકાસકર્તાઓને શૂન્ય સ્થાપનની જરૂર છે</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">બ્રાઉઝર વિસ્તરણ</td>
+            <td style="padding: 12px 16px;">હા (ઇન-ટેબ સંદર્ભમાં)</td>
+            <td style="padding: 12px 16px;">હા (ફિલ્ટર કરેલ)</td>
+            <td style="padding: 12px 16px;">આંશિક (કેનવાસ/નેટવર્ક)</td>
+            <td style="padding: 12px 16px;">જથ્થાબંધ ઝીપ ડાઉનલોડ અને ફિલ્ટરિંગ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">નાટ્યકાર/કઠપૂતળી</td>
+            <td style="padding: 12px 16px;">હા (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">હા.</td>
+            <td style="padding: 12px 16px;">હા (<code>addInitScript</code> હૂક)</td>
+            <td style="padding: 12px 16px;">સ્વચાલિત પાઈપલાઈન અને CI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">સીયુઆરએલ/પ્લેન એચટીટીપી સ્ક્રેપર</td>
+            <td style="padding: 12px 16px;">ના.</td>
+            <td style="padding: 12px 16px;">હા (એચ. ટી. એમ. એલ. પાર્સ)</td>
+            <td style="padding: 12px 16px;">ના.</td>
+            <td style="padding: 12px 16px;">માત્ર સ્થિર એચ. ટી. એમ. એલ. બેઝ64 અસ્કયામતો</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. સમસ્યાનું નિવારણ રદ કરાયેલા બ્લોબ્સ, દૂષિત કેનવાસ અને બેચની મર્યાદાઓ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      બ્લોબ અને બેઝ64 નિષ્કર્ષણ દરમિયાન ચાર સૌથી સામાન્ય નિષ્ફળતા સ્થિતિઓને કેવી રીતે ઉકેલવી તે અહીં છેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> પર <code>fetch(blobUrl)</code>:</strong> સાઇટ કહેવાય છે <code>URL.revokeObjectURL()</code> રેન્ડર કર્યા પછી. ઇન્જેક્ટ કરો <code>createObjectURL</code> ડેવ ટૂલ્સ અથવા પ્લેરાઇટ્સ મારફતે હૂક કરો <code>page.addInitScript()</code> અંતર્ગત જાળવી રાખવા માટે લોડ કરતા પહેલા <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> સી. ઓ. આર. એસ. હેડર વગરની ક્રોસ-ઓરિજિન છબીઓ કલંકિત <code>&lt;canvas&gt;</code> અને બ્લોક કરો <code>toBlob()</code>તેના બદલે નેટવર્ક ટેબ અથવા એક્સ્ટેંશનમાંથી અપસ્ટ્રીમ પ્રતિસાદ ખેંચો.</li>
+      <li><strong>ક્રોમ 10 ફાઇલો પછી ડાઉનલોડને અવરોધે છેઃ</strong> વચ્ચે 250 એમ. એસ. નો વિલંબ ઉમેરો <code>a.click()</code> બચત કરતા પહેલા એક જ ઝીપમાં બ્લોબ્સને ટ્રિગર અથવા બંડલ કરે છે.</li>
+      <li><strong>ભ્રષ્ટ છે. <code>data:image/svg+xml</code> શબ્દમાળાઓઃ</strong> કાચા સાથે બિન-એન્કોડેડ યુટીએફ-8 એસવીજી <code>#</code> જ્યાં સુધી દ્વારા ડીકોડ કરવામાં ન આવે ત્યાં સુધી રંગો નિષ્ફળ જાય છે <code>decodeURIComponent()</code> જ્યારે <code>;base64,</code> ગેરહાજર છે.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">જવાબદાર નિષ્કર્ષણ નોંધ</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        કાઢેલી સંપત્તિઓનું પુનઃવિતરણ કરતા પહેલા કૉપિરાઇટ, લાઇસન્સિંગ અને સાઇટની શરતો ચકાસો. આ કાર્યપ્રવાહનો ઉપયોગ તમારા પોતાના મીડિયા, ક્યુએ ઓડિટ અને લાઇસન્સ પ્રાપ્ત દ્રશ્યો માટે કરો.
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. વારંવાર પૂછાતા પ્રશ્નો</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>હું શા માટે કર્લ અથવા નવા બ્રાઉઝર ટેબનો ઉપયોગ કરીને બ્લોબઃ ઈમેજ યુઆરએલ ડાઉનલોડ કરી શકતો નથી?</summary>
+        <p>બ્લોબઃ યુ. આર. એલ. એ URL.createObjectURL () દ્વારા બનાવેલ ઓરિજિન-સ્કોપ્ડ પોઇન્ટર છે જે સક્રિય ટેબની મેમરીમાં દ્વિસંગી ડેટાનો સંદર્ભ આપે છે. તે ચોક્કસ બ્રાઉઝર સત્ર અને ઓરિજિનની બહાર, પોઇન્ટર શૂન્યને ઉકેલે છે.</p>
+      </details>
+      <details>
+        <summary>બ્લોબઃયુઆરએલ અને ડેટાઃયુઆરએલ છબી વચ્ચે શું તફાવત છે?</summary>
+        <p>ડેટાઃ યુઆરએલ ઇમેજ પેલોડને સીધા એચટીએમએલ અથવા સીએસએસ (સામાન્ય રીતે બેઝ64 અથવા યુટીએફ-8 એસવીજી ટેક્સ્ટ) ની અંદર એમ્બેડ કરે છે. બ્લોબઃ યુઆરએલ એ વર્તમાન દસ્તાવેજની માલિકીના ઇન-મેમરી બ્લોબ અથવા ફાઇલ ઓબ્જેક્ટનો સંદર્ભ આપતો ટૂંકો નિર્દેશક છે.</p>
+      </details>
+      <details>
+        <summary>હું નેટ કેવી રીતે ઠીક કરી શકુંઃ: ERR _ FILE _ NOT _ FOUND જ્યારે બ્લોબઃ URL લાવું છું?</summary>
+        <p>તે ભૂલનો અર્થ એ છે કે રેન્ડર કર્યા પછી URL.revokeObjectURL () નામનું પાનું. મૂળ પ્રતિસાદને DevTools નેટવર્ક ટેબમાં કેપ્ચર કરો, અથવા છબી લોડ કરવા પહેલાં URL.createObjectURL હૂક કરો.</p>
+      </details>
+      <details>
+        <summary>શું બ્રાઉઝર એક્સ્ટેંશન મોટા જથ્થામાં બ્લોબ અને ડેટા યુઆરએલ છબીઓ ડાઉનલોડ કરી શકે છે?</summary>
+        <p>હા. સામગ્રી સ્ક્રિપ્ટો સક્રિય ટેબના મૂળની અંદર ચાલે છે, જે એક્સ્ટેન્શન્સને ડેટા વાંચવા દે છેઃ યુઆરઆઈ, સક્રિય બ્લોબઃ યુઆરએલને બફરમાં લાવવા દે છે, અને કાઢેલી ફાઇલોને ઝીપ આર્કાઇવમાં પેકેજ કરે છે.</p>
+      </details>
+      <details>
+        <summary>શા માટે canvas.toBlob () કેટલીક વેબસાઇટ્સ પર સુરક્ષા ભૂલ કરે છે?</summary>
+        <p>સી. ઓ. આર. એસ. હેડર વગર ક્રોસ-ઓરિજિન ઈમેજ દોરવાથી એચ. ટી. એમ. એલ. 5 કેનવાસને કલંકિત કરે છે. સમાન-ઓરિજિન પોલિસી બ્લોકથી'બ્લોક'() અને'ટુડેટા યુઆરએલ'() પિક્સેલ વાંચે છે, તેથી તેના બદલે નેટવર્ક ટેબમાંથી મૂળ સંપત્તિને બહાર કાઢો.</p>
+      </details>
+      <details>
+        <summary>શું બેઝ64 ડેટા યુઆરએલ ઈમેજ પ્રમાણભૂત ઈમેજ ફાઈલોની સરખામણીમાં ખોટ વગરની છે?</summary>
+        <p>હા. બેઝ64 એ દ્વિસંગી-થી-લખાણ એન્કોડિંગ યોજના છે, લોસી કમ્પ્રેશન નહીં. બેઝ64 ડેટાને ડીકોડિંગ કરવુંઃ છબી/પીએનજી અથવા ડેટાઃ છબી/વેબપી સ્ટ્રિંગ ચોક્કસ મૂળ બાઇટ્સને પુનઃસ્થાપિત કરે છે.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">સેંકડો યુઆરએલમાંથી જથ્થાબંધ ડાઉનલોડ કરવાની જરૂર છે?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">પૂર્ણ-રીઝોલ્યુશન ફોટાઓ કાઢો, નિષ્ક્રિય કરવા માટે જમણું-ક્લિક કરો અને સેકન્ડોમાં હજારો છબીઓને સ્વચ્છ ઝીપ ફાઇલો તરીકે ડાઉનલોડ કરો.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/gu/" class="btn btn-primary" style="padding: 12px 28px;">મફત ઓનલાઇન સાધનનો ઉપયોગ કરો</a>
+          <a href="/gu/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/gu/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે-ડિઝાઇનર્સ, વિકાસકર્તાઓ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે એક વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવ્યું છે.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="તેને ગૂગલ પ્લે પર મેળવો." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">એક્સ્ટેન્શન્સ</div>
+          <ul>
+            <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+            <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+            <li><a href="/gu/edge-extension">ધાર વિસ્તરણ</a></li>
+            <li><a href="/gu/brave-extension">બહાદુર વિસ્તરણ</a></li>
+            <li><a href="/gu/opera-extension">ઓપેરા એક્સ્ટેંશન</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">કાયદાકીય</div>
+          <ul>
+            <li><a href="/gu/privacy-policy">ગોપનીયતા નીતિ</a></li>
+            <li><a href="/gu/terms-of-service">સેવાની શરતો</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ટેકો</div>
+          <ul>
+            <li><a href="/gu/about">અમારા વિશે</a></li>
+            <li><a href="/gu/contact">સંપર્ક આધાર</a></li>
+            <li><a href="/gu/pricing">પ્રો કિંમત નિર્ધારણ</a></li>
+            <li><a href="/install">એક્સ્ટેંશન સ્થાપિત થયેલ છે</a></li>
+            <li><a href="/uninstall">એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.</p>
+        <p>ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

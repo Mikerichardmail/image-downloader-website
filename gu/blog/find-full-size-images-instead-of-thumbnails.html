@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Gujarati (gu) | status: needs_review | humanReviewed: false -->
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી (સંપૂર્ણ માર્ગદર્શિકા) | imagedownloader.org</title>
+  <meta name="description" content="લઘુચિત્રોને બદલે srcsett, CDN URL પુનર્લેખન, DevTools અને બલ્ક એક્સ્ટ્રેક્ટર્સનો ઉપયોગ કરીને સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી તે જાણો. મૂળને પકડવા માટે અમારું મફત સાધન અજમાવો." />
+  <meta name="keywords" content="લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો, પૂર્ણ રીઝોલ્યુશન છબીઓ ડાઉનલોડ કરો, છબી લઘુચિત્રોને બાયપાસ કરો, srcસેટ ઉચ્ચતમ રીઝોલ્યુશન, cdn યુઆરએલ છબી કદ પરિમાણો, મૂળ છબીઓ કાઢો" />
+  <link rel="canonical" href="https://imagedownloader.org/gu/blog/find-full-size-images-instead-of-thumbnails" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી (સંપૂર્ણ માર્ગદર્શિકા)" />
+  <meta property="og:description" content="લઘુચિત્રોને બદલે srcsett, CDN URL પુનર્લેખન, DevTools અને બલ્ક એક્સ્ટ્રેક્ટર્સનો ઉપયોગ કરીને સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી તે જાણો. મૂળને પકડવા માટે અમારું મફત સાધન અજમાવો." />
+  <meta property="og:image" content="https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png" />
+  <meta property="og:url" content="https://imagedownloader.org/gu/blog/find-full-size-images-instead-of-thumbnails" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી (સંપૂર્ણ માર્ગદર્શિકા)" />
+  <meta name="twitter:description" content="લઘુચિત્રોને બદલે srcsett, CDN URL પુનર્લેખન, DevTools અને બલ્ક એક્સ્ટ્રેક્ટર્સનો ઉપયોગ કરીને સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી તે જાણો. મૂળને પકડવા માટે અમારું મફત સાધન અજમાવો." />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ઘરગથ્થુ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "બ્લોગ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "થંબનેઇલને બદલે સંપૂર્ણ કદની છબીઓ શોધો",
+        "item": "https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી (સંપૂર્ણ માર્ગદર્શિકા)",
+    "description": "લઘુચિત્રોને બદલે srcsett, CDN URL પુનર્લેખન, DevTools અને બલ્ક એક્સ્ટ્રેક્ટર્સનો ઉપયોગ કરીને સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી તે જાણો. મૂળને પકડવા માટે અમારું મફત સાધન અજમાવો.",
+    "image": "https://imagedownloader.org/og/find-full-size-images-instead-of-thumbnails.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/gu/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી",
+    "description": "લઘુચિત્રોને બદલે srcsett, CDN URL પુનર્લેખન, DevTools અને બલ્ક એક્સ્ટ્રેક્ટર્સનો ઉપયોગ કરીને સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી તે જાણો. મૂળને પકડવા માટે અમારું મફત સાધન અજમાવો.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ડી. ઓ. એમ. વિશેષતાઓ અને એસ. આર. સી. સેટની તપાસ કરો",
+        "text": "બ્રાઉઝર DevTools ખોલો, લક્ષ્ય છબીનું નિરીક્ષણ કરો અને ઉચ્ચ-રીઝોલ્યુશન ઉમેદવારો માટે srcet, ચિત્ર સ્રોત ટૅગ્સ, એન્કર હરેફ લિંક્સ અને ડેટા-* વિશેષતાઓ જેમ કે ડેટા-ઓરિજિનલ અથવા ડેટા-ઝૂમ-ઇમેજ તપાસો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "સી. ડી. એન. ક્વેરી પરિમાણો અને ફાઇલનામ પ્રત્યયને ડીકોડ કરો",
+        "text": "છબીના યુ. આર. એલ. માં કદ બદલવાના ટોકન્સને ઓળખો, જેમ કે? ડબલ્યુ = 400, ક્લાઉડિનરી ટ્રાન્સફોર્મેશન સેગમેન્ટ્સ, વર્ડપ્રેસ-ડબલ્યુએક્સએચ પ્રત્યય, અથવા = એસ0 અને? નેમ = ઓરિગ જેવા પ્લેટફોર્મ કદના ફ્લેગ, પછી તેમને સુરક્ષિત રીતે ફરીથી લખો અથવા સ્ટ્રિપ કરો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "નેટવર્ક પેલોડ અને જે. એસ. ઓ. એન. સ્થિતિનું નિરીક્ષણ કરો",
+        "text": "લાઇટબોક્સ અથવા ગેલેરી ખોલતી વખતે IMG અથવા Fetch/XHR દ્વારા ફિલ્ટર કરેલ નેટવર્ક ટેબને મોનિટર કરો, અથવા માસ્ટર મીડિયા URL માટે _ _ NEXT _ DATA _ અને એપ્લિકેશન/ld + jsson જેવા એમ્બેડેડ પૃષ્ઠ JSON શોધો."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "પરિમાણો અને જથ્થાબંધ નિકાસ ચકાસો",
+        "text": "HTTP HEAD સામગ્રી-લંબાઈ અથવા નેચરલવિડ્થ દ્વારા ઉમેદવારના URL ને માન્ય કરો, પછી imagedownloader.org નો ઉપયોગ કરીને વ્યક્તિગત ફાઇલો અથવા બેચ-નિકાસ સમગ્ર ગેલેરીઓને ઝીપ આર્કાઇવ તરીકે ડાઉનલોડ કરો."
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "હું કોઈપણ વેબસાઇટ પર લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ કેવી રીતે શોધી શકું?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "એસ. આર. સી. સેટ, પેરેન્ટ પિક્ચર સોર્સ ટૅગ્સ, અથવા ડેટા-એસ. આર. સી. અને ડેટા-ઝૂમ-ઇમેજ જેવા લેઝી-લોડ એટ્રિબ્યુટ્સને તપાસવા માટે બ્રાઉઝર DevTools માં છબીની તપાસ કરો. જો યુ. આર. એલ. સી. ડી. એન. ફ્લેગ્સ જેમ કે? ડબલ્યુ = 400 અથવા વર્ડપ્રેસ પ્રત્યય જેમ કે-300x200 નો ઉપયોગ કરે છે, તો તેમને ફરીથી લખો અથવા મુખ્ય સંપત્તિને ઉકેલવા માટે imagedownloader.org નો ઉપયોગ કરો."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શા માટે'સેવ ઈમેજ \"પર જમણું-ક્લિક કરીને ઘણીવાર ઝાંખી પડી ગયેલા થંબનેલને ડાઉનલોડ કરવામાં આવે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "બ્રાઉઝર્સ તમારા વર્તમાન કન્ટેનરની પહોળાઈ અને ઉપકરણ પિક્સેલ ગુણોત્તર માટે પસંદ કરેલ સક્રિય સ્રોતને સાચવે છે, જે ઘણીવાર ડાઉનસ્કેલ કરેલ વ્યુત્પન્ન અથવા પ્લેસહોલ્ડર હોય છે. મૂળ ફાઇલ સામાન્ય રીતે મોટી srcસેટ એન્ટ્રી, લાઇટબોક્સ એન્કર હરેફ અથવા અનક્રોપ્ડ CDN પાથમાં બેસે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું-1024x683 જેવા વર્ડપ્રેસ પરિમાણ પ્રત્યયને દૂર કરવાથી હંમેશા મૂળ છબી પાછી મળે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "સામાન્ય રીતે હા, કારણ કે વર્ડપ્રેસ મૂળ અપલોડને/ડબલ્યુપી-સામગ્રી/અપલોડ/માં આકાર બદલેલી નકલોની સાથે રાખે છે. જો કે, 2560પીએક્સ કરતા મોટી છબીઓને વર્ડપ્રેસ 5.3 થી-સ્કેલ કરેલ પ્રત્યય મળે છે, અને કેટલાક યજમાનો મૂળને શુદ્ધ કરે છે અથવા બાહ્ય સીડીએન દ્વારા ફાઇલોને સેવા આપે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "જ્યારે હું સી. ડી. એન. યુ. આર. એલ. માં પહોળાઈ પરિમાણો બદલું છું ત્યારે મને 403 ફોરબિડન ભૂલ કેમ મળે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ઇમજિક્સ, ક્લાઉડિનરી, અકામાઇ અને એડબ્લ્યુએસ ક્લાઉડફ્રન્ટ જેવા સીડીએન ઘણીવાર ચોક્કસ ક્વેરી સ્ટ્રિંગ સાથે બંધાયેલ ક્રિપ્ટોગ્રાફિક સહીઓ (? s =,? sig =, અથવા? પોલિસી =) જોડે છે. સંપાદન? w = અથવા? પહોળાઈ = હેશને તોડે છે, તેથી ધાર સર્વર એચટીટીપી 403 આપે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "શું બ્રાઉઝર એક્સ્ટેન્શન્સ થંબનેલ્સને બદલે આપમેળે પૂર્ણ કદની છબીઓ શોધી શકે છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "હા. ડાઉનલોડ કરતા પહેલા મુખ્ય ફાઇલોને ઉકેલવા માટે આધુનિક એક્સટ્રેક્ટર્સ ડીઓએમ નોડ્સ, એસઆરસીસેટ ડિસ્ક્રીપ્ટર્સ, સીએસએસ બેકગ્રાઉન્ડ ઈમેજ અને સીડીએન રીરાઈટ પેટર્નનું વિશ્લેષણ કરે છે. imagedownloader.org માંથી ક્રોમ એક્સ્ટેંશન અને ફાયરફોક્સ એડન પણ ન્યૂનતમ પિક્સેલ પરિમાણો દ્વારા નાના ચિહ્નોને ફિલ્ટર કરે છે."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ફરીથી લખાયેલ છબીનું યુઆરએલ ખરેખર મોટું છે કે કેમ તે તપાસવાની સૌથી ઝડપી રીત કઈ છે?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "સી. યુ. આર. એલ. સાથે એચ. ટી. ટી. પી. હેડ વિનંતી મોકલો અથવા દેવ ટૂલ્સ નેટવર્ક ટેબમાં પ્રતિસાદ હેડરનું નિરીક્ષણ કરો. ડાઉનલોડ કરતા પહેલા એચ. ટી. ટી. પી. 200 સ્થિતિ, એક છબી/* સામગ્રી-પ્રકાર અને મોટી સામગ્રી-લંબાઈ બાઈટ ગણતરી ચકાસો."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="gu_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/find-full-size-images-instead-of-thumbnails" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/find-full-size-images-instead-of-thumbnails" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/gu/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/gu/">ઘરગથ્થુ</a></li>
+        <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+        <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+        <li><a href="/gu/pricing">કિંમત નિર્ધારણ</a></li>
+        <li><a href="/blog">બ્લોગ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>GU</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/find-full-size-images-instead-of-thumbnails" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/find-full-size-images-instead-of-thumbnails" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/find-full-size-images-instead-of-thumbnails" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/find-full-size-images-instead-of-thumbnails" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/find-full-size-images-instead-of-thumbnails" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/find-full-size-images-instead-of-thumbnails" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/find-full-size-images-instead-of-thumbnails" hreflang="gu" class="active">ગુજરાતી (GU)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">એક્સ્ટેંશન સ્થાપિત કરો</a>
+        <a href="/gu/pricing" class="btn btn-outline-cyan">પ્રો મેળવો</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">રીઝોલ્યુશન અને ગુણવત્તા imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">થંબનેલ્સને બદલે સંપૂર્ણ કદની છબીઓ કેવી રીતે શોધવી</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ટીમ દ્વારા</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>સુધારેલ ડિસેમ્બર 2026</span>
+      <span>........................................................................................................................................................................................................</span>
+      <span>9 મિનિટ વાંચન</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ઝડપી જવાબઃ થંબનેઇલને બદલે સંપૂર્ણ કદની છબીઓ શોધો</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      માટે તા. <strong>લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો</strong>, DevTools માં તત્વનું નિરીક્ષણ કરો અને તપાસોઃ (1) માં સૌથી મોટો વર્ણનકાર <code>srcset</code> અથવા <code>&lt;picture&gt;</code>, (2) આળસુ-લોડ અથવા ઝૂમ વિશેષતાઓ જેમ કે <code>data-src</code>, <code>data-zoom-image</code>, અથવા રેપિંગ <code>&lt;a href&gt;</code>, અને (3) સી. ડી. એન. કદ બદલવાના પરિમાણો અથવા વર્ડપ્રેસ <code>-300x200</code> પ્રત્યય કે જેને કાપી શકાય છે. બહુ-છબી ગેલેરીઓ માટે, વાપરો <a href="/gu/" style="color: #38bdf8;">imagedownloader.org</a> મૂળ ઉકેલવા અને બેચ-ડાઉનલોડ કરવા માટે.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">સામગ્રીનું કોષ્ટક</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-thumbnails-replace-originals" style="color: #06b6d4; text-decoration: none;">1. વેબસાઇટ્સ મૂળને બદલે લઘુચિત્રો કેમ આપે છે?</a></li>
+      <li><a href="#inspect-html-srcset-data-attributes" style="color: #06b6d4; text-decoration: none;">2. srcસેટ, &lt;ચિત્ર&gt; અને આળસુ-લોડ વિશેષતાઓનું નિરીક્ષણ કરો.</a></li>
+      <li><a href="#decode-cdn-url-parameters" style="color: #06b6d4; text-decoration: none;">3. સી. ડી. એન. પરિમાણો અને પ્લેટફોર્મ પ્રત્યય ફરીથી લખો.</a></li>
+      <li><a href="#devtools-network-and-json-state" style="color: #06b6d4; text-decoration: none;">4. નેટવર્ક ધોધ અને જે. એસ. ઓ. એન. માંથી મૂળને બહાર કાઢો.</a></li>
+      <li><a href="#automate-with-cli-and-extensions" style="color: #06b6d4; text-decoration: none;">5. સી. એલ. આઈ. તપાસો અને જથ્થાબંધ સાધનો સાથે આપોઆપ નિષ્કર્ષણ કરો.</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. 403 સહીઓ અને હોટલિંક બ્લોકની સમસ્યાનું નિવારણ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. વારંવાર પૂછાતા પ્રશ્નો</a></li>
+    </ul>
+  </div>
+
+  <section id="why-thumbnails-replace-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. વેબસાઇટ્સ મૂળને બદલે લઘુચિત્રો કેમ આપે છે?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      માત્ર 320x240 પૂર્વાવલોકન શોધવા માટે ઉત્પાદન ફોટો અથવા પોર્ટફોલિયો શોટ સાચવવો એ આધુનિક પ્રદર્શન ઓપ્ટિમાઇઝેશનનું સીધું પરિણામ છે. <strong>લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો</strong>"સેવ ઈમેજ એઝ" પર જમણું-ક્લિક કરવાથી બ્રાઉઝર મૂળ સર્વર પર મુખ્ય સંપત્તિને બદલે તે લેઆઉટ સ્લોટ માટે જે પણ ડાઉનસ્કેલ કરેલ વ્યુત્પન્ન પસંદ કરે છે તે પકડાય છે.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ચાર સ્તરો સામાન્ય રીતે સંપૂર્ણ-રીઝોલ્યુશન અસલને અસ્પષ્ટ કરે છેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>પ્રતિભાવશીલ <code>srcset</code> પસંદગીઃ</strong> બ્રાઉઝર્સ મેળ ખાય છે <code>sizes</code> અને ઉમેદવારની પહોળાઈ સામે ઉપકરણ પિક્સેલ ગુણોત્તર (ડી. પી. આર.), સાંકડી ગ્રીડ કાર્ડ માટે 400 ડબલ્યુ ફાઇલ પસંદ કરીને, જ્યારે તેની બાજુમાં 2400 ડબલ્યુ યુ. આર. એલ. બેસે છે.</li>
+      <li><strong>ધાર સી. ડી. એન. નું કદ બદલવુંઃ</strong> ક્લાઉડફ્લેયર ઈમેજીસ, ક્લાઉડિનરી, ઇમજિક્સ અને ફાસ્ટલી આઇઓ રીસાઈઝ જેવી સેવાઓ, EXIF ડેટાને સ્ટ્રિપ કરે છે અને URL પરિમાણો દ્વારા માસ્ટર્સને વેબપી અથવા AVIFમાં ટ્રાન્સકોડ કરે છે.</li>
+      <li><strong>CMS વ્યુત્પન્ન પાકોઃ</strong> વર્ડપ્રેસ, શોપિફાય અને મેજેન્ટો અપલોડ સમયે નિશ્ચિત લઘુચિત્ર પાક પૂર્વ-જનરેટ કરે છે જેથી શ્રેણી ગ્રીડ ઝડપથી લોડ થાય.</li>
+      <li><strong>આળસુ-લોડ પ્લેસહોલ્ડર્સઃ</strong> માળખામાં નાના એલ. ક્યુ. આઇ. પી. પૂર્વાવલોકન મૂકવામાં આવે છે. <code>src</code> અને હોવર ઝૂમ અથવા લાઇટબોક્સ ક્લિક ન થાય ત્યાં સુધી સંપૂર્ણ ફાઇલોને મોકૂફ રાખો.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      સંપત્તિના કયા સ્તરને ડાઉનસ્કેલ કરવામાં આવ્યું છે તે નિર્ધારિત કરવું એ ચપળ ફાઇલો માટેનો સૌથી ઝડપી માર્ગ છે, જેમ કે તેમાં સમજાવવામાં આવ્યું છે. <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">શા માટે ડાઉનલોડ કરેલી છબીઓ ઝાંખી દેખાય છે</a>.
+    </p>
+  </section>
+
+  <section id="inspect-html-srcset-data-attributes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. srcસેટ, &lt;ચિત્ર&gt; અને આળસુ-લોડ વિશેષતાઓનું નિરીક્ષણ કરો.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      યુ. આર. એલ. ને ફરીથી લખતા પહેલા, ચકાસો કે પૂર્ણ-કદની છબી પહેલેથી જ ડી. ઓ. એમ. માં છે કે કેમ. મોટાભાગના પ્રતિભાવશીલ નમૂનાઓ છબી માર્કઅપની અંદર સીધા જ મોટા સ્વરૂપોને છતી કરે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">srcસેટ વર્ણનકર્તાઓ અને &lt;ચિત્ર&gt; સ્રોતોનું પદચ્છેદન કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      પૂર્વાવલોકન પર જમણું-ક્લિક કરો, પસંદ કરો <strong>તપાસ કરો</strong>, અને તપાસ કરો <code>&lt;img&gt;</code> અને કોઈપણ રેપિંગ <code>&lt;picture&gt;</code> ટેગ. અંદર <code>srcset</code>યુઆરએલ પહોળાઈ વર્ણનકર્તાઓ ધરાવે છે (<code>1600w</code>) અથવા ઘનતા વર્ણનકર્તાઓ (<code>2x</code>, <code>3x</code>). સૂચિમાં સૌથી વધુ વર્ણનકર્તાની નકલ કરવાથી ઘણીવાર 400 પી. એક્સ. લઘુચિત્રને 2000 પી. એક્સ. + માં અપગ્રેડ કરવામાં આવે છે. <a href="/blog/responsive-images-srcset-picture" style="color: #38bdf8;">પ્રતિભાવશીલ છબીઓ srcset અને ચિત્ર માર્ગદર્શિકા</a> વર્ણનાત્મક નિયમો માટે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">માહિતી ચકાસી રહી છે-* વિશેષતાઓ, ઝૂમ લિંક્સ અને &lt;નોસ્ક્રિપ્ટ&gt;</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ગેલેરીઓમાં વારંવાર લઘુચિત્રો રાખવામાં આવે છે. <code>img[src]</code> મુખ્ય યુ. આર. એલ. ને કસ્ટમ વિશેષતાઓ અથવા પેરેન્ટ લિંક્સમાં સંગ્રહિત કરતી વખતેઃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><code>data-src</code>, <code>data-original</code>, <code>data-full-url</code>, અને <code>data-srcset</code> આળસુ-લોડિંગ સ્ક્રિપ્ટ્સ માટે.</li>
+      <li><code>data-zoom-image</code>, <code>data-large_image</code>, અને <code>data-highres</code> સ્ટોરફ્રન્ટ ઝૂમ દર્શકોમાં.</li>
+      <li>વીંટાળવું <code>&lt;a href="..."&gt;</code> ટેગ સીધાથી સંપૂર્ણ સાથે જોડાય છે <code>.jpg</code>, <code>.png</code>, અથવા <code>.webp</code> અસ્કયામતો.</li>
+      <li>ફોલબેક <code>&lt;noscript&gt;</code> અનસ્ક્રિપ્ટેડ ધરાવતા બ્લોક <code>&lt;img&gt;</code> ઘટકો.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      સી. એસ. એસ. ના નિયમો પણ તપાસો. <strong>શૈલીઓ</strong> ફલક જ્યારે છબીને એક તરીકે પ્રસ્તુત કરવામાં આવે છે <code>div</code> સાથે <code>background-image: url(...)</code> તેના બદલે <code>&lt;img&gt;</code> ઘટક, કારણ કે જમણું-ક્લિક મેનુઓ CSS બેકગ્રાઉન્ડ પર "છબી તરીકે સાચવો" પ્રદાન કરતું નથી. ઝડપથી ચકાસવા માટે કે શું રેન્ડર કરેલ ઘટક વાસ્તવમાં એક નાની થંબનેલ છે કે લેઆઉટ CSS દ્વારા અપસ્કેલ કરેલ અથવા કાપેલ છે, તેની સરખામણી કરો. <code>el.naturalWidth</code> વિરુદ્ધ <code>el.clientWidth</code> મોટા સ્વરૂપની શોધમાં સમય પસાર કરતા પહેલા DevTools માં. વર્તમાન પૃષ્ઠ પર સૌથી મોટા ડી. ઓ. એમ. ઈમેજ ઉમેદવારોની યાદી બનાવવા માટે DevTools કન્સોલમાં આ ફક્ત-વાંચી શકાય તેવું સ્નિપેટ ચલાવોઃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>const urls = new Set();
+document.querySelectorAll('img, picture source').forEach(el =&gt; {
+  const ss = el.getAttribute('srcset') || el.getAttribute('data-srcset');
+  if (ss) {
+    const top = ss.split(',').map(s =&gt; {
+      const [u, d = '0w'] = s.trim().split(/s+/);
+      return { u, n: parseFloat(d) || 0 };
+    }).sort((a, b) =&gt; b.n - a.n)[0];
+    if (top?.u) urls.add(top.u);
+  }
+  ['data-zoom-image', 'data-large_image', 'data-original', 'data-src'].forEach(a =&gt; {
+    const v = el.getAttribute(a);
+    if (v) urls.add(v);
+  });
+  const link = el.closest('a[href]');
+  if (link &amp;&amp; /.(jpe?g|png|webp|avif)(?|$)/i.test(link.href)) urls.add(link.href);
+});
+console.table([...urls]);</code></pre>
+  </section>
+
+  <section id="decode-cdn-url-parameters" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. સી. ડી. એન. પરિમાણો અને પ્લેટફોર્મ પ્રત્યય ફરીથી લખો.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      જ્યારે એચ. ટી. એમ. એલ. માં માત્ર એક થંબનેલ યુ. આર. એલ. અસ્તિત્વમાં હોય, ત્યારે યુ. આર. એલ. વાક્યરચના પોતે જ સામાન્ય રીતે દર્શાવે છે કે છબીનું કદ કેવી રીતે બદલવામાં આવ્યું હતું. તે ટોકન્સને ઉલટાવી તમને પરવાનગી આપે છે. <strong>લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો</strong> મુખ્ય સી. ડી. એન. અને સી. એમ. એસ. પ્લેટફોર્મ્સ પર. સંપૂર્ણ પરિમાણ વિરામ માટે, અમારું વાંચો <a href="/gu/blog/image-cdn-url-parameters" style="color: #38bdf8;">છબી CDN URL પરિમાણો સંદર્ભ</a>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ક્વેરી-સ્ટ્રિંગ અને પાથ-આધારિત સી. ડી. એન.</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ડાયનેમિક મીડિયા પાઈપલાઈનો કદ બદલવાની સૂચનાઓને ક્યાં તો ક્વેરી સ્ટ્રિંગ્સ તરીકે અથવા સ્લેશ-સીમાંકિત પાથ ટોકન્સ તરીકે જોડે છે. પહોળાઈ, ઊંચાઈ અને પાકના પરિમાણોને દૂર કરવાથી-અથવા તેમને સ્પષ્ટ મૂળ ફ્લેગ સાથે બદલવાથી-ઘણીવાર મુખ્ય અપલોડ મળે છેઃ
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>શોપિફાઈ સી. ડી. એન.:</strong> પટ્ટી <code>_small</code>, <code>_medium</code>, <code>_large</code>, અથવા <code>_600x600</code> ફાઇલ એક્સ્ટેંશન પહેલાં (ફેરવવું) <code>shoe_600x600.jpg</code> માં સમાવેશ થાય છે <code>shoe.jpg</code>), અથવા કાઢી નાંખો <code>?width=480&amp;height=480</code>.</li>
+        <li><strong>ઇમજિક્સ/સંતોષકારક/સેનિટી/ફાસ્ટલીઃ</strong> દૂર કરો <code>w=</code>, <code>h=</code>, <code>fit=</code>, <code>dpr=</code>, અને <code>q=</code> જ્યારે યુ. આર. એલ. સહી વગરના હોય ત્યારે ક્વેરી પરિમાણો.</li>
+        <li><strong>વાદળછાયુંઃ</strong> પછી પરિવર્તન વિભાગો કાઢી નાંખો <code>/image/upload/</code> (જેમ કે <code>/w_400,h_300,c_fill,q_auto/</code>) તેથી માર્ગ સીધો નિર્દેશ કરે છે <code>/v1700000000/photo.jpg</code>.</li>
+        <li><strong>ક્લાઉડફ્લેયર છબીનું કદ બદલવુંઃ</strong> તરત જ મૂળ URL ને બહાર કાઢો <code>/cdn-cgi/image/width=400,quality=75/</code>.</li>
+      </ul>
+    </div>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">વર્ડપ્રેસ, સોશિયલ મીડિયા અને ઇ-કોમર્સ સંમેલનો</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>વર્ડપ્રેસઃ</strong> પાછળના પરિમાણોને દૂર કરો જેમ કે <code>-300x200</code> અથવા <code>-1024x683</code> એક્સ્ટેંશન પહેલાં. 2560 પીએક્સ પર મર્યાદિત છબીઓ માટે, દૂર કરવાનું પરીક્ષણ કરો <code>-scaled</code> વિગતવાર <a href="/blog/recover-original-wordpress-images" style="color: #38bdf8;">મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો</a>.</li>
+      <li><strong>એક્સ (ટ્વિટર) <code>pbs.twimg.com</code>:</strong> બદલો <code>name=small</code> અથવા <code>name=medium</code> સાથે <code>name=orig</code>.</li>
+      <li><strong>ગૂગલ ફોટોઝ/બ્લોગર (<code>googleusercontent.com</code>):</strong> અદલાબદલી કરો <code>=w400-h300-no</code> અથવા <code>/s400/</code> માટે <code>=s0</code> અથવા <code>/s0/</code>.</li>
+      <li><strong>એમેઝોન મીડિયાઃ</strong> ડોટ-સીમાંકિત મોડિફાયર બ્લોકને દૂર કરો (દા. ત., ફેરવો) <code>71abcXYZ._AC_SX425_.jpg</code> માં સમાવેશ થાય છે <code>71abcXYZ.jpg</code>).</li>
+      <li><strong>વિકિમીડિયા કોમન્સઃ</strong> દૂર કરો <code>/thumb/</code> અને પાછળની બાજુએ <code>/440px-Filename.jpg</code> સ્રોત અપલોડને લોડ કરવા માટેનો વિભાગ.</li>
+    </ul>
+  </section>
+
+  <section id="devtools-network-and-json-state" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. નેટવર્ક ધોધ અને જે. એસ. ઓ. એન. માંથી મૂળને બહાર કાઢો.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      આધુનિક પ્રતિક્રિયા, Next.js, અને વ્યુ એપ્લિકેશન્સ ઘણીવાર પ્રારંભિક ગ્રીડ ડીઓએમ નોડ્સમાંથી પૂર્ણ-રીઝોલ્યુશન યુઆરએલને દૂર કરે છે અને તેમને API અથવા હાઇડ્રેટેડ સ્થિતિમાંથી ગતિશીલ રીતે લોડ કરે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">નેટવર્ક ટ્રાન્સફર, મેટાડેટા ટેગ અને હાઇડ્રેશન સ્થિતિનું નિરીક્ષણ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      DevTools ખોલો (<code>F12</code>), પસંદ કરો <strong>નેટવર્ક</strong> ટેબ, તપાસો <strong>કેશ નિષ્ક્રિય કરો</strong>, અને દ્વારા ફિલ્ટર કરો <strong>આઈ. એમ. જી.</strong>તેનું લાઇટબોક્સ ખોલવા માટે લઘુચિત્ર પર ક્લિક કરો; નવી મેળવેલી મુખ્ય ફાઇલો ઘણા મોટા બાઈટ કદ સાથે તળિયે દેખાય છે. જો કોઈ નવી છબી વિનંતી ફાયર ન કરે, તો દ્વારા ફિલ્ટર કરો <strong>લાવો/XHR</strong> અને જેવી કીઓ માટે જવાબો શોધો <code>originalUrl</code>, <code>fullSize</code>, અથવા <code>highRes</code>, અથવા ઇનલાઇનનું નિરીક્ષણ કરો <code>&lt;script id="__NEXT_DATA__"&gt;</code> અને <code>application/ld+json</code> ટૅગ્સ. સમાચાર અથવા બ્લોગ પૃષ્ઠો પર નાયકની છબીઓ માટે, પણ તપાસો <code>&lt;meta property="og:image"&gt;</code> અને <code>twitter:image</code> માં <code>&lt;head&gt;</code>, જે વારંવાર અનક્રોપ્ડ 1200 પીએક્સ + સોશિયલ કાર્ડ એસેટનો પર્દાફાશ કરે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">IIIF/ડીપ ઝૂમ ટાઇલ્સ અને રિવર્સ ઈમેજ સર્ચ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      સંગ્રહાલય અને આર્કાઇવ દર્શકો કે જેઓ અંદરની ટાઇલ્સને રેન્ડર કરે છે <code>&lt;canvas&gt;</code> ઘણીવાર IIIF મેળવે છે <code>info.json</code> મેનિફેસ્ટ. માટે IIIF ટાઇલ પાથને બદલવો <code>/full/max/0/default.jpg</code> વારંવાર સંપૂર્ણ કાપેલી ન હોય તેવી છબી પરત કરે છે. જ્યારે કોઈ સાઇટ ખરેખર ક્યારેય કાપેલી ન હોય તેવી ફાઇલને હોસ્ટ કરતી નથી, ત્યારે થંબનેલ પર રિવર્સ ઇમેજ સર્ચ ચલાવવાથી મૂળ અખબારી યાદી અથવા ફોટોગ્રાફર પોર્ટફોલિયોને શોધી શકાય છે.
+    </p>
+  </section>
+
+  <section id="automate-with-cli-and-extensions" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. સી. એલ. આઈ. તપાસો અને જથ્થાબંધ સાધનો સાથે આપોઆપ નિષ્કર્ષણ કરો.</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      મેન્યુઅલ યુઆરએલ સંપાદનો વ્યક્તિગત અસ્કયામતો માટે કામ કરે છે, જ્યારે કેટલોગ અને સંશોધન આર્કાઇવ્સને સ્વચાલિત માન્યતા અને જથ્થાબંધ ડાઉનલોડની જરૂર પડે છે.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">HTTP HEAD મારફતે ફરીથી લખાયેલા URL ની તપાસ કરી રહ્યા છીએ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ફેરફાર કરેલ URL ને બેચ-ડાઉનલોડ કરતા પહેલા, HTTP ચલાવો. <code>HEAD</code> ચકાસવા માટે વિનંતી <code>HTTP 200</code>, અને <code>image/*</code> એમ. આઈ. એમ. ઈ. પ્રકાર, અને મોટો <code>Content-Length</code> થંબનેલ કરતાંઃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/05/shot-300x200.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/05/shot.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">imagedownloader.org સાથે જથ્થાબંધ નિષ્કર્ષણ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      કસ્ટમ સ્ક્રિપ્ટ્સ વગર મીડિયાને બહાર કાઢવા માટે, કોઈપણ જાહેર યુઆરએલને તેમાં પેસ્ટ કરો. <a href="/gu/image-downloader" style="color: #38bdf8;">છબી ડાઉનલોડ કરનાર સાધન</a> પર <a href="/gu/" style="color: #38bdf8;">imagedownloader.org</a> અને પિક્સેલ પરિમાણો દ્વારા પરિણામોને ફિલ્ટર કરો. લૉગ-ઇન પોર્ટલ અથવા અનંત સ્ક્રોલ ગેલેરીઓ માટે, અમારો ઉપયોગ કરો <a href="/gu/chrome-extension" style="color: #38bdf8;">ક્રોમ એક્સ્ટેંશન</a> અથવા <a href="/gu/firefox-extension" style="color: #38bdf8;">ફાયરફોક્સ એડન</a>બંને જીવંત ડી. ઓ. એમ. નોડ્સનું વિશ્લેષણ કરે છે, <code>srcset</code> યાદીઓ, સી. એસ. એસ. બેકગ્રાઉન્ડ અને સી. ડી. એન. યુ. આર. એલ. નિયમો, પછી ફિલ્ટર કરેલી પૂર્ણ-કદની છબીઓને ઝીપ ફાઇલમાં પેકેજ કરો-ઉચ્ચ બેચ મર્યાદા સાથે <a href="/gu/pricing" style="color: #38bdf8;">પ્રો કિંમત</a>.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">પદ્ધતિ</th>
+            <th style="padding: 13px 16px;">સફળતાનો દર</th>
+            <th style="padding: 13px 16px;">જથ્થાબંધ ઝડપ</th>
+            <th style="padding: 13px 16px;">માટે શ્રેષ્ઠ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ડી. ઓ. એમ. &amp; <code>srcset</code> નિરીક્ષણ</td>
+            <td style="padding: 12px 16px;">રિસ્પોન્સિવ સાઇટ્સ પર ઉચ્ચ</td>
+            <td style="padding: 12px 16px;">માર્ગદર્શિકા (1-5 ફાઇલો)</td>
+            <td style="padding: 12px 16px;">સિંગલ હીરો અથવા લેખ ફોટા</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">સી. ડી. એન. યુ. આર. એલ. ફરીથી લખી રહ્યું છે</td>
+            <td style="padding: 12px 16px;">ખૂબ ઊંચા (સહી વગરના સી. ડી. એન.)</td>
+            <td style="padding: 12px 16px;">કન્સોલ/સી. એલ. આઈ. મારફતે ઝડપી</td>
+            <td style="padding: 12px 16px;">વર્ડપ્રેસ, શોપિફાય, એક્સ, વિકિમીડિયા</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">નેટવર્ક અને જે. એસ. ઓ. એન. સ્નિફિંગ</td>
+            <td style="padding: 12px 16px;">એસ. પી. એ. માં ટોચનું સ્થાન</td>
+            <td style="padding: 12px 16px;">મધ્યમ</td>
+            <td style="padding: 12px 16px;">પ્રતિક્રિયા/આગામી. જે. એસ. ગેલેરીઓ અને IIIF</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/નોડ સ્ક્રિપ્ટ્સ</td>
+            <td style="padding: 12px 16px;">લેખક હેડર પર આધાર રાખે છે</td>
+            <td style="padding: 12px 16px;">ખૂબ ઝડપી (1,000 + URL)</td>
+            <td style="padding: 12px 16px;">સ્વચાલિત ડેટાસેટ પાઈપલાઈન</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org એક્સ્ટેંશન</td>
+            <td style="padding: 12px 16px;">રેન્ડર કરેલ ડી. ઓ. એમ. પર સૌથી વધુ</td>
+            <td style="padding: 12px 16px;">ઇન્સ્ટન્ટ બેચ ઝીપ</td>
+            <td style="padding: 12px 16px;">પ્રમાણિત પૃષ્ઠો અને કદ ફિલ્ટર્સ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. 403 સહીઓ અને હોટલિંક બ્લોકની સમસ્યાનું નિવારણ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      યોગ્ય યુ. આર. એલ. નિયમો હોવા છતાં પણ <strong>લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો</strong>ધાર કેશ સુધારેલી વિનંતીઓને અવરોધિત કરી શકે છે. ત્રણ સૌથી સામાન્ય નિષ્ફળતાઓને કેવી રીતે ઉકેલવી તે અહીં છેઃ
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">પ્રો ટીપઃ સહી કરેલ યુઆરએલ પરિમાણોના સંપાદનોને નકારી કાઢે છે</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        સમાવતી યુ. આર. એલ. <code>?s=</code> (ઇમગિક્સ), <code>?Signature=</code> (ક્લાઉડફ્રન્ટ), અથવા <code>?token=</code> એચ. એમ. એ. સી. હેશ દ્વારા ચોક્કસ પરિમાણોને માન્ય કરો. બદલો <code>w=400</code> માટે <code>w=2000</code> ટ્રિગર્સ <code>HTTP 403</code>, તેથી અંદર પહેલેથી જ સહી કરેલું સંપૂર્ણ URL શોધો <code>srcset</code> અથવા તેના બદલે જે. એસ. ઓ. એન. એ. પી. આઈ. પ્રતિસાદ આપે છે.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>હોટલિંક પ્રોટેક્શનમાંથી HTTP 403:</strong> મૂળ પુષ્ટિ કરે છે <code>Referer</code> હેડર અથવા સત્ર કૂકીઝ. પાસ કરો <code>-e "https://target-site.com/"</code> સીયુઆરએલમાં અથવા એક્સ્ટેંશન સાથે તમારા સક્રિય બ્રાઉઝર સત્રની અંદર ડાઉનલોડ કરો.</li>
+      <li><strong>. જે. પી. જી. યુ. આર. એલ. માટે વિતરિત વેબપીઃ</strong> સી. ડી. એન. બ્રાઉઝરમાંથી બંધારણોની વાટાઘાટ કરે છે. <code>Accept: image/avif,image/webp,*/*</code> હેડર. મોકલો <code>-H "Accept: image/jpeg,image/png,*/*"</code> સી. યુ. આર. એલ. માં અથવા નિકાસ પર ક્લાયન્ટ બાજુને રૂપાંતરિત કરો.</li>
+      <li><strong>એચટીટીપી 404 અથવા સોફ્ટ-404 એચટીએમએલ પુનઃદિશામાન કરે છેઃ</strong> કેટલીક CMS પાઈપલાઈન મૂળ અપલોડને સાફ કરે છે અથવા તેનું નામ બદલીને <code>-scaled</code>, જ્યારે સર્વર ખોટી રીતે રૂપરેખાંકિત થયેલ હોય ત્યારે સ્થિતિ 200 સાથે એચટીએમએલ ભૂલ પૃષ્ઠ પરત કરે છે. લાઇટબોક્સ તપાસો <code>&lt;a href&gt;</code> કડીઓ, જે. એસ. ઓ. એન. પેલોડ અને પ્રતિસાદ <code>Content-Type</code> ફાઇલોને સંગ્રહિત કરતા પહેલાં હેડર.</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. વારંવાર પૂછાતા પ્રશ્નો</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>હું કોઈપણ વેબસાઇટ પર લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ કેવી રીતે શોધી શકું?</summary>
+        <p>એસ. આર. સી. સેટ, પેરેન્ટ પિક્ચર સોર્સ ટૅગ્સ, અથવા ડેટા-એસ. આર. સી. અને ડેટા-ઝૂમ-ઇમેજ જેવા લેઝી-લોડ એટ્રિબ્યુટ્સને તપાસવા માટે બ્રાઉઝર DevTools માં છબીની તપાસ કરો. જો યુ. આર. એલ. સી. ડી. એન. ફ્લેગ્સ જેમ કે? ડબલ્યુ = 400 અથવા વર્ડપ્રેસ પ્રત્યય જેમ કે-300x200 નો ઉપયોગ કરે છે, તો તેમને ફરીથી લખો અથવા મુખ્ય સંપત્તિને ઉકેલવા માટે imagedownloader.org નો ઉપયોગ કરો.</p>
+      </details>
+
+      <details>
+        <summary>શા માટે'સેવ ઈમેજ "પર જમણું-ક્લિક કરીને ઘણીવાર ઝાંખી પડી ગયેલા થંબનેલને ડાઉનલોડ કરવામાં આવે છે?</summary>
+        <p>બ્રાઉઝર્સ તમારા વર્તમાન કન્ટેનરની પહોળાઈ અને ઉપકરણ પિક્સેલ ગુણોત્તર માટે પસંદ કરેલ સક્રિય સ્રોતને સાચવે છે, જે ઘણીવાર ડાઉનસ્કેલ કરેલ વ્યુત્પન્ન અથવા પ્લેસહોલ્ડર હોય છે. મૂળ ફાઇલ સામાન્ય રીતે મોટી srcસેટ એન્ટ્રી, લાઇટબોક્સ એન્કર હરેફ અથવા અનક્રોપ્ડ CDN પાથમાં બેસે છે.</p>
+      </details>
+
+      <details>
+        <summary>શું-1024x683 જેવા વર્ડપ્રેસ પરિમાણ પ્રત્યયને દૂર કરવાથી હંમેશા મૂળ છબી પાછી મળે છે?</summary>
+        <p>સામાન્ય રીતે હા, કારણ કે વર્ડપ્રેસ મૂળ અપલોડને/ડબલ્યુપી-સામગ્રી/અપલોડ/માં આકાર બદલેલી નકલોની સાથે રાખે છે. જો કે, 2560પીએક્સ કરતા મોટી છબીઓને વર્ડપ્રેસ 5.3 થી-સ્કેલ કરેલ પ્રત્યય મળે છે, અને કેટલાક યજમાનો મૂળને શુદ્ધ કરે છે અથવા બાહ્ય સીડીએન દ્વારા ફાઇલોને સેવા આપે છે.</p>
+      </details>
+
+      <details>
+        <summary>જ્યારે હું સી. ડી. એન. યુ. આર. એલ. માં પહોળાઈ પરિમાણો બદલું છું ત્યારે મને 403 ફોરબિડન ભૂલ કેમ મળે છે?</summary>
+        <p>ઇમજિક્સ, ક્લાઉડિનરી, અકામાઇ અને એડબ્લ્યુએસ ક્લાઉડફ્રન્ટ જેવા સીડીએન ઘણીવાર ચોક્કસ ક્વેરી સ્ટ્રિંગ સાથે બંધાયેલ ક્રિપ્ટોગ્રાફિક સહીઓ (? s =,? sig =, અથવા? પોલિસી =) જોડે છે. સંપાદન? w = અથવા? પહોળાઈ = હેશને તોડે છે, તેથી ધાર સર્વર એચટીટીપી 403 આપે છે.</p>
+      </details>
+
+      <details>
+        <summary>શું બ્રાઉઝર એક્સ્ટેન્શન્સ થંબનેલ્સને બદલે આપમેળે પૂર્ણ કદની છબીઓ શોધી શકે છે?</summary>
+        <p>હા. ડાઉનલોડ કરતા પહેલા મુખ્ય ફાઇલોને ઉકેલવા માટે આધુનિક એક્સટ્રેક્ટર્સ ડીઓએમ નોડ્સ, એસઆરસીસેટ ડિસ્ક્રીપ્ટર્સ, સીએસએસ બેકગ્રાઉન્ડ ઈમેજ અને સીડીએન રીરાઈટ પેટર્નનું વિશ્લેષણ કરે છે. imagedownloader.org માંથી ક્રોમ એક્સ્ટેંશન અને ફાયરફોક્સ એડન પણ ન્યૂનતમ પિક્સેલ પરિમાણો દ્વારા નાના ચિહ્નોને ફિલ્ટર કરે છે.</p>
+      </details>
+
+      <details>
+        <summary>ફરીથી લખાયેલ છબીનું યુઆરએલ ખરેખર મોટું છે કે કેમ તે તપાસવાની સૌથી ઝડપી રીત કઈ છે?</summary>
+        <p>સી. યુ. આર. એલ. સાથે એચ. ટી. ટી. પી. હેડ વિનંતી મોકલો અથવા દેવ ટૂલ્સ નેટવર્ક ટેબમાં પ્રતિસાદ હેડરનું નિરીક્ષણ કરો. ડાઉનલોડ કરતા પહેલા એચ. ટી. ટી. પી. 200 સ્થિતિ, એક છબી/* સામગ્રી-પ્રકાર અને મોટી સામગ્રી-લંબાઈ બાઈટ ગણતરી ચકાસો.</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">સેંકડો યુઆરએલમાંથી જથ્થાબંધ ડાઉનલોડ કરવાની જરૂર છે?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">પૂર્ણ-રીઝોલ્યુશન ફોટાઓ કાઢો, નિષ્ક્રિય કરવા માટે જમણું-ક્લિક કરો અને સેકન્ડોમાં હજારો છબીઓને સ્વચ્છ ઝીપ ફાઇલો તરીકે ડાઉનલોડ કરો.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/gu/" class="btn btn-primary" style="padding: 12px 28px;">મફત ઓનલાઇન સાધનનો ઉપયોગ કરો</a>
+          <a href="/gu/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/gu/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org લોગો" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે-ડિઝાઇનર્સ, વિકાસકર્તાઓ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે એક વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવ્યું છે.</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="તેને ગૂગલ પ્લે પર મેળવો." loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">એક્સ્ટેન્શન્સ</div>
+          <ul>
+            <li><a href="/gu/chrome-extension">ક્રોમ એક્સ્ટેંશન</a></li>
+            <li><a href="/gu/firefox-extension">ફાયરફોક્સ એડન</a></li>
+            <li><a href="/gu/edge-extension">ધાર વિસ્તરણ</a></li>
+            <li><a href="/gu/brave-extension">બહાદુર વિસ્તરણ</a></li>
+            <li><a href="/gu/opera-extension">ઓપેરા એક્સ્ટેંશન</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">કાયદાકીય</div>
+          <ul>
+            <li><a href="/gu/privacy-policy">ગોપનીયતા નીતિ</a></li>
+            <li><a href="/gu/terms-of-service">સેવાની શરતો</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ટેકો</div>
+          <ul>
+            <li><a href="/gu/about">અમારા વિશે</a></li>
+            <li><a href="/gu/contact">સંપર્ક આધાર</a></li>
+            <li><a href="/gu/pricing">પ્રો કિંમત નિર્ધારણ</a></li>
+            <li><a href="/install">એક્સ્ટેંશન સ્થાપિત થયેલ છે</a></li>
+            <li><a href="/uninstall">એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.</p>
+        <p>ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
