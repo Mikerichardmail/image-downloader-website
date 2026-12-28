@@ -1,0 +1,2707 @@
+{
+  "routePath": "/blog/recover-original-wordpress-images",
+  "sourceFile": "blog/recover-original-wordpress-images.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "gu",
+  "sourceHash": "a9c478d66fb724fc473aaca34065de72147b5b6205e1d9fa8fa8e51ab2fd31ec",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-28",
+  "createdAt": "2026-12-28T07:17:21.183Z",
+  "updatedAt": "2026-12-28T07:26:36.362Z",
+  "segments": {
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today.",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓને કેવી રીતે પુનઃપ્રાપ્ત કરવી તે જાણો-WxH અને-સ્કેલ કરેલ પ્રત્યયને અલગ કરીને, REST API ને ક્વેરી કરીને અને ફાઇલોને ચકાસીને. આજે અમારું મફત સાધન અજમાવી જુઓ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Recover Original WordPress Images (Full-Resolution Guide)",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી (પૂર્ણ-રીઝોલ્યુશન માર્ગદર્શિકા)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today.",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓને કેવી રીતે પુનઃપ્રાપ્ત કરવી તે જાણો-WxH અને-સ્કેલ કરેલ પ્રત્યયને અલગ કરીને, REST API ને ક્વેરી કરીને અને ફાઇલોને ચકાસીને. આજે અમારું મફત સાધન અજમાવી જુઓ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Recover Original WordPress Images (Full-Resolution Guide)",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી (પૂર્ણ-રીઝોલ્યુશન માર્ગદર્શિકા)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today.",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓને કેવી રીતે પુનઃપ્રાપ્ત કરવી તે જાણો-WxH અને-સ્કેલ કરેલ પ્રત્યયને અલગ કરીને, REST API ને ક્વેરી કરીને અને ફાઇલોને ચકાસીને. આજે અમારું મફત સાધન અજમાવી જુઓ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "ઘરગથ્થુ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "બ્લોગ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Recover Original WordPress Images (Full-Resolution Guide)",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી (પૂર્ણ-રીઝોલ્યુશન માર્ગદર્શિકા)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn how to recover original WordPress images by stripping -WxH and -scaled suffixes, querying REST APIs, and verifying files. Try our free tool today.",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓને કેવી રીતે પુનઃપ્રાપ્ત કરવી તે જાણો-WxH અને-સ્કેલ કરેલ પ્રત્યયને અલગ કરીને, REST API ને ક્વેરી કરીને અને ફાઇલોને ચકાસીને. આજે અમારું મફત સાધન અજમાવી જુઓ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org લોગો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "ઘરગથ્થુ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ફાયરફોક્સ એડન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "કિંમત નિર્ધારણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "બ્લોગ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "એક્સ્ટેંશન સ્થાપિત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "પ્રો મેળવો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Recover Original WordPress Images (Full-Resolution Guide)",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી (પૂર્ણ-રીઝોલ્યુશન માર્ગદર્શિકા)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ટીમ દ્વારા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated December 2026",
+      "translatedText": "સુધારેલ ડિસેમ્બર 2026",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "........................................................................................................................................................................................................",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "9 min read",
+      "translatedText": "9 મિનિટ વાંચન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      To ",
+      "translatedText": "\n      માટે તા. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "recover original WordPress images",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": ", or ",
+      "translatedText": ", અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": " for ",
+      "translatedText": " માટે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "સામગ્રીનું કોષ્ટક",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. વારંવાર પૂછાતા પ્રશ્નો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "recover original WordPress images",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": "), and ",
+      "translatedText": "), અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " file.",
+      "translatedText": " ફાઈલ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "why downloaded images look blurry",
+      "translatedText": "શા માટે ડાઉનલોડ કરેલી છબીઓ ઝાંખી દેખાય છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "find full size images instead of thumbnails",
+      "translatedText": "લઘુચિત્રોને બદલે પૂર્ણ કદની છબીઓ શોધો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": " into ",
+      "translatedText": " માં સમાવેશ થાય છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": " from ",
+      "translatedText": " માંથી ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": " from ",
+      "translatedText": " માંથી ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Cloudflare Image Resizing:",
+      "translatedText": "ક્લાઉડફ્લેયર છબીનું કદ બદલવુંઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:118": {
+      "id": "text:118",
+      "kind": "text",
+      "sourceText": " Inspect ",
+      "translatedText": " તપાસ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:119": {
+      "id": "text:119",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:131": {
+      "id": "text:131",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:135": {
+      "id": "text:135",
+      "kind": "text",
+      "sourceText": "website image inventory guide",
+      "translatedText": "વેબસાઇટ ઈમેજ ઇન્વેન્ટરી માર્ગદર્શિકા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:136": {
+      "id": "text:136",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:137": {
+      "id": "text:137",
+      "kind": "text",
+      "sourceText": "website migration image QA checklist",
+      "translatedText": "વેબસાઇટ સ્થળાંતર છબી ક્યુએ ચેકલિસ્ટ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:149": {
+      "id": "text:149",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:160": {
+      "id": "text:160",
+      "kind": "text",
+      "sourceText": " than the thumbnail:\n    ",
+      "translatedText": " થંબનેલ કરતાંઃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:162": {
+      "id": "text:162",
+      "kind": "text",
+      "sourceText": "image downloader tool",
+      "translatedText": "છબી ડાઉનલોડ કરનાર સાધન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:163": {
+      "id": "text:163",
+      "kind": "text",
+      "sourceText": " on ",
+      "translatedText": " પર ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:164": {
+      "id": "text:164",
+      "kind": "text",
+      "sourceText": "imagedownloader.org",
+      "translatedText": "imagedownloader.org",
+      "status": "approved",
+      "provider": "glossary-skip",
+      "match": 1
+    },
+    "text:166": {
+      "id": "text:166",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:167": {
+      "id": "text:167",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:168": {
+      "id": "text:168",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ફાયરફોક્સ એડન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:171": {
+      "id": "text:171",
+      "kind": "text",
+      "sourceText": "Pro pricing",
+      "translatedText": "પ્રો કિંમત",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:175": {
+      "id": "text:175",
+      "kind": "text",
+      "sourceText": "Best Use Case",
+      "translatedText": "શ્રેષ્ઠ ઉપયોગ કેસ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:182": {
+      "id": "text:182",
+      "kind": "text",
+      "sourceText": "Yes (",
+      "translatedText": "હા (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:192": {
+      "id": "text:192",
+      "kind": "text",
+      "sourceText": "imagedownloader.org Extension",
+      "translatedText": "imagedownloader.org એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:212": {
+      "id": "text:212",
+      "kind": "text",
+      "sourceText": " in cURL or download inside your active browser session.",
+      "translatedText": " સીયુઆરએલમાં અથવા તમારા સક્રિય બ્રાઉઝર સત્રની અંદર ડાઉનલોડ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:216": {
+      "id": "text:216",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:221": {
+      "id": "text:221",
+      "kind": "text",
+      "sourceText": " to ",
+      "translatedText": " માટે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:222": {
+      "id": "text:222",
+      "kind": "text",
+      "sourceText": " or ",
+      "translatedText": " અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:223": {
+      "id": "text:223",
+      "kind": "text",
+      "sourceText": " via ",
+      "translatedText": " મારફતે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:226": {
+      "id": "text:226",
+      "kind": "text",
+      "sourceText": "7. Frequently Asked Questions",
+      "translatedText": "7. વારંવાર પૂછાતા પ્રશ્નો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:239": {
+      "id": "text:239",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "સેંકડો યુઆરએલમાંથી જથ્થાબંધ ડાઉનલોડ કરવાની જરૂર છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:240": {
+      "id": "text:240",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "પૂર્ણ-રીઝોલ્યુશન ફોટાઓ કાઢો, નિષ્ક્રિય કરવા માટે જમણું-ક્લિક કરો અને સેકન્ડોમાં હજારો છબીઓને સ્વચ્છ ઝીપ ફાઇલો તરીકે ડાઉનલોડ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:241": {
+      "id": "text:241",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "મફત ઓનલાઇન સાધનનો ઉપયોગ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:242": {
+      "id": "text:242",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન સ્થાપિત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org લોગો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:243": {
+      "id": "text:243",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org એક મફત ઇમેજ ડાઉનલોડર છે-ડિઝાઇનર્સ, વિકાસકર્તાઓ અને સંશોધકો માટે કોઈપણ વેબસાઇટ પરથી મોટા પ્રમાણમાં છબીઓ ડાઉનલોડ કરવા માટે એક વેબ ટૂલ અને બ્રાઉઝર એક્સ્ટેંશન. કન્વર્ટરવર્ડ ટૂ પી. ડી. એફ. લેબ્સ દ્વારા બનાવવામાં આવ્યું છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ગૂગલ પ્લે પર ઈમેજ ડાઉનલોડર ડાઉનલોડ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "તેને ગૂગલ પ્લે પર મેળવો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:244": {
+      "id": "text:244",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "એક્સ્ટેન્શન્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:245": {
+      "id": "text:245",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ક્રોમ એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:246": {
+      "id": "text:246",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ફાયરફોક્સ એડન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:247": {
+      "id": "text:247",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ધાર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:248": {
+      "id": "text:248",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "બહાદુર વિસ્તરણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:249": {
+      "id": "text:249",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ઓપેરા એક્સ્ટેંશન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:250": {
+      "id": "text:250",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "કાયદાકીય",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:251": {
+      "id": "text:251",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "ગોપનીયતા નીતિ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:252": {
+      "id": "text:252",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "સેવાની શરતો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:253": {
+      "id": "text:253",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "ટેકો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:254": {
+      "id": "text:254",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "અમારા વિશે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:255": {
+      "id": "text:255",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "સંપર્ક આધાર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:256": {
+      "id": "text:256",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "પ્રો કિંમત નિર્ધારણ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:257": {
+      "id": "text:257",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "એક્સ્ટેંશન સ્થાપિત થયેલ છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:258": {
+      "id": "text:258",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "એક્સ્ટેંશન અનઇન્સ્ટોલ કરેલ છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:259": {
+      "id": "text:259",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. તમામ અધિકારો આરક્ષિત છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:260": {
+      "id": "text:260",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "ગોપનીયતાને ધ્યાનમાં રાખીને બનાવવામાં આવ્યું છે. કોઈ ટ્રેકર્સ નથી.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Recover Original WordPress Images (Full-Resolution Guide) | imagedownloader.org",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી (પૂર્ણ-રીઝોલ્યુશન માર્ગદર્શિકા) | imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "recover original wordpress images, wordpress full size image url, remove scaled suffix wordpress, wp-content uploads original image, wordpress rest api media",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો, વર્ડપ્રેસ પૂર્ણ કદની છબી યુઆરએલ, સ્કેલ કરેલ પ્રત્યય વર્ડપ્રેસ દૂર કરો, ડબલ્યુપી-સામગ્રી મૂળ છબી અપલોડ કરે છે, વર્ડપ્રેસ રેસ્ટ એપીઆઈ મીડિયા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "Recover Original WordPress Images",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Recover Original WordPress Images",
+      "translatedText": "મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરવી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Unwrap Edge CDN and Optimizer URLs",
+      "translatedText": "એડ્જ સી. ડી. એન. અને ઓપ્ટિમાઇઝર યુ. આર. એલ. ને અનવ્રેપ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Step-by-step technical guide to recover original WordPress images by stripping -WxH and -scaled suffixes, unwrapping CDNs, querying the WP REST API, and exporting via WP-CLI.",
+      "translatedText": "- WxH અને-સ્કેલ કરેલા પ્રત્યયને અલગ કરીને, CDN ને ખોલીને, WP REST API ને ક્વેરી કરીને અને WP-CLI દ્વારા નિકાસ કરીને મૂળ વર્ડપ્રેસ છબીઓને પુનઃપ્રાપ્ત કરવા માટે પગલું-દર-પગલા તકનીકી માર્ગદર્શિકા.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Strip WordPress Dimension and -scaled Suffixes",
+      "translatedText": "સ્ટ્રિપ વર્ડપ્રેસ પરિમાણો અને-સ્કેલ કરેલ પ્રત્યય",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Remove Jetpack Photon prefixes (i0.wp.com), Cloudflare /cdn-cgi/image/ segments, ShortPixel /spai/ paths, and trailing .webp extensions to expose the underlying /wp-content/uploads/ path.",
+      "translatedText": "જેટપેક ફોટોન ઉપસર્ગો (i0.wp.com), ક્લાઉડફ્લેયર/cdn-cgi/ઇમેજ/સેગમેન્ટ્સ, શોર્ટપિક્સેલ/spai/પાથ અને ટ્રેઇલિંગ. વેબપી એક્સ્ટેન્શન્સને દૂર કરો જેથી અંતર્ગત/ડબલ્યુપી-સામગ્રી/અપલોડ/પાથને ખુલ્લી પાડી શકાય.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Delete trailing -WxH dimensions, -scaled, -rotated, or -e epoch editor tags before the file extension while preserving collision counters like -1.",
+      "translatedText": "- 1 જેવા અથડામણ કાઉન્ટરોને સાચવતી વખતે ફાઇલ એક્સ્ટેંશન પહેલાં પાછળના-WxH પરિમાણો,-સ્કેલ્ડ,-રોટેટેડ અથવા-e ઇપોક એડિટર ટેગને કાઢી નાખો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Query the WordPress REST API or Server Postmeta",
+      "translatedText": "વર્ડપ્રેસ રેસ્ટ API અથવા સર્વર પોસ્ટમેટાની પૂછપરછ કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Verify HTTP Headers and Bulk Export",
+      "translatedText": "HTTP હેડર અને બલ્ક એક્સપોર્ટ ચકાસો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Inspect /wp-json/wp/v2/media for media_details.original_image on public sites, or run wp_get_original_image_path() via WP-CLI when you have server access.",
+      "translatedText": "જાહેર સાઇટો પર media_details.original_image માટે/WP-JSN/WP/v2/મીડિયાનું નિરીક્ષણ કરો અથવા જ્યારે તમારી પાસે સર્વર ઍક્સેસ હોય ત્યારે WP-CLI મારફતે WP _ Get _ Original _ ઇમેજ _ પાથ () ચલાવો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "How do I recover original WordPress images from a thumbnail URL?",
+      "translatedText": "હું લઘુચિત્ર URL માંથી મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Run HTTP HEAD checks to confirm HTTP 200, image/* Content-Type, and larger byte size, or use imagedownloader.org extensions to filter and download full-resolution galleries as a ZIP.",
+      "translatedText": "HTTP 200, છબી/* સામગ્રી-પ્રકાર અને મોટા બાઈટ કદની પુષ્ટિ કરવા માટે HTTP HEAD તપાસો ચલાવો, અથવા ઝીપ તરીકે પૂર્ણ-રીઝોલ્યુશન ગેલેરીઓને ફિલ્ટર કરવા અને ડાઉનલોડ કરવા માટે imagedownloader.org એક્સ્ટેન્શન્સનો ઉપયોગ કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Why does removing -scaled sometimes return a 404 Not Found error?",
+      "translatedText": "શા માટે-સ્કેલને દૂર કરવાથી કેટલીકવાર 404 નોટ ફાઉન્ડ ભૂલ પાછી મળે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Remove the trailing dimension suffix such as -300x200 or -1024x683 immediately before the file extension inside /wp-content/uploads/. If the resulting filename still ends in -scaled, remove -scaled as well to request the full uncropped upload from the origin server.",
+      "translatedText": "પાછળનું પરિમાણ પ્રત્યય જેમ કે-300x200 અથવા-1024x683 ફાઇલ એક્સ્ટેંશનની અંદર/ડબલ્યુપી-સામગ્રી/અપલોડ/ની અંદર તરત જ દૂર કરો. જો પરિણામી ફાઇલનું નામ હજુ પણ-સ્કેલમાં સમાપ્ત થાય, તો મૂળ સર્વરમાંથી સંપૂર્ણ અનક્રોપ્ડ અપલોડની વિનંતી કરવા માટે-સ્કેલ તેમજ દૂર કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "How can I find original WordPress images when Jetpack or Cloudflare modifies the URL?",
+      "translatedText": "જ્યારે જેટપેક અથવા ક્લાઉડફ્લેયર યુઆરએલમાં ફેરફાર કરે છે ત્યારે હું મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે શોધી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "While WordPress 5.3+ keeps the unscaled master alongside the -scaled derivative by default, disk-saving plugins like Imsanity or host cleanup scripts often delete the original upload. In that case, the -scaled 2560px file is the highest resolution still hosted unless an optimizer backup exists on the server.",
+      "translatedText": "જ્યારે વર્ડપ્રેસ 5.3 + અનસેલ્ડ માસ્ટરને મૂળભૂત રીતે-સ્કેલ કરેલ વ્યુત્પન્નની બાજુમાં રાખે છે, ત્યારે ઇમસેનિટી અથવા યજમાન સફાઇ સ્ક્રિપ્ટ્સ જેવા ડિસ્ક-બચત પ્લગિન્સ ઘણીવાર મૂળ અપલોડને કાઢી નાખે છે. તે કિસ્સામાં,-સ્કેલ કરેલ 2560 પીએક્સ ફાઇલ એ ઉચ્ચતમ રીઝોલ્યુશન છે જ્યાં સુધી સર્વર પર ઓપ્ટિમાઇઝર બેકઅપ અસ્તિત્વમાં ન હોય.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].name": {
+      "id": "jsonld:3.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "Can the WordPress REST API reveal the unscaled original filename?",
+      "translatedText": "શું વર્ડપ્રેસ REST API અનસેલ કરેલ મૂળ ફાઇલનામ જાહેર કરી શકે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Strip proxy prefixes such as https://i0.wp.com/ and query parameters like ?resize= or ?fit= for Jetpack, or remove /cdn-cgi/image/.../ segments for Cloudflare Image Resizing. Once you have the clean /wp-content/uploads/ URL, remove any -WxH or -scaled suffixes.",
+      "translatedText": "સ્ટ્રીપ પ્રોક્સી ઉપસર્ગો જેમ કે https://i0.wp.com/ અને જેટપેક માટે ક્વેરી પરિમાણો જેમ કે \"માપ બદલો = અથવા\" ફિટ કરો = \", અથવા ક્લાઉડફ્લેયર છબી માપ બદલવા માટે/cdn-cgi/ઇમેજ /.../સેગમેન્ટ્સ દૂર કરો. એકવાર તમારી પાસે સ્વચ્છ/ડબલ્યુપી-સામગ્રી/અપલોડ/યુઆરએલ હોય, તો કોઈપણ-ડબલ્યુએક્સએચ અથવા-સ્કેલ પ્રત્યય દૂર કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. Querying /wp-json/wp/v2/media returns source_url and media_details for public attachments. When WordPress generated a -scaled copy, the media_details.original_image field stores the exact filename of the unscaled master inside the same upload directory.",
+      "translatedText": "હા. ક્વેરીંગ/ડબલ્યુપી-જેસન/ડબલ્યુપી/વી2/મીડિયા જાહેર જોડાણો માટે સોર્સ _ યુઆરએલ અને મીડિયા _ વિગતો પરત કરે છે. જ્યારે વર્ડપ્રેસ-સ્કેલ કરેલી નકલ જનરેટ કરે છે, ત્યારે media_details.original_image ક્ષેત્ર એ જ અપલોડ ડિરેક્ટરીમાં અનસેલ કરેલા માસ્ટરનું ચોક્કસ ફાઇલ નામ સંગ્રહિત કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].name": {
+      "id": "jsonld:3.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "How do I avoid downloading thumbnail crops during a WordPress server backup or migration?",
+      "translatedText": "વર્ડપ્રેસ સર્વર બેકઅપ અથવા સ્થળાંતર દરમિયાન હું લઘુચિત્ર પાકો ડાઉનલોડ કરવાનું કેવી રીતે ટાળી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].name": {
+      "id": "jsonld:3.mainEntity[5].name",
+      "kind": "jsonld",
+      "sourceText": "Why does a WordPress .jpg URL save as a WebP file in my browser?",
+      "translatedText": "શા માટે વર્ડપ્રેસ. જે. પી. જી. યુ. આર. એલ. મારા બ્રાઉઝરમાં વેબપી ફાઇલ તરીકે સાચવે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Use WP-CLI with wp_get_original_image_path() to export only registered original files tracked in _wp_attachment_metadata, or filter a static backup with find to exclude filenames matching -WxH, -scaled, and -rotated before running wp media regenerate on the new host.",
+      "translatedText": "ડબલ્યુપી મીડિયા રીજેનરેટ ચલાવતા પહેલા, ડબલ્યુપી _ ગેટ _ ઓરિજિનલ _ ઇમેજ _ પાથ () સાથે ડબલ્યુપી-સી. એલ. આઈ. નો ઉપયોગ કરીને ફક્ત ડબલ્યુપી _ એટેચમેન્ટ _ મેટાડેટામાં ટ્રેક કરેલી નોંધાયેલ મૂળ ફાઇલોને નિકાસ કરો, અથવા ફાઇન્ડ સાથે સ્થિર બેકઅપને ફિલ્ટર કરો જેથી-ડબલ્યુએક્સએચ,-સ્કેલ્ડ અને-રોટેટેડ ફાઇલના નામોને બાકાત રાખી શકાય.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "CMS &amp; Recovery &bull; imagedownloader.org",
+      "translatedText": "CMS & પુનઃપ્રાપ્તિ imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: Recover Original WordPress Images",
+      "translatedText": "ઝડપી જવાબઃ મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[5].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[5].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Optimization plugins configure Nginx or Cloudflare to inspect the Accept request header and serve WebP bytes under the original .jpg URL. You can retrieve the true JPEG binary by sending Accept: image/jpeg,image/png,*/* in cURL or converting on export with imagedownloader.org.",
+      "translatedText": "ઓપ્ટિમાઇઝેશન પ્લગઈનો સ્વીકાર વિનંતી હેડરનું નિરીક્ષણ કરવા અને મૂળ. જે. પી. જી. યુ. આર. એલ. હેઠળ વેબપી બાઇટ્સને સેવા આપવા માટે એનજીએનએક્સ અથવા ક્લાઉડફ્લેયરને રૂપરેખાંકિત કરે છે. તમે એક્સેપ્ટઃ ઇમેજ/જે. પી. ઈ. જી., ઇમેજ/પી. એન. જી., */* ને સી. યુ. આર. એલ. માં મોકલીને અથવા નિકાસ પર imagedownloader.org સાથે રૂપાંતરિત કરીને સાચા જે. પી. ઈ. જી. દ્વિસંગીને પુનઃપ્રાપ્ત કરી શકો છો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", strip generated size suffixes such as ",
+      "translatedText": ", સ્ટ્રીપ જનરેટેડ કદ પ્રત્યય જેમ કે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": " before the file extension in ",
+      "translatedText": " ફાઇલ એક્સ્ટેંશન પહેલાં ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": ", unwrap CDN proxies like ",
+      "translatedText": ", જેમ કે સીડીએન પ્રોક્સીઓને અનરેપ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": ", or query ",
+      "translatedText": ", અથવા ક્વેરી ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "1. How WordPress Generates and Stores Image Derivatives",
+      "translatedText": "1. વર્ડપ્રેસ કેવી રીતે છબી વ્યુત્પન્ન પેદા કરે છે અને સંગ્રહિત કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": " metadata. For entire galleries or migrations, scan and export full-size assets with ",
+      "translatedText": " મેટાડેટા. સંપૂર્ણ ગેલેરીઓ અથવા સ્થળાંતર માટે, સંપૂર્ણ કદની અસ્કયામતોને સ્કેન કરો અને નિકાસ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "2. Strip Dimension, -scaled, and CDN Suffixes Safely",
+      "translatedText": "2. સ્ટ્રિપ ડાયમેન્શન,-સ્કેલ્ડ અને સી. ડી. એન. પ્રત્યય સુરક્ષિત રીતે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "3. Extract Master URLs via the WordPress REST API and Sitemaps",
+      "translatedText": "3. વર્ડપ્રેસ રેસ્ટ API અને સાઇટમેપ્સ દ્વારા મુખ્ય URL ને બહાર કાઢો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "5. Bulk Verification, Tooling, and Method Comparison",
+      "translatedText": "5. જથ્થાબંધ ચકાસણી, સાધનસામગ્રી અને પદ્ધતિની સરખામણી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "4. Recover Original WordPress Images from Backups, WP-CLI, and Postmeta",
+      "translatedText": "4. બેકઅપ, WP-CLI અને પોસ્ટમેટામાંથી મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "1. How WordPress Generates and Stores Image Derivatives",
+      "translatedText": "1. વર્ડપ્રેસ કેવી રીતે છબી વ્યુત્પન્ન પેદા કરે છે અને સંગ્રહિત કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Missing Originals, 404s, and WebP Rewrites",
+      "translatedText": "6. સમસ્યાનું નિવારણ ગુમ થયેલ મૂળ, 404 અને વેબપી પુનર્લેખન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " and inserts responsive ",
+      "translatedText": " અને પ્રતિક્રિયાશીલ દાખલ કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": " markup pointing to smaller crops. Learning how to ",
+      "translatedText": " માર્કઅપ નાના પાક તરફ નિર્દેશ કરે છે. કેવી રીતે કરવું તે શીખવું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "\n      When you upload a high-resolution photo into the WordPress Media Library, the CMS rarely serves that exact binary inside post content. Instead, it writes multiple resized derivatives into ",
+      "translatedText": "\n      જ્યારે તમે વર્ડપ્રેસ મીડિયા લાઈબ્રેરીમાં ઉચ્ચ-રીઝોલ્યુશન ફોટો અપલોડ કરો છો, ત્યારે સી. એમ. એસ. ભાગ્યે જ પોસ્ટ સામગ્રીની અંદર તે ચોક્કસ દ્વિસંગી સેવા આપે છે. તેના બદલે, તે તેમાં બહુવિધ કદના વ્યુત્પન્ન લખે છે. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": "\n      On a standard installation, a single upload named ",
+      "translatedText": "\n      પ્રમાણભૂત સ્થાપન પર, એક જ અપલોડને નામ આપવામાં આવ્યું છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": " starts with understanding every filename convention WordPress creates during ingestion and editing.\n    ",
+      "translatedText": " વર્ડપ્રેસ ઇન્જેશન અને એડિટિંગ દરમિયાન બનાવેલા દરેક ફાઇલનામ કન્વેન્શનને સમજવાથી શરૂ થાય છે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": "Core intermediate sizes:",
+      "translatedText": "મુખ્ય મધ્યવર્તી કદઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": " (for example, 4000&times;3000 pixels) produces several distinct files on disk:\n    ",
+      "translatedText": " (ઉદાહરણ તરીકે, 4000 × 3000 પિક્સેલ્સ) ડિસ્ક પર ઘણી અલગ ફાઇલો બનાવે છેઃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "), plus ",
+      "translatedText": "), વત્તા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": " WordPress generates ",
+      "translatedText": " વર્ડપ્રેસ પેદા કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": " responsive sizes.",
+      "translatedText": " પ્રતિભાવશીલ કદ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "Theme and WooCommerce crops:",
+      "translatedText": "થીમ અને વૂકોમર્સ પાકોઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " Themes register custom sizes via ",
+      "translatedText": " થીમ્સ આના દ્વારા વૈવિધ્યપૂર્ણ કદની નોંધણી કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": ", adding suffixes like ",
+      "translatedText": ", જેવા પ્રત્યયો ઉમેરી રહ્યા છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "WordPress 5.3+ ",
+      "translatedText": "વર્ડપ્રેસ 5.3 + ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": " threshold:",
+      "translatedText": " થ્રેશોલ્ડઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": " as the public \"full\" URL, while ",
+      "translatedText": " જાહેર \"પૂર્ણ\" URL તરીકે, જ્યારે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " Images exceeding 2560px are downsized to ",
+      "translatedText": " 2560 પીએક્સથી વધુની છબીઓનું કદ ઘટાડવામાં આવે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " remains unlinked on disk.",
+      "translatedText": " ડિસ્ક પર જોડાણ વિહોણું રહે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Editor and rotation tokens:",
+      "translatedText": "સંપાદક અને પરિભ્રમણ સંકેતોઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": " Media Library edits append an epoch tag like ",
+      "translatedText": " મીડિયા લાઈબ્રેરી સંપાદનો એપોચ ટેગને આ રીતે જોડે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "; EXIF orientation fixes create a ",
+      "translatedText": "; EXIF ઓરિએન્ટેશન ફિક્સેસ એક બનાવે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Collision counters:",
+      "translatedText": "અથડામણ કાઉન્ટર્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": " Duplicate filenames append ",
+      "translatedText": " ફાઇલના નામોની નકલ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "), making ",
+      "translatedText": "), બનાવવું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": " before dimension suffixes (",
+      "translatedText": " પરિમાણ પ્રત્યય પહેલાં (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": " the base file.",
+      "translatedText": " બેઝ ફાઇલ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "\n      If right-clicking a blog photo saved a soft 768px file, review ",
+      "translatedText": "\n      જો બ્લોગ ફોટો પર જમણું-ક્લિક કરવાથી સોફ્ટ 768 પીએક્સ ફાઇલ સાચવવામાં આવે, તો સમીક્ષા કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": " and our broader guide to ",
+      "translatedText": " અને અમારી વ્યાપક માર્ગદર્શિકા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "2. Strip Dimension, -scaled, and CDN Suffixes Safely",
+      "translatedText": "2. સ્ટ્રિપ ડાયમેન્શન,-સ્કેલ્ડ અને સી. ડી. એન. પ્રત્યય સુરક્ષિત રીતે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " before diving into WordPress-specific extraction below.\n    ",
+      "translatedText": " નીચે વર્ડપ્રેસ-વિશિષ્ટ નિષ્કર્ષણમાં ડાઇવિંગ કરતા પહેલા.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Rewriting -WxH, -scaled, and -rotated Filenames",
+      "translatedText": "ફરીથી લખી રહ્યા છીએ-WxH,-સ્કેલ કરેલ અને-ફરતી ફાઈલ નામો",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "\n      On roughly 80% of public WordPress sites, the uncropped master sits in the exact same directory as the rendered thumbnail. Reversing the URL transform lets you recover original WordPress images directly in your browser or terminal without admin access.\n    ",
+      "translatedText": "\n      આશરે 80 ટકા જાહેર વર્ડપ્રેસ સાઇટો પર, અનક્રોપ્ડ માસ્ટર પ્રસ્તુત થંબનેલ જેવી જ ડિરેક્ટરીમાં બેસે છે. યુઆરએલ ટ્રાન્સફોર્મને ઉલટાવવાથી તમે એડમિન એક્સેસ વિના સીધા તમારા બ્રાઉઝર અથવા ટર્મિનલમાં મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરી શકો છો.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "\n      Inspect the URL in DevTools: turning ",
+      "translatedText": "\n      DevTools: turning માં URL નું નિરીક્ષણ કરો. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": " or removing ",
+      "translatedText": " અથવા દૂર કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "\n      Watch two edge cases: never strip collision counters like ",
+      "translatedText": "\n      બે ધારવાળા કિસ્સાઓ જુઓઃ ક્યારેય સ્ટ્રીપ અથડામણ કાઉન્ટર જેવા નહીં ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": " often jumps from a 2560px cap back to the raw 5000px+ upload with intact EXIF data.\n    ",
+      "translatedText": " ઘણીવાર 2560 પી. એક્સ. ની ટોચમર્યાદામાંથી પાછા કાચા 5000 પી. એક્સ. + અપલોડમાં અકબંધ ઇ. એક્સ. આઇ. એફ. ડેટા સાથે કૂદી જાય છે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": ", and note that removing only ",
+      "translatedText": ", અને નોંધ લો કે માત્ર દૂર કરવું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": " yields the edited master, whereas stripping ",
+      "translatedText": " સ્ટ્રીપિંગ કરતી વખતે સંપાદિત માસ્ટર મળે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": " targets the pre-edit upload.\n    ",
+      "translatedText": " પૂર્વ-સંપાદન અપલોડને લક્ષ્ય બનાવે છે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Unwrapping Jetpack Photon, Cloudflare, and Optimizer CDNs",
+      "translatedText": "જેટપેક ફોટોન, ક્લાઉડફ્લેયર અને ઓપ્ટિમાઇઝર સી. ડી. એન. ને અનવ્રેપ કરી રહ્યા છીએ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "\n      Performance plugins wrap WordPress upload paths inside edge proxy URLs. Unwrap these layers before stripping dimension suffixes:\n    ",
+      "translatedText": "\n      પરફોર્મન્સ પ્લગઇનો વર્ડપ્રેસ અપલોડ પાથને એજ પ્રોક્સી યુઆરએલની અંદર લપેટી લે છે. પરિમાણ પ્રત્યયને દૂર કરતા પહેલા આ સ્તરોને અનવ્રેપ કરો.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Jetpack Site Accelerator (",
+      "translatedText": "જેટપેક સાઇટ પ્રવેગક (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": " Remove the ",
+      "translatedText": " દૂર કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": " &ndash; ",
+      "translatedText": " - તા. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " prefix and strip query parameters like ",
+      "translatedText": " ઉપસર્ગ અને સ્ટ્રીપ ક્વેરી પરિમાણો જેમ કે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": " to reconstruct the origin HTTPS URL.",
+      "translatedText": " મૂળ HTTPS URL નું પુનઃનિર્માણ કરવા માટે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": " Delete the ",
+      "translatedText": " કાઢી નાંખો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": " path segment immediately preceding ",
+      "translatedText": " તરત જ પહેલાનો પાથ સેગમેન્ટ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "ShortPixel Adaptive Images (",
+      "translatedText": "ટૂંકી પિક્સેલ અનુકૂલનશીલ છબીઓ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": " Extract the origin URL following the parameter block (for example, after ",
+      "translatedText": " પેરામીટર બ્લોકને અનુસરીને મૂળ URL ને બહાર કાઢો (ઉદાહરણ તરીકે, પછી ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "EWWW / WebP Express dual extensions:",
+      "translatedText": "EWWW/વેબપી એક્સપ્રેસ બેવડા વિસ્તરણઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": " If a URL ends in ",
+      "translatedText": " જો યુ. આર. એલ. માં સમાપ્ત થાય છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": ", drop both the trailing ",
+      "translatedText": ", બંને પાછળના ભાગને છોડો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": " and the ",
+      "translatedText": " અને તા. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": " suffix to test ",
+      "translatedText": " પરીક્ષણ માટે પ્રત્યય ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "3. Extract Master URLs via the WordPress REST API and Sitemaps",
+      "translatedText": "3. વર્ડપ્રેસ રેસ્ટ API અને સાઇટમેપ્સ દ્વારા મુખ્ય URL ને બહાર કાઢો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "\n      Run this read-only snippet in the Chrome or Firefox DevTools Console to extract all WordPress upload URLs on the active page and generate clean candidate original URLs automatically:\n    ",
+      "translatedText": "\n      સક્રિય પૃષ્ઠ પર બધા વર્ડપ્રેસ અપલોડ યુઆરએલને બહાર કાઢવા અને સ્વચ્છ ઉમેદવાર મૂળ યુઆરએલ આપમેળે બનાવવા માટે ક્રોમ અથવા ફાયરફોક્સ ડેવ ટૂલ્સ કન્સોલમાં આ ફક્ત-વાંચવા માટેના સ્નિપેટને ચલાવોઃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Querying /wp-json/wp/v2/media for source_url and original_image",
+      "translatedText": "સોર્સ _ યુઆરએલ અને ઓરિજિનલ _ ઈમેજ માટે ક્વેરીંગ/ડબલ્યુપી-જેસન/ડબલ્યુપી/વી2/મીડિયા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "\n      Front-end templates often hide uncropped filenames or load images via lazy sliders. Rather than scraping HTML post by post, query WordPress's built-in JSON endpoints and XML sitemaps to enumerate full-resolution media directly from the CMS catalog.\n    ",
+      "translatedText": "\n      ફ્રન્ટ-એન્ડ નમૂનાઓ ઘણીવાર કાપેલા ફાઇલના નામોને છુપાવે છે અથવા આળસુ સ્લાઇડર્સ દ્વારા છબીઓ લોડ કરે છે. એચટીએમએલ પોસ્ટને પોસ્ટ દ્વારા સ્ક્રેપ કરવાને બદલે, વર્ડપ્રેસના બિલ્ટ-ઇન જે. એસ. ઓ. એન. એન્ડપોઇન્ટ્સ અને એક્સ. એમ. એલ. સાઇટમેપ્સને સી. એમ. એસ. સૂચિમાંથી સીધા જ પૂર્ણ-રીઝોલ્યુશન મીડિયાની ગણતરી કરવા માટે ક્વેરી કરે છે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "\n      Most public WordPress installations expose the REST API at ",
+      "translatedText": "\n      મોટાભાગના જાહેર વર્ડપ્રેસ સ્થાપનો અહીં REST API નો પર્દાફાશ કરે છે. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": ". Each item in the JSON array contains ",
+      "translatedText": ". જે. એસ. ઓ. એન. શ્રેણીમાં દરેક વસ્તુ સમાવે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": " (usually the full or ",
+      "translatedText": " (સામાન્ય રીતે સંપૂર્ણ અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": " URL) plus a ",
+      "translatedText": " યુઆરએલ) વત્તા એ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": " object. When WordPress 5.3+ created a ",
+      "translatedText": " ઑબ્જેક્ટ. જ્યારે વર્ડપ્રેસ 5.3 + એ એક બનાવ્યું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": " version, ",
+      "translatedText": " આવૃત્તિ, ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "\n      Check the ",
+      "translatedText": "\n      તપાસો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": " records the exact unscaled filename inside the same upload folder.\n    ",
+      "translatedText": " તે જ અપલોડ ફોલ્ડરની અંદર ચોક્કસ અનસેલ કરેલ ફાઇલનામ રેકોર્ડ કરે છે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": " header to paginate large libraries, or filter with ",
+      "translatedText": " મોટા પુસ્તકાલયોને પૃષ્ઠાંકિત કરવા માટે હેડર, અથવા તેની સાથે ફિલ્ટર કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": " for one article's media. If REST access returns HTTP 401 or 403, use XML endpoints instead.\n    ",
+      "translatedText": " એક લેખના માધ્યમ માટે. જો REST પ્રવેશ HTTP 401 અથવા 403 આપે છે, તો તેના બદલે XML અંતિમ બિંદુઓનો ઉપયોગ કરો.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "Checking XML Sitemaps, Attachment Pages, and RSS Feeds",
+      "translatedText": "એક્સ. એમ. એલ. સાઇટમેપ્સ, જોડાણ પૃષ્ઠો અને આર. એસ. એસ. ફીડ્સ ચકાસી રહ્યા છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "WordPress core and SEO sitemaps:",
+      "translatedText": "વર્ડપ્રેસ કોર અને એસઇઓ સાઇટમેપ્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:120": {
+      "id": "text:120",
+      "kind": "text",
+      "sourceText": " (Yoast SEO and Rank Math). Post sitemaps frequently include ",
+      "translatedText": " (યોઆસ્ટ એસ. ઇ. ઓ. અને રેન્ક ગણિત). પોસ્ટ સાઇટમેપ્સમાં વારંવાર સમાવેશ થાય છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:121": {
+      "id": "text:121",
+      "kind": "text",
+      "sourceText": " tags pointing to uncropped featured images, while ",
+      "translatedText": " કાપવામાં ન આવેલી દર્શાવેલી છબીઓ તરફ નિર્દેશ કરતી ટૅગ્સ, જ્યારે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:122": {
+      "id": "text:122",
+      "kind": "text",
+      "sourceText": " lists standalone media pages.",
+      "translatedText": " સ્વતંત્ર મીડિયા પૃષ્ઠોની યાદી આપે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:123": {
+      "id": "text:123",
+      "kind": "text",
+      "sourceText": "Attachment permalinks:",
+      "translatedText": "જોડાણ પર્માલિન્ક્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:124": {
+      "id": "text:124",
+      "kind": "text",
+      "sourceText": " Visiting ",
+      "translatedText": " મુલાકાત ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:126": {
+      "id": "text:126",
+      "kind": "text",
+      "sourceText": " link or ",
+      "translatedText": " લિંક અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:125": {
+      "id": "text:125",
+      "kind": "text",
+      "sourceText": " often renders an uncropped ",
+      "translatedText": " ઘણીવાર અનક્રોપ્ડ રેન્ડર કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:128": {
+      "id": "text:128",
+      "kind": "text",
+      "sourceText": "RSS and Atom feeds:",
+      "translatedText": "આર. એસ. એસ. અને એટમ ફીડ્સઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:127": {
+      "id": "text:127",
+      "kind": "text",
+      "sourceText": " meta tag pointing directly to the master file.",
+      "translatedText": " મેટા ટેગ સીધા મુખ્ય ફાઇલ તરફ નિર્દેશ કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:129": {
+      "id": "text:129",
+      "kind": "text",
+      "sourceText": " Append ",
+      "translatedText": " ઉમેરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:132": {
+      "id": "text:132",
+      "kind": "text",
+      "sourceText": " tags even when the web theme crops them aggressively.",
+      "translatedText": " જ્યારે વેબ થીમ તેમને આક્રમક રીતે રજૂ કરે છે ત્યારે પણ ટેગ કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:133": {
+      "id": "text:133",
+      "kind": "text",
+      "sourceText": "4. Recover Original WordPress Images from Backups, WP-CLI, and Postmeta",
+      "translatedText": "4. બેકઅપ, WP-CLI અને પોસ્ટમેટામાંથી મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:130": {
+      "id": "text:130",
+      "kind": "text",
+      "sourceText": " to any post or category URL; syndication feeds often embed full-size files in ",
+      "translatedText": " કોઈપણ પોસ્ટ અથવા શ્રેણીના URL પર; સિંડિકેશન ફીડ્સ ઘણીવાર તેમાં પૂર્ણ-કદની ફાઇલોને એમ્બેડ કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:138": {
+      "id": "text:138",
+      "kind": "text",
+      "sourceText": " before launch.\n    ",
+      "translatedText": " લોન્ચ કરતા પહેલા.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:134": {
+      "id": "text:134",
+      "kind": "text",
+      "sourceText": "\n      When you control the server during a rescue or migration, extract masters server-side instead of guessing URLs. See our ",
+      "translatedText": "\n      જ્યારે તમે બચાવ અથવા સ્થળાંતર દરમિયાન સર્વરને નિયંત્રિત કરો છો, ત્યારે યુ. આર. એલ. નો અંદાજ લગાવવાને બદલે માસ્ટર સર્વર-બાજુને બહાર કાઢો. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:139": {
+      "id": "text:139",
+      "kind": "text",
+      "sourceText": "Querying _wp_attachment_metadata and Exporting Originals via WP-CLI",
+      "translatedText": "ક્વેરીંગ _ ડબલ્યુપી _ એટેચમેન્ટ _ મેટાડેટા અને ડબલ્યુપી-સીએલઆઈ મારફતે મૂળ નિકાસ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:140": {
+      "id": "text:140",
+      "kind": "text",
+      "sourceText": "\n      WordPress tracks every upload inside ",
+      "translatedText": "\n      વર્ડપ્રેસ અંદરના દરેક અપલોડને ટ્રેક કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:141": {
+      "id": "text:141",
+      "kind": "text",
+      "sourceText": " using two keys: ",
+      "translatedText": " બે ચાવીઓનો ઉપયોગ કરવોઃ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:142": {
+      "id": "text:142",
+      "kind": "text",
+      "sourceText": " (the relative path to the primary or ",
+      "translatedText": " (પ્રાથમિક અથવા સંબંધિત માર્ગ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:143": {
+      "id": "text:143",
+      "kind": "text",
+      "sourceText": " file) and ",
+      "translatedText": " ફાઇલ) અને ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:144": {
+      "id": "text:144",
+      "kind": "text",
+      "sourceText": " (a serialized PHP array containing ",
+      "translatedText": " (શ્રેણીબદ્ધ PHP એરે ધરાવે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:145": {
+      "id": "text:145",
+      "kind": "text",
+      "sourceText": ", and all registered ",
+      "translatedText": ", અને બધા નોંધાયેલા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:147": {
+      "id": "text:147",
+      "kind": "text",
+      "sourceText": "\n      If you only have raw shell access to a static backup of ",
+      "translatedText": "\n      જો તમારી પાસે માત્ર સ્થિર બેકઅપ માટે કાચા શેલની ઍક્સેસ હોય ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:146": {
+      "id": "text:146",
+      "kind": "text",
+      "sourceText": "). With SSH and WP-CLI access, you can list true original paths cleanly instead of copying intermediate crops:\n    ",
+      "translatedText": "). એસ. એસ. એચ. અને ડબલ્યુપી-સી. એલ. આઈ. ની પહોંચ સાથે, તમે મધ્યવર્તી પાકની નકલ કરવાને બદલે સાચા મૂળ માર્ગોને સ્વચ્છ રીતે સૂચિબદ્ધ કરી શકો છોઃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:150": {
+      "id": "text:150",
+      "kind": "text",
+      "sourceText": "Checking Optimizer Backup Directories and Web Archives",
+      "translatedText": "ઓપ્ટિમાઇઝર બેકઅપ ડિરેક્ટરીઓ અને વેબ આર્કાઇવ્સ ચકાસી રહ્યા છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:148": {
+      "id": "text:148",
+      "kind": "text",
+      "sourceText": " without PHP or MySQL, you can still exclude generated thumbnails and scaled duplicates before archiving with ",
+      "translatedText": " પી. એચ. પી. અથવા માય. એસ. ક્યુ. એલ. વિના, તમે હજુ પણ આર્કાઇવ કરતા પહેલા જનરેટેડ થંબનેઇલ અને સ્કેલ્ડ ડુપ્લિકેટ્સને બાકાત રાખી શકો છો. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:152": {
+      "id": "text:152",
+      "kind": "text",
+      "sourceText": ", or UpdraftPlus ",
+      "translatedText": ", અથવા અપડ્રાફ્ટપ્લસ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:151": {
+      "id": "text:151",
+      "kind": "text",
+      "sourceText": "\n      Lossy optimizers often stash pre-compressed files inside ",
+      "translatedText": "\n      લોસી ઓપ્ટિમાઇઝર્સ ઘણીવાર પૂર્વ-સંકુચિત ફાઇલોને અંદર છુપાવે છે. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:154": {
+      "id": "text:154",
+      "kind": "text",
+      "sourceText": ") for archived uncropped copies.\n    ",
+      "translatedText": ") સંગ્રહિત કાપેલી નકલો માટે.\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:155": {
+      "id": "text:155",
+      "kind": "text",
+      "sourceText": "5. Bulk Verification, Tooling, and Method Comparison",
+      "translatedText": "5. જથ્થાબંધ ચકાસણી, સાધનસામગ્રી અને પદ્ધતિની સરખામણી",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:153": {
+      "id": "text:153",
+      "kind": "text",
+      "sourceText": " archives. If originals were purged years ago, query the Wayback Machine CDX API (",
+      "translatedText": " આર્કાઇવ્સ. જો મૂળને વર્ષો પહેલા સાફ કરવામાં આવ્યાં હતાં, તો વેબેક મશીન સીડીએક્સ એપીઆઈ (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:157": {
+      "id": "text:157",
+      "kind": "text",
+      "sourceText": " requests to confirm an ",
+      "translatedText": " પુષ્ટિ કરવા માટેની વિનંતીઓ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:158": {
+      "id": "text:158",
+      "kind": "text",
+      "sourceText": " status, an ",
+      "translatedText": " સ્થિતિ, એક ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:156": {
+      "id": "text:156",
+      "kind": "text",
+      "sourceText": "\n      After collecting candidate URLs, verify every file before overwriting local folders or importing into a new CMS. Send HTTP ",
+      "translatedText": "\n      ઉમેદવારના યુઆરએલ એકત્રિત કર્યા પછી, સ્થાનિક ફોલ્ડરને ફરીથી લખતા પહેલા અથવા નવા સીએમએસમાં આયાત કરતા પહેલા દરેક ફાઇલને ચકાસો. HTTP મોકલો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:159": {
+      "id": "text:159",
+      "kind": "text",
+      "sourceText": ", and a strictly larger ",
+      "translatedText": ", અને સખત રીતે મોટા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:161": {
+      "id": "text:161",
+      "kind": "text",
+      "sourceText": "\n      To recover original WordPress images across multiple pages without scripts, paste any public URL into the ",
+      "translatedText": "\n      સ્ક્રિપ્ટ વિના બહુવિધ પૃષ્ઠોમાં મૂળ વર્ડપ્રેસ છબીઓ પુનઃપ્રાપ્ત કરવા માટે, કોઈપણ જાહેર યુઆરએલને સ્ક્રિપ્ટમાં પેસ્ટ કરો. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:165": {
+      "id": "text:165",
+      "kind": "text",
+      "sourceText": " and filter by minimum pixel width. For authenticated sites or WooCommerce catalogs, use our ",
+      "translatedText": " અને ન્યૂનતમ પિક્સેલ પહોળાઈ દ્વારા ફિલ્ટર કરો. પ્રમાણિત સાઇટ્સ અથવા WooComers કેટલોગ માટે, અમારો ઉપયોગ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:169": {
+      "id": "text:169",
+      "kind": "text",
+      "sourceText": " to resolve DOM/",
+      "translatedText": " ડી. ઓ. એમ. ને ઉકેલવા માટે /",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:170": {
+      "id": "text:170",
+      "kind": "text",
+      "sourceText": " URLs and export a ZIP (higher batch limits on ",
+      "translatedText": " યુ. આર. એલ. અને ઝીપ (ઉચ્ચ બેચ મર્યાદા) ની નિકાસ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:172": {
+      "id": "text:172",
+      "kind": "text",
+      "sourceText": "Recovery Method",
+      "translatedText": "પુનઃપ્રાપ્તિની પદ્ધતિ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:173": {
+      "id": "text:173",
+      "kind": "text",
+      "sourceText": "Access Required",
+      "translatedText": "ઍક્સેસ જરૂરી છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:174": {
+      "id": "text:174",
+      "kind": "text",
+      "sourceText": "Bypasses ",
+      "translatedText": "બાયપાસ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:176": {
+      "id": "text:176",
+      "kind": "text",
+      "sourceText": "Suffix &amp; CDN Stripping",
+      "translatedText": "પ્રત્યય અને સી. ડી. એન. સ્ટ્રીપિંગ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:177": {
+      "id": "text:177",
+      "kind": "text",
+      "sourceText": "Public URL only",
+      "translatedText": "માત્ર જાહેર યુ. આર. એલ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:178": {
+      "id": "text:178",
+      "kind": "text",
+      "sourceText": "Yes (if origin intact)",
+      "translatedText": "હા (જો મૂળ અકબંધ હોય તો)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:179": {
+      "id": "text:179",
+      "kind": "text",
+      "sourceText": "Individual blog posts and Jetpack sites",
+      "translatedText": "વ્યક્તિગત બ્લોગ પોસ્ટ્સ અને જેટપેક સાઇટ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:180": {
+      "id": "text:180",
+      "kind": "text",
+      "sourceText": "WP REST API (",
+      "translatedText": "WP REST API (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:181": {
+      "id": "text:181",
+      "kind": "text",
+      "sourceText": "Public JSON endpoint",
+      "translatedText": "જાહેર જે. એસ. ઓ. એન. અંતિમ બિંદુ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:183": {
+      "id": "text:183",
+      "kind": "text",
+      "sourceText": "Site-wide media audits &amp; scripts",
+      "translatedText": "સાઇટ-વ્યાપી મીડિયા ઓડિટ અને સ્ક્રિપ્ટ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:184": {
+      "id": "text:184",
+      "kind": "text",
+      "sourceText": "WP-CLI &amp; Postmeta",
+      "translatedText": "WP-CLI અને પોસ્ટમેટા",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:185": {
+      "id": "text:185",
+      "kind": "text",
+      "sourceText": "SSH / DB admin",
+      "translatedText": "એસ. એસ. એચ./ડી. બી. વહીવટ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:186": {
+      "id": "text:186",
+      "kind": "text",
+      "sourceText": "100% authoritative",
+      "translatedText": "100% અધિકૃત",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:187": {
+      "id": "text:187",
+      "kind": "text",
+      "sourceText": "Migrations, cleanups, &amp; full backups",
+      "translatedText": "સ્થળાંતર, સફાઇ અને સંપૂર્ણ બેકઅપ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:188": {
+      "id": "text:188",
+      "kind": "text",
+      "sourceText": "Optimizer Backup Folders",
+      "translatedText": "ઓપ્ટિમાઇઝર બેકઅપ ફોલ્ડર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:189": {
+      "id": "text:189",
+      "kind": "text",
+      "sourceText": "SFTP / Server disk",
+      "translatedText": "SFTP/સર્વર ડિસ્ક",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:190": {
+      "id": "text:190",
+      "kind": "text",
+      "sourceText": "Restores pre-lossy master",
+      "translatedText": "પ્રી-લોસી માસ્ટરને પુનઃસ્થાપિત કરે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:191": {
+      "id": "text:191",
+      "kind": "text",
+      "sourceText": "Over-compressed ShortPixel/Imagify sites",
+      "translatedText": "ઓવર-કોમ્પ્રેસ્ડ શોર્ટપિક્સેલ/ઇમેજીફાય સાઇટ્સ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:193": {
+      "id": "text:193",
+      "kind": "text",
+      "sourceText": "Browser session",
+      "translatedText": "બ્રાઉઝર સત્ર",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:194": {
+      "id": "text:194",
+      "kind": "text",
+      "sourceText": "Resolves largest DOM/URL",
+      "translatedText": "સૌથી મોટું ડી. ઓ. એમ./યુ. આર. એલ. ઉકેલે છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:196": {
+      "id": "text:196",
+      "kind": "text",
+      "sourceText": "6. Troubleshooting Missing Originals, 404s, and WebP Rewrites",
+      "translatedText": "6. સમસ્યાનું નિવારણ ગુમ થયેલ મૂળ, 404 અને વેબપી પુનર્લેખન",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:195": {
+      "id": "text:195",
+      "kind": "text",
+      "sourceText": "Authenticated galleries &amp; bulk ZIPs",
+      "translatedText": "પ્રમાણિત ગેલેરીઓ અને જથ્થાબંધ ઝીપ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:198": {
+      "id": "text:198",
+      "kind": "text",
+      "sourceText": "Pro Tip: When ",
+      "translatedText": "પ્રો ટીપઃ ક્યારે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:199": {
+      "id": "text:199",
+      "kind": "text",
+      "sourceText": " Is the Only Surviving File",
+      "translatedText": " એકમાત્ર હયાત ફાઇલ છે",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:197": {
+      "id": "text:197",
+      "kind": "text",
+      "sourceText": "\n      Even with exact regex rules, server configurations and cleanup plugins can interfere with recovery. Watch for these four failure modes:\n    ",
+      "translatedText": "\n      ચોક્કસ રેગેક્સ નિયમો સાથે પણ, સર્વર રૂપરેખાંકનો અને સફાઇ પ્લગઇનો પુનઃપ્રાપ્તિમાં દખલ કરી શકે છે. આ ચાર નિષ્ફળતા સ્થિતિઓ માટે જુઓઃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:200": {
+      "id": "text:200",
+      "kind": "text",
+      "sourceText": "\n        Plugins such as Imsanity, ShortPixel, or custom ",
+      "translatedText": "\n        ઇમસેનિટી, શોર્ટપિક્સેલ અથવા કસ્ટમ જેવા પ્લગઇનો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:202": {
+      "id": "text:202",
+      "kind": "text",
+      "sourceText": " returns ",
+      "translatedText": " વળતર ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:201": {
+      "id": "text:201",
+      "kind": "text",
+      "sourceText": " filters can overwrite or purge the unscaled master to save disk space. If stripping ",
+      "translatedText": " ફિલ્ટર ડિસ્કની જગ્યા બચાવવા માટે સીલ વગરના માસ્ટરને ઓવરરાઇટ અથવા શુદ્ધ કરી શકે છે. જો કાઢી રહ્યા હોય તો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:203": {
+      "id": "text:203",
+      "kind": "text",
+      "sourceText": ", fall back to the ",
+      "translatedText": ", પાછા આવો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:204": {
+      "id": "text:204",
+      "kind": "text",
+      "sourceText": " (2560px) or ",
+      "translatedText": " (2560 પીએક્સ) અથવા ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:206": {
+      "id": "text:206",
+      "kind": "text",
+      "sourceText": " URL downloads WebP bytes:",
+      "translatedText": " યુઆરએલ વેબપી બાઇટ્સ ડાઉનલોડ કરે છેઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:205": {
+      "id": "text:205",
+      "kind": "text",
+      "sourceText": " variant rather than discarding the asset, and verify it is not a Soft-404 HTML redirect returning status ",
+      "translatedText": " સંપત્તિને કાઢી નાખવાને બદલે વેરિઅન્ટ, અને ચકાસો કે તે સોફ્ટ-404 એચટીએમએલ રીડાયરેક્ટ રીટર્નિંગ સ્થિતિ નથી ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:207": {
+      "id": "text:207",
+      "kind": "text",
+      "sourceText": " Nginx or Apache rewrite rules inspect the browser's ",
+      "translatedText": " એનજીએનએક્સ અથવા અપાચે ફરીથી લખવાના નિયમો બ્રાઉઝરનું નિરીક્ષણ કરે છે. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:209": {
+      "id": "text:209",
+      "kind": "text",
+      "sourceText": "HTTP 403 Hotlink Protection:",
+      "translatedText": "HTTP 403 હોટલિંક સુરક્ષાઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:208": {
+      "id": "text:208",
+      "kind": "text",
+      "sourceText": " header and silently substitute a WebP payload. Force the origin JPEG or PNG in cURL with ",
+      "translatedText": " હેડર અને શાંતિથી વેબપી પેલોડને બદલો. મૂળ જે. પી. ઈ. જી. અથવા પી. એન. જી. ને સી. યુ. આર. એલ. માં આની સાથે દબાવો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:210": {
+      "id": "text:210",
+      "kind": "text",
+      "sourceText": " Managed WordPress hosts block direct requests lacking a matching ",
+      "translatedText": " વ્યવસ્થાપિત વર્ડપ્રેસ યજમાનો મેળ ખાતી ન હોય તેવી સીધી વિનંતીઓને અવરોધિત કરે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:211": {
+      "id": "text:211",
+      "kind": "text",
+      "sourceText": " header. Pass ",
+      "translatedText": " હેડર. પાસ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:213": {
+      "id": "text:213",
+      "kind": "text",
+      "sourceText": "Offloaded S3 or R2 Media Buckets:",
+      "translatedText": "ઓફલોડેડ S3 અથવા R2 મીડિયા બકેટઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:214": {
+      "id": "text:214",
+      "kind": "text",
+      "sourceText": " Plugins like WP Offload Media move files from ",
+      "translatedText": " ડબલ્યુપી ઓફલોડ મીડિયા જેવા પ્લગઇનો ફાઇલોને ત્યાંથી ખસેડે છે ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:215": {
+      "id": "text:215",
+      "kind": "text",
+      "sourceText": " to CloudFront, Amazon S3, or Cloudflare R2. Apply the same ",
+      "translatedText": " ક્લાઉડફ્રન્ટ, એમેઝોન એસ3, અથવા ક્લાઉડફ્લેયર આર2 પર પણ આ જ લાગુ કરો. ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:218": {
+      "id": "text:218",
+      "kind": "text",
+      "sourceText": ") block edits.",
+      "translatedText": ") સંપાદનોને અવરોધિત કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:217": {
+      "id": "text:217",
+      "kind": "text",
+      "sourceText": " stripping rules to the bucket path, unless signed CloudFront query strings (",
+      "translatedText": " જ્યાં સુધી ક્લાઉડફ્રન્ટ ક્વેરી સ્ટ્રિંગ્સ પર સહી ન હોય ત્યાં સુધી નિયમોને બકેટ પાથથી અલગ કરવા (",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:219": {
+      "id": "text:219",
+      "kind": "text",
+      "sourceText": "Custom Upload Paths:",
+      "translatedText": "કસ્ટમ અપલોડ પાથઃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:220": {
+      "id": "text:220",
+      "kind": "text",
+      "sourceText": " Security-hardened WordPress sites rename ",
+      "translatedText": " સુરક્ષા-કઠણ વર્ડપ્રેસ સાઇટ્સનું નામ બદલ્યું ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:224": {
+      "id": "text:224",
+      "kind": "text",
+      "sourceText": " constants; inspect the relative ",
+      "translatedText": " સ્થિરાંકો; સંબંધીનું નિરીક્ષણ કરો ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:227": {
+      "id": "text:227",
+      "kind": "text",
+      "sourceText": "How do I recover original WordPress images from a thumbnail URL?",
+      "translatedText": "હું લઘુચિત્ર URL માંથી મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે પુનઃપ્રાપ્ત કરી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:228": {
+      "id": "text:228",
+      "kind": "text",
+      "sourceText": "Remove the trailing dimension suffix such as -300x200 or -1024x683 immediately before the file extension inside /wp-content/uploads/. If the resulting filename still ends in -scaled, remove -scaled as well to request the full uncropped upload from the origin server.",
+      "translatedText": "પાછળનું પરિમાણ પ્રત્યય જેમ કે-300x200 અથવા-1024x683 ફાઇલ એક્સ્ટેંશનની અંદર/ડબલ્યુપી-સામગ્રી/અપલોડ/ની અંદર તરત જ દૂર કરો. જો પરિણામી ફાઇલનું નામ હજુ પણ-સ્કેલમાં સમાપ્ત થાય, તો મૂળ સર્વરમાંથી સંપૂર્ણ અનક્રોપ્ડ અપલોડની વિનંતી કરવા માટે-સ્કેલ તેમજ દૂર કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:229": {
+      "id": "text:229",
+      "kind": "text",
+      "sourceText": "Why does removing -scaled sometimes return a 404 Not Found error?",
+      "translatedText": "શા માટે-સ્કેલને દૂર કરવાથી કેટલીકવાર 404 નોટ ફાઉન્ડ ભૂલ પાછી મળે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:230": {
+      "id": "text:230",
+      "kind": "text",
+      "sourceText": "While WordPress 5.3+ keeps the unscaled master alongside the -scaled derivative by default, disk-saving plugins like Imsanity or host cleanup scripts often delete the original upload. In that case, the -scaled 2560px file is the highest resolution still hosted unless an optimizer backup exists on the server.",
+      "translatedText": "જ્યારે વર્ડપ્રેસ 5.3 + અનસેલ્ડ માસ્ટરને મૂળભૂત રીતે-સ્કેલ કરેલ વ્યુત્પન્નની બાજુમાં રાખે છે, ત્યારે ઇમસેનિટી અથવા યજમાન સફાઇ સ્ક્રિપ્ટ્સ જેવા ડિસ્ક-બચત પ્લગિન્સ ઘણીવાર મૂળ અપલોડને કાઢી નાખે છે. તે કિસ્સામાં,-સ્કેલ કરેલ 2560 પીએક્સ ફાઇલ એ ઉચ્ચતમ રીઝોલ્યુશન છે જ્યાં સુધી સર્વર પર ઓપ્ટિમાઇઝર બેકઅપ અસ્તિત્વમાં ન હોય.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:231": {
+      "id": "text:231",
+      "kind": "text",
+      "sourceText": "How can I find original WordPress images when Jetpack or Cloudflare modifies the URL?",
+      "translatedText": "જ્યારે જેટપેક અથવા ક્લાઉડફ્લેયર યુઆરએલમાં ફેરફાર કરે છે ત્યારે હું મૂળ વર્ડપ્રેસ છબીઓ કેવી રીતે શોધી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:232": {
+      "id": "text:232",
+      "kind": "text",
+      "sourceText": "Strip proxy prefixes such as https://i0.wp.com/ and query parameters like ?resize= or ?fit= for Jetpack, or remove /cdn-cgi/image/.../ segments for Cloudflare Image Resizing. Once you have the clean /wp-content/uploads/ URL, remove any -WxH or -scaled suffixes.",
+      "translatedText": "સ્ટ્રીપ પ્રોક્સી ઉપસર્ગો જેમ કે https://i0.wp.com/ અને જેટપેક માટે ક્વેરી પરિમાણો જેમ કે \"માપ બદલો = અથવા\" ફિટ કરો = \", અથવા ક્લાઉડફ્લેયર છબી માપ બદલવા માટે/cdn-cgi/ઇમેજ /.../સેગમેન્ટ્સ દૂર કરો. એકવાર તમારી પાસે સ્વચ્છ/ડબલ્યુપી-સામગ્રી/અપલોડ/યુઆરએલ હોય, તો કોઈપણ-ડબલ્યુએક્સએચ અથવા-સ્કેલ પ્રત્યય દૂર કરો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:233": {
+      "id": "text:233",
+      "kind": "text",
+      "sourceText": "Can the WordPress REST API reveal the unscaled original filename?",
+      "translatedText": "શું વર્ડપ્રેસ REST API અનસેલ કરેલ મૂળ ફાઇલનામ જાહેર કરી શકે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:234": {
+      "id": "text:234",
+      "kind": "text",
+      "sourceText": "Yes. Querying /wp-json/wp/v2/media returns source_url and media_details for public attachments. When WordPress generated a -scaled copy, the media_details.original_image field stores the exact filename of the unscaled master inside the same upload directory.",
+      "translatedText": "હા. ક્વેરીંગ/ડબલ્યુપી-જેસન/ડબલ્યુપી/વી2/મીડિયા જાહેર જોડાણો માટે સોર્સ _ યુઆરએલ અને મીડિયા _ વિગતો પરત કરે છે. જ્યારે વર્ડપ્રેસ-સ્કેલ કરેલી નકલ જનરેટ કરે છે, ત્યારે media_details.original_image ક્ષેત્ર એ જ અપલોડ ડિરેક્ટરીમાં અનસેલ કરેલા માસ્ટરનું ચોક્કસ ફાઇલ નામ સંગ્રહિત કરે છે.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:235": {
+      "id": "text:235",
+      "kind": "text",
+      "sourceText": "How do I avoid downloading thumbnail crops during a WordPress server backup or migration?",
+      "translatedText": "વર્ડપ્રેસ સર્વર બેકઅપ અથવા સ્થળાંતર દરમિયાન હું લઘુચિત્ર પાકો ડાઉનલોડ કરવાનું કેવી રીતે ટાળી શકું?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:236": {
+      "id": "text:236",
+      "kind": "text",
+      "sourceText": "Use WP-CLI with wp_get_original_image_path() to export only registered original files tracked in _wp_attachment_metadata, or filter a static backup with find to exclude filenames matching -WxH, -scaled, and -rotated before running wp media regenerate on the new host.",
+      "translatedText": "ડબલ્યુપી મીડિયા રીજેનરેટ ચલાવતા પહેલા, ડબલ્યુપી _ ગેટ _ ઓરિજિનલ _ ઇમેજ _ પાથ () સાથે ડબલ્યુપી-સી. એલ. આઈ. નો ઉપયોગ કરીને ફક્ત ડબલ્યુપી _ એટેચમેન્ટ _ મેટાડેટામાં ટ્રેક કરેલી નોંધાયેલ મૂળ ફાઇલોને નિકાસ કરો, અથવા ફાઇન્ડ સાથે સ્થિર બેકઅપને ફિલ્ટર કરો જેથી-ડબલ્યુએક્સએચ,-સ્કેલ્ડ અને-રોટેટેડ ફાઇલના નામોને બાકાત રાખી શકાય.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:237": {
+      "id": "text:237",
+      "kind": "text",
+      "sourceText": "Why does a WordPress .jpg URL save as a WebP file in my browser?",
+      "translatedText": "શા માટે વર્ડપ્રેસ. જે. પી. જી. યુ. આર. એલ. મારા બ્રાઉઝરમાં વેબપી ફાઇલ તરીકે સાચવે છે?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:238": {
+      "id": "text:238",
+      "kind": "text",
+      "sourceText": "Optimization plugins configure Nginx or Cloudflare to inspect the Accept request header and serve WebP bytes under the original .jpg URL. You can retrieve the true JPEG binary by sending Accept: image/jpeg,image/png,*/* in cURL or converting on export with imagedownloader.org.",
+      "translatedText": "ઓપ્ટિમાઇઝેશન પ્લગઈનો સ્વીકાર વિનંતી હેડરનું નિરીક્ષણ કરવા અને મૂળ. જે. પી. જી. યુ. આર. એલ. હેઠળ વેબપી બાઇટ્સને સેવા આપવા માટે એનજીએનએક્સ અથવા ક્લાઉડફ્લેયરને રૂપરેખાંકિત કરે છે. તમે એક્સેપ્ટઃ ઇમેજ/જે. પી. ઈ. જી., ઇમેજ/પી. એન. જી., */* ને સી. યુ. આર. એલ. માં મોકલીને અથવા નિકાસ પર imagedownloader.org સાથે રૂપાંતરિત કરીને સાચા જે. પી. ઈ. જી. દ્વિસંગીને પુનઃપ્રાપ્ત કરી શકો છો.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:225": {
+      "id": "text:225",
+      "kind": "text",
+      "sourceText": " pattern rather than relying strictly on the folder name.",
+      "translatedText": " ફોલ્ડરના નામ પર સખત આધાર રાખવાને બદલે પેટર્ન.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

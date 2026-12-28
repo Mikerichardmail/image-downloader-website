@@ -1,0 +1,1321 @@
+{
+  "routePath": "/firefox-extension",
+  "sourceFile": "firefox-extension.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "pa",
+  "sourceHash": "93035d617c5abf6852f09f32b8b6af26781f52a7554d7b5f6d4e2c8a122980a2",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-28",
+  "createdAt": "2026-12-28T07:30:08.175Z",
+  "updatedAt": "2026-12-28T07:37:54.150Z",
+  "segments": {
+    "jsonld:0.offers[0].name": {
+      "id": "jsonld:0.offers[0].name",
+      "kind": "jsonld",
+      "sourceText": "Free",
+      "translatedText": "ਮੁਫ਼ਤ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.offers[1].name": {
+      "id": "jsonld:0.offers[1].name",
+      "kind": "jsonld",
+      "sourceText": "Pro Lifetime",
+      "translatedText": "ਪ੍ਰੋ ਲਾਈਫਟਾਈਮ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[0].name": {
+      "id": "jsonld:2.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "ਘਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.itemListElement[1].name": {
+      "id": "jsonld:2.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Skip to content",
+      "translatedText": "ਸਮੱਗਰੀ ਵੱਲ ਜਾਓ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ਲੋਗੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "ਘਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Image Downloader",
+      "translatedText": "ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Extensions ",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨਾਂ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Firefox Extension",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ਐਜ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "Mobile App",
+      "translatedText": "ਮੋਬਾਈਲ ਐਪ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "ਮੁੱਲ ਨਿਰਧਾਰਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ਬਲੌਗ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "About",
+      "translatedText": "ਬਾਰੇ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime ($9.99)",
+      "translatedText": "ਪ੍ਰੋ ਲਾਈਫਟਾਈਮ ਪ੍ਰਾਪਤ ਕਰੋ ($9,99)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "Free Version",
+      "translatedText": "ਮੁਫ਼ਤ ਵਰਜ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": "Recommended",
+      "translatedText": "ਸਿਫਾਰਸ਼ ਕੀਤੀ ਗਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Pro Upgrade",
+      "translatedText": "ਪ੍ਰੋ ਅੱਪਗਰੇਡ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": "Everything in Free +",
+      "translatedText": "ਮੁਫ਼ਤ + ਵਿੱਚ ਸਭ ਕੁਝ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Auto-Scroll:",
+      "translatedText": "ਆਟੋ-ਸਕ੍ਰੌਲਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "HD Image Resolvers:",
+      "translatedText": "ਐੱਚ. ਡੀ. ਚਿੱਤਰ ਹੱਲ ਕਰਨ ਵਾਲੇਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "Get Pro Lifetime — $9.99",
+      "translatedText": "ਪ੍ਰੋ ਲਾਈਫਟਾਈਮ ਪ੍ਰਾਪਤ ਕਰੋ-$9,99",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ਲੋਗੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "Free bulk image downloading web tool and browser extension for designers, developers, and researchers. Created by ConverterWordToPDF Labs.",
+      "translatedText": "ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਮੁਫ਼ਤ ਥੋਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲੇ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ਐਜ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "ਕਾਨੂੰਨੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "ਨਿੱਜਤਾ ਨੀਤੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "ਸਮਰਥਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ਸਾਡੇ ਬਾਰੇ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "ਸੰਪਰਕ ਸਹਾਇਤਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "ਪ੍ਰੋ ਕੀਮਤ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "Image Downloader Firefox Addon | imagedownloader.org",
+      "translatedText": "ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਫਾਇਰਫਾਕਸ ਐਡੌਨ। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Download the image downloader addon for Firefox. Bulk download images from any webpage. Filter, select, and save as ZIP. Free + Pro available.",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਲਈ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਐਡ-ਆਨ ਡਾਊਨਲੋਡ ਕਰੋ। ਕਿਸੇ ਵੀ ਵੈੱਬਪੇਜ ਤੋਂ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰੋ। ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਫਿਲਟਰ ਕਰੋ, ਚੁਣੋ ਅਤੇ ਸੰਭਾਲੋ। ਮੁਫ਼ਤ + ਪ੍ਰੋ ਉਪਲੱਬਧ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "image downloader firefox, firefox bulk image downloader, firefox image addon, download images firefox extension",
+      "translatedText": "ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਫਾਇਰਫਾਕਸ, ਫਾਇਰਫਾਕਸ ਬਲਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ, ਫਾਇਰਫਾਕਸ ਚਿੱਤਰ ਐਡੌਨ, ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon | imagedownloader.org",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਲਈ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ-ਮੁਫ਼ਤ ਐਡੌਨ। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "Image Downloader for Firefox — Free Addon",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਲਈ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ-ਮੁਫ਼ਤ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox. Detect, filter, and download all images from any webpage in one click.",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਬਲਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਐਡ-ਆਨ। ਇੱਕ ਕਲਿੱਕ ਵਿੱਚ ਕਿਸੇ ਵੀ ਵੈੱਬਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਦਾ ਪਤਾ ਲਗਾਓ, ਫਿਲਟਰ ਕਰੋ ਅਤੇ ਡਾਊਨਲੋਡ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "The best bulk image downloader addon for Firefox.",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਬਲਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਐਡ-ਆਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.name": {
+      "id": "jsonld:0.name",
+      "kind": "jsonld",
+      "sourceText": "Image Downloader - Firefox Addon",
+      "translatedText": "ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ-ਫਾਇਰਫਾਕਸ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].name": {
+      "id": "jsonld:1.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "ਕੀ ਚਿੱਤਰ ਡਾਊਨਲੋਡਰ ਫਾਇਰਫਾਕਸ ਲਈ ਉਪਲਬਧ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.description": {
+      "id": "jsonld:0.description",
+      "kind": "jsonld",
+      "sourceText": "The best Firefox addon to download images from any website. Bulk download, right-click save, and all image formats. Free from Firefox Add-ons.",
+      "translatedText": "ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ। ਬਲਕ ਡਾਊਨਲੋਡ, ਰਾਈਟ-ਕਲਿੱਕ ਸੇਵ ਅਤੇ ਸਾਰੇ ਚਿੱਤਰ ਫਾਰਮੈਟ। ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਤੋਂ ਮੁਕਤ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].name": {
+      "id": "jsonld:1.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "ਕੀ ਫਾਇਰਫਾਕਸ ਐਡੌਨ ਵਿੱਚ ਕਰੋਮ ਵਰਗੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes! ImageDownloader is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It works on all versions of Firefox including Firefox ESR.",
+      "translatedText": "ਹਾਂ! ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਅਧਿਕਾਰਤ ਮੋਜ਼ੀਲਾ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਸਟੋਰ (addons.mozilla.org) ਉੱਤੇ ਇੱਕ ਮੁਫ਼ਤ ਐਡ-ਆਨ ਦੇ ਰੂਪ ਵਿੱਚ ਉਪਲਬਧ ਹੈ। ਇਹ ਫਾਇਰਫਾਕਸ ESR ਸਮੇਤ ਫਾਇਰਫਾਕਸ ਦੇ ਸਾਰੇ ਸੰਸਕਰਣਾਂ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].name": {
+      "id": "jsonld:1.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "ਕੀ ਫਾਇਰਫਾਕਸ ਐਡੌਨ ਸੁਰੱਖਿਅਤ ਹੈ ਅਤੇ ਮੋਜ਼ੀਲਾ ਦੁਆਰਾ ਮਨਜ਼ੂਰ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same image grid view, bulk download, size filtering, ZIP export, and format support on Firefox.",
+      "translatedText": "ਹਾਂ, ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਕ੍ਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ-ਸਮਾਨ ਹੈ। ਤੁਹਾਨੂੰ ਉਹੀ ਚਿੱਤਰ ਗਰਿੱਡ ਵਿਊ, ਬਲਕ ਡਾਊਨਲੋਡ, ਸਾਈਜ਼ ਫਿਲਟਰਿੰਗ, ਜ਼ਿਪ ਐਕਸਪੋਰਟ ਅਤੇ ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਫਾਰਮੈਟ ਸਮਰਥਨ ਮਿਲਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].name": {
+      "id": "jsonld:1.mainEntity[3].name",
+      "kind": "jsonld",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "ਮੈਂ ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਚਿੱਤਰ ਡਾਊਨਲੋਡਰ ਕਿਵੇਂ ਇੰਸਟਾਲ ਕਰਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes. ImageDownloader has been reviewed and approved by Mozilla's addon review team. It collects no personal data and only activates when you click the icon. Your browsing history is never accessed or stored.",
+      "translatedText": "ਹਾਂ। ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਦੀ ਸਮੀਖਿਆ ਕੀਤੀ ਗਈ ਹੈ ਅਤੇ ਮੋਜ਼ੀਲਾ ਦੀ ਐਡ-ਆਨ ਸਮੀਖਿਆ ਟੀਮ ਦੁਆਰਾ ਇਸ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੱਤੀ ਗਈ ਹੈ। ਇਹ ਕੋਈ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਤਰ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਸਿਰਫ ਉਦੋਂ ਸਰਗਰਮ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਆਈਕਾਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰਦੇ ਹੋ। ਤੁਹਾਡਾ ਬਰਾਊਜ਼ਿੰਗ ਇਤਿਹਾਸ ਕਦੇ ਵੀ ਐਕਸੈਸ ਜਾਂ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾਂਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].name": {
+      "id": "jsonld:1.mainEntity[4].name",
+      "kind": "jsonld",
+      "sourceText": "Does it work on Firefox for Android?",
+      "translatedText": "ਕੀ ਇਹ ਐਂਡਰਾਇਡ ਲਈ ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[3].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[3].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "ਇਸ ਪੰਨੇ ਉੱਤੇ \"ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ\" ਬਟਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਸਟੋਰ ਉੱਤੇ ਜਾਓ। \"ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ\" ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਅਨੁਮਤੀਆਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿਓ, ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਸਕਿੰਟਾਂ ਦੇ ਅੰਦਰ ਤੁਹਾਡੀ ਟੂਲਬਾਰ ਵਿੱਚ ਦਿਖਾਈ ਦੇਵੇਗਾ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "\n          AMO Sandbox Approved Addon\n        ",
+      "translatedText": "\n          ਏ. ਐੱਮ. ਓ. ਸੈਂਡਬਾਕਸ ਮਨਜ਼ੂਰ ਐਡੌਨ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.mainEntity[4].acceptedAnswer.text": {
+      "id": "jsonld:1.mainEntity[4].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Firefox for Android supports a limited set of extensions. Check the Firefox Add-ons store page for ImageDownloader to see the latest Android compatibility status.",
+      "translatedText": "ਐਂਡਰਾਇਡ ਲਈ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੇ ਇੱਕ ਸੀਮਤ ਸਮੂਹ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ। ਨਵੀਨਤਮ ਐਂਡਰਾਇਡ ਅਨੁਕੂਲਤਾ ਸਥਿਤੀ ਨੂੰ ਵੇਖਣ ਲਈ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਲਈ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਸਟੋਰ ਪੇਜ ਦੀ ਜਾਂਚ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "Bulk Image Downloader for ",
+      "translatedText": "ਲਈ ਬਲਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "Firefox",
+      "translatedText": "ਫਾਇਰਫਾਕਸ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "\n            Add to Firefox (Free)\n          ",
+      "translatedText": "\n            ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ (ਮੁਫ਼ਤ)\n          ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "Firefox Gecko Optimized",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਗੇਕੋ ਅਨੁਕੂਲ ਬਣਾਇਆ ਗਿਆ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": "A native Firefox extension built to scan active tabs for images. Grab assets from Pinterest, Instagram, e-commerce platforms, and blogs without any complex scripts.",
+      "translatedText": "ਇੱਕ ਮੂਲ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ ਚਿੱਤਰਾਂ ਲਈ ਸਰਗਰਮ ਟੈਬਾਂ ਨੂੰ ਸਕੈਨ ਕਰਨ ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਬਿਨਾਂ ਕਿਸੇ ਗੁੰਝਲਦਾਰ ਸਕ੍ਰਿਪਟਾਂ ਦੇ ਪਿੰਟਰੈਸਟ, ਇੰਸਟਾਗ੍ਰਾਮ, ਈ-ਕਾਮਰਸ ਪਲੇਟਫਾਰਮਾਂ ਅਤੇ ਬਲੌਗਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਪ੍ਰਾਪਤ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "Mozilla Security Standards",
+      "translatedText": "ਮੋਜ਼ੀਲਾ ਸੁਰੱਖਿਆ ਮਿਆਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "Our Firefox Addon is built from the ground up to integrate with Mozilla's Gecko layout engine. It consumes minimal RAM, launches instantly without slowing down your active tabs, and integrates with your native browser context menus, allowing you to bulk download images on any website in just one click.",
+      "translatedText": "ਸਾਡਾ ਫਾਇਰਫਾਕਸ ਐਡਨ ਮੋਜ਼ੀਲਾ ਦੇ ਗੇਕੋ ਲੇਆਉਟ ਇੰਜਣ ਨਾਲ ਏਕੀਕ੍ਰਿਤ ਕਰਨ ਲਈ ਜ਼ਮੀਨੀ ਪੱਧਰ ਤੋਂ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਇਹ ਘੱਟੋ ਘੱਟ ਰੈਮ ਦੀ ਖਪਤ ਕਰਦਾ ਹੈ, ਤੁਹਾਡੀਆਂ ਸਰਗਰਮ ਟੈਬਾਂ ਨੂੰ ਹੌਲੀ ਕੀਤੇ ਬਿਨਾਂ ਤੁਰੰਤ ਲਾਂਚ ਕਰਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਡੇ ਮੂਲ ਬਰਾਊਜ਼ਰ ਪ੍ਰਸੰਗ ਮੇਨੂ ਨਾਲ ਏਕੀਕ੍ਰਿਤ ਹੁੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਸਿਰਫ ਇੱਕ ਕਲਿੱਕ ਵਿੱਚ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "Intelligent Resolution Sorting",
+      "translatedText": "ਬੁੱਧੀਮਾਨ ਰੈਜ਼ੋਲੂਸ਼ਨ ਲਡ਼ੀਬੱਧ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "We comply fully with Mozilla's strict addon policies. All image inspection, compilation, and compression functions execute locally inside your browser's client-side sandbox. We do not use remote telemetry, tracking trackers, or external servers, keeping your downloads 100% private.",
+      "translatedText": "ਅਸੀਂ ਮੋਜ਼ੀਲਾ ਦੀਆਂ ਸਖ਼ਤ ਐਡ-ਆਨ ਨੀਤੀਆਂ ਦੀ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਾਲਣਾ ਕਰਦੇ ਹਾਂ। ਸਾਰੇ ਚਿੱਤਰ ਨਿਰੀਖਣ, ਸੰਗ੍ਰਹਿ ਅਤੇ ਸੰਕੁਚਨ ਫੰਕਸ਼ਨ ਤੁਹਾਡੇ ਬਰਾਊਜ਼ਰ ਦੇ ਕਲਾਇੰਟ-ਸਾਈਡ ਸੈਂਡਬਾਕਸ ਦੇ ਅੰਦਰ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਚਲਾਏ ਜਾਂਦੇ ਹਨ। ਅਸੀਂ ਰਿਮੋਟ ਟੈਲੀਮੈਟਰੀ, ਟਰੈਕਿੰਗ ਟਰੈਕਰਜ਼ ਜਾਂ ਬਾਹਰੀ ਸਰਵਰਾਂ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰਦੇ, ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਨੂੰ ਨਿਜੀ ਰੱਖਦੇ ਹਾਂ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "Addon Capabilities",
+      "translatedText": "ਐਡੌਨ ਸਮਰੱਥਾਵਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": "Scrape images with our free utilities or level up with a Pro Upgrade.",
+      "translatedText": "ਸਾਡੀਆਂ ਮੁਫ਼ਤ ਸਹੂਲਤਾਂ ਨਾਲ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕ੍ਰੈਪ ਕਰੋ ਜਾਂ ਪ੍ਰੋ ਅੱਪਗਰੇਡ ਨਾਲ ਬਰਾਬਰ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": " Scrapes active page tabs for assets",
+      "translatedText": " ਸੰਪਤੀਆਂ ਲਈ ਸਰਗਰਮ ਸਫ਼ੇ ਦੀਆਂ ਟੈਬਾਂ ਨੂੰ ਸਕ੍ਰੈਪ ਕਰਦਾ ਹੈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "Gecko's rendering pipeline allows our addon to scan through both traditional page tags and background CSS rules with high precision. You can sort images by size, filter out tiny tracking files, and instantly identify the highest resolution assets available on the webpage.",
+      "translatedText": "ਗੇਕੋ ਦੀ ਰੈਂਡਰਿੰਗ ਪਾਈਪਲਾਈਨ ਸਾਡੇ ਐਡੌਨ ਨੂੰ ਰਵਾਇਤੀ ਪੇਜ ਟੈਗ ਅਤੇ ਪਿਛੋਕਡ਼ ਸੀ. ਐੱਸ. ਐੱਸ. ਨਿਯਮਾਂ ਨੂੰ ਉੱਚ ਸ਼ੁੱਧਤਾ ਨਾਲ ਸਕੈਨ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ। ਤੁਸੀਂ ਚਿੱਤਰਾਂ ਨੂੰ ਅਕਾਰ ਅਨੁਸਾਰ ਕ੍ਰਮਬੱਧ ਕਰ ਸਕਦੇ ਹੋ, ਛੋਟੀਆਂ ਟਰੈਕਿੰਗ ਫਾਈਲਾਂ ਨੂੰ ਫਿਲਟਰ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਵੈੱਬਪੇਜ ਉੱਤੇ ਉਪਲਬਧ ਉੱਚਤਮ ਰੈਜ਼ੋਲੂਸ਼ਨ ਸੰਪਤੀਆਂ ਦੀ ਤੁਰੰਤ ਪਛਾਣ ਕਰ ਸਕਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": " Download up to 50 images per scan",
+      "translatedText": " ਪ੍ਰਤੀ ਸਕੈਨ 50 ਚਿੱਤਰਾਂ ਤੱਕ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": " Filter by dimensions (width & height threshold)",
+      "translatedText": " ਮਾਪ ਅਨੁਸਾਰ ਫਿਲਟਰ ਕਰੋ (ਚੌਡ਼ਾਈ ਅਤੇ ਉਚਾਈ ਥ੍ਰੈਸ਼ਹੋਲਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": " Clean popup user interface",
+      "translatedText": " ਸਾਫ਼ ਪੌਪਅਪ ਉਪਭੋਗਤਾ ਇੰਟਰਫੇਸ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": " Support for JPEG, PNG, WEBP, SVG, and GIF",
+      "translatedText": " ਜੇ. ਪੀ. ਈ. ਜੀ., ਪੀ. ਐੱਨ. ਜੀ., ਡਬਲਿਊ. ਈ. ਬੀ. ਪੀ., ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਜੀ. ਆਈ. ਐੱਫ. ਲਈ ਸਮਰਥਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Install Free Addon",
+      "translatedText": "ਮੁਫ਼ਤ ਐਡ-ਆਨ ਇੰਸਟਾਲ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "No download limits",
+      "translatedText": "ਕੋਈ ਡਾਊਨਲੋਡ ਸੀਮਾ ਨਹੀਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "ZIP export:",
+      "translatedText": "ਜ਼ਿਪ ਨਿਰਯਾਤਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": " (Unlimited files)",
+      "translatedText": " (ਅਸੀਮਤ ਫਾਇਲਾਂ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " Automated scrolling for lazy images",
+      "translatedText": " ਆਲਸੀ ਚਿੱਤਰਾਂ ਲਈ ਆਟੋਮੈਟਿਕ ਸਕ੍ਰੋਲਿੰਗ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " Compile and pack images into ZIPs",
+      "translatedText": " ਚਿੱਤਰਾਂ ਨੂੰ ਜ਼ਿਪ ਵਿੱਚ ਸੰਕਲਿਤ ਅਤੇ ਪੈਕ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Format converters:",
+      "translatedText": "ਫਾਰਮੈਟ ਕਨਵਰਟਰਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Instagram, Amazon, Pinterest, Shopify",
+      "translatedText": " ਇੰਸਟਾਗ੍ਰਾਮ, ਐਮਾਜ਼ਾਨ, ਪਿੰਟਰੈਸਟ, ਸ਼ਾਪੀਫਾਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": " Lifetime license for both Firefox & Chrome",
+      "translatedText": " ਫਾਇਰਫਾਕਸ ਅਤੇ ਕਰੋਮ ਦੋਵਾਂ ਲਈ ਲਾਈਫਟਾਈਮ ਲਾਇਸੈਂਸ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": " Save WebP as JPG or PNG",
+      "translatedText": " ਵੈੱਬਪੀ ਨੂੰ ਜੇ. ਪੀ. ਜੀ. ਜਾਂ ਪੀ. ਐੱਨ. ਜੀ. ਵਜੋਂ ਸੰਭਾਲੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": "How to Setup & Configure ImageMaster on Firefox",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਚਿੱਤਰ ਮਾਸਟਰ ਨੂੰ ਕਿਵੇਂ ਸੈੱਟਅੱਪ ਅਤੇ ਸੰਰਚਿਤ ਕਰਨਾ ਹੈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Get started with the official Firefox Add-on in under 60 seconds with our setup guide.",
+      "translatedText": "ਸਾਡੀ ਸੈੱਟਅੱਪ ਗਾਈਡ ਨਾਲ 60 ਸਕਿੰਟਾਂ ਤੋਂ ਘੱਟ ਸਮੇਂ ਵਿੱਚ ਅਧਿਕਾਰਤ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਨਾਲ ਸ਼ੁਰੂਆਤ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "Go to Firefox AMO",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਏ. ਐੱਮ. ਓ. ਉੱਤੇ ਜਾਓ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": "Click our direct install link to visit the official ",
+      "translatedText": "ਅਧਿਕਾਰਤ ਸਾਈਟ'ਤੇ ਜਾਣ ਲਈ ਸਾਡੇ ਸਿੱਧੇ ਇੰਸਟਾਲ ਲਿੰਕ'ਤੇ ਕਲਿੱਕ ਕਰੋ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Firefox Add-ons (AMO)",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ (ਏ. ਐੱਮ. ਓ.)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": " repository page for ImageMaster.",
+      "translatedText": " ਇਮੇਜਮਾਸਟਰ ਲਈ ਰਿਪੋਜ਼ਟਰੀ ਸਫ਼ਾ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "Add to Firefox",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": "Click the blue ",
+      "translatedText": "ਨੀਲੇ ਰੰਗ'ਤੇ ਕਲਿੱਕ ਕਰੋ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": " button. Review the permissions drop-down and click 'Add' on the browser's native setup prompt.",
+      "translatedText": " ਬਟਨ। ਆਗਿਆ ਡਰਾਪ-ਡਾਉਨ ਦੀ ਸਮੀਖਿਆ ਕਰੋ ਅਤੇ ਬਰਾਊਜ਼ਰ ਦੇ ਮੂਲ ਸੈੱਟਅੱਪ ਪ੍ਰੋਂਪਟ ਉੱਤੇ'ਸ਼ਾਮਲ ਕਰੋ'ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Scrape Images",
+      "translatedText": "ਸਕ੍ਰੈਪ ਚਿੱਤਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Firefox Strict Tracking Protection Compatibility",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਸਖਤ ਟਰੈਕਿੰਗ ਸੁਰੱਖਿਆ ਅਨੁਕੂਲਤਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Navigate to any webpage, click the puzzle extensions icon on your Firefox toolbar, select ImageMaster, and pin it to your toolbar for easy access.",
+      "translatedText": "ਕਿਸੇ ਵੀ ਵੈੱਬਪੇਜ ਉੱਤੇ ਜਾਓ, ਆਪਣੀ ਫਾਇਰਫਾਕਸ ਟੂਲਬਾਰ ਉੱਤੇ ਬੁਝਾਰਤ ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਾਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਇਮੇਜਮਾਸਟਰ ਚੁਣੋ, ਅਤੇ ਅਸਾਨ ਪਹੁੰਚ ਲਈ ਇਸ ਨੂੰ ਆਪਣੀ ਟੂਲਬਾਰ ਵਿੱਚ ਪਿੰਨ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "\n          Mozilla Firefox includes powerful built-in security features known as **Enhanced Tracking Protection (ETP)**. When set to \"Strict,\" Firefox may block cross-site cookie exchanges or third-party image CDNs (such as Pinterest CDN or Instagram CDN), which can prevent standard web scrapers from resolving HD images.\n        ",
+      "translatedText": "\n          ਮੋਜ਼ੀਲਾ ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਕਤੀਸ਼ਾਲੀ ਬਿਲਟ-ਇਨ ਸੁਰੱਖਿਆ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸ਼ਾਮਲ ਹਨ ਜੋ * * ਇਨਹਾਂਸਡ ਟਰੈਕਿੰਗ ਪ੍ਰੋਟੈਕਸ਼ਨ (ਈ. ਟੀ. ਪੀ.) * * ਵਜੋਂ ਜਾਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜਦੋਂ \"ਸਖਤ\" ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਫਾਇਰਫਾਕਸ ਕਰਾਸ-ਸਾਈਟ ਕੂਕੀ ਐਕਸਚੇਂਜਾਂ ਜਾਂ ਤੀਜੀ ਧਿਰ ਦੇ ਚਿੱਤਰ ਸੀ. ਡੀ. ਐੱਨ. (ਜਿਵੇਂ ਕਿ ਪਿੰਟਰੈਸਟ ਸੀ. ਡੀ. ਐੱਨ. ਜਾਂ ਇੰਸਟਾਗ੍ਰਾਮ ਸੀ. ਡੀ. ਐੱਨ.) ਨੂੰ ਰੋਕ ਸਕਦਾ ਹੈ, ਜੋ ਸਟੈਂਡਰਡ ਵੈੱਬ ਸਕ੍ਰੈਪਰਾਂ ਨੂੰ ਐੱਚ. ਡੀ. ਚਿੱਤਰਾਂ ਨੂੰ ਹੱਲ ਕਰਨ ਤੋਂ ਰੋਕ ਸਕਦਾ ਹੈ।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Pro Tip: Prevent Firefox Download Prompt Spam",
+      "translatedText": "ਪ੍ਰੋ ਟਿਪਃ ਫਾਇਰਫਾਕਸ ਡਾਊਨਲੋਡ ਪ੍ਰੋਂਪਟ ਸਪੈਮ ਨੂੰ ਰੋਕਣਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "\n          Because our Firefox add-on runs client-side inside your active browser tab, it is fully compatible with ETP. However, if you experience blocked thumbnails or empty grid elements on complex platforms, you can click the shield icon located to the left of the Firefox address bar and temporarily toggle Enhanced Tracking Protection **OFF** for that specific website. This allows the extension to retrieve and resolve the files without any security blockages. Toggling it off for a trusted site is completely safe and won't affect your global security preferences.\n        ",
+      "translatedText": "\n          ਕਿਉਂਕਿ ਸਾਡਾ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਤੁਹਾਡੇ ਐਕਟਿਵ ਬਰਾਊਜ਼ਰ ਟੈਬ ਦੇ ਅੰਦਰ ਕਲਾਇੰਟ-ਸਾਈਡ ਚਲਾਉਂਦਾ ਹੈ, ਇਹ ਈ. ਟੀ. ਪੀ. ਨਾਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਅਨੁਕੂਲ ਹੈ। ਹਾਲਾਂਕਿ, ਜੇ ਤੁਸੀਂ ਗੁੰਝਲਦਾਰ ਪਲੇਟਫਾਰਮਾਂ'ਤੇ ਬਲੌਕ ਕੀਤੇ ਥੰਬਨੇਲਾਂ ਜਾਂ ਖਾਲੀ ਗਰਿੱਡ ਤੱਤਾਂ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹੋ, ਤਾਂ ਤੁਸੀਂ ਫਾਇਰਫਾਕਸ ਐਡਰੈੱਸ ਬਾਰ ਦੇ ਖੱਬੇ ਪਾਸੇ ਸਥਿਤ ਸ਼ੀਲਡ ਆਈਕਾਨ'ਤੇ ਕਲਿੱਕ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਅਸਥਾਈ ਤੌਰ'ਤੇ ਉਸ ਵਿਸ਼ੇਸ਼ ਵੈੱਬਸਾਈਟ ਲਈ ਇਨਹਾਂਸਡ ਟ੍ਰੈਕਿੰਗ ਪ੍ਰੋਟੈਕਸ਼ਨ * * ਆਫ * * ਨੂੰ ਟੋਗਲ ਕਰ ਸਕਦੇ ਹੋ। ਇਹ ਐਕਸਟੈਂਸ਼ਨ ਨੂੰ ਬਿਨਾਂ ਕਿਸੇ ਸੁਰੱਖਿਆ ਰੁਕਾਵਟ ਦੇ ਫਾਈਲਾਂ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਅਤੇ ਹੱਲ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਕਿਸੇ ਭਰੋਸੇਯੋਗ ਸਾਈਟ ਲਈ ਬੰਦ ਕਰਨਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੁਰੱਖਿਅਤ ਹੈ ਅਤੇ ਤੁਹਾਡੀ ਵਿਸ਼ਵ ਸੁਰੱਖਿਆ ਤਰਜੀਹਾਂ ਨੂੰ ਪ੍ਰਭਾਵਤ ਨਹੀਂ ਕਰੇਗਾ।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "\n          To allow seamless, silent bulk downloading on Firefox, adjust your browser preferences:\n        ",
+      "translatedText": "\n          ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਨਿਰਵਿਘਨ, ਚੁੱਪ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਆਗਿਆ ਦੇਣ ਲਈ, ਆਪਣੀ ਬਰਾਊਜ਼ਰ ਤਰਜੀਹਾਂ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਓਃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Open your Firefox settings by typing ",
+      "translatedText": "ਟਾਈਪ ਕਰਕੇ ਆਪਣੀ ਫਾਇਰਫਾਕਸ ਸੈਟਿੰਗ ਖੋਲ੍ਹੋ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "\n          By default, Firefox is configured to ask you \"What should Firefox do with this file?\" for every single file downloaded from an extension. If you attempt to download a batch of 50 images, this defaults to 50 individual prompt windows popping up on your screen.\n        ",
+      "translatedText": "\n          ਡਿਫਾਲਟ ਰੂਪ ਵਿੱਚ, ਫਾਇਰਫਾਕਸ ਨੂੰ ਇਹ ਪੁੱਛਣ ਲਈ ਸੰਰਚਿਤ ਕੀਤਾ ਗਿਆ ਹੈ ਕਿ \"ਫਾਇਰਫਾਕਸ ਨੂੰ ਇਸ ਫਾਈਲ ਨਾਲ ਕੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?\" ਇੱਕ ਐਕਸਟੈਂਸ਼ਨ ਤੋਂ ਡਾਊਨਲੋਡ ਕੀਤੀ ਗਈ ਹਰ ਇੱਕ ਫਾਈਲ ਲਈ। ਜੇਕਰ ਤੁਸੀਂ 50 ਚਿੱਤਰਾਂ ਦਾ ਇੱਕ ਸਮੂਹ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਹੋ, ਤਾਂ ਇਹ ਤੁਹਾਡੀ ਸਕ੍ਰੀਨ ਉੱਤੇ ਆਉਣ ਵਾਲੀਆਂ 50 ਵਿਅਕਤੀਗਤ ਪ੍ਰੋਂਪਟ ਵਿੰਡੋਜ਼ ਲਈ ਡਿਫਾਲਟ ਹੈ।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": " in the address bar.",
+      "translatedText": " ਐਡਰੈੱਸ ਬਾਰ ਵਿੱਚ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Scroll down to the ",
+      "translatedText": "ਹੇਠਾਂ ਸਕ੍ਰੌਲ ਕਰੋ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Files and Applications",
+      "translatedText": "ਫਾਇਲਾਂ ਅਤੇ ਐਪਲੀਕੇਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": " section.",
+      "translatedText": " ਭਾਗ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Find the settings list for **Downloads**.",
+      "translatedText": "* * ਡਾਊਨਲੋਡਸ * * ਲਈ ਸੈਟਿੰਗ ਸੂਚੀ ਲੱਭੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "Ensure that the checkbox for **\"Always ask you where to save files\"** is **unchecked**.",
+      "translatedText": "ਯਕੀਨੀ ਬਣਾਓ ਕਿ \"ਹਮੇਸ਼ਾ ਤੁਹਾਨੂੰ ਪੁੱਛੋ ਕਿ ਫਾਈਲਾਂ ਨੂੰ ਕਿੱਥੇ ਸੰਭਾਲਣਾ ਹੈ\" ਲਈ ਚੈੱਕਬਾਕਸ * * ਅਣ-ਚੈੱਕ ਕੀਤਾ ਹੋਇਆ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "\n          With this option disabled, Firefox will silently download all selected images directly into your primary Downloads directory in one clean batch operation.\n        ",
+      "translatedText": "\n          ਇਸ ਵਿਕਲਪ ਨੂੰ ਅਯੋਗ ਕਰਨ ਨਾਲ, ਫਾਇਰਫਾਕਸ ਚੁੱਪਚਾਪ ਸਾਰੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਇੱਕ ਕਲੀਨ ਬੈਚ ਆਪ੍ਰੇਸ਼ਨ ਵਿੱਚ ਸਿੱਧੇ ਤੁਹਾਡੀ ਪ੍ਰਾਇਮਰੀ ਡਾਉਨਲੋਡਸ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰ ਲਵੇਗਾ।\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "Optimized Workflows for Firefox Power Users",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਪਾਵਰ ਉਪਭੋਗਤਾਵਾਂ ਲਈ ਅਨੁਕੂਲ ਕਾਰਜ ਪ੍ਰਵਾਹ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "Support for Firefox Multi-Account Containers",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਮਲਟੀ-ਅਕਾਊਂਟ ਕੰਟੇਨਰਾਂ ਲਈ ਸਮਰਥਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "\n          Firefox has long been a favorite browser for developers, open-source advocates, and power users. The ImageMaster addon is tailored to support advanced browser features unique to the Firefox ecosystem:\n        ",
+      "translatedText": "\n          ਫਾਇਰਫਾਕਸ ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਡਿਵੈਲਪਰਾਂ, ਓਪਨ-ਸੋਰਸ ਵਕੀਲਾਂ ਅਤੇ ਪਾਵਰ ਉਪਭੋਗਤਾਵਾਂ ਲਈ ਇੱਕ ਪਸੰਦੀਦਾ ਬਰਾਊਜ਼ਰ ਰਿਹਾ ਹੈ। ਇਮੇਜਮਾਸਟਰ ਐਡੌਨ ਨੂੰ ਫਾਇਰਫਾਕਸ ਈਕੋਸਿਸਟਮ ਲਈ ਵਿਲੱਖਣ ਉੱਨਤ ਬਰਾਊਜ਼ਰ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦਾ ਸਮਰਥਨ ਕਰਨ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈਃ\n        ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Gecko Page Inspector Integration",
+      "translatedText": "ਗੇਕੋ ਪੇਜ ਇੰਸਪੈਕਟਰ ਏਕੀਕਰਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": "\n              Firefox Container Tabs let you isolate your browsing activity into colored tabs (e.g., Work, Personal, Shopping). Our addon runs seamlessly inside container sessions. This allows you to scrape variants from multiple social profiles or client dashboards simultaneously without cookie cross-contamination, a key efficiency boost for digital marketing teams.\n            ",
+      "translatedText": "\n              ਫਾਇਰਫਾਕਸ ਕੰਟੇਨਰ ਟੈਬ ਤੁਹਾਨੂੰ ਆਪਣੀ ਬ੍ਰਾਊਜ਼ਿੰਗ ਗਤੀਵਿਧੀ ਨੂੰ ਰੰਗੀਨ ਟੈਬਾਂ (ਜਿਵੇਂ, ਕੰਮ, ਨਿੱਜੀ, ਖਰੀਦਦਾਰੀ) ਵਿੱਚ ਅਲੱਗ ਕਰਨ ਦਿੰਦਾ ਹੈ। ਸਾਡਾ ਐਡ-ਆਨ ਕੰਟੇਨਰ ਸੈਸ਼ਨਾਂ ਦੇ ਅੰਦਰ ਨਿਰਵਿਘਨ ਚਲਦਾ ਹੈ। ਇਹ ਤੁਹਾਨੂੰ ਕੂਕੀ ਕਰਾਸ-ਗੰਦਗੀ ਤੋਂ ਬਿਨਾਂ ਇੱਕੋ ਸਮੇਂ ਕਈ ਸਮਾਜਿਕ ਪ੍ਰੋਫਾਈਲਾਂ ਜਾਂ ਕਲਾਇੰਟ ਡੈਸ਼ਬੋਰਡਾਂ ਦੇ ਰੂਪਾਂ ਨੂੰ ਸਕ੍ਰੈਪ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ, ਜੋ ਡਿਜੀਟਲ ਮਾਰਕੀਟਿੰਗ ਟੀਮਾਂ ਲਈ ਇੱਕ ਕੁੰਜੀ ਕੁਸ਼ਲਤਾ ਹੁਲਾਰਾ ਹੈ।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": "Firefox Addon FAQ",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡੌਨ ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Commonly asked questions regarding browser compatibility and features.",
+      "translatedText": "ਬਰਾਊਜ਼ਰ ਅਨੁਕੂਲਤਾ ਅਤੇ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਬਾਰੇ ਆਮ ਤੌਰ ਉੱਤੇ ਪੁੱਛੇ ਜਾਂਦੇ ਪ੍ਰਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Is ImageDownloader available for Firefox?",
+      "translatedText": "ਕੀ ਚਿੱਤਰ ਡਾਊਨਲੋਡਰ ਫਾਇਰਫਾਕਸ ਲਈ ਉਪਲਬਧ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "\n              Firefox Developer Edition users can leverage ImageMaster in parallel with Firefox's advanced inspector tools. If a website embeds graphics inside dynamic styles or SVG markup, the addon scans the DOM nodes parsed by Gecko and returns them in a visual list, saving developers from manually copying raw code strings from the inspector console.\n            ",
+      "translatedText": "\n              ਫਾਇਰਫਾਕਸ ਡਿਵੈਲਪਰ ਐਡੀਸ਼ਨ ਉਪਭੋਗਤਾ ਫਾਇਰਫਾਕਸ ਦੇ ਐਡਵਾਂਸਡ ਇੰਸਪੈਕਟਰ ਟੂਲਸ ਦੇ ਸਮਾਨਾਂਤਰ ਇਮੇਜਮਾਸਟਰ ਦਾ ਲਾਭ ਲੈ ਸਕਦੇ ਹਨ। ਜੇ ਕੋਈ ਵੈੱਬਸਾਈਟ ਡਾਇਨਾਮਿਕ ਸਟਾਈਲ ਜਾਂ ਐੱਸ. ਵੀ. ਜੀ. ਮਾਰਕਅਪ ਦੇ ਅੰਦਰ ਗਰਾਫਿਕਸ ਨੂੰ ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ, ਤਾਂ ਐਡੌਨ ਗੇਕੋ ਦੁਆਰਾ ਪਾਰਸ ਕੀਤੇ ਡੀ. ਓ. ਐੱਮ. ਨੋਡਸ ਨੂੰ ਸਕੈਨ ਕਰਦਾ ਹੈ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਇੱਕ ਵਿਜ਼ੂਅਲ ਸੂਚੀ ਵਿੱਚ ਵਾਪਸ ਕਰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਡਿਵੈਲਪਰਾਂ ਨੂੰ ਇੰਸਪੈਕਟਰ ਕੰਸੋਲ ਤੋਂ ਹੱਥੀਂ ਰਾਅ ਕੋਡ ਸਤਰ ਦੀ ਨਕਲ ਕਰਨ ਤੋਂ ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ।\n            ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Does the Firefox addon have the same features as Chrome?",
+      "translatedText": "ਕੀ ਫਾਇਰਫਾਕਸ ਐਡੌਨ ਵਿੱਚ ਕਰੋਮ ਵਰਗੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": "Yes! ImageMaster is available as a free addon on the official Mozilla Firefox Add-ons store (addons.mozilla.org). It is fully optimized for Firefox and receives regular updates to keep compatibility with the latest browser versions.",
+      "translatedText": "ਹਾਂ! ਇਮੇਜਮਾਸਟਰ ਅਧਿਕਾਰਤ ਮੋਜ਼ੀਲਾ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਸਟੋਰ (addons.mozilla.org) ਉੱਤੇ ਇੱਕ ਮੁਫ਼ਤ ਐਡ-ਆਨ ਦੇ ਰੂਪ ਵਿੱਚ ਉਪਲਬਧ ਹੈ। ਇਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਾਲ ਫਾਇਰਫਾਕਸ ਲਈ ਅਨੁਕੂਲ ਹੈ ਅਤੇ ਨਵੀਨਤਮ ਬਰਾਊਜ਼ਰ ਸੰਸਕਰਣਾਂ ਦੇ ਅਨੁਕੂਲਤਾ ਬਣਾਈ ਰੱਖਣ ਲਈ ਨਿਯਮਤ ਅੱਪਡੇਟ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": "Is the Firefox addon safe and approved by Mozilla?",
+      "translatedText": "ਕੀ ਫਾਇਰਫਾਕਸ ਐਡੌਨ ਸੁਰੱਖਿਅਤ ਹੈ ਅਤੇ ਮੋਜ਼ੀਲਾ ਦੁਆਰਾ ਮਨਜ਼ੂਰ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Yes, the Firefox addon is feature-identical to the Chrome extension. You get the same responsive image grid preview, bulk zip download option, width/height resolution sliders, and format selectors on Firefox.",
+      "translatedText": "ਹਾਂ, ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਕ੍ਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ-ਸਮਾਨ ਹੈ। ਤੁਹਾਨੂੰ ਉਹੀ ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲ ਚਿੱਤਰ ਗਰਿੱਡ ਪੂਰਵਦਰਸ਼ਨ, ਬਲਕ ਜ਼ਿਪ ਡਾਊਨਲੋਡ ਵਿਕਲਪ, ਚੌਡ਼ਾਈ/ਉਚਾਈ ਰੈਜ਼ੋਲੂਸ਼ਨ ਸਲਾਈਡਰ ਅਤੇ ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਫਾਰਮੈਟ ਚੋਣਕਾਰ ਮਿਲਦੇ ਹਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "How do I install ImageDownloader on Firefox?",
+      "translatedText": "ਮੈਂ ਫਾਇਰਫਾਕਸ ਉੱਤੇ ਚਿੱਤਰ ਡਾਊਨਲੋਡਰ ਕਿਵੇਂ ਇੰਸਟਾਲ ਕਰਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "Click the \"Add to Firefox\" button on this page or visit the Firefox Add-ons store. Click \"Add to Firefox,\" approve the permissions, and the extension will appear in your toolbar within seconds.",
+      "translatedText": "ਇਸ ਪੰਨੇ ਉੱਤੇ \"ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ\" ਬਟਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ ਸਟੋਰ ਉੱਤੇ ਜਾਓ। \"ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ\" ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਅਨੁਮਤੀਆਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿਓ, ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਸਕਿੰਟਾਂ ਦੇ ਅੰਦਰ ਤੁਹਾਡੀ ਟੂਲਬਾਰ ਵਿੱਚ ਦਿਖਾਈ ਦੇਵੇਗਾ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Can I use my Pro Lifetime license key on both Chrome and Firefox?",
+      "translatedText": "ਕੀ ਮੈਂ ਆਪਣੀ ਪ੍ਰੋ ਲਾਈਫਟਾਈਮ ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਦੋਵਾਂ ਉੱਤੇ ਕਰ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "Yes. ImageMaster undergoes review by Mozilla's security and policy teams before every release. It collects no personal data, runs entirely client-side, and only activates when you click the extension icon in your toolbar.",
+      "translatedText": "ਹਾਂ। ਇਮੇਜਮਾਸਟਰ ਹਰ ਰਿਲੀਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਮੋਜ਼ੀਲਾ ਦੀ ਸੁਰੱਖਿਆ ਅਤੇ ਨੀਤੀ ਟੀਮਾਂ ਦੁਆਰਾ ਸਮੀਖਿਆ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਕੋਈ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਤਰ ਨਹੀਂ ਕਰਦਾ, ਪੂਰੀ ਤਰ੍ਹਾਂ ਕਲਾਇੰਟ-ਸਾਈਡ ਚਲਾਉਂਦਾ ਹੈ, ਅਤੇ ਸਿਰਫ ਉਦੋਂ ਸਰਗਰਮ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਆਪਣੀ ਟੂਲਬਾਰ ਵਿੱਚ ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਾਨ ਨੂੰ ਕਲਿੱਕ ਕਰਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "Does it work inside Firefox Private Windows?",
+      "translatedText": "ਕੀ ਇਹ ਫਾਇਰਫਾਕਸ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋਜ਼ ਦੇ ਅੰਦਰ ਕੰਮ ਕਰਦਾ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Yes! Our Pro Lifetime license key is cross-platform. When you buy Pro, the license key sent to you can be used to activate Pro features on up to 5 concurrent browsers, regardless of whether they are Google Chrome, Mozilla Firefox, Microsoft Edge, or Brave.",
+      "translatedText": "ਹਾਂ! ਸਾਡੀ ਪ੍ਰੋ ਲਾਈਫਟਾਈਮ ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਕ੍ਰਾਸ-ਪਲੇਟਫਾਰਮ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਪ੍ਰੋ ਖਰੀਦਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਨੂੰ ਭੇਜੀ ਗਈ ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ 5 ਸਮਕਾਲੀ ਬਰਾਊਜ਼ਰਾਂ'ਤੇ ਪ੍ਰੋ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਸਰਗਰਮ ਕਰਨ ਲਈ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਚਾਹੇ ਉਹ ਗੂਗਲ ਕਰੋਮ, ਮੋਜ਼ੀਲਾ ਫਾਇਰਫਾਕਸ, ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਐਜ, ਜਾਂ ਬ੍ਰੇਵ ਹੋਣ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Yes, but you must grant the extension permission to run in private windows. Open the Firefox menu, go to \"Add-ons and themes\" (or type ",
+      "translatedText": "ਹਾਂ, ਪਰ ਤੁਹਾਨੂੰ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋਜ਼ ਵਿੱਚ ਚਲਾਉਣ ਲਈ ਐਕਸਟੈਂਸ਼ਨ ਆਗਿਆ ਦੇਣੀ ਪਵੇਗੀ। ਫਾਇਰਫਾਕਸ ਮੀਨੂ ਖੋਲ੍ਹੋ, \"ਐਡ-ਆਨ ਅਤੇ ਥੀਮ\" (ਜਾਂ ਟਾਈਪ ਕਰੋ) ਉੱਤੇ ਜਾਓ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "), select ImageMaster, and check the option labeled \"Allow in Private Windows.\"",
+      "translatedText": "), ਇਮੇਜਮਾਸਟਰ ਚੁਣੋ, ਅਤੇ \"ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋਜ਼ ਵਿੱਚ ਆਗਿਆ ਦਿਓ\" ਲੇਬਲ ਵਾਲੇ ਵਿਕਲਪ ਦੀ ਜਾਂਚ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Can I set a keyboard shortcut to open the addon in Firefox?",
+      "translatedText": "ਕੀ ਮੈਂ ਫਾਇਰਫਾਕਸ ਵਿੱਚ ਐਡ-ਆਨ ਖੋਲ੍ਹਣ ਲਈ ਇੱਕ ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ ਸੈੱਟ ਕਰ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Yes, Firefox allows you to define custom key bindings for any addon. To configure this, open ",
+      "translatedText": "ਹਾਂ, ਫਾਇਰਫਾਕਸ ਤੁਹਾਨੂੰ ਕਿਸੇ ਵੀ ਐਡੌਨ ਲਈ ਕਸਟਮ ਕੁੰਜੀ ਬਾਈਡਿੰਗ ਪਰਿਭਾਸ਼ਿਤ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਸੰਰਚਿਤ ਕਰਨ ਲਈ, ਖੋਲ੍ਹੋ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": " in your address bar, click the gear icon in the top right of the extensions dashboard, and select \"Manage Extension Shortcuts.\" From there, locate ImageMaster and assign your preferred hotkey combination (e.g. Ctrl+Shift+I).",
+      "translatedText": " ਆਪਣੇ ਐਡਰੈੱਸ ਬਾਰ ਵਿੱਚ, ਐਕਸਟੈਂਸ਼ਨ ਡੈਸ਼ਬੋਰਡ ਦੇ ਉੱਪਰ ਸੱਜੇ ਪਾਸੇ ਗਿਅਰ ਆਈਕਾਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਅਤੇ \"ਮੈਨੇਜ ਐਕਸਟੈਂਸ਼ਨ ਸ਼ਾਰਟਕੱਟਸ\" ਚੁਣੋ। ਉੱਥੋਂ, ਇਮੇਜਮਾਸਟਰ ਲੱਭੋ ਅਤੇ ਆਪਣੀ ਪਸੰਦੀਦਾ ਹੌਟਕੀ ਕੰਬੀਨੇਸ਼ਨ (ਜਿਵੇਂ ਕਿ ਸੀ. ਟੀ. ਆਰ. ਐੱਲ. + ਸ਼ਿਫਟ + ਆਈ) ਨਿਰਧਾਰਤ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}
