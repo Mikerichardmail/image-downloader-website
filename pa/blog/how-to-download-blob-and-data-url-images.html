@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (DevTools, JS ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਗਾਈਡ)। imagedownloader.org</title>
+  <meta name="description" content="ਦੇਵ ਟੂਲਸ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ, ਪਲੇ ਰਾਈਟ, ਜਾਂ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੇ ਟੂਲ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਅਜ਼ਮਾਓ।" />
+  <meta name="keywords" content="ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਬਲੌਬ ਚਿੱਤਰ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਹੈ, ਬੇਸ64 ਚਿੱਤਰ ਨੂੰ ਐਕਸਟਰੈਕਟ ਕਰਨਾ ਹੈ, ਬਲੌਬ ਯੂਆਰਐਲ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ, ਕੈਨਵਸ ਬਲੌਬ ਐਕਸਟਰੈਕਸ਼ਨ" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (DevTools, JS ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਗਾਈਡ)" />
+  <meta property="og:description" content="ਦੇਵ ਟੂਲਸ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ, ਪਲੇ ਰਾਈਟ, ਜਾਂ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੇ ਟੂਲ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਅਜ਼ਮਾਓ।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (DevTools, JS ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਗਾਈਡ)" />
+  <meta name="twitter:description" content="ਦੇਵ ਟੂਲਸ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ, ਪਲੇ ਰਾਈਟ, ਜਾਂ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੇ ਟੂਲ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਅਜ਼ਮਾਓ।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (DevTools, JS ਅਤੇ ਐਕਸਟੈਂਸ਼ਨ ਗਾਈਡ)",
+    "description": "ਦੇਵ ਟੂਲਸ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ, ਪਲੇ ਰਾਈਟ, ਜਾਂ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੇ ਟੂਲ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਅਜ਼ਮਾਓ।",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ",
+    "description": "ਦੇਵ ਟੂਲਸ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ, ਪਲੇ ਰਾਈਟ, ਜਾਂ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੇ ਟੂਲ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਅਜ਼ਮਾਓ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਚਿੱਤਰ ਸਰੋਤ ਯੋਜਨਾ ਦੀ ਜਾਂਚ ਕਰੋ",
+        "text": "ਬਰਾਊਜ਼ਰ DevTools ਖੋਲ੍ਹੋ ਅਤੇ ਜਾਂਚ ਕਰੋ ਕਿ ਕੀ ਟਾਰਗੇਟ ਚਿੱਤਰ src ਜਾਂ CSS ਬੈਕਗਰਾਊਂਡ ਇੱਕ ਇਨ-ਮੈਮਰੀ ਬਲੌਬਃ ਪੁਆਇੰਟਰ ਜਾਂ ਇੱਕ ਇਨਲਾਈਨ ਡੇਟਾਃ ਚਿੱਤਰ/* ਪੇਲੋਡ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਨੈੱਟਵਰਕ ਟੈਬ ਵਿੱਚ ਅਪਸਟ੍ਰੀਮ ਪੇਲੋਡ ਕੈਪਚਰ ਕਰੋ",
+        "text": "DevTools ਨੈੱਟਵਰਕ ਟੈਬ ਵਿੱਚ ਪ੍ਰਿਜ਼ਰਵ ਲੌਗ ਨੂੰ ਸਮਰੱਥ ਕਰੋ, ਪੇਜ ਨੂੰ ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ, ਅਤੇ ਬਲੌਬ ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਰੋਤ ਬਾਈਟਾਂ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ IMG ਜਾਂ Fetch/XHR ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਇੱਕ ਇਨ-ਪੇਜ ਐਕਸਟਰੈਕਸ਼ਨ ਸਕ੍ਰਿਪਟ ਜਾਂ ਐਕਸਟੈਂਸ਼ਨ ਚਲਾਓ",
+        "text": "ਐਕਟਿਵ ਬੱਲਬ ਲਿਆਓਃ ਯੂ. ਆਰ. ਐੱਲ. ਜਾਂ ਡੀਕੋਡ ਡੇਟਾਃ ਦੇਵ ਟੂਲਸ ਕੰਸੋਲ ਜਾਂ imagedownloader.org ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਉਸੇ ਮੂਲ ਪ੍ਰਸੰਗ ਦੇ ਅੰਦਰ ਸਤਰ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ਰੱਦ ਕੀਤੇ ਬਲੌਬਾਂ ਲਈ ਹੁੱਕ ਬਣਾਓ ਆਬਜੈਕਟਯੂਆਰਐਲ",
+        "text": "ਜੇ ਸਾਈਟ ਰੈਂਡਰਿੰਗ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਬਲੌਬ ਯੂਆਰਐਲ ਨੂੰ ਰੱਦ ਕਰ ਦਿੰਦੀ ਹੈ, ਤਾਂ ਗੈਲਰੀ ਨੂੰ ਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ URL.createObjectURL ਲਪੇਟੋ ਤਾਂ ਜੋ ਅੰਡਰਲਾਈੰਗ ਬਲੌਬ ਪਹੁੰਚਯੋਗ ਰਹੇ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ਡੀਕੋਡ ਕੀਤੀਆਂ ਜਾਇਦਾਦਾਂ ਨੂੰ ਸਹੀ ਮਾਈਮ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸੰਭਾਲੋ",
+        "text": "ਹਰੇਕ ਬਲੌਬ ਮਾਈਮ ਕਿਸਮ ਨੂੰ ਇਸ ਦੇ ਮੇਲ ਖਾਂਦੇ ਐਕਸਟੈਂਸ਼ਨ (. png,. jpg,. webp,. svg,. avif) ਵਿੱਚ ਮੈਪ ਕਰੋ ਅਤੇ ਵਿਅਕਤੀਗਤ ਤੌਰ'ਤੇ ਡਾਊਨਲੋਡ ਕਰੋ ਜਾਂ ਇੱਕ ਸਿੰਗਲ ਜ਼ਿਪ ਫਾਈਲ ਦੇ ਰੂਪ ਵਿੱਚ ਪੈਕੇਜ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਇੱਕ ਬਲੌਬ ਨੂੰ ਡਾਊਨਲੋਡ ਕਿਉਂ ਨਹੀਂ ਕਰ ਸਕਦਾਃ ਕਰਲ ਜਾਂ ਇੱਕ ਨਵੀਂ ਬਰਾਊਜ਼ਰ ਟੈਬ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਚਿੱਤਰ ਯੂਆਰਐਲ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੱਕ ਬੱਲਬਃ ਯੂਆਰਐੱਲ ਇੱਕ ਮੂਲ-ਸਕੋਪਡ ਸੰਕੇਤਕ ਹੈ ਜੋ URL.createObjectURL () ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ ਜੋ ਐਕਟਿਵ ਟੈਬ ਦੀ ਮੈਮਰੀ ਵਿੱਚ ਬਾਈਨਰੀ ਡੇਟਾ ਦਾ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ। ਉਸ ਸਹੀ ਬਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਅਤੇ ਮੂਲ ਤੋਂ ਬਾਹਰ, ਸੰਕੇਤਕ ਕੁਝ ਵੀ ਨਹੀਂ ਦਾ ਹੱਲ ਕਰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਇੱਕ ਬਲੌਬਃ ਯੂਆਰਐੱਲ ਅਤੇ ਇੱਕ ਡੇਟਾਃ ਯੂਆਰਐੱਲ ਚਿੱਤਰ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੱਕ ਡੇਟਾਃ ਯੂਆਰਐੱਲ ਚਿੱਤਰ ਪੇਲੋਡ ਨੂੰ ਸਿੱਧੇ ਐੱਚਟੀਐੱਮਐੱਲ ਜਾਂ ਸੀਐੱਸਐੱਸ (ਆਮ ਤੌਰ ਉੱਤੇ ਬੇਸ64 ਜਾਂ ਯੂਟੀਐੱਫ-8 ਐੱਸਵੀਜੀ ਟੈਕਸਟ) ਦੇ ਅੰਦਰ ਇੰਬੈੱਡ ਕਰਦਾ ਹੈ। ਇੱਕ ਬਲੌਬਃ ਯੂਆਰਐੱਲ ਇੱਕ ਛੋਟਾ ਸੰਕੇਤਕ ਹੁੰਦਾ ਹੈ ਜੋ ਮੌਜੂਦਾ ਦਸਤਾਵੇਜ਼ ਦੀ ਮਲਕੀਅਤ ਵਾਲੇ ਇੱਕ ਇਨ-ਮੈਮਰੀ ਬਲੌਬ ਜਾਂ ਫਾਈਲ ਆਬਜੈਕਟ ਦਾ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਨੈੱਟ ਨੂੰ ਕਿਵੇਂ ਠੀਕ ਕਰਾਂਃਃ ERR _ FILE _ NOT _ FOUND ਜਦੋਂ ਇੱਕ ਬੱਲਬਃ URL ਲਿਆਉਂਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇਸ ਗਲਤੀ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਪੇਸ਼ ਕਰਨ ਤੋਂ ਬਾਅਦ URL.revokeObjectURL () ਨਾਮਕ ਸਫ਼ਾ। ਚਿੱਤਰ ਲੋਡ ਨੂੰ ਚਾਲੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ DevTools ਨੈੱਟਵਰਕ ਟੈਬ ਜਾਂ ਹੁੱਕ URL.createObjectURL ਵਿੱਚ ਕੈਪਚਰ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੇ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਹਾਂ। ਸਮੱਗਰੀ ਸਕ੍ਰਿਪਟਾਂ ਸਰਗਰਮ ਟੈਬ ਦੇ ਮੂਲ ਦੇ ਅੰਦਰ ਚੱਲਦੀਆਂ ਹਨ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਡਾਟਾ ਪਡ਼੍ਹਨ ਦਿੰਦੀਆਂ ਹਨਃ ਯੂ. ਆਰ. ਆਈ., ਐਕਟਿਵ ਬੱਲਬਃ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਬਫਰਾਂ ਵਿੱਚ ਲਿਆਉਂਦੀਆਂ ਹਨ, ਅਤੇ ਐਕਸਟਰੈਕਟ ਕੀਤੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਜ਼ਿਪ ਅਕਾਇਵ ਵਿੱਚ ਪੈਕੇਜ ਕਰਦੀਆਂ ਹਨ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "canvas.toBlob () ਕੁੱਝ ਵੈੱਬਸਾਈਟਾਂ ਉੱਤੇ ਸੁਰੱਖਿਆ ਗਲਤੀ ਕਿਉਂ ਪਾਉਂਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਹੈਡਰ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਅੰਤਰ-ਮੂਲ ਚਿੱਤਰ ਖਿੱਚਣ ਨਾਲ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. 5 ਕੈਨਵਸ ਨੂੰ ਦਾਗ਼ ਲੱਗ ਜਾਂਦਾ ਹੈ। ਇੱਕੋ-ਮੂਲ ਨੀਤੀ ਬਲੌਬ () ਅਤੇ ਟੂਡੇਟਾ ਯੂ. ਆਰ. ਐੱਲ. () ਪਿਕਸਲ ਨੂੰ ਬਲੌਕ ਕਰਦੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ ਬਜਾਏ ਨੈੱਟਵਰਕ ਟੈਬ ਤੋਂ ਮੂਲ ਸੰਪਤੀ ਨੂੰ ਕੱਢੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਬੇਸ64 ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਸਟੈਂਡਰਡ ਚਿੱਤਰ ਫਾਈਲਾਂ ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਨੁਕਸਾਨ ਰਹਿਤ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਹਾਂ। ਬੇਸ64 ਇੱਕ ਬਾਈਨਰੀ-ਟੂ-ਟੈਕਸਟ ਇੰਕੋਡਿੰਗ ਸਕੀਮ ਹੈ, ਜੋ ਨੁਕਸਾਨਦੇਹ ਸੰਕੁਚਨ ਨਹੀਂ ਹੈ। ਬੇਸ64 ਡੇਟਾ ਨੂੰ ਡੀਕੋਡਿੰਗਃ ਚਿੱਤਰ/png ਜਾਂ ਡੇਟਾਃ ਚਿੱਤਰ/ਵੈਬਪ ਸਤਰ ਸਹੀ ਮੂਲ ਬਾਈਟਾਂ ਨੂੰ ਮੁਡ਼ ਬਹਾਲ ਕਰਦੀ ਹੈ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-blob-and-data-url-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-download-blob-and-data-url-images" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-download-blob-and-data-url-images" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-download-blob-and-data-url-images" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਤਕਨੀਕੀ ਐਕਸਟਰੈਕਸ਼ਨ • imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ ਪੂਰੀ ਤਕਨੀਕੀ ਗਾਈਡ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਹੱਲ ਕਰਨ ਲਈ <strong>ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ</strong>, ਉਹਨਾਂ ਨੂੰ ਐਕਟਿਵ ਟੈਬ ਦੇ ਮੂਲ ਦੇ ਅੰਦਰ ਕੱਢੋ ਨਾ ਕਿ ਯੂਆਰਐਲ ਨੂੰ ਬਾਹਰੀ ਫੈਚਰ ਨੂੰ ਪਾਸ ਕਰੋ। DevTools ਖੋਲ੍ਹੋ (<code>F12</code>) ਜਾਂਚ ਕਰਨ ਲਈ <code>data:</code> ਨੈੱਟਵਰਕ ਵਿੱਚ ਤੱਤਾਂ ਜਾਂ ਅਪਸਟ੍ਰੀਮ ਬਾਈਟਾਂ ਵਿੱਚ ਪੇਲੋਡ, ਚਲਾਓ <code>fetch(blobUrl)</code> ਕੰਸੋਲ ਵਿੱਚ, ਜਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਬੇਸ64 ਨੂੰ ਡੀਕੋਡ ਕਰਨ ਅਤੇ ਲਾਈਵ ਕੈਪਚਰ ਕਰਨ ਲਈ <code>blob:</code> ਥੋਕ ਵਿੱਚ ਸੰਪਤੀਆਂ।
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂ. ਆਰ. ਐੱਲ. ਚਿੱਤਰ ਸਟੈਂਡਰਡ ਡਾਉਨਲੋਡਰਾਂ ਨੂੰ ਕਿਉਂ ਤੋਡ਼ਦੇ ਹਨ?</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">2. ਢੰਗ 1: ਬਰਾਊਜ਼ਰ DevTools ਨਾਲ ਬਲੌਬ ਅਤੇ ਡਾਟਾ URL ਨੂੰ ਕੱਢਣਾ।</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">3. ਵਿਧੀ 2: ਬਲਕ ਐਕਸਟਰੈਕਸ਼ਨ ਲਈ ਇਨ-ਪੇਜ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਕੰਸੋਲ ਸਕ੍ਰਿਪਟ</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">ਵਿਧੀ 3: ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਆਟੋਮੈਟਿਕ ਐਕਸਟਰੈਕਸ਼ਨ</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">ਵਿਧੀ 4: Node.js, ਪਾਈਥਨ ਅਤੇ ਪਲੇਅਰਾਈਟ ਆਟੋਮੇਸ਼ਨ</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. ਤੁਲਨਾਃ ਸਹੀ ਐਕਸਟਰੈਕਸ਼ਨ ਵਰਕਫਲੋ ਦੀ ਚੋਣ ਕਰਨਾ।</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. ਰੱਦ ਕੀਤੇ ਬਲੌਬਾਂ, ਦਾਗੀ ਕੈਨਵਸਾਂ ਅਤੇ ਬੈਚ ਸੀਮਾਵਾਂ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂ. ਆਰ. ਐੱਲ. ਚਿੱਤਰ ਸਟੈਂਡਰਡ ਡਾਉਨਲੋਡਰਾਂ ਨੂੰ ਕਿਉਂ ਤੋਡ਼ਦੇ ਹਨ?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਆਧੁਨਿਕ ਵੈੱਬ ਐਪਸ-ਜਿਸ ਵਿੱਚ ਏਆਈ ਜਨਰੇਟਰ, ਕਲਾਉਡ ਫੋਟੋ ਸੰਪਾਦਕ ਅਤੇ ਪ੍ਰਤੀਕਿਰਿਆ ਗੈਲਰੀਆਂ ਸ਼ਾਮਲ ਹਨ-ਅਕਸਰ ਪੇਸ਼ ਕਰਦੇ ਹਨ। <code>src="blob:https://example.com/9f8c2a1b-..."</code> ਜਾਂ <code>src="data:image/webp;base64,UklGR..."</code> ਸਥਿਰ HTTPS ਲਿੰਕਾਂ ਦੀ ਬਜਾਏ। ਸਮਝ <strong>ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ</strong> ਇਹ ਜਾਣਨਾ ਸ਼ੁਰੂ ਕਰੋ ਕਿ ਕਿਉਂ <code>curl</code> ਅਤੇ ਸਰਵਰ-ਸਾਈਡ ਸਕ੍ਰੈਪਰ ਦੋਵੇਂ ਯੋਜਨਾਵਾਂ ਉੱਤੇ ਅਸਫਲ ਰਹਿੰਦੇ ਹਨ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਏ. <code>blob:</code> ਯੂਆਰਐੱਲ (ਡਬਲਯੂ3ਸੀ ਫਾਈਲ ਏਪੀਆਈ) ਇੱਕ ਨੈੱਟਵਰਕ ਅੰਤਮ ਬਿੰਦੂ ਨਹੀਂ ਹੈ। ਇੰਕ੍ਰਿਪਟਡ ਬਾਈਟ ਪ੍ਰਾਪਤ ਕਰਨ ਜਾਂ ਇੱਕ ਐਕਸਪੋਰਟ ਕਰਨ ਤੋਂ ਬਾਅਦ <code>&lt;canvas&gt;</code>, ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਕਾਲਾਂ <code>URL.createObjectURL(blob)</code> ਇੱਕ ਮੂਲ-ਬੰਨ੍ਹੇ ਹੋਏ ਮੈਮਰੀ ਸੰਕੇਤਕ ਤਿਆਰ ਕਰਨ ਲਈ। ਟੈਬ ਨੂੰ ਬੰਦ ਕਰਨਾ ਜਾਂ ਕਾਲ ਕਰਨਾ <code>URL.revokeObjectURL()</code> ਇਸ ਨੂੰ ਨਸ਼ਟ ਕਰ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਬਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਦੇ ਬਾਹਰ ਬਾਹਰੀ ਟੂਲ ਪ੍ਰੋਟੋਕੋਲ ਗਲਤੀਆਂ ਪ੍ਰਾਪਤ ਕਰਦੇ ਹਨ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਏ. <code>data:</code> ਯੂ. ਆਰ. ਐੱਲ. (ਆਰ. ਐੱਫ. ਸੀ. 2397) ਰਾਹੀਂ ਸਮੁੱਚੇ ਪੇਲੋਡ ਨੂੰ ਇਨਲਾਈਨ ਜੋਡ਼ਦਾ ਹੈ। <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>ਵੱਡੇ ਬੇਸ64 ਸਤਰ ਸੈਂਕਡ਼ੇ ਕਿਲੋਬਾਈਟ ਤੱਕ ਫੈਲ ਸਕਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਸਰਲ ਸਕ੍ਰੈਪਰ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਕੱਟ ਸਕਦੇ ਹਨ ਜਾਂ ਯੂ. ਟੀ. ਐੱਫ.-8 ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ. ਨੂੰ ਛੱਡ ਸਕਦੇ ਹਨ। ਵਿਆਪਕ ਐਂਟੀ-ਸਕ੍ਰੈਪਿੰਗ ਰੱਖਿਆ ਲਈ, ਸਾਡੀ ਗਾਈਡ ਦੇਖੋ <a href="/pa/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">ਸੁਰੱਖਿਅਤ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਢੰਗ 1: ਬਰਾਊਜ਼ਰ DevTools ਨਾਲ ਬਲੌਬ ਅਤੇ ਡਾਟਾ URL ਨੂੰ ਕੱਢਣਾ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਤੁਹਾਨੂੰ ਸਿਰਫ ਕੁੱਝ ਵਿਸ਼ੇਸ਼ ਸੰਪਤੀਆਂ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ ਅਤੇ ਜ਼ੀਰੋ ਥਰਡ-ਪਾਰਟੀ ਟੂਲਸ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਕ੍ਰੋਮੀਅਮ ਦੇਵ ਟੂਲਸ ਜਾਂ ਫਾਇਰਫਾਕਸ ਡਿਵੈਲਪਰ ਟੂਲਸ ਸਿੱਧੇ ਤੌਰ'ਤੇ ਕੱਚੀ ਮੈਮਰੀ ਅਤੇ ਨੈੱਟਵਰਕ ਪੇਲੋਡ ਦਾ ਮੁਆਇਨਾ ਕਰ ਸਕਦੇ ਹਨ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ਇੱਕ ਬਲੌਬ URL ਦੇ ਪਿੱਛੇ ਸੋਰਸ ਪੇਲੋਡ ਕੈਪਚਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਿਉਂਕਿ ਹਰ ਇੱਕ <code>blob:</code> ਚਿੱਤਰ ਨੂੰ ਕਿਤੇ-ਕਿਤੇ ਇੱਕ API ਪ੍ਰਤੀਕਿਰਿਆ, ਇੱਕ ਵੈਬਸੌਕੇਟ ਫਰੇਮ, ਜਾਂ ਕਲਾਇੰਟ-ਸਾਈਡ ਰੈਂਡਰਿੰਗ ਤੋਂ ਉਤਪੰਨ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ-DevTools ਨੈੱਟਵਰਕ ਪੈਨਲ ਆਮ ਤੌਰ ਉੱਤੇ ਅਪਸਟ੍ਰੀਮ ਬਾਈਨਰੀ ਸਟ੍ਰੀਮ ਨੂੰ ਕੈਪਚਰ ਕਰਦਾ ਹੈ ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਕਿ ਇਹ ਕਦੇ ਵੀ ਇੱਕ ਆਬਜੈਕਟ URL ਬਣ ਜਾਵੇਃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>ਪ੍ਰੈੱਸ ਕਰੋ <strong>ਐੱਫ12</strong> (ਵਿੰਡੋਜ਼/ਲੀਨਕਸ) ਜਾਂ <strong>ਸੀ. ਐੱਮ. ਡੀ. + ਵਿਕਲਪ + I</strong> (macOS) DevTools ਖੋਲ੍ਹਣ ਲਈ, ਫਿਰ ਚੁਣੋ <strong>ਨੈੱਟਵਰਕ</strong> ਟੈਬ.</li>
+      <li>ਚੈੱਕ ਕਰੋ <strong>ਲੌਗ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖੋ</strong> ਅਤੇ ਕੈਸ਼ ਨੂੰ ਅਸਥਾਈ ਤੌਰ'ਤੇ ਅਯੋਗ ਕਰੋ ਤਾਂ ਜੋ ਬਰਾਊਜ਼ਰ ਰੀਲੋਡ ਕਰਨ'ਤੇ ਤਾਜ਼ਾ ਪੇਲੋਡ ਦੀ ਬੇਨਤੀ ਕਰੇ।</li>
+      <li>ਪੇਜ ਨੂੰ ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ ਜਾਂ ਗੈਲਰੀ ਐਕਸ਼ਨ ਨੂੰ ਟਰਿੱਗਰ ਕਰੋ (ਜਿਵੇਂ ਕਿ ਉੱਚ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਪੂਰਵਦਰਸ਼ਨ ਵਿੱਚ ਜ਼ੂਮ ਕਰਨਾ)।</li>
+      <li>ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ <strong>ਆਈ. ਐੱਮ. ਜੀ.</strong> ਪਹਿਲਾਂ; ਜੇ ਸਾਈਟ ਇੱਕ ਬਲੌਬ ਨੂੰ ਇਕੱਠਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਐਨਕ੍ਰਿਪਟਡ ਜਾਂ ਬਾਈਨਰੀ ਹਿੱਸੇ ਡਾਊਨਲੋਡ ਕਰਦੀ ਹੈ, ਤਾਂ ਫਿਲਟਰ ਨੂੰ ਇਸ ਵਿੱਚ ਬਦਲੋ <strong>ਪ੍ਰਾਪਤ ਕਰੋ/XHR</strong> ਜਾਂ <strong>ਸਭ ਕੁੱਝ</strong> ਅਤੇ ਕ੍ਰਮਬੱਧ ਕਰੋ <strong>ਅਕਾਰ</strong>.</li>
+      <li>ਇੱਕ ਵੱਡੀ ਐਂਟਰੀ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਖੋਲ੍ਹੋ <strong>ਪ੍ਰੀ-ਵਿਊ</strong> ਜਾਂ <strong>ਜਵਾਬ</strong> ਇਹ ਤਸਦੀਕ ਕਰਨ ਲਈ ਕਿ ਇਹ ਤੁਹਾਡਾ ਚਿੱਤਰ ਹੈ, ਫਿਰ ਬੇਨਤੀ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਚੁਣੋ <strong>ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ</strong> ਜਾਂ <strong>ਸਭ ਕੁੱਝ ਹਾਰ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲੋ</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ਤੱਤ ਪੈਨਲ ਤੋਂ ਇਨਲਾਈਨ ਡਾਟਾ URL ਚਿੱਤਰਾਂ ਨੂੰ ਸੰਭਾਲਣਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਲਈ <code>data:image/*</code> ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਟੈਗ ਜਾਂ ਸੀ. ਐੱਸ. ਐੱਸ. ਵਿੱਚ ਸ਼ਾਮਲ ਸੰਪਤੀਆਂ <code>background-image</code> ਨਿਯਮ, ਖੋਲ੍ਹੋ <strong>ਤੱਤ</strong> (ਜਾਂ <strong>ਇੰਸਪੈਕਟਰ</strong>) ਟੈਬ ਕਰੋ ਅਤੇ ਵਿਜ਼ੂਅਲ ਚਿੱਤਰ ਨੂੰ ਕਲਿੱਕ ਕਰਨ ਲਈ ਤੱਤ ਚੁੱਕਣ ਵਾਲੇ ਦੀ ਵਰਤੋਂ ਕਰੋ। <code>data:...</code> ਗੁਣ ਮੁੱਲ, ਚੁਣੋ <strong>ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ</strong>, ਅਤੇ ਦਬਾਓ <strong>ਸੀ. ਟੀ. ਆਰ. ਐੱਲ. + ਐੱਸ.</strong> (ਜਾਂ <strong>ਸੀਐਮਡੀ + ਐਸ</strong>) ਡੀਕੋਡ ਕੀਤੀ ਫਾਈਲ ਨੂੰ ਇਸ ਦੇ ਸਹੀ ਐਕਸਟੈਂਸ਼ਨ ਨਾਲ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ।
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਵਿਧੀ 2: ਬਲਕ ਐਕਸਟਰੈਕਸ਼ਨ ਲਈ ਇਨ-ਪੇਜ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਕੰਸੋਲ ਸਕ੍ਰਿਪਟ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਦਰਜਨਾਂ ਗੈਲਰੀਆਂ'ਤੇ ਮੈਨੂਅਲ ਬੱਚਤ ਤੇਜ਼ੀ ਨਾਲ ਟੁੱਟ ਜਾਂਦੀ ਹੈ <code>blob:</code> ਥੰਬਨੇਲ ਜਾਂ ਬੇਸ64 ਪੂਰਵਦਰਸ਼ਨ। DevTools ਵਿੱਚ ਇੱਕ ਛੋਟੀ ਸਕ੍ਰਿਪਟ ਚਲਾਉਣਾ <strong>ਕੰਸੋਲ</strong> ਪੰਨੇ ਦੇ ਇੱਕੋ-ਮੂਲ ਪ੍ਰਸੰਗ ਦੇ ਅੰਦਰ ਚਲਾਇਆ ਜਾਂਦਾ ਹੈ, ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਨੂੰ ਸਰਗਰਮ ਆਬਜੈਕਟ ਯੂਆਰਐਲ ਨੂੰ ਹੱਲ ਕਰਨ ਅਤੇ ਬੇਸ 64 ਸਤਰ ਨੂੰ ਬਾਈਨਰੀ ਵਿੱਚ ਡੀਕੋਡ ਕਰਨ ਦੀ ਪੂਰੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ <code>Blob</code> ਡਾਊਨਲੋਡ ਕਰੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ਬਲੌਬ, ਡਾਟਾ ਯੂਆਰਐੱਲ ਅਤੇ ਕੈਨਵਸ ਚਿੱਤਰਾਂ ਲਈ ਯੂਨੀਫਾਈਡ ਕੰਸੋਲ ਸਕ੍ਰਿਪਟ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਹੇਠਾਂ ਦਿੱਤੇ ES6 ਸਨਿੱਪਟ ਸਕੈਨ ਦਿਖਾਈ ਦੇ ਰਹੇ ਹਨ <code>&lt;img&gt;</code> ਤੱਤ ਅਤੇ CSS <code>background-image</code> ਦੋਵਾਂ ਲਈ ਮੁੱਲ <code>blob:</code> ਅਤੇ <code>data:</code> ਯੋਜਨਾਵਾਂ, ਖੋਜ ਕੀਤੀ ਗਈ ਮਾਈਮ ਕਿਸਮ ਨੂੰ ਇੱਕ ਸਹੀ ਫਾਈਲ ਐਕਸਟੈਂਸ਼ਨ ਵਿੱਚ ਮੈਪ ਕਰਦੀਆਂ ਹਨ, ਅਤੇ ਡਾਉਨਲੋਡਾਂ ਦੀਆਂ ਕਤਾਰਾਂ ਨੂੰ ਹਿਲਾਉਂਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਬਰਾਊਜ਼ਰ ਇੱਕੋ ਸਮੇਂ ਬੱਚਤ ਨਾ ਕਰ ਸਕੇਃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ਬਲੌਬ ਰੱਦ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਹੁੱਕਿੰਗ URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਨਿੱਜਤਾ-ਕੇਂਦ੍ਰਿਤ ਦਰਸ਼ਕ ਕਈ ਵਾਰ ਕਾਲ ਕਰਦੇ ਹਨ <code>URL.revokeObjectURL(url)</code> ਤੁਰੰਤ ਅੰਦਰ <code>img.onload</code> ਹੈਂਡਲਰ। ਜਦੋਂ ਅਜਿਹਾ ਹੁੰਦਾ ਹੈ, ਚਲਾਓ <code>fetch(blobUrl)</code> ਬਾਅਦ ਵਿੱਚ ਅਸਫਲ ਹੋ ਜਾਂਦਾ ਹੈ <code>ERR_FILE_NOT_FOUND</code>ਤੁਸੀਂ ਇਸ ਹਲਕੇ ਹੁੱਕ ਨੂੰ ਕੰਸੋਲ (ਜਾਂ ਇੱਕ ਉਪਭੋਗਤਾ ਸਕ੍ਰਿਪਟ) ਵਿੱਚ ਚਿਪਕਾ ਕੇ ਬਣਾਉਣ ਦੇ ਸਮੇਂ ਬਲੌਬਾਂ ਨੂੰ ਰੋਕ ਸਕਦੇ ਹੋ। <em>ਇਸ ਤੋਂ ਪਹਿਲਾਂ</em> ਗੈਲਰੀ ਰਾਹੀਂ ਸਕ੍ਰੌਲ ਕਰਨਾ ਜਾਂ ਕਲਿੱਕ ਕਰਨਾਃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਹੁੱਕਿੰਗ ਤੋਂ ਬਾਅਦ ਕੈਪਚਰ ਕੀਤੇ ਬਲੌਬਾਂ ਨੂੰ ਐਕਸਪੋਰਟ ਕਰਨਾ</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        ਕਿਉਂਕਿ <code>window.__capturedBlobs</code> ਅੰਡਰਲਾਈੰਗ ਦਾ ਸਿੱਧਾ ਹਵਾਲਾ ਰੱਖਦਾ ਹੈ <code>Blob</code> ਮੈਮਰੀ ਵਿੱਚ ਆਬਜੈਕਟ, ਯੂਆਰਐਲ ਸਤਰ ਨੂੰ ਰੱਦ ਕਰਨ ਨਾਲ ਚਿੱਤਰ ਬਾਈਟ ਨਸ਼ਟ ਨਹੀਂ ਹੁੰਦੇ। ਇੱਕ ਵਾਰ ਜਦੋਂ ਤੁਸੀਂ ਬਰਾਊਜ਼ਿੰਗ ਖਤਮ ਕਰ ਲੈਂਦੇ ਹੋ, ਤਾਂ ਦੁਹਰਾਓ <code>window.__capturedBlobs</code> ਅਤੇ ਹਰ ਇੱਕ ਨੂੰ ਪਾਸ ਕਰੋ <code>item.blob</code> ਇੱਕ ਤਾਜ਼ਾ ਵਿੱਚ <code>URL.createObjectURL(item.blob)</code> ਇਸ ਨੂੰ ਸਾਫ਼-ਸੁਥਰਾ ਰੱਖਣ ਲਈ ਕਾਲ ਕਰੋ।
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">ਵਿਧੀ 3: ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਆਟੋਮੈਟਿਕ ਐਕਸਟਰੈਕਸ਼ਨ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      DevTools ਵਿੱਚ ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ ਪੇਸਟ ਕਰਨਾ ਸਵੈ-XSS ਚੇਤਾਵਨੀਆਂ ਨੂੰ ਚਾਲੂ ਕਰਦਾ ਹੈ ਅਤੇ ਬਹੁ-ਪੰਨਿਆਂ ਦੇ ਕੰਮ ਨੂੰ ਹੌਲੀ ਕਰਦਾ ਹੈ। ਸਮਰਪਿਤ ਐਕਸਟੈਂਸ਼ਨਾਂ ਹੱਲ ਕਰਦੀਆਂ ਹਨ <strong>ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ</strong> ਮਾਈਮ ਮੈਪਿੰਗ, ਡਾਇਮੈਨਸ਼ਨ ਫਿਲਟਰਾਂ ਅਤੇ ਜ਼ਿਪ ਪੈਕਿੰਗ ਨੂੰ ਆਪਣੇ ਆਪ ਸੰਭਾਲਣ ਲਈ ਐਕਟਿਵ ਟੈਬ ਵਿੱਚ ਇੱਕ ਅਲੱਗ ਸਮੱਗਰੀ ਸਕ੍ਰਿਪਟ ਚਲਾ ਕੇ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਦੇ ਨਾਲ <a href="/pa/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8; text-decoration: underline;">ਫਾਇਰਫਾਕਸ ਐਡ-ਆਨ</a>ਤੁਸੀਂ 1x1 ਨੂੰ ਬਾਹਰ ਕੱਢ ਸਕਦੇ ਹੋ। <code>data:image/gif</code> ਟਰੈਕਰ ਅਤੇ ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਲਾਈਵ ਸੰਪਤੀਆਂ ਦਾ ਨਿਰਯਾਤ ਕਰੋ। ਮਿਆਰੀ ਜਨਤਕ ਯੂਆਰਐਲ ਲਈ, ਸਾਡੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ <a href="/pa/" style="color: #38bdf8; text-decoration: underline;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਐਕਸਟਰੈਕਟਰ</a> ਜਾਂ ਫਿਰ <a href="/pa/image-downloader" style="color: #38bdf8; text-decoration: underline;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਟੂਲਕਿੱਟ</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਡਾਇਨਾਮਿਕ ਫੀਡ ਉੱਤੇ, ਐਕਸਟੈਂਸ਼ਨ ਸਕੈਨ ਨੂੰ ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਜੋਡ਼ੋ <a href="/pa/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">ਅਨੰਤ ਸਕ੍ਰੌਲ ਗੈਲਰੀਆਂ ਤੋਂ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</a>, ਜਾਂ ਦੇਖੋ <a href="/pa/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org ਪ੍ਰੋ ਪਲਾਨ</a> ਉੱਚ-ਮਾਤਰਾ ਵਾਲੇ ਬੈਚ ਆਟੋਮੇਸ਼ਨ ਲਈ।
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">ਵਿਧੀ 4: Node.js, ਪਾਈਥਨ ਅਤੇ ਪਲੇਅਰਾਈਟ ਆਟੋਮੇਸ਼ਨ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਪੁਰਾਲੇਖ ਪਾਈਪਲਾਈਨਾਂ ਜਾਂ ਕਿਊ. ਏ. ਵਿਜ਼ੂਅਲ-ਰਿਗਰੈਸ਼ਨ ਸਕ੍ਰੈਪਰ ਬਣਾਉਣ ਵਾਲੇ ਇੰਜੀਨੀਅਰਾਂ ਨੂੰ ਅਕਸਰ ਹੱਥੀਂ ਕਲਿੱਕ ਕਰਨ ਦੀ ਬਜਾਏ ਦੁਹਰਾਉਣ ਯੋਗ ਕਮਾਂਡ-ਲਾਈਨ ਵਰਕਫਲੋ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। ਇਹ ਇਸ ਗੱਲ'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ ਕਿ ਪੇਜ ਇਨਲਾਈਨ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। <code>data:</code> ਯੂ. ਆਰ. ਆਈ. ਜਾਂ ਰਨਟਾਈਮ <code>blob:</code> ਯੂ. ਆਰ. ਐੱਲ., ਤੁਹਾਡੀ ਟੂਲਿੰਗ ਦੀ ਚੋਣ ਮਹੱਤਵਪੂਰਨ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js ਵਿੱਚ ਬੇਸ64 ਅਤੇ SVG ਡਾਟਾ URL ਨੂੰ ਡੀਕੋਡਿੰਗ ਕਰਨਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜੇ ਤੁਹਾਡਾ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਸਕ੍ਰੈਪਰ ਪਹਿਲਾਂ ਹੀ ਕੱਚਾ ਕੱਢਿਆ ਹੋਇਆ ਹੈ <code>data:</code> ਸਤਰ, ਤੁਹਾਨੂੰ ਇੱਕ ਬਰਾਊਜ਼ਰ ਦੀ ਬਿਲਕੁਲ ਜ਼ਰੂਰਤ ਨਹੀਂ ਹੈ। ਮਾਈਮ ਕਿਸਮ ਅਤੇ ਇੰਕੋਡਿੰਗ ਫਲੈਗ ਨੂੰ ਪੇਲੋਡ ਤੋਂ ਵੱਖ ਕਰਨ ਲਈ ਸਿਰਲੇਖ ਨੂੰ ਪਾਰਸ ਕਰੋ, ਫਿਰ ਬੇਸ64 ਬਾਈਟਾਂ ਜਾਂ ਪ੍ਰਤੀਸ਼ਤ-ਇੰਕੋਡਡ ਯੂ. ਟੀ. ਐੱਫ.-8 ਐੱਸ. ਵੀ. ਜੀ. ਮਾਰਕਅਪ ਨੂੰ ਡੀਕੋਡ ਕਰੋ।
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">ਪਲੇਅਰਾਈਟ ਨਾਲ ਲਾਈਵ ਬਲੌਬ ਯੂ. ਆਰ. ਐੱਲ. ਕੈਪਚਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਿਉਂਕਿ <code>blob:</code> ਯੂਆਰਐਲ ਸਿਰਫ ਇੱਕ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਰਨਟਾਈਮ ਦੇ ਅੰਦਰ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ, ਪਲੇਅਰਾਈਟ ਵਰਗੇ ਹੈੱਡਲੈੱਸ ਟੂਲਸ ਨੂੰ ਬਰਾਊਜ਼ਰ ਪ੍ਰਸੰਗ ਦੇ ਅੰਦਰ ਇੱਕ ਪਰਿਵਰਤਨ ਫੰਕਸ਼ਨ ਦਾ ਮੁਲਾਂਕਣ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਨਤੀਜੇ ਵਜੋਂ ਬਾਈਟਾਂ ਨੂੰ Node.js (ਜਾਂ ਪਾਈਥਨ) ਤੇ ਵਾਪਸ ਲਡ਼ੀਬੱਧ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈਃ
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਚਿੱਤਰਾਂ ਦੇ ਨਾਲ-ਨਾਲ ਫੋਂਟਾਂ, ਸਟਾਈਲਸ਼ੀਟਾਂ ਅਤੇ ਮੀਡੀਆ ਨੂੰ ਕਵਰ ਕਰਨ ਵਾਲੇ ਵਿਆਪਕ ਸੰਪਤੀ ਦੀ ਕਟਾਈ ਦੇ ਕਾਰਜ ਪ੍ਰਵਾਹ ਲਈ, ਸਾਡੇ ਤਕਨੀਕੀ ਵਾਕਥਰੂ ਨੂੰ ਦੇਖੋ <a href="/pa/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਤੁਲਨਾਃ ਸਹੀ ਐਕਸਟਰੈਕਸ਼ਨ ਵਰਕਫਲੋ ਦੀ ਚੋਣ ਕਰਨਾ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਵੱਖ-ਵੱਖ ਪੰਨਿਆਂ ਲਈ ਵੱਖ-ਵੱਖ ਐਕਸਟਰੈਕਸ਼ਨ ਲੇਅਰਾਂ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। ਆਪਣੇ ਦ੍ਰਿਸ਼ ਨੂੰ ਸਭ ਤੋਂ ਤੇਜ਼ ਭਰੋਸੇਯੋਗ ਢੰਗ ਨਾਲ ਮੇਲ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਮੈਟ੍ਰਿਕਸ ਦੀ ਵਰਤੋਂ ਕਰੋ।
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ਵਿਧੀ</th>
+            <th style="padding: 14px 16px;">ਹੈਂਡਲਜ਼ <code>blob:</code></th>
+            <th style="padding: 14px 16px;">ਹੈਂਡਲਜ਼ <code>data:</code></th>
+            <th style="padding: 14px 16px;">ਰੱਦ ਕੀਤਾ ਬਲੌਬ ਫਿਕਸ</th>
+            <th style="padding: 14px 16px;">ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools ਨੈੱਟਵਰਕ/ਤੱਤ</td>
+            <td style="padding: 12px 16px;">ਉੱਪਰ ਵੱਲ ਪ੍ਰਤੀਕਿਰਿਆ ਰਾਹੀਂ</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਦਸਤਾਵੇਜ਼)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਜੇਕਰ ਲਾਗ ਕੀਤਾ ਹੋਇਆ ਹੈ)</td>
+            <td style="padding: 12px 16px;">1 ਤੋਂ 5 ਸੁਰੱਖਿਅਤ ਜਾਂ ਗਤੀਸ਼ੀਲ ਫਾਇਲਾਂ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools ਕਨਸੋਲ JS</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਸਰਗਰਮ URL)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਬੈਚ)</td>
+            <td style="padding: 12px 16px;">ਨਾਲ। <code>createObjectURL</code> ਹੁੱਕ</td>
+            <td style="padding: 12px 16px;">ਡਿਵੈਲਪਰਾਂ ਨੂੰ ਜ਼ੀਰੋ ਇੰਸਟਾਲ ਦੀ ਲੋਡ਼ ਹੈ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਇਨ-ਟੈਬ ਪ੍ਰਸੰਗ)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਫਿਲਟਰ ਕੀਤਾ)</td>
+            <td style="padding: 12px 16px;">ਅੰਸ਼ਕ (ਕੈਨਵਸ/ਨੈੱਟਵਰਕ)</td>
+            <td style="padding: 12px 16px;">ਬਲਕ ਜ਼ਿਪ ਡਾਊਨਲੋਡ ਅਤੇ ਫਿਲਟਰਿੰਗ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਨਾਟਕਕਾਰ/ਕਠਪੁਤਲੀਕਾਰ</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ।</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (<code>addInitScript</code> ਹੁੱਕ)</td>
+            <td style="padding: 12px 16px;">ਆਟੋਮੈਟਿਕ ਪਾਈਪਲਾਈਨਾਂ ਅਤੇ ਸੀ. ਆਈ.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/ਪਲੇਨ HTTP ਸਕ੍ਰੈਪਰ</td>
+            <td style="padding: 12px 16px;">ਨਹੀਂ।</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਪਾਰਸ)</td>
+            <td style="padding: 12px 16px;">ਨਹੀਂ।</td>
+            <td style="padding: 12px 16px;">ਸਿਰਫ਼ ਸਥਿਰ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਬੇਸ64 ਸੰਪਤੀਆਂ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. ਰੱਦ ਕੀਤੇ ਬਲੌਬਾਂ, ਦਾਗੀ ਕੈਨਵਸਾਂ ਅਤੇ ਬੈਚ ਸੀਮਾਵਾਂ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੱਥੇ ਦੱਸਿਆ ਗਿਆ ਹੈ ਕਿ ਬਲੌਬ ਅਤੇ ਬੇਸ64 ਐਕਸਟਰੈਕਸ਼ਨ ਦੌਰਾਨ ਚਾਰ ਸਭ ਤੋਂ ਆਮ ਅਸਫਲਤਾ ਢੰਗਾਂ ਨੂੰ ਕਿਵੇਂ ਹੱਲ ਕੀਤਾ ਜਾਵੇਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> ਉੱਤੇ <code>fetch(blobUrl)</code>:</strong> ਸਾਈਟ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ <code>URL.revokeObjectURL()</code> ਪੇਸ਼ ਕਰਨ ਤੋਂ ਬਾਅਦ. ਇੰਜੈਕਟ ਕਰੋ <code>createObjectURL</code> DevTools ਜਾਂ ਪਲੇਅਰਾਈਟਸ ਰਾਹੀਂ ਹੁੱਕ ਕਰੋ <code>page.addInitScript()</code> ਅੰਡਰਲਾਈੰਗ ਨੂੰ ਬਰਕਰਾਰ ਰੱਖਣ ਲਈ ਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਸਿਰਲੇਖ ਤੋਂ ਬਿਨਾਂ ਅੰਤਰ-ਮੂਲ ਚਿੱਤਰ ਦਾਗ਼ਦਾਰ <code>&lt;canvas&gt;</code> ਅਤੇ ਬਲਾਕ ਕਰੋ <code>toBlob()</code>ਇਸ ਦੀ ਬਜਾਏ ਨੈੱਟਵਰਕ ਟੈਬ ਜਾਂ ਐਕਸਟੈਂਸ਼ਨ ਤੋਂ ਅਪਸਟ੍ਰੀਮ ਰਿਸਪਾਂਸ ਨੂੰ ਖਿੱਚੋ।</li>
+      <li><strong>ਕਰੋਮ 10 ਫਾਈਲਾਂ ਤੋਂ ਬਾਅਦ ਡਾਊਨਲੋਡ ਨੂੰ ਰੋਕਦਾ ਹੈਃ</strong> ਵਿਚਕਾਰ ਇੱਕ 250 ਐੱਮ. ਐੱਸ. ਦੇਰੀ ਜੋਡ਼ੋ <code>a.click()</code> ਬੱਚਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਿੰਗਲ ਜ਼ਿਪ ਵਿੱਚ ਬਲੌਬ ਨੂੰ ਟਰਿੱਗਰ ਜਾਂ ਬੰਡਲ ਕਰਦਾ ਹੈ।</li>
+      <li><strong>ਭ੍ਰਿਸ਼ਟਾਚਾਰ <code>data:image/svg+xml</code> ਤਾਰਾਂਃ</strong> ਅਣ-ਇੰਕੋਡਿਡ UTF-8 SVGs ਕੱਚੇ ਨਾਲ <code>#</code> ਰੰਗ ਉਦੋਂ ਤੱਕ ਫੇਲ੍ਹ ਹੁੰਦੇ ਹਨ ਜਦੋਂ ਤੱਕ ਇਸ ਰਾਹੀਂ ਡੀਕੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ <code>decodeURIComponent()</code> ਜਦੋਂ <code>;base64,</code> ਗੈਰਹਾਜ਼ਰ ਹੈ।</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ਜ਼ਿੰਮੇਵਾਰ ਐਕਸਟਰੈਕਸ਼ਨ ਨੋਟ</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        ਕੱਢੀਆਂ ਗਈਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਮੁਡ਼ ਵੰਡਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਪੀਰਾਈਟ, ਲਾਇਸੈਂਸਿੰਗ ਅਤੇ ਸਾਈਟ ਦੀਆਂ ਸ਼ਰਤਾਂ ਦੀ ਜਾਂਚ ਕਰੋ। ਇਨ੍ਹਾਂ ਵਰਕਫਲੋ ਦੀ ਵਰਤੋਂ ਆਪਣੇ ਮੀਡੀਆ, ਕਿਊ. ਏ. ਆਡਿਟ ਅਤੇ ਲਾਇਸੰਸਸ਼ੁਦਾ ਦ੍ਰਿਸ਼ਾਂ ਲਈ ਕਰੋ।
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>ਮੈਂ ਇੱਕ ਬਲੌਬ ਨੂੰ ਡਾਊਨਲੋਡ ਕਿਉਂ ਨਹੀਂ ਕਰ ਸਕਦਾਃ ਕਰਲ ਜਾਂ ਇੱਕ ਨਵੀਂ ਬਰਾਊਜ਼ਰ ਟੈਬ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਚਿੱਤਰ ਯੂਆਰਐਲ?</summary>
+        <p>ਇੱਕ ਬੱਲਬਃ ਯੂਆਰਐੱਲ ਇੱਕ ਮੂਲ-ਸਕੋਪਡ ਸੰਕੇਤਕ ਹੈ ਜੋ URL.createObjectURL () ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ ਜੋ ਐਕਟਿਵ ਟੈਬ ਦੀ ਮੈਮਰੀ ਵਿੱਚ ਬਾਈਨਰੀ ਡੇਟਾ ਦਾ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ। ਉਸ ਸਹੀ ਬਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਅਤੇ ਮੂਲ ਤੋਂ ਬਾਹਰ, ਸੰਕੇਤਕ ਕੁਝ ਵੀ ਨਹੀਂ ਦਾ ਹੱਲ ਕਰਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਇੱਕ ਬਲੌਬਃ ਯੂਆਰਐੱਲ ਅਤੇ ਇੱਕ ਡੇਟਾਃ ਯੂਆਰਐੱਲ ਚਿੱਤਰ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?</summary>
+        <p>ਇੱਕ ਡੇਟਾਃ ਯੂਆਰਐੱਲ ਚਿੱਤਰ ਪੇਲੋਡ ਨੂੰ ਸਿੱਧੇ ਐੱਚਟੀਐੱਮਐੱਲ ਜਾਂ ਸੀਐੱਸਐੱਸ (ਆਮ ਤੌਰ ਉੱਤੇ ਬੇਸ64 ਜਾਂ ਯੂਟੀਐੱਫ-8 ਐੱਸਵੀਜੀ ਟੈਕਸਟ) ਦੇ ਅੰਦਰ ਇੰਬੈੱਡ ਕਰਦਾ ਹੈ। ਇੱਕ ਬਲੌਬਃ ਯੂਆਰਐੱਲ ਇੱਕ ਛੋਟਾ ਸੰਕੇਤਕ ਹੁੰਦਾ ਹੈ ਜੋ ਮੌਜੂਦਾ ਦਸਤਾਵੇਜ਼ ਦੀ ਮਲਕੀਅਤ ਵਾਲੇ ਇੱਕ ਇਨ-ਮੈਮਰੀ ਬਲੌਬ ਜਾਂ ਫਾਈਲ ਆਬਜੈਕਟ ਦਾ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਮੈਂ ਨੈੱਟ ਨੂੰ ਕਿਵੇਂ ਠੀਕ ਕਰਾਂਃਃ ERR _ FILE _ NOT _ FOUND ਜਦੋਂ ਇੱਕ ਬੱਲਬਃ URL ਲਿਆਉਂਦਾ ਹਾਂ?</summary>
+        <p>ਇਸ ਗਲਤੀ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਪੇਸ਼ ਕਰਨ ਤੋਂ ਬਾਅਦ URL.revokeObjectURL () ਨਾਮਕ ਸਫ਼ਾ। ਚਿੱਤਰ ਲੋਡ ਨੂੰ ਚਾਲੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ DevTools ਨੈੱਟਵਰਕ ਟੈਬ ਜਾਂ ਹੁੱਕ URL.createObjectURL ਵਿੱਚ ਕੈਪਚਰ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਬਲੌਬ ਅਤੇ ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੇ ਹਨ?</summary>
+        <p>ਹਾਂ। ਸਮੱਗਰੀ ਸਕ੍ਰਿਪਟਾਂ ਸਰਗਰਮ ਟੈਬ ਦੇ ਮੂਲ ਦੇ ਅੰਦਰ ਚੱਲਦੀਆਂ ਹਨ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਡਾਟਾ ਪਡ਼੍ਹਨ ਦਿੰਦੀਆਂ ਹਨਃ ਯੂ. ਆਰ. ਆਈ., ਐਕਟਿਵ ਬੱਲਬਃ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਬਫਰਾਂ ਵਿੱਚ ਲਿਆਉਂਦੀਆਂ ਹਨ, ਅਤੇ ਐਕਸਟਰੈਕਟ ਕੀਤੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਜ਼ਿਪ ਅਕਾਇਵ ਵਿੱਚ ਪੈਕੇਜ ਕਰਦੀਆਂ ਹਨ।</p>
+      </details>
+      <details>
+        <summary>canvas.toBlob () ਕੁੱਝ ਵੈੱਬਸਾਈਟਾਂ ਉੱਤੇ ਸੁਰੱਖਿਆ ਗਲਤੀ ਕਿਉਂ ਪਾਉਂਦਾ ਹੈ?</summary>
+        <p>ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਹੈਡਰ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਅੰਤਰ-ਮੂਲ ਚਿੱਤਰ ਖਿੱਚਣ ਨਾਲ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. 5 ਕੈਨਵਸ ਨੂੰ ਦਾਗ਼ ਲੱਗ ਜਾਂਦਾ ਹੈ। ਇੱਕੋ-ਮੂਲ ਨੀਤੀ ਬਲੌਬ () ਅਤੇ ਟੂਡੇਟਾ ਯੂ. ਆਰ. ਐੱਲ. () ਪਿਕਸਲ ਨੂੰ ਬਲੌਕ ਕਰਦੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ ਬਜਾਏ ਨੈੱਟਵਰਕ ਟੈਬ ਤੋਂ ਮੂਲ ਸੰਪਤੀ ਨੂੰ ਕੱਢੋ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਬੇਸ64 ਡਾਟਾ ਯੂਆਰਐਲ ਚਿੱਤਰ ਸਟੈਂਡਰਡ ਚਿੱਤਰ ਫਾਈਲਾਂ ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਨੁਕਸਾਨ ਰਹਿਤ ਹਨ?</summary>
+        <p>ਹਾਂ। ਬੇਸ64 ਇੱਕ ਬਾਈਨਰੀ-ਟੂ-ਟੈਕਸਟ ਇੰਕੋਡਿੰਗ ਸਕੀਮ ਹੈ, ਜੋ ਨੁਕਸਾਨਦੇਹ ਸੰਕੁਚਨ ਨਹੀਂ ਹੈ। ਬੇਸ64 ਡੇਟਾ ਨੂੰ ਡੀਕੋਡਿੰਗਃ ਚਿੱਤਰ/png ਜਾਂ ਡੇਟਾਃ ਚਿੱਤਰ/ਵੈਬਪ ਸਤਰ ਸਹੀ ਮੂਲ ਬਾਈਟਾਂ ਨੂੰ ਮੁਡ਼ ਬਹਾਲ ਕਰਦੀ ਹੈ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

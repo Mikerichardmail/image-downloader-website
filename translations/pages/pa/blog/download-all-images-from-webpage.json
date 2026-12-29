@@ -1,0 +1,1384 @@
+{
+  "routePath": "/blog/download-all-images-from-webpage",
+  "sourceFile": "blog/download-all-images-from-webpage.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "pa",
+  "sourceHash": "c36797cdbf5e5737df95553ff25e17422df55b100ea0931fad220aa700a03122",
+  "status": "needs_review",
+  "humanReviewed": false,
+  "published": true,
+  "lastmod": "2026-12-29",
+  "createdAt": "2026-12-29T07:39:59.411Z",
+  "updatedAt": "2026-12-29T07:58:32.604Z",
+  "segments": {
+    "jsonld:0.itemListElement[0].name": {
+      "id": "jsonld:0.itemListElement[0].name",
+      "kind": "jsonld",
+      "sourceText": "Home",
+      "translatedText": "ਘਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[1].name": {
+      "id": "jsonld:0.itemListElement[1].name",
+      "kind": "jsonld",
+      "sourceText": "Blog",
+      "translatedText": "ਬਲੌਗ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].name": {
+      "id": "jsonld:2.step[0].name",
+      "kind": "jsonld",
+      "sourceText": "Identify the Target URL",
+      "translatedText": "ਟਾਰਗੇਟ URL ਦੀ ਪਛਾਣ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[0].text": {
+      "id": "jsonld:2.step[0].text",
+      "kind": "jsonld",
+      "sourceText": "Navigate to the specific page containing the images you want to extract.",
+      "translatedText": "ਖਾਸ ਪੰਨੇ ਉੱਤੇ ਜਾਓ ਜਿਸ ਵਿੱਚ ਉਹ ਚਿੱਤਰ ਹਨ ਜੋ ਤੁਸੀਂ ਕੱਢਣਾ ਚਾਹੁੰਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].name": {
+      "id": "jsonld:2.step[1].name",
+      "kind": "jsonld",
+      "sourceText": "Select Your Tool",
+      "translatedText": "ਆਪਣਾ ਟੂਲ ਚੁਣੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[1].text": {
+      "id": "jsonld:2.step[1].text",
+      "kind": "jsonld",
+      "sourceText": "Use a dedicated Chrome extension like ImageMaster Pro or a free web tool.",
+      "translatedText": "ਇੱਕ ਸਮਰਪਿਤ ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਜਿਵੇਂ ਕਿ ਇਮੇਜਮਾਸਟਰ ਪ੍ਰੋ ਜਾਂ ਇੱਕ ਮੁਫ਼ਤ ਵੈੱਬ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].name": {
+      "id": "jsonld:2.step[2].name",
+      "kind": "jsonld",
+      "sourceText": "Initiate the Scan",
+      "translatedText": "ਸਕੈਨ ਸ਼ੁਰੂ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[2].text": {
+      "id": "jsonld:2.step[2].text",
+      "kind": "jsonld",
+      "sourceText": "Click the extension icon to parse the HTML and locate every image tag.",
+      "translatedText": "ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਨੂੰ ਪਾਰਸ ਕਰਨ ਅਤੇ ਹਰੇਕ ਚਿੱਤਰ ਟੈਗ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਾਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].name": {
+      "id": "jsonld:2.step[3].name",
+      "kind": "jsonld",
+      "sourceText": "Apply Filters",
+      "translatedText": "ਫਿਲਟਰ ਲਾਗੂ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[3].text": {
+      "id": "jsonld:2.step[3].text",
+      "kind": "jsonld",
+      "sourceText": "Set a minimum width to exclude tracking pixels and low-res icons.",
+      "translatedText": "ਟਰੈਕਿੰਗ ਪਿਕਸਲ ਅਤੇ ਘੱਟ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਆਈਕਾਨ ਨੂੰ ਬਾਹਰ ਕੱਢਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਚੌਡ਼ਾਈ ਸੈੱਟ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].name": {
+      "id": "jsonld:2.step[4].name",
+      "kind": "jsonld",
+      "sourceText": "Download as ZIP",
+      "translatedText": "ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.step[4].text": {
+      "id": "jsonld:2.step[4].text",
+      "kind": "jsonld",
+      "sourceText": "Click the batch download button to package everything into a neatly organized ZIP file.",
+      "translatedText": "ਹਰ ਚੀਜ਼ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਗਠਿਤ ਜ਼ਿਪ ਫਾਈਲ ਵਿੱਚ ਪੈਕ ਕਰਨ ਲਈ ਬੈਚ ਡਾਊਨਲੋਡ ਬਟਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[0].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "The fastest method is utilizing a browser extension designed for bulk extraction. It bypasses manual clicking, automatically scrolls to load lazy content, and zips everything into a single folder instantly.",
+      "translatedText": "ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨਾ ਹੈ ਜੋ ਬਲਕ ਐਕਸਟਰੈਕਸ਼ਨ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਹ ਹੱਥੀਂ ਕਲਿੱਕ ਕਰਨ ਤੋਂ ਪਰਹੇਜ਼ ਕਰਦਾ ਹੈ, ਆਲਸੀ ਸਮੱਗਰੀ ਨੂੰ ਲੋਡ ਕਰਨ ਲਈ ਆਪਣੇ ਆਪ ਸਕ੍ਰੌਲ ਕਰਦਾ ਹੈ, ਅਤੇ ਹਰ ਚੀਜ਼ ਨੂੰ ਤੁਰੰਤ ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ ਜ਼ਿਪ ਕਰਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[1].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Yes, in most cases, if the high-resolution image is loaded anywhere in the browser's memory, a good scraper can identify the URL and extract the original, uncompressed file.",
+      "translatedText": "ਹਾਂ, ਜ਼ਿਆਦਾਤਰ ਮਾਮਲਿਆਂ ਵਿੱਚ, ਜੇਕਰ ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਚਿੱਤਰ ਬਰਾਊਜ਼ਰ ਦੀ ਮੈਮਰੀ ਵਿੱਚ ਕਿਤੇ ਵੀ ਲੋਡ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇੱਕ ਚੰਗਾ ਸਕ੍ਰੈਪਰ ਯੂਆਰਐੱਲ ਦੀ ਪਛਾਣ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਮੂਲ, ਅਸੰਕੁਚਿਤ ਫਾਈਲ ਨੂੰ ਕੱਢ ਸਕਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].acceptedAnswer.text": {
+      "id": "jsonld:3.mainEntity[2].acceptedAnswer.text",
+      "kind": "jsonld",
+      "sourceText": "Right-click blockers are superficial JavaScript overlays. By using the browser's developer tools or a specialized extension, you bypass the front-end JavaScript entirely and directly access the media source.",
+      "translatedText": "ਸੱਜੇ-ਕਲਿੱਕ ਬਲੌਕਰ ਸਤਹੀ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਓਵਰਲੇਅ ਹੁੰਦੇ ਹਨ। ਬਰਾਊਜ਼ਰ ਦੇ ਡਿਵੈਲਪਰ ਟੂਲਸ ਜਾਂ ਇੱਕ ਵਿਸ਼ੇਸ਼ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਕੇ, ਤੁਸੀਂ ਫਰੰਟ-ਐਂਡ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਾਈਪਾਸ ਕਰਦੇ ਹੋ ਅਤੇ ਸਿੱਧੇ ਮੀਡੀਆ ਸਰੋਤ ਤੱਕ ਪਹੁੰਚ ਕਰਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:0": {
+      "id": "attr:alt:0",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ਲੋਗੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:0": {
+      "id": "text:0",
+      "kind": "text",
+      "sourceText": "Home",
+      "translatedText": "ਘਰ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:1": {
+      "id": "text:1",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:2": {
+      "id": "text:2",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:3": {
+      "id": "text:3",
+      "kind": "text",
+      "sourceText": "Pricing",
+      "translatedText": "ਮੁੱਲ ਨਿਰਧਾਰਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:4": {
+      "id": "text:4",
+      "kind": "text",
+      "sourceText": "Blog",
+      "translatedText": "ਬਲੌਗ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:5": {
+      "id": "text:5",
+      "kind": "text",
+      "sourceText": "Install Extension",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:6": {
+      "id": "text:6",
+      "kind": "text",
+      "sourceText": "Get Pro",
+      "translatedText": "ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:9": {
+      "id": "text:9",
+      "kind": "text",
+      "sourceText": "By imagedownloader.org Team",
+      "translatedText": "imagedownloader.org ਟੀਮ ਦੁਆਰਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:10": {
+      "id": "text:10",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "•",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:11": {
+      "id": "text:11",
+      "kind": "text",
+      "sourceText": "Updated September 2026",
+      "translatedText": "ਸਤੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:12": {
+      "id": "text:12",
+      "kind": "text",
+      "sourceText": "&bull;",
+      "translatedText": "•",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:13": {
+      "id": "text:13",
+      "kind": "text",
+      "sourceText": "10 min read",
+      "translatedText": "10 ਮਿੰਟ ਪਡ਼੍ਹੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:15": {
+      "id": "text:15",
+      "kind": "text",
+      "sourceText": "\n      If you are wondering ",
+      "translatedText": "\n      ਜੇ ਤੁਸੀਂ ਹੈਰਾਨ ਹੋ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:17": {
+      "id": "text:17",
+      "kind": "text",
+      "sourceText": ", the quickest method is to use a dedicated browser extension like ImageMaster Pro or a free web tool like imagedownloader.org. Simply paste the link or open the page, click the extension icon, filter for high-resolution assets, and select \"Download All as ZIP\". This bypasses right-click restrictions and saves time.\n    ",
+      "translatedText": "ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਹੈ ਇੱਕ ਸਮਰਪਿਤ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜਿਵੇਂ ਕਿ ਇਮੇਜਮਾਸਟਰ ਪ੍ਰੋ ਜਾਂ ਇੱਕ ਮੁਫ਼ਤ ਵੈੱਬ ਟੂਲ ਜਿਵੇਂ ਕਿ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਨਾ। ਸਿਰਫ਼ ਲਿੰਕ ਨੂੰ ਪੇਸਟ ਕਰੋ ਜਾਂ ਪੇਜ ਖੋਲ੍ਹੋ, ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਸੰਪਤੀਆਂ ਲਈ ਫਿਲਟਰ ਕਰੋ, ਅਤੇ \"ਡਾਉਨਲੋਡ ਆਲ ਐਜ਼ ਜ਼ਿਪ\" ਚੁਣੋ। ਇਹ ਸੱਜੇ-ਕਲਿੱਕ ਦੀਆਂ ਪਾਬੰਦੀਆਂ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਦਾ ਹੈ ਅਤੇ ਸਮਾਂ ਬਚਾਉਂਦਾ ਹੈ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:18": {
+      "id": "text:18",
+      "kind": "text",
+      "sourceText": "Table of Contents",
+      "translatedText": "ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:21": {
+      "id": "text:21",
+      "kind": "text",
+      "sourceText": "3. Alternative Methods and Tools",
+      "translatedText": "3. ਵਿਕਲਪਿਕ ਢੰਗ ਅਤੇ ਸਾਧਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:22": {
+      "id": "text:22",
+      "kind": "text",
+      "sourceText": "4. Troubleshooting Common Issues",
+      "translatedText": "4. ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਹੱਲ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:23": {
+      "id": "text:23",
+      "kind": "text",
+      "sourceText": "5. Frequently Asked Questions",
+      "translatedText": "5. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:25": {
+      "id": "text:25",
+      "kind": "text",
+      "sourceText": "\n      In today's digital landscape, managing media efficiently is crucial. Whether you're a designer, marketer, or developer, you've likely encountered situations where you needed to know ",
+      "translatedText": "\n      ਅੱਜ ਦੇ ਡਿਜੀਟਲ ਲੈਂਡਸਕੇਪ ਵਿੱਚ, ਮੀਡੀਆ ਦਾ ਕੁਸ਼ਲਤਾ ਨਾਲ ਪ੍ਰਬੰਧਨ ਕਰਨਾ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਭਾਵੇਂ ਤੁਸੀਂ ਇੱਕ ਡਿਜ਼ਾਈਨਰ, ਮਾਰਕੀਟਰ ਜਾਂ ਡਿਵੈਲਪਰ ਹੋ, ਤੁਹਾਨੂੰ ਸੰਭਵ ਤੌਰ'ਤੇ ਅਜਿਹੀਆਂ ਸਥਿਤੀਆਂ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਪਿਆ ਹੈ ਜਿੱਥੇ ਤੁਹਾਨੂੰ ਜਾਣਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:27": {
+      "id": "text:27",
+      "kind": "text",
+      "sourceText": ". Doing this manually by right-clicking and saving each file individually is not just tedious; it's practically impossible when dealing with hundreds of files.\n    ",
+      "translatedText": "ਹਰੇਕ ਫਾਈਲ ਉੱਤੇ ਹੱਥੀਂ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਕੇ ਅਤੇ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਸੰਭਾਲ ਕੇ ਅਜਿਹਾ ਕਰਨਾ ਸਿਰਫ਼ ਥਕਾਊ ਹੀ ਨਹੀਂ ਹੈ; ਸੈਂਕਡ਼ੇ ਫਾਈਲਾਂ ਨਾਲ ਨਜਿੱਠਣ ਵੇਲੇ ਇਹ ਵਿਵਹਾਰਕ ਤੌਰ ਉੱਤੇ ਅਸੰਭਵ ਹੈ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:28": {
+      "id": "text:28",
+      "kind": "text",
+      "sourceText": "\n      Furthermore, many platforms actively discourage mass downloading by implementing right-click blockers, CSS background layers, or complex JavaScript frameworks that hide the source URL of the image. This is why having the right tools is essential for your workflow.\n    ",
+      "translatedText": "\n      ਇਸ ਤੋਂ ਇਲਾਵਾ, ਬਹੁਤ ਸਾਰੇ ਪਲੇਟਫਾਰਮ ਸੱਜੇ-ਕਲਿੱਕ ਬਲੌਕਰਾਂ, ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਲੇਅਰਾਂ, ਜਾਂ ਗੁੰਝਲਦਾਰ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਫਰੇਮਵਰਕ ਨੂੰ ਲਾਗੂ ਕਰਕੇ ਵੱਡੇ ਪੱਧਰ'ਤੇ ਡਾਊਨਲੋਡ ਕਰਨ ਨੂੰ ਸਰਗਰਮੀ ਨਾਲ ਨਿਰਉਤਸ਼ਾਹਿਤ ਕਰਦੇ ਹਨ ਜੋ ਚਿੱਤਰ ਦੇ ਸਰੋਤ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਲੁਕਾਉਂਦੇ ਹਨ। ਇਸ ਲਈ ਤੁਹਾਡੇ ਵਰਕਫਲੋ ਲਈ ਸਹੀ ਟੂਲ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:29": {
+      "id": "text:29",
+      "kind": "text",
+      "sourceText": "\n      In this comprehensive 2026 guide, we will explore exactly ",
+      "translatedText": "\n      ਇਸ ਵਿਆਪਕ 2026 ਗਾਈਡ ਵਿੱਚ, ਅਸੀਂ ਬਿਲਕੁਲ ਪਤਾ ਲਗਾਵਾਂਗੇ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:31": {
+      "id": "text:31",
+      "kind": "text",
+      "sourceText": ", breaking down the best software, extensions, and online utilities that automate the entire process securely and quickly.\n    ",
+      "translatedText": "ਸਭ ਤੋਂ ਵਧੀਆ ਸਾਫਟਵੇਅਰ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਔਨਲਾਈਨ ਉਪਯੋਗਤਾਵਾਂ ਨੂੰ ਤੋਡ਼ਨਾ ਜੋ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਸੁਰੱਖਿਅਤ ਅਤੇ ਤੇਜ਼ੀ ਨਾਲ ਸਵੈਚਾਲਿਤ ਕਰਦੇ ਹਨ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:33": {
+      "id": "text:33",
+      "kind": "text",
+      "sourceText": "\n      Follow these straightforward steps to achieve your goal. This method guarantees high-quality results without requiring technical programming knowledge.\n    ",
+      "translatedText": "\n      ਆਪਣੇ ਟੀਚੇ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਇਹਨਾਂ ਸਿੱਧੇ ਕਦਮਾਂ ਦੀ ਪਾਲਣਾ ਕਰੋ। ਇਹ ਵਿਧੀ ਤਕਨੀਕੀ ਪ੍ਰੋਗਰਾਮਿੰਗ ਗਿਆਨ ਦੀ ਜ਼ਰੂਰਤ ਤੋਂ ਬਿਨਾਂ ਉੱਚ-ਗੁਣਵੱਤਾ ਦੇ ਨਤੀਜਿਆਂ ਦੀ ਗਰੰਟੀ ਦਿੰਦੀ ਹੈ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:34": {
+      "id": "text:34",
+      "kind": "text",
+      "sourceText": "Identify the Target URL:",
+      "translatedText": "ਟਾਰਗੇਟ ਯੂਆਰਐੱਲ ਦੀ ਪਛਾਣ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:36": {
+      "id": "text:36",
+      "kind": "text",
+      "sourceText": "Select Your Tool:",
+      "translatedText": "ਆਪਣਾ ਟੂਲ ਚੁਣੋਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:37": {
+      "id": "text:37",
+      "kind": "text",
+      "sourceText": " For the most reliable results regarding ",
+      "translatedText": " ਸਭ ਤੋਂ ਭਰੋਸੇਯੋਗ ਨਤੀਜਿਆਂ ਲਈ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:39": {
+      "id": "text:39",
+      "kind": "text",
+      "sourceText": ", we recommend using a dedicated Chrome extension like ImageMaster Pro. Install it from the web store.",
+      "translatedText": "ਅਸੀਂ ਇੱਕ ਸਮਰਪਿਤ ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਜਿਵੇਂ ਕਿ ਇਮੇਜਮਾਸਟਰ ਪ੍ਰੋ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਸਿਫਾਰਸ਼ ਕਰਦੇ ਹਾਂ। ਇਸ ਨੂੰ ਵੈੱਬ ਸਟੋਰ ਤੋਂ ਇੰਸਟਾਲ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:40": {
+      "id": "text:40",
+      "kind": "text",
+      "sourceText": "Initiate the Scan:",
+      "translatedText": "ਸਕੈਨ ਸ਼ੁਰੂ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:41": {
+      "id": "text:41",
+      "kind": "text",
+      "sourceText": " Click the extension icon in your toolbar. The tool will parse the HTML Document Object Model (DOM) to locate every single image tag, CSS background, and hidden WebP asset.",
+      "translatedText": " ਆਪਣੀ ਟੂਲਬਾਰ ਵਿੱਚ ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਾਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ। ਇਹ ਟੂਲ ਹਰ ਇੱਕ ਚਿੱਤਰ ਟੈਗ, ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਅਤੇ ਲੁਕਵੀਂ ਵੈੱਬ. ਪੀ. ਸੰਪਤੀ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਡੌਕੂਮੈਂਟ ਆਬਜੈਕਟ ਮਾਡਲ (ਡੀ. ਓ. ਐੱਮ.) ਨੂੰ ਪਾਰਸ ਕਰੇਗਾ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:42": {
+      "id": "text:42",
+      "kind": "text",
+      "sourceText": "Apply Filters:",
+      "translatedText": "ਫਿਲਟਰ ਲਾਗੂ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:43": {
+      "id": "text:43",
+      "kind": "text",
+      "sourceText": " You don't want to download 10-pixel tracking dots or website logos. Use the built-in slider to set a minimum width (e.g., 500px). This ensures you only get high-definition content.",
+      "translatedText": " ਤੁਸੀਂ 10-ਪਿਕਸਲ ਟਰੈਕਿੰਗ ਬਿੰਦੂਆਂ ਜਾਂ ਵੈੱਬਸਾਈਟ ਲੋਗੋ ਨੂੰ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ। ਇੱਕ ਘੱਟੋ-ਘੱਟ ਚੌਡ਼ਾਈ (ਜਿਵੇਂ, 500 ਪੀ. ਐਕਸ.) ਸੈੱਟ ਕਰਨ ਲਈ ਬਿਲਟ-ਇਨ ਸਲਾਈਡਰ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਇਹ ਸੁਨਿਸ਼ਚਿਤ ਕਰਦਾ ਹੈ ਕਿ ਤੁਹਾਨੂੰ ਸਿਰਫ ਉੱਚ-ਪਰਿਭਾਸ਼ਾ ਸਮੱਗਰੀ ਮਿਲਦੀ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:44": {
+      "id": "text:44",
+      "kind": "text",
+      "sourceText": "Download as ZIP:",
+      "translatedText": "ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:45": {
+      "id": "text:45",
+      "kind": "text",
+      "sourceText": " Click the batch download button. The software will package everything into a neatly organized ZIP file, preventing browser clutter.",
+      "translatedText": " ਬੈਚ ਡਾਊਨਲੋਡ ਬਟਨ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ। ਸਾਫਟਵੇਅਰ ਹਰ ਚੀਜ਼ ਨੂੰ ਇੱਕ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਗਠਿਤ ਜ਼ਿਪ ਫਾਈਲ ਵਿੱਚ ਪੈਕ ਕਰੇਗਾ, ਜੋ ਬਰਾਊਜ਼ਰ ਦੀ ਗਡ਼ਬਡ਼ੀ ਨੂੰ ਰੋਕਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:46": {
+      "id": "text:46",
+      "kind": "text",
+      "sourceText": "Try the Free Web Downloader Now",
+      "translatedText": "ਹੁਣ ਮੁਫ਼ਤ ਵੈੱਬ ਡਾਉਨਲੋਡਰ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:47": {
+      "id": "text:47",
+      "kind": "text",
+      "sourceText": "3. Alternative Methods and Tools",
+      "translatedText": "3. ਵਿਕਲਪਿਕ ਢੰਗ ਅਤੇ ਸਾਧਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:48": {
+      "id": "text:48",
+      "kind": "text",
+      "sourceText": "\n      While browser extensions are great, they aren't the only way to solve the problem of ",
+      "translatedText": "\n      ਜਦੋਂ ਕਿ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਉਹ ਸਮੱਸਿਆ ਨੂੰ ਹੱਲ ਕਰਨ ਦਾ ਇੱਕੋ ਇੱਕ ਤਰੀਕਾ ਨਹੀਂ ਹਨ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:50": {
+      "id": "text:50",
+      "kind": "text",
+      "sourceText": ". Let's compare a few alternative approaches:\n    ",
+      "translatedText": "ਆਓ ਕੁੱਝ ਵਿਕਲਪਿਕ ਤਰੀਕਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੀਏਃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:51": {
+      "id": "text:51",
+      "kind": "text",
+      "sourceText": "Method A: Inspect Element (Manual Developer Approach)",
+      "translatedText": "ਵਿਧੀ ਏਃ ਤੱਤ ਦੀ ਜਾਂਚ ਕਰੋ (ਮੈਨੂਅਲ ਡਿਵੈਲਪਰ ਪਹੁੰਚ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:52": {
+      "id": "text:52",
+      "kind": "text",
+      "sourceText": "\n      If you only need one or two hidden files, press ",
+      "translatedText": "\n      ਜੇ ਤੁਹਾਨੂੰ ਸਿਰਫ ਇੱਕ ਜਾਂ ਦੋ ਲੁਕੀਆਂ ਫਾਈਲਾਂ ਦੀ ਜ਼ਰੂਰਤ ਹੈ, ਤਾਂ ਦਬਾਓ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:53": {
+      "id": "text:53",
+      "kind": "text",
+      "sourceText": " or right-click and select \"Inspect\". Navigate to the \"Network\" tab, filter by \"Img\", and reload the page. You will see every image load in real-time. Right-click the file in the network log and open it in a new tab to save it. While effective, this is too slow for bulk operations.\n    ",
+      "translatedText": " ਜਾਂ \"ਨਿਰੀਖਣ\" ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਚੁਣੋ। \"ਨੈੱਟਵਰਕ\" ਟੈਬ ਉੱਤੇ ਜਾਓ, \"ਇਮਗ\" ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ, ਅਤੇ ਪੇਜ ਨੂੰ ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ। ਤੁਸੀਂ ਹਰ ਚਿੱਤਰ ਨੂੰ ਰੀਅਲ-ਟਾਈਮ ਵਿੱਚ ਲੋਡ ਵੇਖੋਗੇ। ਨੈੱਟਵਰਕ ਲੌਗ ਵਿੱਚ ਫਾਈਲ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਇਸ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ ਇੱਕ ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ। ਪ੍ਰਭਾਵੀ ਹੋਣ ਦੇ ਬਾਵਜੂਦ, ਇਹ ਥੋਕ ਕਾਰਜਾਂ ਲਈ ਬਹੁਤ ਹੌਲੀ ਹੈ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:54": {
+      "id": "text:54",
+      "kind": "text",
+      "sourceText": "Method B: Python & cURL (Automated Scripts)",
+      "translatedText": "ਵਿਧੀ ਬੀਃ ਪਾਈਥਨ ਅਤੇ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. (ਆਟੋਮੈਟਿਕ ਸਕ੍ਰਿਪਟ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:55": {
+      "id": "text:55",
+      "kind": "text",
+      "sourceText": "\n      For data scientists or developers, writing a Python script using the ",
+      "translatedText": "\n      ਡਾਟਾ ਵਿਗਿਆਨੀਆਂ ਜਾਂ ਡਿਵੈਲਪਰਾਂ ਲਈ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਲਿਖਣਾ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:56": {
+      "id": "text:56",
+      "kind": "text",
+      "sourceText": " and ",
+      "translatedText": " ਅਤੇ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:57": {
+      "id": "text:57",
+      "kind": "text",
+      "sourceText": " libraries is the ultimate way to achieve ",
+      "translatedText": " ਲਾਇਬ੍ਰੇਰੀਆਂ ਪ੍ਰਾਪਤ ਕਰਨ ਦਾ ਅੰਤਮ ਤਰੀਕਾ ਹੈ ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:59": {
+      "id": "text:59",
+      "kind": "text",
+      "sourceText": ". Scripts can iterate through CSV lists of URLs, scrape the DOM, and download gigabytes of data concurrently. However, this requires programming knowledge and maintaining scripts when website architectures change.\n    ",
+      "translatedText": "ਸਕ੍ਰਿਪਟਾਂ ਯੂ. ਆਰ. ਐੱਲ. ਦੀਆਂ ਸੀ. ਐੱਸ. ਵੀ. ਸੂਚੀਆਂ ਰਾਹੀਂ ਦੁਹਰਾ ਸਕਦੀਆਂ ਹਨ, ਡੀ. ਓ. ਐੱਮ. ਨੂੰ ਸਕ੍ਰੈਪ ਕਰ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਉਸੇ ਸਮੇਂ ਡੇਟਾ ਦੇ ਗੀਗਾਬਾਈਟ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਹਾਲਾਂਕਿ, ਇਸ ਲਈ ਪ੍ਰੋਗਰਾਮਿੰਗ ਗਿਆਨ ਅਤੇ ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ ਬਣਾਈ ਰੱਖਣ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਵੈੱਬਸਾਈਟ ਆਰਕੀਟੈਕਚਰ ਬਦਲਦੇ ਹਨ।\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:60": {
+      "id": "text:60",
+      "kind": "text",
+      "sourceText": "Method",
+      "translatedText": "ਵਿਧੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:61": {
+      "id": "text:61",
+      "kind": "text",
+      "sourceText": "Speed",
+      "translatedText": "ਸਪੀਡ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:62": {
+      "id": "text:62",
+      "kind": "text",
+      "sourceText": "Technical Skill Required",
+      "translatedText": "ਤਕਨੀਕੀ ਹੁਨਰ ਦੀ ਲੋਡ਼",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:63": {
+      "id": "text:63",
+      "kind": "text",
+      "sourceText": "Best For",
+      "translatedText": "ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:64": {
+      "id": "text:64",
+      "kind": "text",
+      "sourceText": "Web Tools",
+      "translatedText": "ਵੈੱਬ ਟੂਲਸ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:65": {
+      "id": "text:65",
+      "kind": "text",
+      "sourceText": "Moderate",
+      "translatedText": "ਮੱਧਮ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:66": {
+      "id": "text:66",
+      "kind": "text",
+      "sourceText": "None",
+      "translatedText": "ਕੋਈ ਨਹੀਂ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:67": {
+      "id": "text:67",
+      "kind": "text",
+      "sourceText": "Quick one-off downloads",
+      "translatedText": "ਤੁਰੰਤ ਇੱਕ-ਵਾਰ ਡਾਊਨਲੋਡ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:68": {
+      "id": "text:68",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:69": {
+      "id": "text:69",
+      "kind": "text",
+      "sourceText": "Fast",
+      "translatedText": "ਤੇਜ਼",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:70": {
+      "id": "text:70",
+      "kind": "text",
+      "sourceText": "Low",
+      "translatedText": "ਘੱਟ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:71": {
+      "id": "text:71",
+      "kind": "text",
+      "sourceText": "Bulk downloads & protected sites",
+      "translatedText": "ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਡਾਊਨਲੋਡ ਅਤੇ ਸੁਰੱਖਿਅਤ ਸਾਈਟਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:72": {
+      "id": "text:72",
+      "kind": "text",
+      "sourceText": "Python/CLI",
+      "translatedText": "ਪਾਈਥਨ/ਸੀ. ਐੱਲ. ਆਈ.",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:73": {
+      "id": "text:73",
+      "kind": "text",
+      "sourceText": "Very Fast",
+      "translatedText": "ਬਹੁਤ ਤੇਜ਼",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:74": {
+      "id": "text:74",
+      "kind": "text",
+      "sourceText": "High",
+      "translatedText": "ਉੱਚਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:75": {
+      "id": "text:75",
+      "kind": "text",
+      "sourceText": "Massive datasets & automation",
+      "translatedText": "ਵਿਸ਼ਾਲ ਡੇਟਾ ਸੈੱਟ ਅਤੇ ਸਵੈਚਾਲਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:76": {
+      "id": "text:76",
+      "kind": "text",
+      "sourceText": "4. Troubleshooting Common Issues",
+      "translatedText": "4. ਆਮ ਸਮੱਸਿਆਵਾਂ ਦਾ ਹੱਲ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:77": {
+      "id": "text:77",
+      "kind": "text",
+      "sourceText": "\n      Even with the best tools, you might run into roadblocks when trying to figure out ",
+      "translatedText": "\n      ਇੱਥੋਂ ਤੱਕ ਕਿ ਸਭ ਤੋਂ ਵਧੀਆ ਸਾਧਨਾਂ ਦੇ ਨਾਲ ਵੀ, ਜਦੋਂ ਤੁਸੀਂ ਇਹ ਪਤਾ ਲਗਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਹੋ ਤਾਂ ਤੁਹਾਨੂੰ ਰੁਕਾਵਟਾਂ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਪੈ ਸਕਦਾ ਹੈ। ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:79": {
+      "id": "text:79",
+      "kind": "text",
+      "sourceText": ". Here are the most common issues and how to resolve them:\n    ",
+      "translatedText": "ਇੱਥੇ ਸਭ ਤੋਂ ਆਮ ਮੁੱਦੇ ਹਨ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਕਿਵੇਂ ਹੱਲ ਕੀਤਾ ਜਾਵੇਃ\n    ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:80": {
+      "id": "text:80",
+      "kind": "text",
+      "sourceText": "Issue: Only thumbnails are downloading.",
+      "translatedText": "ਮੁੱਦਾਃ ਸਿਰਫ਼ ਥੰਬਨੇਲ ਡਾਊਨਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:81": {
+      "id": "text:81",
+      "kind": "text",
+      "sourceText": "Fix:",
+      "translatedText": "ਠੀਕ ਕਰਨਾਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:82": {
+      "id": "text:82",
+      "kind": "text",
+      "sourceText": " This happens when the website displays a smaller preview image on the front end. Look for tools that feature \"HD Resolvers\" which automatically rewrite the image URL to fetch the full-size master file.",
+      "translatedText": " ਅਜਿਹਾ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਵੈੱਬਸਾਈਟ ਸਾਹਮਣੇ ਵਾਲੇ ਸਿਰੇ ਉੱਤੇ ਇੱਕ ਛੋਟਾ ਪੂਰਵਦਰਸ਼ਨ ਚਿੱਤਰ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦੀ ਹੈ। ਉਹਨਾਂ ਸਾਧਨਾਂ ਦੀ ਭਾਲ ਕਰੋ ਜੋ \"ਐੱਚ. ਡੀ. ਰੈਜ਼ੋਲਵਰਸ\" ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਰੱਖਦੇ ਹਨ ਜੋ ਪੂਰੇ ਆਕਾਰ ਦੀ ਮਾਸਟਰ ਫਾਈਲ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਆਪਣੇ ਆਪ ਮੁਡ਼ ਲਿਖ ਲੈਂਦੇ ਹਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:83": {
+      "id": "text:83",
+      "kind": "text",
+      "sourceText": "Issue: Images are saved as WebP but I need JPG.",
+      "translatedText": "ਸਮੱਸਿਆਃ ਚਿੱਤਰ ਵੈੱਬਪੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ ਪਰ ਮੈਨੂੰ ਜੇ. ਪੀ. ਜੀ. ਦੀ ਜ਼ਰੂਰਤ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:84": {
+      "id": "text:84",
+      "kind": "text",
+      "sourceText": "Fix:",
+      "translatedText": "ਠੀਕ ਕਰਨਾਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:85": {
+      "id": "text:85",
+      "kind": "text",
+      "sourceText": " WebP is a next-gen format heavily used by Google and modern sites for speed. Use a tool like ImageMaster Pro which has a built-in conversion toggle to save WebP files as JPG automatically upon download.",
+      "translatedText": " ਵੈੱਬਪੀ ਇੱਕ ਅਗਲੀ ਪੀਡ਼੍ਹੀ ਦਾ ਫਾਰਮੈਟ ਹੈ ਜੋ ਗੂਗਲ ਅਤੇ ਆਧੁਨਿਕ ਸਾਈਟਾਂ ਦੁਆਰਾ ਗਤੀ ਲਈ ਬਹੁਤ ਜ਼ਿਆਦਾ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਇਮੇਜਮਾਸਟਰ ਪ੍ਰੋ ਵਰਗੇ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜਿਸ ਵਿੱਚ ਇੱਕ ਬਿਲਟ-ਇਨ ਕਨਵਰਜ਼ਨ ਟੌਗਲ ਹੈ ਜੋ ਵੈੱਬਪੀ ਫਾਈਲਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਜੇ. ਪੀ. ਜੀ. ਵਜੋਂ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:86": {
+      "id": "text:86",
+      "kind": "text",
+      "sourceText": "Issue: The extension finds zero images.",
+      "translatedText": "ਮੁੱਦਾਃ ਐਕਸਟੈਂਸ਼ਨ ਜ਼ੀਰੋ ਚਿੱਤਰ ਲੱਭਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:87": {
+      "id": "text:87",
+      "kind": "text",
+      "sourceText": "Fix:",
+      "translatedText": "ਠੀਕ ਕਰਨਾਃ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:88": {
+      "id": "text:88",
+      "kind": "text",
+      "sourceText": " The page might be rendering content dynamically using Canvas elements or Shadow DOMs. In these rare cases, taking a high-res scrolling screenshot or using network-level interception is required.",
+      "translatedText": " ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਪੰਨਾ ਕੈਨਵਸ ਤੱਤਾਂ ਜਾਂ ਸ਼ੈਡੋ ਡੀ. ਓ. ਐੱਮ. ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਗਤੀਸ਼ੀਲ ਢੰਗ ਨਾਲ ਸਮੱਗਰੀ ਨੂੰ ਪੇਸ਼ ਕਰ ਰਿਹਾ ਹੋਵੇ। ਇਨ੍ਹਾਂ ਦੁਰਲੱਭ ਮਾਮਲਿਆਂ ਵਿੱਚ, ਇੱਕ ਉੱਚ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਸਕ੍ਰੋਲਿੰਗ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣਾ ਜਾਂ ਨੈੱਟਵਰਕ-ਪੱਧਰੀ ਰੁਕਾਵਟ ਦੀ ਵਰਤੋਂ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:89": {
+      "id": "text:89",
+      "kind": "text",
+      "sourceText": "5. Frequently Asked Questions",
+      "translatedText": "5. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:91": {
+      "id": "text:91",
+      "kind": "text",
+      "sourceText": "The fastest method is utilizing a browser extension designed for bulk extraction. It bypasses manual clicking, automatically scrolls to load lazy content, and zips everything into a single folder instantly.",
+      "translatedText": "ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨਾ ਹੈ ਜੋ ਬਲਕ ਐਕਸਟਰੈਕਸ਼ਨ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਹ ਹੱਥੀਂ ਕਲਿੱਕ ਕਰਨ ਤੋਂ ਪਰਹੇਜ਼ ਕਰਦਾ ਹੈ, ਆਲਸੀ ਸਮੱਗਰੀ ਨੂੰ ਲੋਡ ਕਰਨ ਲਈ ਆਪਣੇ ਆਪ ਸਕ੍ਰੌਲ ਕਰਦਾ ਹੈ, ਅਤੇ ਹਰ ਚੀਜ਼ ਨੂੰ ਤੁਰੰਤ ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ ਜ਼ਿਪ ਕਰਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:93": {
+      "id": "text:93",
+      "kind": "text",
+      "sourceText": "Yes, in most cases, if the high-resolution image is loaded anywhere in the browser's memory (even as a background or hidden layer), a good scraper can identify the URL and extract the original, uncompressed file.",
+      "translatedText": "ਹਾਂ, ਜ਼ਿਆਦਾਤਰ ਮਾਮਲਿਆਂ ਵਿੱਚ, ਜੇ ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਚਿੱਤਰ ਬਰਾਊਜ਼ਰ ਦੀ ਮੈਮਰੀ ਵਿੱਚ ਕਿਤੇ ਵੀ ਲੋਡ ਕੀਤਾ ਜਾਂਦਾ ਹੈ (ਇੱਥੋਂ ਤੱਕ ਕਿ ਇੱਕ ਪਿਛੋਕਡ਼ ਜਾਂ ਲੁਕੀ ਹੋਈ ਪਰਤ ਦੇ ਰੂਪ ਵਿੱਚ), ਤਾਂ ਇੱਕ ਚੰਗਾ ਸਕ੍ਰੈਪਰ ਯੂਆਰਐੱਲ ਦੀ ਪਛਾਣ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਅਸਲ, ਅਸੰਕੁਚਿਤ ਫਾਈਲ ਨੂੰ ਕੱਢ ਸਕਦਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:95": {
+      "id": "text:95",
+      "kind": "text",
+      "sourceText": "Right-click blockers are superficial JavaScript overlays. They do not actually protect the image file on the server. By using the browser's developer tools or a specialized extension, you bypass the front-end JavaScript entirely and directly access the media source.",
+      "translatedText": "ਸੱਜੇ-ਕਲਿੱਕ ਬਲੌਕਰ ਸਤਹੀ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਓਵਰਲੇਅ ਹੁੰਦੇ ਹਨ। ਉਹ ਅਸਲ ਵਿੱਚ ਸਰਵਰ ਉੱਤੇ ਚਿੱਤਰ ਫਾਈਲ ਦੀ ਰੱਖਿਆ ਨਹੀਂ ਕਰਦੇ। ਬਰਾਊਜ਼ਰ ਦੇ ਡਿਵੈਲਪਰ ਟੂਲਸ ਜਾਂ ਇੱਕ ਵਿਸ਼ੇਸ਼ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਕੇ, ਤੁਸੀਂ ਫਰੰਟ-ਐਂਡ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਾਈਪਾਸ ਕਰਦੇ ਹੋ ਅਤੇ ਸਿੱਧੇ ਮੀਡੀਆ ਸਰੋਤ ਤੱਕ ਪਹੁੰਚ ਕਰਦੇ ਹੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:96": {
+      "id": "text:96",
+      "kind": "text",
+      "sourceText": "Need to Bulk Download from Hundreds of URLs?",
+      "translatedText": "ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:97": {
+      "id": "text:97",
+      "kind": "text",
+      "sourceText": "Extract full-resolution photos, bypass right-click disabling, and download thousands of images as clean ZIP files in seconds.",
+      "translatedText": "ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:98": {
+      "id": "text:98",
+      "kind": "text",
+      "sourceText": "Use Free Online Tool",
+      "translatedText": "ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:99": {
+      "id": "text:99",
+      "kind": "text",
+      "sourceText": "Install Chrome Extension",
+      "translatedText": "ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:1": {
+      "id": "attr:alt:1",
+      "kind": "attr",
+      "sourceText": "imagedownloader.org Logo",
+      "translatedText": "imagedownloader.org ਲੋਗੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:100": {
+      "id": "text:100",
+      "kind": "text",
+      "sourceText": "imagedownloader.org is a free image downloader — a web tool and browser extension for designers, developers, and researchers to bulk download images from any website. Created by ConverterWordToPDF Labs.",
+      "translatedText": "imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:aria-label:2": {
+      "id": "attr:aria-label:2",
+      "kind": "attr",
+      "sourceText": "Download Image Downloader on Google Play",
+      "translatedText": "ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "attr:alt:3": {
+      "id": "attr:alt:3",
+      "kind": "attr",
+      "sourceText": "Get it on Google Play",
+      "translatedText": "ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:101": {
+      "id": "text:101",
+      "kind": "text",
+      "sourceText": "Extensions",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:102": {
+      "id": "text:102",
+      "kind": "text",
+      "sourceText": "Chrome Extension",
+      "translatedText": "ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:103": {
+      "id": "text:103",
+      "kind": "text",
+      "sourceText": "Firefox Addon",
+      "translatedText": "ਫਾਇਰਫਾਕਸ ਐਡੌਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:104": {
+      "id": "text:104",
+      "kind": "text",
+      "sourceText": "Edge Extension",
+      "translatedText": "ਐਜ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:105": {
+      "id": "text:105",
+      "kind": "text",
+      "sourceText": "Brave Extension",
+      "translatedText": "ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:106": {
+      "id": "text:106",
+      "kind": "text",
+      "sourceText": "Opera Extension",
+      "translatedText": "ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:107": {
+      "id": "text:107",
+      "kind": "text",
+      "sourceText": "Legal",
+      "translatedText": "ਕਾਨੂੰਨੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:108": {
+      "id": "text:108",
+      "kind": "text",
+      "sourceText": "Privacy Policy",
+      "translatedText": "ਨਿੱਜਤਾ ਨੀਤੀ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:109": {
+      "id": "text:109",
+      "kind": "text",
+      "sourceText": "Terms of Service",
+      "translatedText": "ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:110": {
+      "id": "text:110",
+      "kind": "text",
+      "sourceText": "Support",
+      "translatedText": "ਸਮਰਥਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:111": {
+      "id": "text:111",
+      "kind": "text",
+      "sourceText": "About Us",
+      "translatedText": "ਸਾਡੇ ਬਾਰੇ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:112": {
+      "id": "text:112",
+      "kind": "text",
+      "sourceText": "Contact Support",
+      "translatedText": "ਸੰਪਰਕ ਸਹਾਇਤਾ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:113": {
+      "id": "text:113",
+      "kind": "text",
+      "sourceText": "Pro Pricing",
+      "translatedText": "ਪ੍ਰੋ ਕੀਮਤ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:114": {
+      "id": "text:114",
+      "kind": "text",
+      "sourceText": "Extension Installed",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:115": {
+      "id": "text:115",
+      "kind": "text",
+      "sourceText": "Extension Uninstalled",
+      "translatedText": "ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:116": {
+      "id": "text:116",
+      "kind": "text",
+      "sourceText": "&copy; 2026 imagedownloader.org. All rights reserved.",
+      "translatedText": "© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:117": {
+      "id": "text:117",
+      "kind": "text",
+      "sourceText": "Built with privacy in mind. No trackers.",
+      "translatedText": "ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "head:title": {
+      "id": "head:title",
+      "kind": "title",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide) | imagedownloader.org",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ (2026 ਗਾਈਡ)। imagedownloader.org",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:description": {
+      "id": "meta:description",
+      "kind": "meta",
+      "sourceText": "Learn the exact methods on how to download all images from a web page at once. Save time with our top free tools and browser extensions.",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕੇ ਸਿੱਖੋ। ਸਾਡੇ ਚੋਟੀ ਦੇ ਮੁਫ਼ਤ ਟੂਲਸ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸਮਾਂ ਬਚਾਓ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:title": {
+      "id": "meta:og:title",
+      "kind": "meta",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:og:description": {
+      "id": "meta:og:description",
+      "kind": "meta",
+      "sourceText": "Learn the exact methods on how to download all images from a web page at once. Save time with our top free tools and browser extensions.",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕੇ ਸਿੱਖੋ। ਸਾਡੇ ਚੋਟੀ ਦੇ ਮੁਫ਼ਤ ਟੂਲਸ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸਮਾਂ ਬਚਾਓ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:title": {
+      "id": "meta:twitter:title",
+      "kind": "meta",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:twitter:description": {
+      "id": "meta:twitter:description",
+      "kind": "meta",
+      "sourceText": "Learn the exact methods on how to download all images from a web page at once. Save time with our top free tools and browser extensions.",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕੇ ਸਿੱਖੋ। ਸਾਡੇ ਚੋਟੀ ਦੇ ਮੁਫ਼ਤ ਟੂਲਸ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸਮਾਂ ਬਚਾਓ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:0.itemListElement[2].name": {
+      "id": "jsonld:0.itemListElement[2].name",
+      "kind": "jsonld",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.headline": {
+      "id": "jsonld:1.headline",
+      "kind": "jsonld",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:1.description": {
+      "id": "jsonld:1.description",
+      "kind": "jsonld",
+      "sourceText": "Learn the exact methods on how to download all images from a web page at once. Save time with our top free tools and browser extensions.",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕੇ ਸਿੱਖੋ। ਸਾਡੇ ਚੋਟੀ ਦੇ ਮੁਫ਼ਤ ਟੂਲਸ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸਮਾਂ ਬਚਾਓ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.name": {
+      "id": "jsonld:2.name",
+      "kind": "jsonld",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:2.description": {
+      "id": "jsonld:2.description",
+      "kind": "jsonld",
+      "sourceText": "Learn the exact methods on how to download all images from a web page at once. Save time with our top free tools and browser extensions.",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕੇ ਸਿੱਖੋ। ਸਾਡੇ ਚੋਟੀ ਦੇ ਮੁਫ਼ਤ ਟੂਲਸ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਸਮਾਂ ਬਚਾਓ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "meta:keywords": {
+      "id": "meta:keywords",
+      "kind": "meta",
+      "sourceText": "how to download all images from a web page at once, Web Pages image download, bulk download images, save images Web Pages",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਵੈੱਬ ਪੇਜਾਂ ਤੋਂ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਚਿੱਤਰਾਂ ਨੂੰ ਵੈੱਬ ਪੇਜਾਂ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਹੈ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[0].name": {
+      "id": "jsonld:3.mainEntity[0].name",
+      "kind": "jsonld",
+      "sourceText": "What is the fastest way to download all images from a web page at once?",
+      "translatedText": "ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਕੀ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[1].name": {
+      "id": "jsonld:3.mainEntity[1].name",
+      "kind": "jsonld",
+      "sourceText": "Can I extract high-resolution images from any website?",
+      "translatedText": "ਕੀ ਮੈਂ ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਚਿੱਤਰ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "jsonld:3.mainEntity[2].name": {
+      "id": "jsonld:3.mainEntity[2].name",
+      "kind": "jsonld",
+      "sourceText": "How do I save images if right-click is disabled?",
+      "translatedText": "ਜੇਕਰ ਸੱਜਾ-ਕਲਿੱਕ ਅਸਮਰੱਥ ਹੈ ਤਾਂ ਮੈਂ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸੰਭਾਲ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:8": {
+      "id": "text:8",
+      "kind": "text",
+      "sourceText": "How to Download All Images From a Web Page at Once (2026 Guide)",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ (2026 ਗਾਈਡ)",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:7": {
+      "id": "text:7",
+      "kind": "text",
+      "sourceText": "SEO Guide &bull; Web Pages",
+      "translatedText": "ਐੱਸ. ਈ. ਓ. ਗਾਈਡ • ਵੈੱਬ ਪੰਨੇ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:14": {
+      "id": "text:14",
+      "kind": "text",
+      "sourceText": "Quick Answer: how to download all images from a web page at once",
+      "translatedText": "ਤੁਰੰਤ ਉੱਤਰਃ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:16": {
+      "id": "text:16",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:19": {
+      "id": "text:19",
+      "kind": "text",
+      "sourceText": "1. Introduction: The Need for Speed on Web Pages",
+      "translatedText": "1. ਜਾਣ-ਪਛਾਣਃ ਵੈੱਬ ਪੇਜਾਂ ਉੱਤੇ ਗਤੀ ਦੀ ਜ਼ਰੂਰਤ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:24": {
+      "id": "text:24",
+      "kind": "text",
+      "sourceText": "1. Introduction: The Need for Speed on Web Pages",
+      "translatedText": "1. ਜਾਣ-ਪਛਾਣਃ ਵੈੱਬ ਪੇਜਾਂ ਉੱਤੇ ਗਤੀ ਦੀ ਜ਼ਰੂਰਤ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:26": {
+      "id": "text:26",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:30": {
+      "id": "text:30",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:20": {
+      "id": "text:20",
+      "kind": "text",
+      "sourceText": "2. Step-by-Step Guide: how to download all images from a web page at once",
+      "translatedText": "2. ਕਦਮ-ਦਰ-ਕਦਮ ਗਾਈਡਃ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਜਾਣ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:32": {
+      "id": "text:32",
+      "kind": "text",
+      "sourceText": "2. Step-by-Step Guide: how to download all images from a web page at once",
+      "translatedText": "2. ਕਦਮ-ਦਰ-ਕਦਮ ਗਾਈਡਃ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਜਾਣ।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:38": {
+      "id": "text:38",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:49": {
+      "id": "text:49",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:58": {
+      "id": "text:58",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:78": {
+      "id": "text:78",
+      "kind": "text",
+      "sourceText": "how to download all images from a web page at once",
+      "translatedText": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨੇ ਹਨ",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:90": {
+      "id": "text:90",
+      "kind": "text",
+      "sourceText": "What is the fastest way to download all images from a web page at once?",
+      "translatedText": "ਇੱਕ ਵੈੱਬ ਪੇਜ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਕੀ ਹੈ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:92": {
+      "id": "text:92",
+      "kind": "text",
+      "sourceText": "Can I extract high-resolution images from any website?",
+      "translatedText": "ਕੀ ਮੈਂ ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਚਿੱਤਰ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:94": {
+      "id": "text:94",
+      "kind": "text",
+      "sourceText": "How do I save images if right-click is disabled?",
+      "translatedText": "ਜੇਕਰ ਸੱਜਾ-ਕਲਿੱਕ ਅਸਮਰੱਥ ਹੈ ਤਾਂ ਮੈਂ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸੰਭਾਲ ਸਕਦਾ ਹਾਂ?",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    },
+    "text:35": {
+      "id": "text:35",
+      "kind": "text",
+      "sourceText": " Navigate to the specific Web Pages page containing the images you want to extract. Ensure the page is fully loaded, especially if it utilizes lazy-loading mechanics (scrolling down helps load all assets).",
+      "translatedText": " ਖਾਸ ਵੈੱਬ ਪੇਜ ਪੇਜ ਉੱਤੇ ਜਾਓ ਜਿਸ ਵਿੱਚ ਉਹ ਚਿੱਤਰ ਹਨ ਜੋ ਤੁਸੀਂ ਕੱਢਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਪੇਜ ਪੂਰੀ ਤਰ੍ਹਾਂ ਲੋਡ ਹੈ, ਖ਼ਾਸਕਰ ਜੇ ਇਹ ਆਲਸੀ-ਲੋਡਿੰਗ ਮਕੈਨਿਕਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ (ਹੇਠਾਂ ਸਕ੍ਰੋਲਿੰਗ ਸਾਰੀਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਲੋਡ ਕਰਨ ਵਿੱਚ ਸਹਾਇਤਾ ਕਰਦੀ ਹੈ)।",
+      "status": "needs_review",
+      "provider": "cloudflare",
+      "match": null
+    }
+  },
+  "failedAttempts": 0
+}

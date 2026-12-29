@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ DevTools, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ CLI। imagedownloader.org</title>
+  <meta name="description" content="ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀਐੱਲਆਈ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਵੈੱਬਸਾਈਟਾਂ-ਚਿੱਤਰਾਂ, ਐੱਸਵੀਜੀ, ਫੋਂਟਾਂ ਅਤੇ ਮੀਡੀਆ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਕੱਢੋ!" />
+  <meta name="keywords" content="ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਵੈੱਬਸਾਈਟ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਵੈੱਬ ਸੰਪਤੀਆਂ ਨੂੰ ਕੱਢਣਾ ਹੈ, ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰ ਐੱਸ. ਵੀ. ਜੀ. ਫੋਂਟ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ, ਵੈੱਬਸਾਈਟ ਸੰਪਤੀ ਡਾਉਨਲੋਡਰ" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/how-to-download-assets-from-websites" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀ. ਐੱਲ. ਆਈ." />
+  <meta property="og:description" content="ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀਐੱਲਆਈ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਵੈੱਬਸਾਈਟਾਂ-ਚਿੱਤਰਾਂ, ਐੱਸਵੀਜੀ, ਫੋਂਟਾਂ ਅਤੇ ਮੀਡੀਆ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਕੱਢੋ!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/how-to-download-assets-from-websites" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀ. ਐੱਲ. ਆਈ." />
+  <meta name="twitter:description" content="ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀਐੱਲਆਈ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਵੈੱਬਸਾਈਟਾਂ-ਚਿੱਤਰਾਂ, ਐੱਸਵੀਜੀ, ਫੋਂਟਾਂ ਅਤੇ ਮੀਡੀਆ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਕੱਢੋ!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-assets-from-websites.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ",
+        "item": "https://imagedownloader.org/blog/how-to-download-assets-from-websites"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀ. ਐੱਲ. ਆਈ.",
+    "description": "ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀਐੱਲਆਈ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਵੈੱਬਸਾਈਟਾਂ-ਚਿੱਤਰਾਂ, ਐੱਸਵੀਜੀ, ਫੋਂਟਾਂ ਅਤੇ ਮੀਡੀਆ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਕੱਢੋ!",
+    "image": "https://imagedownloader.org/og/how-to-download-assets-from-websites.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ",
+    "description": "ਦੇਵ ਟੂਲਸ, ਐਕਸਟੈਂਸ਼ਨਾਂ ਅਤੇ ਸੀਐੱਲਆਈ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਵੈੱਬਸਾਈਟਾਂ-ਚਿੱਤਰਾਂ, ਐੱਸਵੀਜੀ, ਫੋਂਟਾਂ ਅਤੇ ਮੀਡੀਆ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਸਿੱਖੋ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਕੱਢੋ!",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਟੀਚੇ ਵਾਲੇ ਪੰਨੇ ਉੱਤੇ ਸੰਪਤੀ ਦੀਆਂ ਕਿਸਮਾਂ ਦਾ ਆਡਿਟ ਕਰੋ",
+        "text": "ਪਛਾਣ ਕਰੋ ਕਿ ਕੀ ਤੁਹਾਨੂੰ ਲੋਡ਼ੀਂਦੀਆਂ ਫਾਈਲਾਂ ਸਟੈਂਡਰਡ ਆਈ. ਐੱਮ. ਜੀ. ਟੈਗ, ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼, ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ., ਡਬਲਯੂ. ਓ. ਐੱਫ. ਐੱਫ. 2 ਵੈੱਬ ਫੋਂਟ, ਜਾਂ ਗਤੀਸ਼ੀਲ ਤੌਰ'ਤੇ ਲੋਡ ਕੀਤੀਆਂ ਮੀਡੀਆ ਸਟ੍ਰੀਮ ਹਨ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਇੱਕ ਬਲਕ ਐਕਸਟਰੈਕਟਰ ਜਾਂ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਚਲਾਓ",
+        "text": "ਚਿੱਤਰਾਂ, ਪਿਛੋਕਡ਼ ਦੀਆਂ ਪਰਤਾਂ ਅਤੇ ਇੰਬੈੱਡ ਕੀਤੇ ਵੈਕਟਰਾਂ ਦਾ ਆਪਣੇ ਆਪ ਪਤਾ ਲਗਾਉਣ ਲਈ ਪੇਜ ਨੂੰ ਖੋਲ੍ਹੋ ਅਤੇ ਇੱਕ ਔਨਲਾਈਨ ਟੂਲ ਜਾਂ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਨਾਲ ਪੇਸ਼ ਕੀਤੇ ਗਏ ਡੀਓਐਮ ਨੂੰ ਸਕੈਨ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਆਈਕਾਨ, ਸਪ੍ਰਾਈਟਸ ਅਤੇ ਟਰੈਕਿੰਗ ਪਿਕਸਲ ਨੂੰ ਫਿਲਟਰ ਕਰੋ",
+        "text": "ਘੱਟੋ ਘੱਟ ਮਾਪ, ਫਾਈਲ ਫਾਰਮੈਟ, ਜਾਂ ਯੂਆਰਐਲ ਪੈਟਰਨ ਫਿਲਟਰ ਲਾਗੂ ਕਰੋ ਤਾਂ ਜੋ 1x1 ਵਿਸ਼ਲੇਸ਼ਣ ਬੀਕਨ ਅਤੇ ਯੂਆਈ ਆਈਕਾਨ ਤੁਹਾਡੇ ਨਿਰਯਾਤ ਨੂੰ ਵਿਗਾਡ਼ ਨਾ ਸਕਣ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ਫੋਂਟਾਂ, ਮੀਡੀਆ ਅਤੇ ਮਾਸਟਰ ਯੂਆਰਐਲ ਲਈ ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਦੀ ਜਾਂਚ ਕਰੋ",
+        "text": "ਗੈਰ-ਚਿੱਤਰ ਸੰਪਤੀਆਂ ਨੂੰ ਕੈਪਚਰ ਕਰਨ ਅਤੇ ਸੀ. ਡੀ. ਐੱਨ. ਰੀਸਾਈਜ਼ ਪੁੱਛਗਿੱਛ ਮਾਪਦੰਡਾਂ ਨੂੰ ਹਟਾਉਣ ਲਈ ਫੋਂਟ, ਆਈ. ਐੱਮ. ਜੀ. ਜਾਂ ਮੀਡੀਆ ਦੁਆਰਾ ਫਿਲਟਰ ਕੀਤੇ ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਪੈਨਲ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ਸੀ. ਐੱਲ. ਆਈ. ਜਾਂ ਪਲੇਅਰਾਈਟ ਨਾਲ ਮਲਟੀ-ਪੇਜ ਕੈਪਚਰ ਸਵੈਚਾਲਿਤ ਕਰੋ",
+        "text": "ਦਰਜਨਾਂ ਯੂਆਰਐਲ ਵਿੱਚ ਦੁਹਰਾਉਣ ਯੋਗ ਵਰਕਫਲੋ ਲਈ, ਕਰਲ ਦੀ ਵਰਤੋਂ ਕਰੋ, ਸਥਿਰ ਸਾਈਟਾਂ ਲਈ ਡਬਲਯੂਜੈੱਟ, ਜਾਂ ਜਾਵਾ ਸਕ੍ਰਿਪਟ-ਰੈਂਡਰਡ ਐਪਸ ਲਈ ਇੱਕ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਰਿਸਪਾਂਸ ਲਿਸਨਰ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਅਤੇ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਕੀ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਚਿੱਤਰਾਂ, ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਪੇਜ ਮੀਡੀਆ ਲਈ, ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜਿਵੇਂ ਕਿ imagedownloader.org ਲਾਈਵ ਡੀ. ਓ. ਐੱਮ. ਨੂੰ ਸਕੈਨ ਕਰਦਾ ਹੈ, ਆਲਸੀ-ਲੋਡ ਕੀਤੇ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ, ਪਿਕਸਲਾਂ ਨੂੰ ਟਰੈਕ ਕਰਨ ਲਈ ਫਿਲਟਰ ਕਰਦਾ ਹੈ, ਅਤੇ ਸਕਿੰਟਾਂ ਵਿੱਚ ਇੱਕ ਜ਼ਿਪ ਫਾਈਲ ਨਿਰਯਾਤ ਕਰਦਾ ਹੈ। ਫੌਂਟ, ਸੀ. ਐੱਸ. ਐੱਸ., ਜਾਂ ਵੀਡੀਓ ਸਟ੍ਰੀਮ ਲਈ, ਇਸ ਨੂੰ ਕਰੋਮ ਡਿਵਟੂਲਸ ਨੈੱਟਵਰਕ ਫਿਲਟਰਿੰਗ ਜਾਂ ਪਲੇਅਰਾਈਟ ਨਾਲ ਜੋਡ਼ੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "\"ਸੇਵ ਇਮੇਜ ਐਜ਼\" ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਆਧੁਨਿਕ ਵੈੱਬਸਾਈਟਾਂ ਉੱਤੇ ਸੰਪਤੀਆਂ ਕਿਉਂ ਖੁੰਝ ਜਾਂਦੀਆਂ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਆਧੁਨਿਕ ਸਾਈਟਾਂ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼-ਚਿੱਤਰ ਨਿਯਮਾਂ, ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ., ਕੈਨਵਸ ਬਫਰਾਂ, ਬਲੌਬ ਯੂ. ਆਰ. ਐੱਲ., ਜਾਂ ਪਾਰਦਰਸ਼ੀ ਓਵਰਲੇ ਡਿਵਜ਼ ਰਾਹੀਂ ਦ੍ਰਿਸ਼ ਪੇਸ਼ ਕਰਦੀਆਂ ਹਨ। ਸੱਜੇ-ਕਲਿੱਕ ਮੇਨੂ ਸਿਰਫ ਸਿੱਧੇ ਆਈ. ਐੱਮ. ਜੀ. ਟੈਗ ਦਾ ਪਰਦਾਫਾਸ਼ ਕਰਦੇ ਹਨ, ਜਦੋਂ ਕਿ ਦੇਵ ਟੂਲਸ, ਕੰਸੋਲ ਸਕ੍ਰਿਪਟਾਂ ਅਤੇ ਐਕਸਟੈਂਸ਼ਨਾਂ ਸਿੱਧੇ ਅੰਡਰਲਾਈੰਗ ਮੀਡੀਆ ਸਰੋਤਾਂ ਦੀ ਜਾਂਚ ਕਰਦੀਆਂ ਹਨ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਸੰਕੁਚਿਤ ਸੀ. ਡੀ. ਐੱਨ. ਥੰਬਨੇਲਾਂ ਦੀ ਬਜਾਏ ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਮੂਲ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਸੀ. ਡੀ. ਐੱਨ. ਅਕਸਰ ਰੀਸਾਈਜ਼ ਮਾਪਦੰਡ ਜਿਵੇਂ ਕਿ? ਡਬਲਯੂ = 400 ਜਾਂ ਪ੍ਰੌਕਸੀ ਮਾਰਗ ਜਿਵੇਂ ਕਿ/_ ਨੈਕਸਟ/ਚਿੱਤਰ? ਯੂ. ਆਰ. ਐੱਲ. =... ਅਤੇ/ਸੀ. ਡੀ. ਐੱਨ-ਸੀ. ਜੀ. ਆਈ./ਚਿੱਤਰ/ਜੋਡ਼ਦੇ ਹਨ। ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਵਿੱਚ ਸੰਪਤੀ ਯੂ. ਆਰ. ਐੱਲ. ਦੀ ਜਾਂਚ ਕਰੋ, ਕਿਸੇ ਵੀ ਨੈਸਟਡ ਯੂ. ਆਰ. ਐੱਲ. = ਪੁੱਛਗਿੱਛ ਪੈਰਾਮੀਟਰ ਨੂੰ ਡੀਕੋਡ ਕਰੋ, ਜਾਂ ਮਾਸਟਰ ਫਾਈਲ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪੱਟੀ ਦੀ ਚੌਡ਼ਾਈ ਅਤੇ ਗੁਣਵੱਤਾ ਮਾਪਦੰਡ ਸ਼ਾਮਲ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਰੀਐਕਟ, Next.js, ਜਾਂ ਵਿਊ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਜਾਂ ਕਰੱਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਪਲੇਨ ਵੈਜੈੱਟ ਅਤੇ ਕਰਲ ਸਿਰਫ਼ ਸ਼ੁਰੂਆਤੀ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ ਪਡ਼੍ਹਦੇ ਹਨ, ਕਲਾਇੰਟ-ਸਾਈਡ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਜਾਂ ਆਲਸੀ-ਲੋਡਿੰਗ ਨਿਰੀਖਕਾਂ ਦੁਆਰਾ ਟੀਕੇ ਲਗਾਏ ਗਏ ਸੰਪਤੀਆਂ ਗੁੰਮ ਹਨ। ਹਾਈਡਰੇਟਿਡ ਐੱਸ. ਪੀ. ਏ. ਸੰਪਤੀਆਂ ਨੂੰ ਹਾਸਲ ਕਰਨ ਲਈ, ਪੇਸ਼ ਕੀਤੇ ਨੈੱਟਵਰਕ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਨੂੰ ਰਿਕਾਰਡ ਕਰਨ ਲਈ ਇੱਕ ਇਨ-ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜਾਂ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਵੈੱਬਪੇਜ ਤੋਂ ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਡਬਲਯੂ. ਓ. ਐੱਫ. ਐੱਫ. 2 ਵੈੱਬ ਫੋਂਟ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਵੈੱਬ ਫੋਂਟਾਂ ਲਈ, DevTools ਨੈੱਟਵਰਕ ਖੋਲ੍ਹੋ, ਫੋਂਟ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ, ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ ਅਤੇ. ਵੂਫ 2 ਫਾਈਲਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ। ਇਨਲਾਈਨ SVG ਲਈ, ਕੰਸੋਲ ਵਿੱਚ XMLSerialiser ਨਾਲ SVG ਡੋਮ ਨੋਡ ਨੂੰ ਲਡ਼ੀਬੱਧ ਕਰੋ ਜਾਂ ਇੱਕ ਐਕਸਟਰੈਕਟਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜੋ ਇਨਲਾਈਨ ਵੈਕਟਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਯੋਗ. ਐੱਸਵੀਜੀ ਫਾਈਲਾਂ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਕਾਨੂੰਨੀ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਆਪਣੀਆਂ ਮਾਲਕੀ ਵਾਲੀਆਂ ਸਾਈਟਾਂ, ਅਧਿਕਾਰਤ ਕਲਾਇੰਟ ਮਾਈਗ੍ਰੇਸ਼ਨ, ਓਪਨ-ਸੋਰਸ ਜਾਂ ਕਰੀਏਟਿਵ ਕਾਮਨਜ਼ ਲਾਇਬ੍ਰੇਰੀਆਂ ਅਤੇ ਪ੍ਰਾਈਵੇਟ ਯੂ. ਆਈ. ਆਡਿਟ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਇੱਕ ਮਿਆਰੀ ਅਭਿਆਸ ਹੈ। ਕਾਪੀਰਾਈਟ ਫੋਟੋਗ੍ਰਾਫੀ, ਬ੍ਰਾਂਡ ਚਿੱਤਰਾਂ, ਜਾਂ ਲਾਇਸੰਸਸ਼ੁਦਾ ਫੌਂਟਾਂ ਦੀ ਵਪਾਰਕ ਮੁਡ਼ ਵੰਡ ਲਈ ਅਜੇ ਵੀ ਅਧਿਕਾਰ ਧਾਰਕ ਤੋਂ ਆਗਿਆ ਦੀ ਲੋਡ਼ ਹੁੰਦੀ ਹੈ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-download-assets-from-websites" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-assets-from-websites" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-assets-from-websites" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-assets-from-websites" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-assets-from-websites" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-assets-from-websites" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-assets-from-websites" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-download-assets-from-websites" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-download-assets-from-websites" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-download-assets-from-websites" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਵੈੱਬ ਐਕਸਟਰੈਕਸ਼ਨ ਗਾਈਡ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈਃ ਪੂਰੀ ਤਕਨੀਕੀ ਗਾਈਡ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਜਾਣਨਾ। <strong>ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ</strong> ਹਰੇਕ ਸੰਪਤੀ ਪਰਤ ਨਾਲ ਸਹੀ ਟੂਲ ਨੂੰ ਮਿਲਾਉਣ'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਚਿੱਤਰਾਂ, ਲੋਗੋ ਅਤੇ SVG ਲਈ, ਚਲਾਓ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਜਾਂ ਇਸ ਦਾ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਲਾਈਵ ਡੀਓਐਮ ਨੂੰ ਸਕੈਨ ਕਰਨ, ਸ਼ੋਰ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਜ਼ਿਪ ਪੁਰਾਲੇਖ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨ ਲਈ ਹੈ। <code>.woff2</code> ਫੋਂਟ, ਸਟਾਈਲਸ਼ੀਟ ਅਤੇ ਵੀਡੀਓ ਸਟ੍ਰੀਮ, ਡਿਵਟੂਲਸ ਨੈੱਟਵਰਕ ਪੈਨਲ ਨੂੰ ਸਰੋਤ ਕਿਸਮ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰਦੇ ਹਨ ਜਾਂ ਪਲੇਅਰਾਈਟ ਰਾਹੀਂ ਪ੍ਰਤੀਕ੍ਰਿਆਵਾਂ ਨੂੰ ਰੋਕਦੇ ਹਨ।
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-are-website-assets" style="color: #06b6d4; text-decoration: none;">1. ਵੈੱਬਸਾਈਟ ਸੰਪਤੀਆਂ ਦੀਆਂ ਕਿਸਮਾਂ ਅਤੇ ਰਾਈਟ-ਕਲਿੱਕ ਫੇਲ੍ਹ ਕਿਉਂ ਹੁੰਦਾ ਹੈ</a></li>
+      <li><a href="#browser-extensions-online-tools" style="color: #06b6d4; text-decoration: none;">2. ਔਨਲਾਈਨ ਟੂਲਸ ਅਤੇ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ।</a></li>
+      <li><a href="#devtools-extraction-workflow" style="color: #06b6d4; text-decoration: none;">3. ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਉਪਕਰਣਾਂ ਰਾਹੀਂ ਸੰਪਤੀਆਂ ਕੱਢਣਾ</a></li>
+      <li><a href="#cli-headless-workflows" style="color: #06b6d4; text-decoration: none;">4. ਸੀ. ਐੱਲ. ਆਈ. ਵਰਕਫਲੋਃ ਵਿਜੇਟ, ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ।</a></li>
+      <li><a href="#method-comparison" style="color: #06b6d4; text-decoration: none;">5. ਵਿਧੀ ਤੁਲਨਾ ਮੈਟ੍ਰਿਕਸ</a></li>
+      <li><a href="#troubleshooting-best-practices" style="color: #06b6d4; text-decoration: none;">6. ਐਜ ਕੇਸ, ਸੀ. ਡੀ. ਐੱਨ. ਸਫਾਈ ਅਤੇ ਕਾਨੂੰਨੀ ਸਰਬੋਤਮ ਅਭਿਆਸਾਂ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="what-are-website-assets" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਵੈੱਬਸਾਈਟ ਸੰਪਤੀਆਂ ਦੀਆਂ ਕਿਸਮਾਂ ਅਤੇ ਰਾਈਟ-ਕਲਿੱਕ ਫੇਲ੍ਹ ਕਿਉਂ ਹੁੰਦਾ ਹੈ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਭਾਵੇਂ ਤੁਸੀਂ ਮਾਈਗ੍ਰੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸੇ ਵਿਰਸੇ ਵਾਲੀ ਸਾਈਟ ਨੂੰ ਆਰਕਾਈਵ ਕਰ ਰਹੇ ਹੋ ਜਾਂ ਕਿਸੇ ਡਿਜ਼ਾਈਨ ਸਿਸਟਮ ਦਾ ਆਡਿਟ ਕਰ ਰਹੇ ਹੋ, ਸਿੱਖ ਰਹੇ ਹੋ। <strong>ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ</strong> ਇਹ ਸਮਝਣ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਕਿ ਬਰਾਊਜ਼ਰ ਆਧੁਨਿਕ ਪੰਨਿਆਂ ਨੂੰ ਕਿਵੇਂ ਇਕੱਠਾ ਕਰਦੇ ਹਨ। ਇੱਕ ਲਾਈਵ ਵੈੱਬਪੇਜ ਇੱਕ ਸਥਿਰ ਫਾਈਲ ਦੀ ਬਜਾਏ ਸੀ. ਡੀ. ਐੱਨ.-ਹੋਸਟਡ ਚਿੱਤਰਾਂ, ਫੌਂਟ ਬਾਈਨਰੀਆਂ, ਸਟਾਈਲਸ਼ੀਟਾਂ, ਸਕ੍ਰਿਪਟਾਂ ਅਤੇ ਮੈਮਰੀ ਬਫਰਾਂ ਦਾ ਇੱਕ ਰਨਟਾਈਮ ਗ੍ਰਾਫ ਹੁੰਦਾ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਫਰੰਟ-ਐਂਡ ਸੰਪਤੀਆਂ ਆਮ ਤੌਰ'ਤੇ ਛੇ ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਰਾਸਟਰ ਅਤੇ ਜਵਾਬਦੇਹ ਚਿੱਤਰਃ</strong> <code>&lt;img&gt;</code> ਟੈਗ, <code>srcset</code> ਘਣਤਾ ਵਾਲੇ ਉਮੀਦਵਾਰ, <code>&lt;picture&gt;</code> ਏ. ਵੀ. ਆਈ. ਐੱਫ. ਜਾਂ ਵੈੱਬ. ਪੀ. ਅਤੇ ਸੀ. ਐੱਸ. ਐੱਸ. ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲੇ ਸਰੋਤ <code>background-image</code> ਪਰਤਾਂ.</li>
+      <li><strong>ਵੈਕਟਰ ਅਤੇ ਬ੍ਰਾਂਡ ਚਿੰਨ੍ਹਃ</strong> ਬਾਹਰੀ <code>.svg</code> ਫਾਇਲਾਂ, ਇਨਲਾਈਨ <code>&lt;svg&gt;</code> ਨੋਡਸ, ਚਿੰਨ੍ਹ ਸਪ੍ਰਾਈਟਸ, ਫੈਵੀਕਨਸ ਅਤੇ ਓਪਨ ਗ੍ਰਾਫ ਕਾਰਡ-ਸਾਡੀ ਗਾਈਡ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ <a href="/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਲੋਗੋ, ਫੈਵੀਕਨ ਅਤੇ ਸਮਾਜਿਕ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨਾ</a>.</li>
+      <li><strong>ਵੈੱਬ ਫੋਂਟਃ</strong> ਸੰਕੁਚਿਤ <code>.woff2</code>, <code>.woff</code>, ਅਤੇ <code>.ttf</code> ਰਾਹੀਂ ਭਰੀਆਂ ਗਈਆਂ ਫਾਇਲਾਂ <code>@font-face</code> ਨਿਯਮ, ਅਕਸਰ ਯੂਨੀਕੋਡ ਰੇਂਜ ਦੁਆਰਾ ਵੰਡੇ ਜਾਂਦੇ ਹਨ।</li>
+      <li><strong>ਸਟਾਈਲਸ਼ੀਟ ਅਤੇ ਬੰਡਲਃ</strong> ਮਿਨੀਫਾਈਡ ਸੀ. ਐੱਸ. ਐੱਸ., ਈ. ਐੱਸ. ਮੋਡੀਊਲ ਚੰਕਸ, ਜੇ. ਐੱਸ. ਓ. ਐੱਨ. ਸਥਾਨੀਕਰਨ ਫਾਈਲਾਂ ਅਤੇ ਐਕਸਪੋਜ਼ਡ ਸਰੋਤ ਨਕਸ਼ੇ।</li>
+      <li><strong>ਮੀਡੀਆ ਅਤੇ ਮੋਸ਼ਨਃ</strong> ਇੰਬੈੱਡ ਕੀਤਾ ਗਿਆ <code>.mp4</code>/<code>.webm</code> ਲੂਪਸ, ਐੱਚ. ਐੱਲ. ਐੱਸ. (<code>.m3u8</code>) ਹਿੱਸੇ, ਆਡੀਓ ਫਾਈਲਾਂ ਅਤੇ ਲੋਟੀ ਜੇ. ਐੱਸ. ਓ. ਐੱਨ. ਐਨੀਮੇਸ਼ਨ।</li>
+      <li><strong>ਅਸਥਾਈ ਬਫਰਃ</strong> ਰਨਟਾਈਮ <code>blob:</code> ਯੂਆਰਐੱਲ, ਬੇਸ64 <code>data:</code> ਯੂ. ਆਰ. ਆਈ. ਅਤੇ <code>&lt;canvas&gt;</code> ਸਾਡੇ ਵਾਕਥਰੂ ਵਿੱਚ ਆਉਟਪੁੱਟ-ਵਿਸਤ੍ਰਿਤ <a href="/pa/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">ਬੱਲਬ ਅਤੇ ਡਾਟਾ URL ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇਸ ਤਰ੍ਹਾਂ ਦੇ ਸ਼ਾਰਟਕੱਟ <em>ਸਫ਼ੇ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਸੰਭਾਲੋ</em> ਜਾਂ ਸੱਜੇ-ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਇਹਨਾਂ ਵਿੱਚੋਂ ਜ਼ਿਆਦਾਤਰ ਸਰੋਤ ਖੁੰਝ ਜਾਂਦੇ ਹਨ ਕਿਉਂਕਿ ਪਾਰਦਰਸ਼ੀ ਓਵਰਲੇ ਸੰਦਰਭ ਮੇਨੂ ਨੂੰ ਰੋਕਦੇ ਹਨ, <code>IntersectionObserver</code> ਆਫ-ਸਕ੍ਰੀਨ ਮੀਡੀਆ ਨੂੰ ਮੁਲਤਵੀ ਕਰਦਾ ਹੈ, ਸ਼ੈਡੋ ਡੀ. ਓ. ਐੱਮ. ਮਾਰਕਅਪ ਨੂੰ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ, ਅਤੇ ਸੀ. ਐੱਸ. ਐੱਸ. ਸੂਡੋ-ਤੱਤ (<code>::before</code>/<code>::after</code>) ਬਿਨਾਂ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਚਿੱਤਰ ਟੈਗ ਦੇ ਗਰਾਫਿਕਸ ਪੇਸ਼ ਕਰਦੇ ਹਨ।
+    </p>
+  </section>
+
+  <section id="browser-extensions-online-tools" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਔਨਲਾਈਨ ਟੂਲਸ ਅਤੇ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਫੋਟੋਆਂ, ਆਈਕਾਨ, ਉਤਪਾਦ ਸ਼ਾਟ ਅਤੇ ਐੱਸ. ਵੀ. ਜੀ. ਲਈ, ਸਵੈਚਾਲਿਤ ਡੀ. ਓ. ਐੱਮ. ਸਕੈਨਰ ਹੱਥੀਂ ਬੱਚਤ ਕਰਨ ਨਾਲੋਂ ਘੰਟੇ ਬਚਾਉਂਦਾ ਹੈ। ਜਨਤਕ ਯੂ. ਆਰ. ਐੱਲ. ਲਈ ਇੱਕ ਔਨਲਾਈਨ ਐਕਸਟਰੈਕਟਰ ਚੁਣੋ ਜਾਂ ਪ੍ਰਮਾਣਿਤ ਜਾਂ ਗਤੀਸ਼ੀਲ ਪੰਨਿਆਂ ਲਈ ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਚੁਣੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਕਲਪ ਏਃ ਜ਼ੀਰੋ-ਇੰਸਟਾਲ ਔਨਲਾਈਨ ਪੇਜ ਐਕਸਟਰੈਕਸ਼ਨ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਨਤਕ ਲੈਂਡਿੰਗ ਪੇਜਾਂ ਜਾਂ ਪੋਰਟਫੋਲੀਓ ਲਈ, ਪੇਜ ਲਿੰਕ ਨੂੰ ਸਾਡੇ ਪੇਜ ਵਿੱਚ ਪੇਸਟ ਕਰੋ। <a href="/pa/image-downloader-online" style="color: #38bdf8;">ਔਨਲਾਈਨ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ</a> ਜਾਂ ਫਿਰ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org ਵੈੱਬ ਐਕਸਟਰੈਕਟਰ</a>ਇਹ ਪਾਰਸ ਕਰਦਾ ਹੈ। <code>&lt;img&gt;</code> ਟੈਗ, <code>srcset</code> ਇੱਕ-ਕਲਿੱਕ ਜ਼ਿਪ ਐਕਸਪੋਰਟ ਲਈ ਇੱਕ ਫਿਲਟਰ ਕਰਨ ਯੋਗ ਗਰਿੱਡ ਵਿੱਚ ਗੁਣ, ਮੈਟਾਡੇਟਾ ਆਈਕਾਨ ਅਤੇ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਕਲਪ ਬੀਃ ਪ੍ਰਮਾਣਿਤ ਅਤੇ ਜੇ. ਐੱਸ.-ਭਾਰੀ ਐਪਸ ਲਈ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਰਿਮੋਟ ਪਾਰਸਰ ਲੌਗਇਨ ਜਾਂ ਕਲਾਇੰਟ-ਰੈਂਡਰਡ ਐਸ. ਪੀ. ਏ. ਦੇ ਪਿੱਛੇ ਨਹੀਂ ਦੇਖ ਸਕਦੇ। <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ</a> ਪੂਰੇ ਸੈਸ਼ਨ ਕੂਕੀਜ਼ ਅਤੇ ਹਾਈਡਰੇਟਿਡ ਡੀਓਐਮ ਪਹੁੰਚ ਨਾਲ ਤੁਹਾਡੀ ਐਕਟਿਵ ਟੈਬ ਦੇ ਅੰਦਰ ਐਕਸਟਰੈਕਸ਼ਨ ਚਲਾਉਂਦਾ ਹੈਃ
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਆਲਸੀ ਲੋਡਿੰਗ ਨੂੰ ਟਰਿੱਗਰ ਕਰਨਾਃ</strong> ਪੰਨੇ ਨੂੰ ਸਕ੍ਰੌਲ ਕਰੋ ਤਾਂ ਜੋ ਵਰਚੁਅਲਾਈਜ਼ਡ ਗਰਿੱਡ ਅਤੇ <code>loading="lazy"</code> ਪਲੇਸਹੋਲਡਰ ਅਸਲ ਯੂਆਰਐਲ ਨੂੰ ਹੱਲ ਕਰਦੇ ਹਨ।</li>
+      <li><strong>ਹਰੇਕ ਵਿਜ਼ੂਅਲ ਲੇਅਰ ਨੂੰ ਸਕੈਨ ਕਰੋ</strong> ਇਕੱਠਾ ਕਰਨ ਲਈ ਐਕਸਟੈਂਸ਼ਨ ਲਾਂਚ ਕਰੋ <code>&lt;img&gt;</code> ਟੈਗ, ਸਭ ਤੋਂ ਵੱਧ ਚੌਡ਼ਾਈ <code>srcset</code> ਉਮੀਦਵਾਰ, ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਅਤੇ ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ.</li>
+      <li><strong>ਸ਼ੋਰ ਨੂੰ ਜਲਦੀ ਫਿਲਟਰ ਕਰੋ</strong> ਘੱਟੋ-ਘੱਟ ਮਾਪ ਅਤੇ ਐੱਮ. ਆਈ. ਐੱਮ. ਈ. ਨਿਯਮਾਂ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ 16 × 16 ਯੂ. ਆਈ. ਸ਼ੈਵਰੋਨ ਅਤੇ 1 × 1 ਬੀਕਨ ਨੂੰ ਬਾਹਰ ਕੱਢੋ-ਇਸ ਬਾਰੇ ਸਾਡੀ ਗਾਈਡ ਦੇਖੋ। <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">ਆਈਕਾਨ ਅਤੇ ਟਰੈਕਿੰਗ ਪਿਕਸਲ ਫਿਲਟਰ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</a>.</li>
+      <li><strong>ਸਾਫ਼ ਜ਼ਿਪਾਂ ਦਾ ਨਿਰਯਾਤਃ</strong> ਚੁਣੀਆਂ ਗਈਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਪੈਕੇਜ ਕਰੋ ਜਾਂ ਵੈੱਬਪੀ ਨੂੰ ਪੀ. ਐੱਨ. ਜੀ./ਜੇ. ਪੀ. ਜੀ. ਵਿੱਚ ਬਦਲੋ। ਉੱਚ-ਮਾਤਰਾ ਵਾਲੀਆਂ ਟੀਮਾਂ ਸਾਡੇ ਉੱਤੇ ਬੈਚ ਸਕ੍ਰੈਪਿੰਗ ਸੀਮਾਵਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰ ਸਕਦੀਆਂ ਹਨ। <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ ਪੰਨਾ</a>.</li>
+    </ol>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਵਰਕਫਲੋ ਟਿਪਃ ਡੁਪਲੀਕੇਟ ਥੰਬਨੇਲ ਨੂੰ ਖਤਮ ਕਰੋ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ਇਸ ਦੀ ਸਮੀਖਿਆ ਕਰੋ <a href="/pa/image-downloader" style="color: #38bdf8;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲੇ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਸੰਖੇਪ ਜਾਣਕਾਰੀ</a> ਰੈਜ਼ੋਲੂਸ਼ਨ ਲਡ਼ੀਬੱਧ ਕਰਨ ਅਤੇ ਫਾਰਮੈਟ ਫਿਲਟਰਾਂ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਤਾਂ ਜੋ ਜਵਾਬਦੇਹ ਥੰਬਨੇਲ ਰੂਪ ਤੁਹਾਡੇ ਪੁਰਾਲੇਖ ਨੂੰ ਵਿਗਾਡ਼ ਨਾ ਸਕਣ।</span>
+    </div>
+  </section>
+
+  <section id="devtools-extraction-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਉਪਕਰਣਾਂ ਰਾਹੀਂ ਸੰਪਤੀਆਂ ਕੱਢਣਾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਤੁਹਾਨੂੰ ਗੈਰ-ਚਿੱਤਰ ਸੰਪਤੀਆਂ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ -<code>.woff2</code> ਵੈੱਬ ਫੋਂਟ, ਸੰਕਲਿਤ ਸੀ. ਐੱਸ. ਐੱਸ., ਜੇ. ਐੱਸ. ਓ. ਐੱਨ. ਪੇਲੋਡ, ਜਾਂ ਵੀਡੀਓ ਸਟ੍ਰੀਮ-ਬਰਾਊਜ਼ਰ ਡਿਵੈਲਪਰ ਟੂਲਸ ਹਰੇਕ ਨੈੱਟਵਰਕ ਪ੍ਰਤੀਕਿਰਿਆ ਲਈ ਨੁਕਸਾਨ ਰਹਿਤ ਪਹੁੰਚ ਪ੍ਰਦਾਨ ਕਰਦੇ ਹਨ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ ਏਃ ਨੈੱਟਵਰਕ ਪੈਨਲ ਸਰੋਤ ਫਿਲਟਰਿੰਗ</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 18px; padding-left: 24px;">
+      <li>ਪ੍ਰੈੱਸ ਕਰੋ <code>F12</code> (<code>Cmd+Option+I</code> ਮੈਕੋਸ ਉੱਤੇ) ਅਤੇ ਖੋਲ੍ਹੋ <strong>ਨੈੱਟਵਰਕ</strong> ਟੈਬ.</li>
+      <li>ਚੈੱਕ ਕਰੋ <strong>ਕੈਸ਼ ਬੰਦ ਕਰੋ</strong>, ਫਿਰ ਮੁਡ਼ ਲੋਡ ਕਰੋ (<code>Ctrl+R</code>) ਅਤੇ ਮੁਲਤਵੀ ਬੇਨਤੀਆਂ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਕੈਰੋਜ਼ਲ ਜਾਂ ਖਿਡਾਰੀਆਂ ਨਾਲ ਗੱਲਬਾਤ ਕਰੋ।</li>
+      <li>ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ <strong>ਆਈ. ਐੱਮ. ਜੀ.</strong>, <strong>ਫੋਂਟ</strong>, <strong>ਸੀ. ਐੱਸ. ਐੱਸ.</strong>, <strong>ਮੀਡੀਆ</strong>, ਜਾਂ <strong>ਪ੍ਰਾਪਤ ਕਰੋ/XHR</strong>, ਅਤੇ ਕ੍ਰਮਬੱਧ ਕਰੋ <strong>ਅਕਾਰ</strong> ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਮਾਸਟਰਾਂ ਅਤੇ ਪ੍ਰਾਇਮਰੀ ਫੌਂਟ ਵਜ਼ਨ ਨੂੰ ਸਤਹ'ਤੇ ਲਿਆਉਣ ਲਈ।</li>
+      <li>ਕਿਸੇ ਵੀ ਕਤਾਰ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਚੁਣੋ <strong>ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ</strong> ਇਸ ਨੂੰ ਬਚਾਉਣ ਲਈ, ਜਾਂ <strong>ਕਾਪੀ ਕਰੋ → ਕਾਪੀ ਕਰੋ ਜਿਵੇਂ ਕਿ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ.</strong> ਆਪਣੇ ਟਰਮੀਨਲ ਵਿੱਚ ਪ੍ਰਮਾਣਿਤ ਬੇਨਤੀ ਨੂੰ ਦੁਬਾਰਾ ਚਲਾਉਣ ਲਈ।</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ ਬੀਃ ਐਪਲੀਕੇਸ਼ਨ → ਫਰੇਮ ਟ੍ਰੀ ਅਤੇ ਫੌਂਟ ਸਬਸੈੱਟ ਨਿਰੀਖਣ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਰੋਮ DevTools ਵਿੱਚ, ਖੋਲ੍ਹੋ <strong>ਐਪਲੀਕੇਸ਼ਨ → ਫਰੇਮਜ਼ → ਸਿਖਰ</strong> ਲੋਡ ਕੀਤੇ ਬਰਾਊਜ਼ ਕਰਨ ਲਈ <strong>ਚਿੱਤਰ</strong>, <strong>ਫੋਂਟ</strong>, ਅਤੇ <strong>ਸਕ੍ਰਿਪਟਾਂ</strong> ਛੋਟੇ ਮਾਰਕਅਪ ਰਾਹੀਂ ਸ਼ਿਕਾਰ ਕੀਤੇ ਬਿਨਾਂ ਇੱਕ ਸਾਫ਼-ਸੁਥਰੇ ਫੋਲਡਰ ਦੇ ਰੁੱਖ ਵਿੱਚ। ਟਾਈਪੋਗ੍ਰਾਫੀ ਕੱਢਣ ਵੇਲੇ, ਧਿਆਨ ਦਿਓ ਕਿ ਗੂਗਲ ਫੋਂਟ ਅਤੇ ਆਧੁਨਿਕ ਸੀ. ਡੀ. ਐੱਨ. ਫੌਂਟ ਪਰਿਵਾਰਾਂ ਨੂੰ ਕਈ ਕਿਸਮਾਂ ਵਿੱਚ ਵੰਡਦੇ ਹਨ। <code>.woff2</code> ਅੱਖਰ ਰੇਂਜ ਅਨੁਸਾਰ ਉਪ ਸਮੂਹ (ਜਿਵੇਂ ਕਿ <code>latin</code>, <code>latin-ext</code>, ਅਤੇ <code>cyrillic</code>); ਤਸਦੀਕ ਕਰੋ <code>unicode-range</code> ਮੈਚਿੰਗ ਸਟਾਈਲਸ਼ੀਟ ਵਿੱਚ ਡਿਸਕ੍ਰਿਪਟਰ ਜਾਂ ਨੈੱਟਵਰਕ ਨੂੰ ਕ੍ਰਮਬੱਧ ਕਰੋ <strong>ਫੋਂਟ</strong> ਤੁਹਾਡੇ ਪ੍ਰੋਜੈਕਟ ਲਈ ਲੋਡ਼ੀਂਦੇ ਸਹੀ ਗਲਾਈਫ ਸਬਸੈੱਟ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਅਕਾਰ ਅਨੁਸਾਰ ਫਿਲਟਰ ਕਰੋ। ਤੁਸੀਂ ਕੋਈ ਵੀ ਜਵਾਬਦੇਹ ਚੋਣ ਵੀ ਕਰ ਸਕਦੇ ਹੋ। <code>&lt;picture&gt;</code> ਤੱਤ ਪੈਨਲ ਵਿੱਚ ਤੱਤ ਅਤੇ ਚਲਾਓ <code>$0.currentSrc</code> ਬਰਾਊਜ਼ਰ ਦੁਆਰਾ ਚੁਣੇ ਗਏ ਸਹੀ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਪ੍ਰਿੰਟ ਕਰਨ ਲਈ ਕੰਸੋਲ ਵਿੱਚ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ C: ਸਰੋਤ URL ਅਤੇ ਇਨਲਾਈਨ SVG ਲਈ ਕੰਸੋਲ ਸਕ੍ਰਿਪਟ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਇਸ ਸਨਿੱਪਟ ਨੂੰ DevTools ਵਿੱਚ ਚਲਾਓ <strong>ਕੰਸੋਲ</strong> ਲੋਡ ਕੀਤੇ ਮੀਡੀਆ/ਫੌਂਟ ਯੂ. ਆਰ. ਐਲ., ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਅਤੇ ਲਡ਼ੀਵਾਰ ਇਨਲਾਈਨ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਨ ਲਈ <code>&lt;svg&gt;</code> ਫਾਇਲਾਂਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const urls = new Set();
+
+  performance.getEntriesByType('resource').forEach((entry) =&gt; {
+    if (['img', 'css', 'link', 'video', 'audio'].includes(entry.initiatorType) ||
+        /.(png|jpe?g|webp|avif|svg|woff2?|ttf|mp4|webm)(?|$)/i.test(entry.name)) {
+      urls.add(entry.name);
+    }
+  });
+
+  document.querySelectorAll('*').forEach((el) =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    for (const m of bg.matchAll(/url(["']?(.*?)["']?)/g)) {
+      if (m[1] &amp;&amp; !m[1].startsWith('data:')) urls.add(m[1]);
+    }
+  });
+
+  const inlineSvgs = [...document.querySelectorAll('svg')].map((svg, idx) =&gt; {
+    const xml = new XMLSerializer().serializeToString(svg);
+    const blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+    return { index: idx, blobUrl: URL.createObjectURL(blob) };
+  });
+
+  console.table([...urls].map((assetUrl) =&gt; ({ assetUrl })));
+  console.log('Serialized inline SVGs:', inlineSvgs);
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <code>performance.getEntriesByType('resource')</code> ਗਤੀਸ਼ੀਲ ਢੰਗ ਨਾਲ ਲਿਆਏ ਮੀਡੀਆ ਨੂੰ ਫਡ਼ਦਾ ਹੈ, ਜਦੋਂ ਕਿ <code>XMLSerializer</code> ਐੱਸ. ਵੀ. ਜੀ. ਨਾਮ ਸਥਾਨਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ ਤਾਂ ਜੋ ਨਿਰਯਾਤ ਡਿਜ਼ਾਈਨ ਟੂਲਸ ਵਿੱਚ ਸਾਫ਼-ਸੁਥਰੇ ਢੰਗ ਨਾਲ ਖੁੱਲ੍ਹ ਸਕੇ।
+    </p>
+  </section>
+
+  <section id="cli-headless-workflows" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਸੀ. ਐੱਲ. ਆਈ. ਵਰਕਫਲੋਃ ਵਿਜੇਟ, ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਦੁਬਾਰਾ ਤਿਆਰ ਕਰਨ ਯੋਗ ਬੈਕਅੱਪ ਜਾਂ ਮਲਟੀ-ਪੇਜ ਪਾਈਪਲਾਈਨਾਂ ਲਈ, ਸੀ. ਐੱਲ. ਆਈ. ਟੂਲ ਨੂੰ ਇਸ ਨਾਲ ਮਿਲਾਓ ਕਿ ਸਾਈਟ ਐਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਨੂੰ ਕਿਵੇਂ ਪੇਸ਼ ਕਰਦੀ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">Wget ਨਾਲ ਸਥਿਰ ਸਾਈਟਾਂ ਨੂੰ ਪ੍ਰਤੀਬਿੰਬਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਸਰਵਰ-ਰੈਂਡਰਿੰਗ ਸਾਈਟਾਂ ਉੱਤੇ ਜਿੱਥੇ ਯੂ. ਆਰ. ਐੱਲ. ਸਥਿਰ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ./ਸੀ. ਐੱਸ. ਐੱਸ. ਵਿੱਚ ਮੌਜੂਦ ਹਨ, <code>wget</code> ਕਰਾਸ-ਡੋਮੇਨ ਸੀ. ਡੀ. ਐੱਨ. ਦਾ ਸਨਮਾਨ ਕਰਦੇ ਹੋਏ ਸਫ਼ੇ ਦੀਆਂ ਜ਼ਰੂਰਤਾਂ ਨੂੰ ਖਿੱਚਦਾ ਹੈ <code>--span-hosts</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>wget --page-requisites --span-hosts --convert-links --adjust-extension   --no-parent --wait=1 --random-wait   --accept=jpg,jpeg,png,webp,avif,svg,woff2,css   -P ./site-assets https://example.com/target-page</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੱਥੇ, <code>--page-requisites</code> ਪੰਨੇ ਨੂੰ ਆਫਲਾਈਨ ਪੇਸ਼ ਕਰਨ ਲਈ ਲੋਡ਼ੀਂਦੀ ਹਰ ਸਟਾਈਲਸ਼ੀਟ, ਫੋਂਟ ਅਤੇ ਚਿੱਤਰ ਨੂੰ ਖਿੱਚਦਾ ਹੈ, <code>--adjust-extension</code> ਸਹੀ ਜੋਡ਼ਦਾ ਹੈ <code>.html</code> ਜਾਂ <code>.css</code> ਵਿਸਤਾਰ, ਅਤੇ <code>--wait=1 --random-wait</code> ਦਰ ਸੀਮਾਵਾਂ ਨੂੰ ਟਰਿੱਗਰ ਕਰਨ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਪਾਸਵਰਡ-ਸੁਰੱਖਿਅਤ ਸਟੇਜਿੰਗ ਸਰਵਰਾਂ ਲਈ, ਆਪਣੀ ਸੈਸ਼ਨ ਕੂਕੀਜ਼ ਨੂੰ ਨੈੱਟਸਕੇਪ ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰੋ। <code>cookies.txt</code> ਫਾਈਲ ਅਤੇ ਪਾਸ <code>--load-cookies cookies.txt</code> (ਜਾਂ <code>-b cookies.txt</code> ਵਿੱਚ <code>curl</code>).
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਹਾਟਲਿੰਕ ਚੈੱਕਾਂ ਨੂੰ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਨਾਲ ਬਾਈਪਾਸ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਜਦੋਂ ਇੱਕ ਸੀ. ਡੀ. ਐੱਨ. ਵਾਪਸ ਆਉਂਦਾ ਹੈ <code>403 Forbidden</code>, ਉਮੀਦ ਕੀਤੀ ਸਪਲਾਈ ਕਰੋ <code>Referer</code> ਅਤੇ <code>User-Agent</code> ਸਿਰਲੇਖਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>curl -L -f -J -O   -H "Referer: https://example.com/"   -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"   "https://cdn.example.com/media/hero-banner.webp"</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਨਾਟਕਕਾਰ ਨਾਲ ਗਤੀਸ਼ੀਲ ਐੱਸ. ਪੀ. ਏ. ਸੰਪਤੀਆਂ ਨੂੰ ਰੋਕਣਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਪ੍ਰਤੀਕ੍ਰਿਆ, Next.js, ਜਾਂ Vue ਐਪਸ ਲਈ, ਪੇਜ ਨੂੰ ਸਕ੍ਰੌਲ ਕਰਨ ਅਤੇ ਮੇਲ ਖਾਂਦੇ ਨੈੱਟਵਰਕ ਜਵਾਬਾਂ ਨੂੰ ਸਿੱਧੇ ਡਿਸਕ ਉੱਤੇ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਚਲਾਓਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const outDir = './downloaded-assets';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+page.on('response', async (res) =&gt; {
+  const type = res.request().resourceType();
+  if (!['image', 'font', 'media'].includes(type) || res.status() !== 200) return;
+  const pathname = new URL(res.url()).pathname;
+  const filename = path.basename(pathname) || ('asset-' + Date.now());
+  fs.writeFileSync(path.join(outDir, filename), await res.body());
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+  </section>
+
+  <section id="method-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਵਿਧੀ ਤੁਲਨਾ ਮੈਟ੍ਰਿਕਸ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਆਪਣੇ ਟੀਚੇ ਦੇ ਸਟੈਕ ਅਤੇ ਸੰਪਤੀ ਦੇ ਦਾਇਰੇ ਨਾਲ ਮਿਲਾਓਃ
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ਵਿਧੀ</th>
+            <th style="padding: 14px 16px;">ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਪਤੀਆਂ ਦੀਆਂ ਕਿਸਮਾਂ</th>
+            <th style="padding: 14px 16px;">ਜੇ. ਐੱਸ. ਅਤੇ ਆਲਸੀ ਲੋਡ</th>
+            <th style="padding: 14px 16px;">ਔਥ ਅਤੇ ਹੌਟਲਿੰਕਸ</th>
+            <th style="padding: 14px 16px;">ਹੁਨਰ ਦਾ ਪੱਧਰ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਔਨਲਾਈਨ ਟੂਲ (<a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a>)</td>
+            <td style="padding: 12px 16px;">ਚਿੱਤਰ, ਐੱਸ. ਵੀ. ਜੀ., ਫੇਵਿਕੌਨ, ਓ. ਜੀ. ਟੈਗ</td>
+            <td style="padding: 12px 16px;">ਅੰਸ਼ਕ (ਜਨਤਕ)</td>
+            <td style="padding: 12px 16px;">ਸਿਰਫ਼ ਜਨਤਕ ਯੂ. ਆਰ. ਐੱਲ.</td>
+            <td style="padding: 12px 16px;">ਕੋਈ ਨਹੀਂ।</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਐਕਸਟੈਂਸ਼ਨ (<a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ</a> / <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ</a>)</td>
+            <td style="padding: 12px 16px;">ਬਲਕ ਚਿੱਤਰ, ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼, ਐੱਸ. ਵੀ. ਜੀ.</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ (ਲਾਈਵ ਡੀਓਐਮ)</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ (ਸੈਸ਼ਨ)</td>
+            <td style="padding: 12px 16px;">ਘੱਟ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools ਨੈੱਟਵਰਕ ਅਤੇ ਕੰਸੋਲ</td>
+            <td style="padding: 12px 16px;">ਫੋਂਟ, ਸੀ. ਐੱਸ. ਐੱਸ., ਜੇ. ਐੱਸ. ਓ. ਐੱਨ., ਵੀਡੀਓ, ਚਿੱਤਰ</td>
+            <td style="padding: 12px 16px;">ਸੰਪੂਰਨ</td>
+            <td style="padding: 12px 16px;">ਸੰਪੂਰਨ</td>
+            <td style="padding: 12px 16px;">ਇੰਟਰਮੀਡੀਏਟ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">Wget/CURL CLI</td>
+            <td style="padding: 12px 16px;">ਸਥਿਰ ਫਾਇਲਾਂ, ਸੀ. ਡੀ. ਐੱਨ. ਸੰਪਤੀਆਂ, ਸੀ. ਐੱਸ. ਐੱਸ.</td>
+            <td style="padding: 12px 16px;">ਨਹੀਂ।</td>
+            <td style="padding: 12px 16px;">ਹੱਥੀਂ ਸਿਰਲੇਖ</td>
+            <td style="padding: 12px 16px;">ਇੰਟਰਮੀਡੀਏਟ</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">ਹੈੱਡਲੈੱਸ ਪਲੇਅ ਰਾਈਟ</td>
+            <td style="padding: 12px 16px;">ਸਾਰੇ ਪੇਸ਼ ਕੀਤੇ ਨੈੱਟਵਰਕ ਸਰੋਤ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ (ਸਕ੍ਰਿਪਟ)</td>
+            <td style="padding: 12px 16px;">ਸਕ੍ਰਿਪਟ ਕੀਤੀਆਂ ਕੂਕੀਜ਼</td>
+            <td style="padding: 12px 16px;">ਡਿਵੈਲਪਰ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਅਸਲ-ਸੰਸਾਰ ਪਰਵਾਸ ਵਿੱਚ, ਦੋ ਪਹੁੰਚਾਂ ਨੂੰ ਜੋਡ਼ਨਾ ਸਭ ਤੋਂ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈਃ ਲਾਈਵ ਡੀਓਐਮ ਤੋਂ ਬਲਕ-ਐਕਸਪੋਰਟ ਫਿਲਟਰਡ ਚਿੱਤਰਾਂ ਅਤੇ ਐਸਵੀਜੀ ਲਈ ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਚਲਾਓ, ਫਿਰ ਡਿਵਟੂਲਜ਼ ਨੈਟਵਰਕ ਵਿੱਚ ਤੀਹ ਸਕਿੰਟ ਬਿਤਾਓ (<strong>ਫੋਂਟ</strong> ਅਤੇ <strong>ਮੀਡੀਆ</strong> ਟੈਬ) ਕਸਟਮ ਨੂੰ ਹਾਸਲ ਕਰਨ ਲਈ <code>.woff2</code> ਟਾਈਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪਿਛੋਕਡ਼ ਵੀਡੀਓ. ਵਾਰ-ਵਾਰ ਆਉਣ ਵਾਲੀਆਂ ਮਲਟੀ-ਯੂ. ਆਰ. ਐਲ. ਪਾਈਪਲਾਈਨਾਂ ਲਈ ਪਲੇਅਰਾਈਟ ਸਕ੍ਰਿਪਟਾਂ ਰਿਜ਼ਰਵ ਕਰੋ।
+    </p>
+  </section>
+
+  <section id="troubleshooting-best-practices" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਐਜ ਕੇਸ, ਸੀ. ਡੀ. ਐੱਨ. ਸਫਾਈ ਅਤੇ ਕਾਨੂੰਨੀ ਸਰਬੋਤਮ ਅਭਿਆਸਾਂ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਦੇ ਸਮੇਂ ਇਨ੍ਹਾਂ ਤਿੰਨ ਉਤਪਾਦਨ ਨੁਕਸਾਨਾਂ ਵੱਲ ਧਿਆਨ ਦਿਓਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਸੀ. ਡੀ. ਐੱਨ. ਪ੍ਰੌਕਸੀ ਅਤੇ ਰੀਸਾਈਜ਼ ਮਾਪਦੰਡਃ</strong> Next.js (<code>/_next/image?url=...&amp;w=640</code>), ਕਲਾਉਡਫਲੇਅਰ (<code>/cdn-cgi/image/...</code>), ਅਤੇ ਇਮਜੀਕਸ ਡਿਫਾਲਟ ਰੂਪ ਵਿੱਚ ਡਾਊਨਸਕੇਲਡ ਰੂਪਾਂ ਦੀ ਸੇਵਾ ਕਰਦੇ ਹਨ। ਨੈਸਟਡ ਨੂੰ ਡੀਕੋਡ ਕਰੋ <code>url=</code> ਪੈਰਾਮੀਟਰ ਜਾਂ ਪੱਟੀ <code>w</code>, <code>width</code>, ਅਤੇ <code>q</code> ਅਣ-ਸੰਕੁਚਿਤ ਮੂਲ ਫਾਇਲ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਮਾਪਦੰਡ।</li>
+      <li><strong>ਕੰਸੋਲ ਸਕ੍ਰਿਪਟਾਂ ਵਿੱਚ ਕੋਰਸ ਬਲਾਕਃ</strong> ਦੌਡ਼ਨਾ <code>fetch(url)</code> DevTools ਕਨਸੋਲ ਵਿੱਚ ਤੀਜੀ ਧਿਰ ਦੇ ਸੀ. ਡੀ. ਐੱਨ. ਉੱਤੇ ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਪਾਬੰਦੀਆਂ ਲੱਗਦੀਆਂ ਹਨ। ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਮੇਜ਼ਬਾਨ ਅਨੁਮਤੀਆਂ ਰਾਹੀਂ ਪੇਜ-ਪੱਧਰ ਦੇ ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਨੂੰ ਬਾਈਪਾਸ ਕਰਦੇ ਹਨ, ਅਤੇ <code>curl</code> ਸੀ. ਓ. ਆਰ. ਐੱਸ. ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਦਾ ਹੈ।</li>
+      <li><strong>ਰੱਦ ਕੀਤੇ ਬਲੌਬ ਯੂਆਰਐਲ ਅਤੇ ਕੈਨਵਸ ਬਫਰਃ</strong> ਇੰਟਰਐਕਟਿਵ ਦਰਸ਼ਕ ਅਕਸਰ ਫਰੇਮਾਂ ਨੂੰ ਖਿੱਚਦੇ ਹਨ <code>&lt;canvas&gt;</code> ਜਾਂ ਰੱਦ ਕਰੋ <code>blob:</code> ਤੁਰੰਤ ਯੂ. ਆਰ. ਐੱਲ.............................................................................................................................................................................................. <a href="/pa/blog/how-to-download-blob-and-data-url-images" style="color: #38bdf8;">ਬਲੌਬ ਅਤੇ ਡਾਟਾ URL ਚਿੱਤਰ ਗਾਈਡ</a>.</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ਕਾਪੀਰਾਈਟ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਐਕਸਟਰੈਕਸ਼ਨ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ਤਕਨੀਕੀ ਕੱਢਣ ਦੀ ਸਮਰੱਥਾ ਵਪਾਰਕ ਮੁਡ਼ ਵੰਡ ਦੇ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦੀ। ਸਰਵਰ ਰੇਟ ਸੀਮਾਵਾਂ ਦਾ ਸਨਮਾਨ ਕਰਦੇ ਹੋਏ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਡਾਊਨਲੋਡ ਨੂੰ ਆਪਣੀਆਂ ਸੰਪਤੀਆਂ, ਅਧਿਕਾਰਤ ਕਲਾਇੰਟ ਮਾਈਗ੍ਰੇਸ਼ਨ, ਕਰੀਏਟਿਵ ਕਾਮਨਜ਼ ਜਾਂ ਜਨਤਕ-ਡੋਮੇਨ ਸਰੋਤਾਂ ਅਤੇ ਪ੍ਰਦਰਸ਼ਨ ਆਡਿਟ ਤੱਕ ਸੀਮਤ ਕਰੋ।</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਅਤੇ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਕੀ ਹੈ?</summary>
+        <p>ਚਿੱਤਰਾਂ, ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਪੇਜ ਮੀਡੀਆ ਲਈ, ਇੱਕ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜਿਵੇਂ ਕਿ imagedownloader.org ਲਾਈਵ ਡੀ. ਓ. ਐੱਮ. ਨੂੰ ਸਕੈਨ ਕਰਦਾ ਹੈ, ਆਲਸੀ-ਲੋਡ ਕੀਤੇ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ, ਪਿਕਸਲਾਂ ਨੂੰ ਟਰੈਕ ਕਰਨ ਲਈ ਫਿਲਟਰ ਕਰਦਾ ਹੈ, ਅਤੇ ਸਕਿੰਟਾਂ ਵਿੱਚ ਇੱਕ ਜ਼ਿਪ ਫਾਈਲ ਨਿਰਯਾਤ ਕਰਦਾ ਹੈ। ਫੌਂਟ, ਸੀ. ਐੱਸ. ਐੱਸ., ਜਾਂ ਵੀਡੀਓ ਸਟ੍ਰੀਮ ਲਈ, ਇਸ ਨੂੰ ਕਰੋਮ ਡਿਵਟੂਲਸ ਨੈੱਟਵਰਕ ਫਿਲਟਰਿੰਗ ਜਾਂ ਪਲੇਅਰਾਈਟ ਨਾਲ ਜੋਡ਼ੋ।</p>
+      </details>
+      <details>
+        <summary>"ਸੇਵ ਇਮੇਜ ਐਜ਼" ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਆਧੁਨਿਕ ਵੈੱਬਸਾਈਟਾਂ ਉੱਤੇ ਸੰਪਤੀਆਂ ਕਿਉਂ ਖੁੰਝ ਜਾਂਦੀਆਂ ਹਨ?</summary>
+        <p>ਆਧੁਨਿਕ ਸਾਈਟਾਂ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼-ਚਿੱਤਰ ਨਿਯਮਾਂ, ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ., ਕੈਨਵਸ ਬਫਰਾਂ, ਬਲੌਬ ਯੂ. ਆਰ. ਐੱਲ., ਜਾਂ ਪਾਰਦਰਸ਼ੀ ਓਵਰਲੇ ਡਿਵਜ਼ ਰਾਹੀਂ ਦ੍ਰਿਸ਼ ਪੇਸ਼ ਕਰਦੀਆਂ ਹਨ। ਸੱਜੇ-ਕਲਿੱਕ ਮੇਨੂ ਸਿਰਫ ਸਿੱਧੇ ਆਈ. ਐੱਮ. ਜੀ. ਟੈਗ ਦਾ ਪਰਦਾਫਾਸ਼ ਕਰਦੇ ਹਨ, ਜਦੋਂ ਕਿ ਦੇਵ ਟੂਲਸ, ਕੰਸੋਲ ਸਕ੍ਰਿਪਟਾਂ ਅਤੇ ਐਕਸਟੈਂਸ਼ਨਾਂ ਸਿੱਧੇ ਅੰਡਰਲਾਈੰਗ ਮੀਡੀਆ ਸਰੋਤਾਂ ਦੀ ਜਾਂਚ ਕਰਦੀਆਂ ਹਨ।</p>
+      </details>
+      <details>
+        <summary>ਮੈਂ ਸੰਕੁਚਿਤ ਸੀ. ਡੀ. ਐੱਨ. ਥੰਬਨੇਲਾਂ ਦੀ ਬਜਾਏ ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਮੂਲ ਨੂੰ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਸੀ. ਡੀ. ਐੱਨ. ਅਕਸਰ ਰੀਸਾਈਜ਼ ਮਾਪਦੰਡ ਜਿਵੇਂ ਕਿ? ਡਬਲਯੂ = 400 ਜਾਂ ਪ੍ਰੌਕਸੀ ਮਾਰਗ ਜਿਵੇਂ ਕਿ/_ ਨੈਕਸਟ/ਚਿੱਤਰ? ਯੂ. ਆਰ. ਐੱਲ. =... ਅਤੇ/ਸੀ. ਡੀ. ਐੱਨ-ਸੀ. ਜੀ. ਆਈ./ਚਿੱਤਰ/ਜੋਡ਼ਦੇ ਹਨ। ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਵਿੱਚ ਸੰਪਤੀ ਯੂ. ਆਰ. ਐੱਲ. ਦੀ ਜਾਂਚ ਕਰੋ, ਕਿਸੇ ਵੀ ਨੈਸਟਡ ਯੂ. ਆਰ. ਐੱਲ. = ਪੁੱਛਗਿੱਛ ਪੈਰਾਮੀਟਰ ਨੂੰ ਡੀਕੋਡ ਕਰੋ, ਜਾਂ ਮਾਸਟਰ ਫਾਈਲ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪੱਟੀ ਦੀ ਚੌਡ਼ਾਈ ਅਤੇ ਗੁਣਵੱਤਾ ਮਾਪਦੰਡ ਸ਼ਾਮਲ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਰੀਐਕਟ, Next.js, ਜਾਂ ਵਿਊ ਵੈੱਬਸਾਈਟਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਜਾਂ ਕਰੱਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?</summary>
+        <p>ਪਲੇਨ ਵੈਜੈੱਟ ਅਤੇ ਕਰਲ ਸਿਰਫ਼ ਸ਼ੁਰੂਆਤੀ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ ਪਡ਼੍ਹਦੇ ਹਨ, ਕਲਾਇੰਟ-ਸਾਈਡ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਜਾਂ ਆਲਸੀ-ਲੋਡਿੰਗ ਨਿਰੀਖਕਾਂ ਦੁਆਰਾ ਟੀਕੇ ਲਗਾਏ ਗਏ ਸੰਪਤੀਆਂ ਗੁੰਮ ਹਨ। ਹਾਈਡਰੇਟਿਡ ਐੱਸ. ਪੀ. ਏ. ਸੰਪਤੀਆਂ ਨੂੰ ਹਾਸਲ ਕਰਨ ਲਈ, ਪੇਸ਼ ਕੀਤੇ ਨੈੱਟਵਰਕ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਨੂੰ ਰਿਕਾਰਡ ਕਰਨ ਲਈ ਇੱਕ ਇਨ-ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜਾਂ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਮੈਂ ਵੈੱਬਪੇਜ ਤੋਂ ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਡਬਲਯੂ. ਓ. ਐੱਫ. ਐੱਫ. 2 ਵੈੱਬ ਫੋਂਟ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਵੈੱਬ ਫੋਂਟਾਂ ਲਈ, DevTools ਨੈੱਟਵਰਕ ਖੋਲ੍ਹੋ, ਫੋਂਟ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ, ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ ਅਤੇ. ਵੂਫ 2 ਫਾਈਲਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ। ਇਨਲਾਈਨ SVG ਲਈ, ਕੰਸੋਲ ਵਿੱਚ XMLSerialiser ਨਾਲ SVG ਡੋਮ ਨੋਡ ਨੂੰ ਲਡ਼ੀਬੱਧ ਕਰੋ ਜਾਂ ਇੱਕ ਐਕਸਟਰੈਕਟਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜੋ ਇਨਲਾਈਨ ਵੈਕਟਰਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਯੋਗ. ਐੱਸਵੀਜੀ ਫਾਈਲਾਂ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਕਾਨੂੰਨੀ ਹੈ?</summary>
+        <p>ਆਪਣੀਆਂ ਮਾਲਕੀ ਵਾਲੀਆਂ ਸਾਈਟਾਂ, ਅਧਿਕਾਰਤ ਕਲਾਇੰਟ ਮਾਈਗ੍ਰੇਸ਼ਨ, ਓਪਨ-ਸੋਰਸ ਜਾਂ ਕਰੀਏਟਿਵ ਕਾਮਨਜ਼ ਲਾਇਬ੍ਰੇਰੀਆਂ ਅਤੇ ਪ੍ਰਾਈਵੇਟ ਯੂ. ਆਈ. ਆਡਿਟ ਤੋਂ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ ਇੱਕ ਮਿਆਰੀ ਅਭਿਆਸ ਹੈ। ਕਾਪੀਰਾਈਟ ਫੋਟੋਗ੍ਰਾਫੀ, ਬ੍ਰਾਂਡ ਚਿੱਤਰਾਂ, ਜਾਂ ਲਾਇਸੰਸਸ਼ੁਦਾ ਫੌਂਟਾਂ ਦੀ ਵਪਾਰਕ ਮੁਡ਼ ਵੰਡ ਲਈ ਅਜੇ ਵੀ ਅਧਿਕਾਰ ਧਾਰਕ ਤੋਂ ਆਗਿਆ ਦੀ ਲੋਡ਼ ਹੁੰਦੀ ਹੈ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

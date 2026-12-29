@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ। imagedownloader.org</title>
+  <meta name="description" content="ਦੇਵ ਟੂਲਸ, ਪਲੇ ਰਾਈਟ ਅਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਟੈਕਸਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨਾ ਸਿੱਖੋ। ਆਪਣੀ ਡਬਲਯੂਸੀਏਜੀ ਜਾਂਚ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।" />
+  <meta name="keywords" content="ਐਕਸਪੋਰਟ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਪਹੁੰਚਯੋਗਤਾ ਲਈ ਅਲਟ ਟੈਕਸਟ, ਅਲਟ ਟੈਕਸਟ ਆਡਿਟ ਸੀਐੱਸਵੀ, ਡਬਲਿਊਸੀਏਜੀ ਚਿੱਤਰ ਆਡਿਟ, ਐਕਸਟਰੈਕਟ ਚਿੱਤਰ ਅਲਟ ਟੈਕਸਟ, ਪਹੁੰਚਯੋਗਤਾ ਚਿੱਤਰ ਵਸਤੂ ਸੂਚੀ, ਬਲਕ ਚੈੱਕ ਅਲਟ ਗੁਣ" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/export-image-urls-and-alt-text-for-accessibility" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ" />
+  <meta property="og:description" content="ਦੇਵ ਟੂਲਸ, ਪਲੇ ਰਾਈਟ ਅਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਟੈਕਸਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨਾ ਸਿੱਖੋ। ਆਪਣੀ ਡਬਲਯੂਸੀਏਜੀ ਜਾਂਚ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ" />
+  <meta name="twitter:description" content="ਦੇਵ ਟੂਲਸ, ਪਲੇ ਰਾਈਟ ਅਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਟੈਕਸਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨਾ ਸਿੱਖੋ। ਆਪਣੀ ਡਬਲਯੂਸੀਏਜੀ ਜਾਂਚ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਪਹੁੰਚਯੋਗਤਾ ਲਈ ਚਿੱਤਰ URL ਅਤੇ Alt ਟੈਕਸਟ ਨਿਰਯਾਤ ਕਰੋ",
+        "item": "https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ",
+    "description": "ਦੇਵ ਟੂਲਸ, ਪਲੇ ਰਾਈਟ ਅਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਟੈਕਸਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨਾ ਸਿੱਖੋ। ਆਪਣੀ ਡਬਲਯੂਸੀਏਜੀ ਜਾਂਚ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।",
+    "image": "https://imagedownloader.org/og/export-image-urls-and-alt-text-for-accessibility.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ",
+    "description": "ਦੇਵ ਟੂਲਸ, ਪਲੇ ਰਾਈਟ ਅਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਟੈਕਸਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨਾ ਸਿੱਖੋ। ਆਪਣੀ ਡਬਲਯੂਸੀਏਜੀ ਜਾਂਚ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਡਬਲਿਊ. ਸੀ. ਏ. ਜੀ. ਆਡਿਟ ਸੀ. ਐੱਸ. ਵੀ. ਕਾਲਮ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ",
+        "text": "ਪੇਜ _ ਯੂਆਰਐਲ, ਕਰੰਟਐੱਸਆਰਸੀ ਚਿੱਤਰ _ ਯੂਆਰਐੱਲ, ਅਲਟ _ ਸਟੇਟ (ਮਿਸਿੰਗ _ ਏਐੱਲਟੀ, ਐੱਮਪੀਟੀਵਾਈ _ ਡੀਕਰੇਟਿਵ, ਲੋਕ), ਅਲਟ _ ਟੈਕਸਟ, ਪੇਰੈਂਟ ਇੰਟਰਐਕਟਿਵ ਲਿੰਕ/ਬਟਨ ਪ੍ਰਸੰਗ, ਏਰੀਆ-ਲੇਬਲ, ਫਿਗਕੈਪਸ਼ਨ ਅਤੇ ਪਿਕਸਲ ਮਾਪ ਸ਼ਾਮਲ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "DevTools ਜਾਂ ਪਲੇਅਰਾਈਟ ਰਾਹੀਂ ਲਾਈਵ ਡੀ. ਓ. ਐੱਮ. ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਕੱਢੋ",
+        "text": "ਆਲਸੀ-ਲੋਡ ਕੀਤੇ ਸਲੋਟ ਨੂੰ ਹਾਈਡਰੇਟ ਕਰਨ ਲਈ ਸਕ੍ਰੌਲ ਕਰੋ, ਫਿਰ ਕਲਾਇੰਟ-ਰੈਂਡਰਡ ਡੀ. ਓ. ਐੱਮ. ਸਥਿਤੀ ਨੂੰ ਹਾਸਲ ਕਰਨ ਲਈ ਸਿੰਗਲ ਪੇਜਾਂ'ਤੇ ਇੱਕ ਦੇਵ ਟੂਲਸ ਕੰਸੋਲ ਸੀ. ਐੱਸ. ਵੀ. ਐਕਸਪੋਰਟਰ ਚਲਾਓ ਜਾਂ ਸਾਈਟਮੈਪ ਯੂ. ਆਰ. ਐੱਲ. ਵਿੱਚ ਇੱਕ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਨੋਡ ਸਕ੍ਰਿਪਟ ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "imagedownloader.org ਨਾਲ ਫਲੈਗ ਕੀਤੀਆਂ ਜਾਇਦਾਦਾਂ ਦੀ ਦ੍ਰਿਸ਼ਟੀਗਤ ਸਮੀਖਿਆ ਕਰੋ",
+        "text": "imagedownloader.org ਜਾਂ ਇਸ ਦੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨਾਂ ਵਿੱਚ ਗੁੰਮ ਹੋਈ-ਉੱਚਾਈ ਅਤੇ ਸ਼ੱਕੀ ਖਾਲੀ-ਉੱਚਾਈ ਸੰਪਤੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ, ਛੋਟੇ UI ਆਈਕਾਨ ਅਤੇ ਟਰੈਕਿੰਗ ਪਿਕਸਲ ਨੂੰ ਫਿਲਟਰ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਨੁਕਸਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਸੁਧਾਰ",
+        "text": "ਪਹਿਲਾਂ ਬਿਨਾਂ ਲੇਬਲ ਵਾਲੇ ਚਿੱਤਰ ਲਿੰਕਾਂ ਨੂੰ ਠੀਕ ਕਰੋ, ਕੈਮਰਾ ਫਾਈਲਨਾਮ ਅਤੇ ਟੈਕਸਟ-ਇਨ-ਚਿੱਤਰ ਪਾਡ਼ੇ ਨੂੰ ਬਦਲੋ, ਸਜਾਵਟੀ alt = \"ਸ਼ੁੱਧਤਾ ਦੀ ਤਸਦੀਕ ਕਰੋ, ਅਤੇ ਭਵਿੱਖ ਦੇ ਰਿਗਰੈਸ਼ਨਾਂ ਨੂੰ ਰੋਕਣ ਲਈ CI ਚੈੱਕ ਸ਼ਾਮਲ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਇੱਕ ਲਾਪਤਾ alt ਗੁਣ ਅਤੇ alt = \"ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੱਕ ਗੁੰਮ ਹੋਈ ਅਲਟ ਵਿਸ਼ੇਸ਼ਤਾ ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. 1.1.1 ਦੀ ਉਲੰਘਣਾ ਕਰਦੀ ਹੈ ਅਤੇ ਸਕ੍ਰੀਨ ਰੀਡਰਾਂ ਨੂੰ ਰਾਅ ਚਿੱਤਰ ਫਾਈਲ ਨਾਮ ਜਾਂ ਸੀ. ਡੀ. ਐੱਨ. ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪਡ਼੍ਹਨ ਦਾ ਕਾਰਨ ਬਣਦੀ ਹੈ। ਇੱਕ ਸਪੱਸ਼ਟ ਤੌਰ'ਤੇ ਖਾਲੀ ਅਲਟ = \"ਸਹਾਇਕ ਟੈਕਨੋਲੋਜੀ ਨੂੰ ਦੱਸਦੀ ਹੈ ਕਿ ਚਿੱਤਰ ਸਜਾਵਟੀ ਹੈ ਇਸ ਲਈ ਇਸ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ-ਜੋ ਉਦੋਂ ਹੀ ਜਾਇਜ਼ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਗ੍ਰਾਫਿਕ ਕੋਈ ਵਿਲੱਖਣ ਜਾਣਕਾਰੀ ਨਹੀਂ ਜੋਡ਼ਦਾ ਅਤੇ ਇੱਕ ਲਿੰਕ ਜਾਂ ਬਟਨ ਦੀ ਇਕਲੌਤੀ ਸਮੱਗਰੀ ਨਹੀਂ ਹੁੰਦੀ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਇੱਕ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਏ. ਐੱਲ. ਟੀ. ਟੈਕਸਟ ਨੂੰ ਐਕਸਲ ਜਾਂ ਸੀ. ਐੱਸ. ਵੀ. ਵਿੱਚ ਕਿਵੇਂ ਐਕਸਪੋਰਟ ਕਰ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਡਿਵਟੂਲਜ਼ ਕੰਸੋਲ ਖੋਲ੍ਹੋ, ਆਲਸੀ-ਲੋਡ ਚਿੱਤਰਾਂ ਨੂੰ ਹਾਈਡਰੇਟ ਕਰਨ ਲਈ ਸਕ੍ਰੌਲ ਕਰੋ, ਅਤੇ ਇੱਕ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਸਨਿੱਪਟ ਚਲਾਓ ਜੋ img.currentSrc, alt ਗੁਣ ਸਥਿਤੀ, ਪੇਰੈਂਟ ਲਿੰਕ ਪ੍ਰਸੰਗ ਅਤੇ ਮਾਪ ਨੂੰ UTF-8 BOM CSV ਬਲੌਬ ਡਾਊਨਲੋਡ ਵਿੱਚ ਪਡ਼੍ਹਦਾ ਹੈ। ਮਲਟੀ-ਪੇਜ ਸਾਈਟਾਂ ਲਈ, ਆਪਣੇ ਸਾਈਟਮੈਪ URL ਵਿੱਚ ਇੱਕ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਸਕ੍ਰਿਪਟ ਚਲਾਓ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਸਵੈਚਾਲਿਤ ਅਲਟ ਟੈਕਸਟ ਚੈਕਰ ਪ੍ਰਤੀਕ੍ਰਿਆ ਜਾਂ Next.js ਸਾਈਟਾਂ ਉੱਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਉਂ ਛੱਡ ਦਿੰਦੇ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਬੇਸਿਕ ਐੱਚ. ਟੀ. ਟੀ. ਪੀ. ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਸਕ੍ਰੈਪਰ ਕਲਾਇੰਟ-ਸਾਈਡ ਹਾਈਡ੍ਰੇਸ਼ਨ, ਲੇਜ਼ੀ-ਲੋਡਿੰਗ ਇੰਟਰਸੈਕਸ਼ਨ ਆਬਜ਼ਰਵਰ, ਜਾਂ ਡਾਇਨਾਮਿਕ ਕੈਰੋਜ਼ਲ ਕੰਪੋਨੈਂਟ ਐਗਜ਼ੀਕਿਊਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੁਰੂਆਤੀ ਸਰਵਰ ਮਾਰਕਅਪ ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ। ਇੱਕ ਰੀਅਲ ਬਰਾਊਜ਼ਰ ਦੇ ਅੰਦਰ ਦੇਵ ਟੂਲਸ, ਪਲੇਅਰਾਈਟ, ਜਾਂ imagedownloader.org ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਰਾਹੀਂ ਐਕਸਟਰੈਕਸ਼ਨ ਚਲਾਉਣਾ ਅੰਤਮ ਰੈਂਡਰਡ ਡੀ. ਓ. ਐੱਮ. ਨੂੰ ਕੈਪਚਰ ਕਰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਪਹੁੰਚਯੋਗਤਾ ਅਤੇ ਐਸਈਓ ਲਈ ਚਿੱਤਰ ਅਲਟ ਟੈਕਸਟ ਕਿੰਨਾ ਚਿਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ 125 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਸੰਖੇਪ, ਵਰਣਨਯੋਗ ਅਲਟ ਟੈਕਸਟ ਦਾ ਉਦੇਸ਼ ਰੱਖੋ ਤਾਂ ਜੋ ਸਕ੍ਰੀਨ ਰੀਡਰ ਉਪਭੋਗਤਾ ਵਰਬੋਜ਼ ਭਰਾਈ ਤੋਂ ਬਿਨਾਂ ਜ਼ਰੂਰੀ ਵਿਜ਼ੂਅਲ ਅਰਥ ਨੂੰ ਜਲਦੀ ਸੁਣ ਸਕਣ। \"ਚਿੱਤਰ ਦੀ\" ਜਾਂ \"ਤਸਵੀਰ ਦੀ\" ਨਾਲ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਰਹੇਜ਼ ਕਰੋ, ਅਤੇ ਜੇ ਇੱਕ ਗੁੰਝਲਦਾਰ ਚਾਰਟ ਨੂੰ ਡੂੰਘੀ ਵਿਆਖਿਆ ਦੀ ਜ਼ਰੂਰਤ ਹੈ ਤਾਂ ਨੇਡ਼ਲੇ ਸਿਰਲੇਖ ਜਾਂ ਲੰਬੇ ਵਰਣਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਚਿੱਤਰਾਂ ਵਿੱਚ ਅਲਟ ਟੈਕਸਟ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼-ਚਿੱਤਰ ਤੱਤਾਂ ਦਾ ਕੋਈ ਮੂਲ ਅਲਟ ਗੁਣ ਨਹੀਂ ਹੁੰਦਾ। ਸਿਰਫ਼ ਸਜਾਵਟੀ ਪਿਛੋਕਡ਼ ਨੂੰ ਕਿਸੇ ਬਦਲਵੇਂ ਪਾਠ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ ਹੁੰਦੀ, ਜਦੋਂ ਕਿ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਗਰਾਫਿਕਸ ਨੂੰ ਜਾਂ ਤਾਂ ਅਰਥਪੂਰਨ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਚਿੱਤਰ (ਆਈ. ਐੱਮ. ਜੀ.) ਤੱਤਾਂ ਨਾਲ ਬਦਲਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਭੂਮਿਕਾ = \"ਆਈ. ਐੱਮ. ਜੀ\". ਅਤੇ ਇੱਕ ਵਰਣਨਯੋਗ ਏਰੀਆ-ਲੇਬਲ ਦਿੱਤਾ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "imagedownloader.org ਪਹੁੰਚਯੋਗਤਾ alt ਟੈਕਸਟ ਆਡਿਟ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕਰਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਜਦੋਂ ਕਿ ਸੀ. ਐੱਸ. ਵੀ. ਨਿਰਯਾਤ ਕੱਚੇ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਅਲਟ ਸਟਰਿੰਗਾਂ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ, ਲੇਖਕਾਂ ਨੂੰ ਅਜੇ ਵੀ ਸਹੀ ਵਰਣਨ ਲਿਖਣ ਲਈ ਅਸਲ ਗਰਾਫਿਕਸ ਦੇਖਣ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। imagedownloader.org ਤੁਹਾਨੂੰ ਇੱਕ ਪੰਨੇ ਉੱਤੇ ਹਰੇਕ ਪੇਸ਼ ਕੀਤੇ ਚਿੱਤਰ ਦਾ ਪੂਰਵਦਰਸ਼ਨ ਕਰਨ, ਛੋਟੇ ਯੂ. ਆਈ. ਆਈਕਾਨ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਵਿਜ਼ੂਅਲ ਕਿਊ. ਏ., ਓ. ਸੀ. ਆਰ. ਟੈਕਸਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਕਾਪੀਰਾਈਟਿੰਗ ਸਮੀਖਿਆ ਲਈ ਸਾਫ਼ ਜ਼ਿਪ ਬੈਚਾਂ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨ ਦਿੰਦਾ ਹੈ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/export-image-urls-and-alt-text-for-accessibility" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/export-image-urls-and-alt-text-for-accessibility" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਪਹੁੰਚਯੋਗਤਾ ਅਤੇ ਐਸਈਓ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਨਿਰਯਾਤ ਕਰਨਾ ਹੈ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਆਲਟ ਟੈਕਸਟ ਨੂੰ ਕਿਵੇਂ ਐਕਸਪੋਰਟ ਕਰਨਾ ਹੈ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਨੂੰ <strong>ਪਹੁੰਚਯੋਗਤਾ ਲਈ ਚਿੱਤਰ URL ਅਤੇ Alt ਟੈਕਸਟ ਨਿਰਯਾਤ ਕਰੋ</strong> ਆਡਿਟ, ਪੁੱਛਗਿੱਛ ਹਰ ਪੇਸ਼ ਕੀਤਾ <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, ਅਤੇ <code>role="img"</code> ਇੱਕ DevTools ਕੰਸੋਲ ਸਕ੍ਰਿਪਟ ਜਾਂ ਹੈਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਕ੍ਰਾਲਰ ਰਾਹੀਂ ਨੋਡ, ਨਿਰਯਾਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। <code>currentSrc</code>, <code>alt</code> ਰਾਜ (ਗੁੰਮ ਬਨਾਮ. <code>alt=""</code>), ਮੂਲ ਲਿੰਕ ਅਤੇ ਮਾਪ CSV ਨਾਲ ਜੋਡ਼ੋ। ਉਸ ਸ਼ੀਟ ਨੂੰ ਇਸ ਨਾਲ ਜੋਡ਼ੋ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਥੰਬਨੇਲਾਂ ਦੀ ਦ੍ਰਿਸ਼ਟੀਗਤ ਜਾਂਚ ਕਰਨ ਲਈ।
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-alt-text-audits-require-url-context" style="color: #06b6d4; text-decoration: none;">1. ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਅਲਟ ਟੈਕਸਟ ਨਾਲ ਜੁਡ਼ੇ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਦੀ ਲੋਡ਼ ਕਿਉਂ ਹੈ?</a></li>
+      <li><a href="#accessibility-audit-csv-schema" style="color: #06b6d4; text-decoration: none;">2. ਇੱਕ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਨਿਰਯਾਤ ਯੋਜਨਾ ਤਿਆਰ ਕਰਨਾ।</a></li>
+      <li><a href="#devtools-console-export" style="color: #06b6d4; text-decoration: none;">3. ਵਿਧੀ 1: ਬਰਾਊਜ਼ਰ DevTools ਰਾਹੀਂ ਚਿੱਤਰ URL ਅਤੇ Alt ਟੈਕਸਟ ਐਕਸਪੋਰਟ ਕਰੋ।</a></li>
+      <li><a href="#site-wide-playwright-cli" style="color: #06b6d4; text-decoration: none;">4. ਵਿਧੀ 2: ਸਾਈਟ-ਵਾਈਡ ਆਟੋਮੇਟਿਡ ਐਕਸਪੋਰਟਸ ਨਾਲ ਪਲੇਅਰਾਈਟ ਅਤੇ Node.js</a></li>
+      <li><a href="#visual-qa-imagedownloader" style="color: #06b6d4; text-decoration: none;">5. ਵਿਧੀ 3: imagedownloader.org ਨਾਲ ਵਿਜ਼ੂਅਲ QA ਅਤੇ ਬਲਕ ਐਸੇਟ ਸਮੀਖਿਆ</a></li>
+      <li><a href="#remediation-edge-cases" style="color: #06b6d4; text-decoration: none;">6. ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਸੁਧਾਰ ਨਿਯਮ ਅਤੇ ਆਮ ਆਲਟ-ਟੈਕਸਟ ਐਜ ਕੇਸ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="why-alt-text-audits-require-url-context" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਲਈ ਅਲਟ ਟੈਕਸਟ ਨਾਲ ਜੁਡ਼ੇ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਦੀ ਲੋਡ਼ ਕਿਉਂ ਹੈ?</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਆਟੋਮੈਟਿਕ ਲਿੰਟਰ ਗਾਇਬ ਹੋਣ ਦੀ ਰਿਪੋਰਟ <code>alt</code> ਗਿਣਤੀ, ਫਿਰ ਵੀ ਕੱਚੇ ਕਾਊਂਟਰ ਲੇਖਕਾਂ ਨੂੰ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕਦੇ ਕਿ ਇੱਕ ਗੈਰ-ਦਸਤਾਵੇਜ਼ੀ ਫੋਟੋ ਕੀ ਦਰਸਾਉਂਦੀ ਹੈ। <strong>ਪਹੁੰਚਯੋਗਤਾ ਲਈ ਚਿੱਤਰ URL ਅਤੇ Alt ਟੈਕਸਟ ਨਿਰਯਾਤ ਕਰੋ</strong> ਆਡਿਟ ਕਰਦੇ ਹੋਏ, ਤੁਸੀਂ ਹਰੇਕ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਗੁਣ ਨੂੰ ਸਿੱਧੇ ਤੌਰ'ਤੇ ਇਸ ਦੇ ਹੱਲ ਕੀਤੇ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ., ਪੇਰੈਂਟ ਲਿੰਕ ਪ੍ਰਸੰਗ ਅਤੇ ਕੈਨੋਨੀਕਲ ਪੇਜ ਰੂਟ ਨਾਲ ਜੋਡ਼ਦੇ ਹੋ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. 2.2 ਮਾਪਦੰਡ 1.1.1, ਏ. ਡੀ. ਏ. ਨਿਯਮਾਂ ਅਤੇ ਯੂਰਪੀਅਨ ਪਹੁੰਚਯੋਗਤਾ ਐਕਟ ਦੇ ਤਹਿਤ, ਆਡਿਟ ਨੂੰ ਤਿੰਨ ਵੱਖਰੇ ਡੀ. ਓ. ਐੱਮ. ਰਾਜਾਂ ਨੂੰ ਵੱਖ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>ਗੁੰਮ ਹੈ। <code>alt</code> (<code>!el.hasAttribute('alt')</code>):</strong> ਇੱਕ ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਅਸਫਲਤਾ ਜਿੱਥੇ ਐੱਨ. ਵੀ. ਡੀ. ਏ., ਜੇ. ਏ. ਡਬਲਿਊ. ਐੱਸ. ਅਤੇ ਵਾਇਸਓਵਰ ਰਾਅ ਫਾਈਲ ਨਾਮ ਜਾਂ ਸੀ. ਡੀ. ਐੱਨ. ਪੁੱਛਗਿੱਛ ਸਤਰ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪਡ਼੍ਹਦੇ ਹਨ।</li>
+      <li><strong>ਸਪਸ਼ਟ ਤੌਰ'ਤੇ ਖਾਲੀ <code>alt=""</code>:</strong> ਸਿਰਫ਼ ਸਜਾਵਟੀ ਗਰਾਫਿਕਸ ਲਈ ਵੈਧ ਹੈ। ਇੱਕ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਚਾਰਟ ਜਾਂ ਬਿਨਾਂ ਲੇਬਲ ਵਾਲੇ ਲਿੰਕ ਉੱਤੇ ਰੱਖਿਆ ਹੋਇਆ, ਇਹ ਸਹਾਇਕ ਤਕਨੀਕ ਤੋਂ ਜ਼ਰੂਰੀ ਪ੍ਰਸੰਗ ਨੂੰ ਛੁਪਾਉਂਦਾ ਹੈ।</li>
+      <li><strong>ਨੁਕਸਦਾਰ ਆਬਾਦੀ <code>alt</code>:</strong> ਉਪਭੋਗਤਾਵਾਂ ਨੂੰ ਅਸਫਲ ਕਰਦੇ ਹੋਏ ਮੁਢਲੇ ਪ੍ਰਮਾਣਕਾਂ ਨੂੰ ਪਾਸ ਕਰਦਾ ਹੈ-ਜਿਵੇਂ ਕਿ ਕੈਮਰਾ ਫਾਈਲ ਨਾਮ (<code>DSC_4821.jpg</code>), <code>"image"</code> ਪਲੇਸਹੋਲਡਰ, ਜਾਂ ਕੀਵਰਡ ਸਪੈਮ।</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਜੇ ਤੁਸੀਂ ਮੀਡੀਆ ਭਾਰ ਅਤੇ ਜਵਾਬਦੇਹ ਸਰੋਤਾਂ ਨੂੰ ਵੀ ਟਰੈਕ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਾਡੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ <a href="/blog/website-image-inventory" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਚਿੱਤਰ ਸੂਚੀ ਗਾਈਡ</a> ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਮੈਟਾਡੇਟਾ ਨੂੰ ਇੱਕ ਮੈਨੀਫੈਸਟ ਵਿੱਚ ਜੋਡ਼ਨਾ।
+    </p>
+  </section>
+
+  <section id="accessibility-audit-csv-schema" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਇੱਕ ਪਹੁੰਚਯੋਗਤਾ ਆਡਿਟ ਨਿਰਯਾਤ ਯੋਜਨਾ ਤਿਆਰ ਕਰਨਾ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕ੍ਰੌਲ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ CSV ਕਾਲਮਾਂ ਨੂੰ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ ਤਾਂ ਜੋ ਡਿਵੈਲਪਰ ਅਤੇ ਸੰਪਾਦਕ ਬਿਨਾਂ ਹੱਥੀਂ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲਏ ਪੂਰਾ ਪ੍ਰਸੰਗ ਪ੍ਰਾਪਤ ਕਰ ਸਕਣਃ
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਚਿੱਤਰ ਆਡਿਟ ਸੀ. ਐੱਸ. ਵੀ. ਲਈ ਜ਼ਰੂਰੀ ਕਾਲਮ</h3>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><code>page_url</code> &amp; <code>image_url</code>: ਬਰਾਊਜ਼ਰ ਦੇ ਹੱਲ ਨਾਲ ਜੋਡ਼ੀ ਗਈ ਕੈਨੋਨੀਕਲ ਰੂਟ <code>currentSrc</code> (ਜਾਂ <code>data-src</code>).</li>
+        <li><code>alt_state</code> &amp; <code>alt_text</code>: ਸੂਚੀਬੱਧ <code>MISSING_ALT</code>, <code>EMPTY_DECORATIVE</code>, ਜਾਂ <code>POPULATED</code> ਕੱਚੀ ਸਤਰ ਅਤੇ ਚਰਿੱਤਰ ਦੀ ਲੰਬਾਈ ਦੇ ਨਾਲ.</li>
+        <li><code>interactive_context</code>: ਝੰਡੇ ਦੇ ਅੰਦਰ ਚਿੱਤਰ <code>&lt;a&gt;</code> ਜਾਂ <code>&lt;button&gt;</code> ਤੱਤ ਅਤੇ ਮੂਲ ਪਾਠ ਨੂੰ ਕੈਪਚਰ ਕਰਦਾ ਹੈ ਜਾਂ <code>aria-label</code>.</li>
+        <li><code>figcaption</code> &amp; <code>aria_hidden</code>: ਨਾਲ ਲੱਗਦੇ ਸਿਰਲੇਖ ਟੈਕਸਟ ਅਤੇ ਇਸ ਰਾਹੀਂ ਲੁਕੇ ਹੋਏ ਡੱਬਿਆਂ ਨੂੰ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ <code>aria-hidden="true"</code>.</li>
+        <li><code>natural_px</code> &amp; <code>rendered_px</code>: ਪ੍ਰਾਇਮਰੀ ਫੋਟੋਆਂ ਨੂੰ UI ਆਈਕਾਨ ਅਤੇ 1 × 1 ਬੀਕਨ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।</li>
+      </ul>
+    </div>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ਕ੍ਰਿਟੀਕਲ ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਟ੍ਰੈਪਃ ਖਾਲੀ alt = "" ਲਿੰਕ ਅਤੇ ਬਟਨਾਂ ਦੇ ਅੰਦਰ</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        ਜੇਕਰ <code>&lt;img alt=""&gt;</code> ਇੱਕਲੌਤਾ ਬੱਚਾ ਹੈ <code>&lt;a&gt;</code> ਜਾਂ <code>&lt;button&gt;</code> ਬਿਨਾਂ ਦਿਸਦੀ ਲਿਖਤ ਜਾਂ ਇੱਕ <code>aria-label</code>ਸਕ੍ਰੀਨ ਰੀਡਰ ਇੱਕ ਅਣ-ਲੇਬਲ ਨਿਯੰਤਰਣ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦੇ ਹਨ (ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. 2.4.4 ਅਤੇ 4.1.2 ਵਿੱਚ ਅਸਫਲ)। ਹਮੇਸ਼ਾ ਨਾਲ ਹੀ ਪੇਰੈਂਟ ਇੰਟਰਐਕਟਿਵ ਪ੍ਰਸੰਗ ਨਿਰਯਾਤ ਕਰੋ। <code>alt</code>.
+      </p>
+    </div>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਨਿਰਯਾਤ ਤੋਂ ਪਹਿਲਾਂ ਸਜਾਵਟੀ ਸ਼ੋਰ ਨੂੰ ਫਿਲਟਰ ਕਰਨਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਪੰਨਿਆਂ ਵਿੱਚ 1 × 1 ਵਿਸ਼ਲੇਸ਼ਣ ਪਿਕਸਲ ਅਤੇ ਛੋਟੇ UI ਆਈਕਾਨ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ ਜੋ ਸਪ੍ਰੈਡਸ਼ੀਟਾਂ ਨੂੰ ਵਿਗਾਡ਼ਦੇ ਹਨ। ਸਾਡੇ ਗਾਈਡ ਤੋਂ ਪਿਕਸਲ ਥ੍ਰੈਸ਼ਹੋਲਡ ਦੀ ਵਰਤੋਂ ਕਰੋ <a href="/blog/how-to-filter-icons-and-tracking-pixels" style="color: #38bdf8;">ਆਈਕਾਨ ਅਤੇ ਟਰੈਕਿੰਗ ਪਿਕਸਲ ਨੂੰ ਕਿਵੇਂ ਫਿਲਟਰ ਕਰਨਾ ਹੈ</a> ਵਾਸਤਵਿਕ ਸਮੱਗਰੀ ਸੰਪਤੀਆਂ ਨੂੰ ਅਲੱਗ ਕਰਨ ਲਈ।
+    </p>
+  </section>
+
+  <section id="devtools-console-export" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਵਿਧੀ 1: ਬਰਾਊਜ਼ਰ DevTools ਰਾਹੀਂ ਚਿੱਤਰ URL ਅਤੇ Alt ਟੈਕਸਟ ਐਕਸਪੋਰਟ ਕਰੋ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਇੱਕ ਸਿੰਗਲ ਲੈਂਡਿੰਗ ਪੇਜ, ਚੈੱਕਆਉਟ ਫਲੋ, ਜਾਂ ਪਾਸਵਰਡ-ਸੁਰੱਖਿਅਤ ਡੈਸ਼ਬੋਰਡ ਦਾ ਆਡਿਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਰਾਊਜ਼ਰ ਦਾ ਲਾਈਵ ਡੀ. ਓ. ਐੱਮ. ਜ਼ਮੀਨੀ ਸੱਚਾਈ ਹੁੰਦਾ ਹੈ। ਸਟੈਟਿਕ ਕਰਲ ਸਕ੍ਰੈਪਸ ਮਿਸ ਰੀਐਕਟ/ਵਿਊ ਹਾਈਡ੍ਰੇਸ਼ਨ, ਡਾਇਨਾਮਿਕ ਸੀ. ਐੱਮ. ਐੱਸ. ਬਲਾਕ ਅਤੇ ਜਵਾਬਦੇਹ ਹੁੰਦੇ ਹਨ। <code>currentSrc</code> ਹੱਲ.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਇੱਕ-ਕਲਿੱਕ DevTools ਕਨਸੋਲ CSV ਨਿਰਯਾਤਕ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਪਹਿਲਾਂ ਟੀਚੇ ਵਾਲੇ ਸਫ਼ੇ ਨੂੰ ਹੇਠਾਂ ਸਕਰੋਲ ਕਰੋ ਤਾਂ ਜੋ ਆਲਸੀ-ਲੋਡ ਕੀਤੇ ਹਿੱਸੇ ਪੇਸ਼ ਕਰਨ। ਫਿਰ ਦਬਾਓ <code>F12</code> (ਜਾਂ <code>Cmd+Option+I</code> ਮੈਕੋਸ ਉੱਤੇ), ਖੋਲ੍ਹੋ <strong>ਕੰਸੋਲ</strong> ਟੈਬ ਕਰੋ, ਅਤੇ ਸਭ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ ਇਸ ਸਿਰਫ਼-ਪਡ਼੍ਹਨ ਵਾਲੀ ਸਕ੍ਰਿਪਟ ਨੂੰ ਚਲਾਓ <code>&lt;img&gt;</code>, <code>&lt;input type="image"&gt;</code>, ਅਤੇ <code>[role="img"]</code> ਇੱਕ ਐਕਸਲ-ਤਿਆਰ ਯੂ. ਟੀ. ਐੱਫ.-8 ਸੀ. ਐੱਸ. ਵੀ. ਫਾਇਲ ਨੂੰ ਆਪਣੇ ਆਪ ਡਾਊਨਲੋਡ ਕਰੋ।
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>(() =&gt; {
+  const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [];
+
+  document.querySelectorAll('img, input[type="image"], [role="img"]').forEach(el =&gt; {
+    const tag = el.tagName.toLowerCase();
+    const r = el.getBoundingClientRect();
+    if (tag === 'img' &amp;&amp; el.naturalWidth &lt;= 2 &amp;&amp; el.naturalHeight &lt;= 2) return;
+
+    const url = tag === 'img'
+      ? (el.currentSrc || el.getAttribute('src') || el.getAttribute('data-src') || '')
+      : (el.getAttribute('src') || getComputedStyle(el).backgroundImage.replace(/^url\(["']?|["']?\)$/g, '') || '[role-img]');
+
+    const hasAlt = el.hasAttribute('alt');
+    const altVal = hasAlt ? el.getAttribute('alt') : '';
+    const altState = tag === 'img' || tag === 'input'
+      ? (!hasAlt ? 'MISSING_ALT' : (altVal.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'))
+      : (el.getAttribute('aria-label') ? 'ARIA_LABELLED' : 'CHECK_ROLE_IMG');
+
+    const ctrl = el.closest('a, button');
+    const ctrlText = ctrl ? (ctrl.innerText || ctrl.getAttribute('aria-label') || '').trim() : '';
+    const linkRisk = ctrl &amp;&amp; (altState === 'MISSING_ALT' || altState === 'EMPTY_DECORATIVE') &amp;&amp; !ctrlText;
+    const badName = /\.(jpe?g|png|webp|gif|svg|avif)$/i.test(altVal.trim()) || /^(img|dsc)[-_]?\d+/i.test(altVal.trim());
+
+    rows.push({
+      page_url: location.href,
+      image_url: url,
+      alt_state: altState,
+      alt_text: altVal,
+      alt_len: altVal.length,
+      link_risk: linkRisk ? 'FAIL_UNLABELLED' : 'OK',
+      bad_filename: badName ? 'YES' : 'NO',
+      figcaption: el.closest('figure')?.querySelector('figcaption')?.innerText?.trim() || '',
+      aria_hidden: el.closest('[aria-hidden="true"]') ? 'YES' : 'NO',
+      size_px: tag === 'img' ? el.naturalWidth + 'x' + el.naturalHeight : Math.round(r.width) + 'x' + Math.round(r.height)
+    });
+  });
+
+  const headers = Object.keys(rows[0] || {});
+  const csv = [headers.join(','), ...rows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' }));
+  a.download = 'alt-audit-' + location.hostname + '.csv';
+  a.click();
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਇਸ ਵੱਲ ਧਿਆਨ ਦਿਓ <code>\uFEFF</code> ਯੂ. ਟੀ. ਐੱਫ.-8 ਬਾਈਟ ਆਰਡਰ ਮਾਰਕ ਸੀ. ਐੱਸ. ਵੀ. ਬਲੌਬ ਲਈ ਪ੍ਰੀਪੈਂਡ ਕੀਤਾ ਗਿਆ ਹੈ। ਜਿਸ ਵਿੱਚ ਇਹ ਵੀ ਸ਼ਾਮਲ ਹੈ ਕਿ ਬੀ. ਓ. ਐੱਮ. ਗਰੰਟੀ ਦਿੰਦਾ ਹੈ ਕਿ ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਐਕਸਲ ਐਕਸੈਂਟ ਕੀਤੇ ਅੱਖਰਾਂ, ਈ. ਐੱਮ.-ਡੈਸ਼ਾਂ ਅਤੇ ਗੈਰ-ਲਾਤੀਨੀ ਅਲਟ ਵੇਰਵਿਆਂ ਨੂੰ ਮੋਜੀਬੇਕ ਭ੍ਰਿਸ਼ਟਾਚਾਰ ਤੋਂ ਬਿਨਾਂ ਸਾਫ਼-ਸੁਥਰੇ ਢੰਗ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਆਲਸੀ ਸਲਾਟਾਂ, &lt;ਤਸਵੀਰ&gt; ਤੱਤ, ਅਤੇ ਸ਼ੈਡੋ ਡੀਓਐਮ ਦੀ ਜਾਂਚ ਕਰਨਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਅੰਦਰ ਇੱਕ <code>&lt;picture&gt;</code> ਬਲਾਕ ਕਰੋ, <code>&lt;source&gt;</code> ਟੈਗ ਜਵਾਬਦੇਹ ਫਾਰਮੈਟਾਂ ਦੀ ਸਪਲਾਈ ਕਰਦੇ ਹਨ ਜਦੋਂ ਕਿ ਅੰਦਰੂਨੀ <code>&lt;img&gt;</code> ਮਾਲਕ ਹੈ <code>alt</code> ਗੁਣ-ਇਸ ਲਈ ਤਸਦੀਕ ਕਰੋ <code>currentSrc</code> ਦੇ ਬਾਰੇ ਵਿੱਚ <code>&lt;img&gt;</code> ਹਰ ਇੱਕ ਲਈ ਕਤਾਰਾਂ ਨੂੰ ਡੁਪਲੀਕੇਟ ਕਰਨ ਦੀ ਬਜਾਏ <code>&lt;source&gt;</code>ਜੇ ਤੁਹਾਡਾ ਸਟੋਰਫ੍ਰੰਟ ਖੁੱਲ੍ਹੇ ਸ਼ੈਡੋ ਡੀ. ਓ. ਐੱਮ. ਨਾਲ ਵੈੱਬ ਕੰਪੋਨੈਂਟਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ, ਤਾਂ ਸਕ੍ਰਿਪਟ ਨੂੰ ਇੱਕ ਪੁਨਰਵਰਤਨ ਨਾਲ ਵਧਾਓ। <code>el.shadowRoot</code> ਇਸ ਤਰ੍ਹਾਂ ਕੈਪਸੂਲੇਟ ਕੀਤੇ ਹੀਰੋ ਕਾਰਡਾਂ ਨੂੰ ਕਦੇ ਵੀ ਛੱਡਿਆ ਨਹੀਂ ਜਾਂਦਾ।
+    </p>
+  </section>
+
+  <section id="site-wide-playwright-cli" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਵਿਧੀ 2: ਸਾਈਟ-ਵਾਈਡ ਆਟੋਮੇਟਿਡ ਐਕਸਪੋਰਟਸ ਨਾਲ ਪਲੇਅਰਾਈਟ ਅਤੇ Node.js</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸੈਂਕਡ਼ੇ ਉਤਪਾਦ ਪੰਨਿਆਂ, ਦਸਤਾਵੇਜ਼ ਰੂਟਾਂ ਜਾਂ ਸਟੇਜਿੰਗ ਟੈਂਪਲੇਟਸ ਦਾ ਆਡਿਟ ਕਰਨ ਲਈ ਇੱਕ ਸਵੈਚਾਲਿਤ ਬਰਾਊਜ਼ਰ ਪਾਈਪਲਾਈਨ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। ਇੱਕ ਹੈਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਸਕ੍ਰਿਪਟ ਕਲਾਇੰਟ-ਸਾਈਡ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਨੂੰ ਚਲਾਉਂਦੀ ਹੈ, ਸਕ੍ਰੌਲ-ਅਧਾਰਤ ਆਲਸੀ ਲੋਡਿੰਗ ਨੂੰ ਚਾਲੂ ਕਰਦੀ ਹੈ, ਅਤੇ ਹਰ ਰੂਟ ਦੇ ਚਿੱਤਰ ਯੂਆਰਐਲ ਅਤੇ ਅਲਟ ਗੁਣਾਂ ਨੂੰ ਇੱਕ ਸਧਾਰਣ CSV ਡੇਟਾਸੇਟ ਵਿੱਚ ਮਿਲਾਉਂਦੀ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">Node.js ਪਲੇਅ ਰਾਈਟ ਬੈਚ ਐਕਸੈਸਿਬਿਲਟੀ ਐਕਸਪੋਰਟਰ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਆਪਣੇ ਟੀਚੇ ਵਾਲੇ ਰੂਟਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ <code>urls.txt</code> (ਇਸ ਤੋਂ ਲਿਆ ਗਿਆ) <code>sitemap.xml</code>) ਅਤੇ ਹਰ ਪੰਨੇ ਦਾ ਨਿਰੰਤਰ ਆਡਿਟ ਕਰਨ ਲਈ ਇਸ ਨੋਡ ਸਕ੍ਰਿਪਟ ਨੂੰ ਚਲਾਓਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>import fs from 'fs';
+import { chromium } from 'playwright';
+
+const urls = fs.readFileSync('urls.txt', 'utf8').split(/\r?\n/).filter(Boolean);
+const esc = v =&gt; '"' + String(v ?? '').replace(/"/g, '""') + '"';
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+const allRows = [];
+
+for (const url of urls) {
+  await page.goto(url, { waitUntil: 'networkidle' });
+  await page.evaluate(async () =&gt; {
+    for (let y = 0; y &lt; document.body.scrollHeight; y += 700) {
+      window.scrollTo(0, y);
+      await new Promise(r =&gt; setTimeout(r, 100));
+    }
+  });
+
+  const rows = await page.evaluate(() =&gt; [...document.querySelectorAll('img')].map(img =&gt; {
+    const hasAlt = img.hasAttribute('alt');
+    const alt = hasAlt ? img.getAttribute('alt') : '';
+    const link = img.closest('a, button');
+    const txt = link ? (link.innerText || link.getAttribute('aria-label') || '').trim() : '';
+    return {
+      page_url: location.href,
+      image_url: img.currentSrc || img.getAttribute('src') || '',
+      alt_state: !hasAlt ? 'MISSING_ALT' : (alt.trim() === '' ? 'EMPTY_DECORATIVE' : 'POPULATED'),
+      alt_text: alt,
+      unlabelled_control: Boolean(link &amp;&amp; (!hasAlt || !alt.trim()) &amp;&amp; !txt),
+      natural_px: img.naturalWidth + 'x' + img.naturalHeight
+    };
+  }));
+  allRows.push(...rows);
+}
+
+await browser.close();
+const headers = ['page_url', 'image_url', 'alt_state', 'alt_text', 'unlabelled_control', 'natural_px'];
+const csv = [headers.join(','), ...allRows.map(r =&gt; headers.map(h =&gt; esc(r[h])).join(','))].join('\n');
+fs.writeFileSync('wcag-image-audit.csv', '\uFEFF' + csv, 'utf8');</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਸੀ. ਐੱਮ. ਐੱਸ. ਅਤੇ ਸਾਈਟ ਮਾਈਗ੍ਰੇਸ਼ਨਾਂ ਵਿੱਚ ਆਲਟ ਗੁਣਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਣਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਪਹੁੰਚਯੋਗਤਾ ਰਿਗਰੈਸ਼ਨ ਅਕਸਰ ਹੈੱਡਲੈੱਸ ਸੀ. ਐੱਮ. ਐੱਸ. ਰੀਪਲੈਟਫਾਰਮਿੰਗ ਦੌਰਾਨ ਹੁੰਦੇ ਹਨ ਜਦੋਂ ਮੀਡੀਆ ਪਾਈਪਲਾਈਨਾਂ ਚਿੱਤਰ ਬਾਈਨਰੀਆਂ ਨੂੰ ਨਕਲ ਕੀਤੇ ਬਿਨਾਂ ਮਾਈਗਰੇਟ ਕਰਦੀਆਂ ਹਨ <code>alt_text</code> ਡਾਟਾਬੇਸ ਕਾਲਮ। ਹਮੇਸ਼ਾ ਆਪਣੀ ਪ੍ਰੀ-ਲਾਂਚ ਸਪ੍ਰੈਡਸ਼ੀਟ ਨੂੰ ਸਨੈਪਸ਼ਾਟ ਕਰੋ ਅਤੇ ਸਾਡੀ ਵਰਤੋਂ ਨਾਲ ਸਟੇਜਿੰਗ ਦੇ ਵਿਰੁੱਧ ਇਸ ਦੀ ਤੁਲਨਾ ਕਰੋ <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਮਾਈਗ੍ਰੇਸ਼ਨ ਚਿੱਤਰ QA ਚੈੱਕਲਿਸਟ</a> ਡੀ. ਐੱਨ. ਐੱਸ. ਨੂੰ ਫਲਿਪ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।
+    </p>
+  </section>
+
+  <section id="visual-qa-imagedownloader" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਵਿਧੀ 3: imagedownloader.org ਨਾਲ ਵਿਜ਼ੂਅਲ QA ਅਤੇ ਬਲਕ ਐਸੇਟ ਸਮੀਖਿਆ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੱਕ CSV ਸਪ੍ਰੈਡਸ਼ੀਟ ਝੰਡੇ <em>ਕਿੱਥੇ?</em> ਅਲਟ ਟੈਕਸਟ ਗੁੰਮ ਹੈ, ਪਰ ਲੇਖਕ ਅਤੇ ਪਹੁੰਚਯੋਗਤਾ ਮਾਹਰ ਇੱਕ ਕੱਚੇ ਸੀ. ਡੀ. ਐੱਨ. ਹੈਸ਼ ਤੋਂ ਸਹੀ ਵਰਣਨ ਨਹੀਂ ਲਿਖ ਸਕਦੇ। <code>/cdn-cgi/image/w=800/a93f1b.webp</code>ਤੁਹਾਨੂੰ ਸਵੱਛ ਸੰਪਤੀ ਨਿਰਯਾਤ ਦੇ ਨਾਲ-ਨਾਲ ਤੇਜ਼ ਵਿਜ਼ੂਅਲ ਪੁਸ਼ਟੀ ਦੀ ਜ਼ਰੂਰਤ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      ਕੋਈ ਵੀ ਜਨਤਕ ਸਫ਼ਾ ਲੋਡ ਕਰੋ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਜਾਂ ਫਿਰ <a href="/pa/image-downloader" style="color: #38bdf8;">ਔਨਲਾਈਨ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ</a> ਹਰ ਖੋਜ ਨੂੰ ਪੇਸ਼ ਕਰਨ ਲਈ <code>&lt;img&gt;</code>, <code>srcset</code> ਪਿਕਸਲ ਮਾਪ ਅਤੇ ਫਾਰਮੈਟ ਫਿਲਟਰਾਂ ਦੇ ਨਾਲ ਇੱਕ ਸਾਫ਼ ਵਿਜ਼ੂਅਲ ਗੈਲਰੀ ਵਿੱਚ ਵੇਰੀਐਂਟ, ਅਤੇ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼। ਪ੍ਰਮਾਣਿਤ ਪੋਰਟਲਾਂ ਲਈ, ਵੀ. ਪੀ. ਐੱਨ. ਦੇ ਪਿੱਛੇ ਸਟੇਜਿੰਗ ਵਾਤਾਵਰਣ, ਜਾਂ ਅਨੰਤ-ਸਕ੍ਰੌਲ ਕੈਟਾਲਾਗ, ਸਾਡੀ ਵਰਤੋਂ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a> ਛੋਟੇ ਯੂ. ਆਈ. ਆਈਕਾਨ ਨੂੰ ਬਾਹਰ ਕੱਢਣਾ ਅਤੇ ਸੰਪਾਦਕੀ ਆਲਟ-ਟੈਕਸਟ ਆਥੋਰਿੰਗ ਲਈ ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਸੰਪਤੀਆਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨਾ-ਮਲਟੀ-ਯੂ. ਆਰ. ਐੱਲ. ਬੈਚ ਬਰਾਮਦ ਹੇਠ ਉਪਲਬਧ ਹੈ। <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ</a>.
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">ਨਿਰਯਾਤ ਵਿਧੀ</th>
+            <th style="padding: 13px 16px;">ਜੇ. ਐੱਸ. ਅਤੇ ਆਲਸੀ ਹਾਈਡ੍ਰੇਸ਼ਨ</th>
+            <th style="padding: 13px 16px;">ਆਲਟ ਅਤੇ ਏ. ਆਰ. ਆਈ. ਏ. ਪ੍ਰਸੰਗ</th>
+            <th style="padding: 13px 16px;">ਵਿਜ਼ੂਅਲ ਨਿਰੀਖਣ</th>
+            <th style="padding: 13px 16px;">ਆਦਰਸ਼ ਵਰਕਫਲੋ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">DevTools ਕਨਸੋਲ CSV</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਲਾਈਵ ਡੀ. ਓ. ਐੱਮ.</td>
+            <td style="padding: 12px 16px;"><code>alt</code>, <code>aria-label</code>, ਪੇਰੈਂਟ ਲਿੰਕ ਚੈੱਕ ਕਰੋ</td>
+            <td style="padding: 12px 16px;">ਮੈਨੂਅਲ ਟੈਬ ਸਵਿਚਿੰਗ</td>
+            <td style="padding: 12px 16px;">ਸਿੰਗਲ-ਪੇਜ QA ਅਤੇ ਪ੍ਰਮਾਣਿਤ ਪੋਰਟਲ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਸਥਿਰ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਕ੍ਰਾਲਰ</td>
+            <td style="padding: 12px 16px;">ਸਿਰਫ਼ ਸ਼ੁਰੂਆਤੀ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ.</td>
+            <td style="padding: 12px 16px;">ਕੱਚਾ <code>alt</code> ਸਿਰਫ਼ ਗੁਣ</td>
+            <td style="padding: 12px 16px;">ਕੋਈ ਨਹੀਂ (ਸਿਰਫ਼ URL)</td>
+            <td style="padding: 12px 16px;">ਤੇਜ਼ ਐੱਸ. ਐੱਸ. ਆਰ. ਮਿਸਿੰਗ-ਆਲਟ ਸਵੀਪਸ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਨਾਟਕਕਾਰ ਸੀ. ਐਲ. ਆਈ. ਪਾਈਪਲਾਈਨ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਐੱਸ. ਪੀ. ਏ. + ਸਕ੍ਰੌਲ ਹਾਈਡਰੇਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਡੀ. ਓ. ਐੱਮ., ਏ. ਆਰ. ਆਈ. ਏ. ਅਤੇ ਡਬਲਿਊ. ਸੀ. ਏ. ਜੀ. ਨਿਯਮ</td>
+            <td style="padding: 12px 16px;">ਵਿਕਲਪਿਕ ਸਕ੍ਰੀਨਸ਼ਾਟ ਹੁੱਕ</td>
+            <td style="padding: 12px 16px;">ਡੋਮੇਨ-ਵਾਈਡ ਆਡਿਟ ਅਤੇ ਸੀ. ਆਈ. ਗੇਟਸ</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org ਸੂਟ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਡੀ. ਓ. ਐੱਮ., <code>srcset</code> &amp; ਸੀ. ਐੱਸ. ਐੱਸ.</td>
+            <td style="padding: 12px 16px;">ਸਮੀਖਿਆ ਲਈ ਸੀ. ਐੱਸ. ਵੀ. ਯੂ. ਆਰ. ਐੱਲ. ਨਾਲ ਜੋਡ਼ੇ</td>
+            <td style="padding: 12px 16px;">ਤੁਰੰਤ ਫਿਲਟਰ ਕੀਤੇ ਥੰਬਨੇਲ ਗਰਿੱਡ</td>
+            <td style="padding: 12px 16px;">ਕਾਪੀਰਾਈਟਿੰਗ, ਓ. ਸੀ. ਆਰ. ਅਤੇ ਵਿਜ਼ੂਅਲ ਟ੍ਰਾਈਏਜ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="remediation-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. ਸੁਧਾਰ ਨਿਯਮ ਅਤੇ ਆਮ ਆਲਟ-ਟੈਕਸਟ ਐਜ ਕੇਸ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਆਪਣੀ ਸਪ੍ਰੈਡਸ਼ੀਟ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਨੁਕਸ ਦੀ ਗੰਭੀਰਤਾ ਅਨੁਸਾਰ ਕਤਾਰਾਂ ਨੂੰ ਕ੍ਰਮਬੱਧ ਕਰੋ ਤਾਂ ਜੋ ਡਿਵੈਲਪਰ ਟੁੱਟੇ ਹੋਏ ਕੰਪੋਨੈਂਟ ਟੈਂਪਲੇਟਸ ਨੂੰ ਠੀਕ ਕਰ ਸਕਣ ਜਦੋਂ ਕਿ ਲੇਖਕ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਗਰਾਫਿਕਸ ਦੀ ਮੁਰੰਮਤ ਕਰਦੇ ਹਨ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਪੰਜ ਉੱਚ-ਤਰਜੀਹ ਵਿਆਹੁਤਾ ਨਿਯਮ</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>ਮੁਰੰਮਤ <code>FAIL_UNLABELLED</code> ਲਿੰਕ ਪਹਿਲਾਂਃ</strong> ਅੰਦਰਲੇ ਚਿੱਤਰ <code>&lt;a&gt;</code> ਜਾਂ <code>&lt;button&gt;</code> ਬਿਨਾਂ ਟੈਕਸਟ ਜਾਂ ਟੈਗ <code>aria-label</code> ਸਕਰੀਨ ਰੀਡਰ ਨੇਵੀਗੇਸ਼ਨ ਨੂੰ ਬਲਾਕ ਕਰੋ। ਮੰਜ਼ਿਲ ਦਾ ਵਰਣਨ ਕਰੋ (ਜਿਵੇਂ, <code>"imagedownloader.org home"</code>).</li>
+      <li><strong>ਵੱਡੇ ਚੈੱਕ ਕਰੋ <code>EMPTY_DECORATIVE</code> ਸੰਪਤੀਆਂਃ</strong> ਕ੍ਰਮਬੱਧ ਕਰੋ <code>alt=""</code> 200 × 200 ਪਿਕਸਲ ਤੋਂ ਵੱਧ ਕਤਾਰਾਂ। ਹੀਰੋ ਬੈਨਰ ਅਤੇ ਉਤਪਾਦ ਫੋਟੋਆਂ ਚਿੰਨ੍ਹਿਤ <code>alt=""</code> ਆਮ ਤੌਰ ਉੱਤੇ ਟੈਂਪਲੇਟ ਬੱਗ ਹੁੰਦੇ ਹਨ।</li>
+      <li><strong>ਫਾਈਲ ਦੇ ਨਾਮ ਅਤੇ ਭਰਾਈ ਦੇ ਖੁੱਲ੍ਹਣ ਵਾਲੇਃ</strong> ਐਕਸਟੈਂਸ਼ਨਾਂ ਹਟਾਓ (<code>.jpg</code>, <code>.webp</code>), ਕੈਮਰਾ ਕੋਡ (<code>IMG_</code>, <code>DSC</code>), ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਦੇ ਵਾਕਾਂਸ਼ <code>"image of"</code>.</li>
+      <li><strong>ਚਿੱਤਰਾਂ ਵਿੱਚੋਂ ਬੇਕਡ-ਇਨ ਟੈਕਸਟ ਕੱਢੋਃ</strong> ਬੈਨਰ ਅਤੇ ਚਾਰਟ ਅਕਸਰ ਕਾਪੀ ਨੂੰ ਪਿਕਸਲ ਦੇ ਅੰਦਰ ਟ੍ਰੈਪ ਕਰਦੇ ਹਨ। <a href="/blog/how-to-extract-text-from-an-image" style="color: #38bdf8;">ਇੱਕ ਚਿੱਤਰ ਤੋਂ ਟੈਕਸਟ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ</a> ਸੰਖੇਪ ਲਿਖਣ ਲਈ <code>alt</code> ਸੰਖੇਪ.</li>
+      <li><strong>ਡੁਪਲੀਕੇਟ <code>alt</code> ਅਤੇ <code>figcaption</code> ਜੋਡ਼ੇਃ</strong> ਸਹੀ ਸਿਰਲੇਖ ਨੂੰ ਜ਼ੁਬਾਨੀ ਅੰਦਰ ਦੁਹਰਾਉਣ ਤੋਂ ਪਰਹੇਜ਼ ਕਰੋ। <code>alt</code>ਇਸ ਦੀ ਬਜਾਏ ਵਿਜ਼ੂਅਲ ਵਿਸ਼ੇ ਦਾ ਸੰਖੇਪ ਵਿੱਚ ਵਰਣਨ ਕਰੋ।</li>
+    </ul>
+
+    <div style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 18px 20px; border-radius: 8px; margin-bottom: 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਇੱਕ ਆਟੋਮੈਟਿਕ CI ਪਹੁੰਚਯੋਗਤਾ ਗੇਟ ਸ਼ਾਮਲ ਕਰੋ</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        ਜਦੋਂ ਵੀ ਪੁੱਲ ਬੇਨਤੀਆਂ ਵਿੱਚ ਅਸਫਲ ਰਹਿਣ ਲਈ ਆਪਣੇ ਪਲੇਅਰਾਈਟ ਨਿਰਯਾਤਕ ਨੂੰ ਸੀ. ਆਈ. ਵਿੱਚ ਚਲਾਓ। <code>alt_state === 'MISSING_ALT'</code>, <code>unlabelled_control === true</code>, ਜਾਂ <code>alt_text</code> ਇੱਕ ਫਾਇਲ ਐਕਸਟੈਂਸ਼ਨ ਰੀਜੈਕਸ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ।
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>ਇੱਕ ਲਾਪਤਾ alt ਗੁਣ ਅਤੇ alt = "ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?</summary>
+        <p>ਇੱਕ ਗੁੰਮ ਹੋਈ ਅਲਟ ਵਿਸ਼ੇਸ਼ਤਾ ਡਬਲਯੂ. ਸੀ. ਏ. ਜੀ. 1.1.1 ਦੀ ਉਲੰਘਣਾ ਕਰਦੀ ਹੈ ਅਤੇ ਸਕ੍ਰੀਨ ਰੀਡਰਾਂ ਨੂੰ ਰਾਅ ਚਿੱਤਰ ਫਾਈਲ ਨਾਮ ਜਾਂ ਸੀ. ਡੀ. ਐੱਨ. ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪਡ਼੍ਹਨ ਦਾ ਕਾਰਨ ਬਣਦੀ ਹੈ। ਇੱਕ ਸਪੱਸ਼ਟ ਤੌਰ'ਤੇ ਖਾਲੀ ਅਲਟ = "ਸਹਾਇਕ ਟੈਕਨੋਲੋਜੀ ਨੂੰ ਦੱਸਦੀ ਹੈ ਕਿ ਚਿੱਤਰ ਸਜਾਵਟੀ ਹੈ ਇਸ ਲਈ ਇਸ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ-ਜੋ ਉਦੋਂ ਹੀ ਜਾਇਜ਼ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਗ੍ਰਾਫਿਕ ਕੋਈ ਵਿਲੱਖਣ ਜਾਣਕਾਰੀ ਨਹੀਂ ਜੋਡ਼ਦਾ ਅਤੇ ਇੱਕ ਲਿੰਕ ਜਾਂ ਬਟਨ ਦੀ ਇਕਲੌਤੀ ਸਮੱਗਰੀ ਨਹੀਂ ਹੁੰਦੀ।</p>
+      </details>
+
+      <details>
+        <summary>ਮੈਂ ਇੱਕ ਪੇਜ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਏ. ਐੱਲ. ਟੀ. ਟੈਕਸਟ ਨੂੰ ਐਕਸਲ ਜਾਂ ਸੀ. ਐੱਸ. ਵੀ. ਵਿੱਚ ਕਿਵੇਂ ਐਕਸਪੋਰਟ ਕਰ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਡਿਵਟੂਲਜ਼ ਕੰਸੋਲ ਖੋਲ੍ਹੋ, ਆਲਸੀ-ਲੋਡ ਚਿੱਤਰਾਂ ਨੂੰ ਹਾਈਡਰੇਟ ਕਰਨ ਲਈ ਸਕ੍ਰੌਲ ਕਰੋ, ਅਤੇ ਇੱਕ ਜਾਵਾ ਸਕ੍ਰਿਪਟ ਸਨਿੱਪਟ ਚਲਾਓ ਜੋ img.currentSrc, alt ਗੁਣ ਸਥਿਤੀ, ਪੇਰੈਂਟ ਲਿੰਕ ਪ੍ਰਸੰਗ ਅਤੇ ਮਾਪ ਨੂੰ UTF-8 BOM CSV ਬਲੌਬ ਡਾਊਨਲੋਡ ਵਿੱਚ ਪਡ਼੍ਹਦਾ ਹੈ। ਮਲਟੀ-ਪੇਜ ਸਾਈਟਾਂ ਲਈ, ਆਪਣੇ ਸਾਈਟਮੈਪ URL ਵਿੱਚ ਇੱਕ ਹੈੱਡਲੈੱਸ ਪਲੇਅਰਾਈਟ ਸਕ੍ਰਿਪਟ ਚਲਾਓ।</p>
+      </details>
+
+      <details>
+        <summary>ਸਵੈਚਾਲਿਤ ਅਲਟ ਟੈਕਸਟ ਚੈਕਰ ਪ੍ਰਤੀਕ੍ਰਿਆ ਜਾਂ Next.js ਸਾਈਟਾਂ ਉੱਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਉਂ ਛੱਡ ਦਿੰਦੇ ਹਨ?</summary>
+        <p>ਬੇਸਿਕ ਐੱਚ. ਟੀ. ਟੀ. ਪੀ. ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਸਕ੍ਰੈਪਰ ਕਲਾਇੰਟ-ਸਾਈਡ ਹਾਈਡ੍ਰੇਸ਼ਨ, ਲੇਜ਼ੀ-ਲੋਡਿੰਗ ਇੰਟਰਸੈਕਸ਼ਨ ਆਬਜ਼ਰਵਰ, ਜਾਂ ਡਾਇਨਾਮਿਕ ਕੈਰੋਜ਼ਲ ਕੰਪੋਨੈਂਟ ਐਗਜ਼ੀਕਿਊਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੁਰੂਆਤੀ ਸਰਵਰ ਮਾਰਕਅਪ ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ। ਇੱਕ ਰੀਅਲ ਬਰਾਊਜ਼ਰ ਦੇ ਅੰਦਰ ਦੇਵ ਟੂਲਸ, ਪਲੇਅਰਾਈਟ, ਜਾਂ imagedownloader.org ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਰਾਹੀਂ ਐਕਸਟਰੈਕਸ਼ਨ ਚਲਾਉਣਾ ਅੰਤਮ ਰੈਂਡਰਡ ਡੀ. ਓ. ਐੱਮ. ਨੂੰ ਕੈਪਚਰ ਕਰਦਾ ਹੈ।</p>
+      </details>
+
+      <details>
+        <summary>ਪਹੁੰਚਯੋਗਤਾ ਅਤੇ ਐਸਈਓ ਲਈ ਚਿੱਤਰ ਅਲਟ ਟੈਕਸਟ ਕਿੰਨਾ ਚਿਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?</summary>
+        <p>ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ 125 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਸੰਖੇਪ, ਵਰਣਨਯੋਗ ਅਲਟ ਟੈਕਸਟ ਦਾ ਉਦੇਸ਼ ਰੱਖੋ ਤਾਂ ਜੋ ਸਕ੍ਰੀਨ ਰੀਡਰ ਉਪਭੋਗਤਾ ਵਰਬੋਜ਼ ਭਰਾਈ ਤੋਂ ਬਿਨਾਂ ਜ਼ਰੂਰੀ ਵਿਜ਼ੂਅਲ ਅਰਥ ਨੂੰ ਜਲਦੀ ਸੁਣ ਸਕਣ। "ਚਿੱਤਰ ਦੀ" ਜਾਂ "ਤਸਵੀਰ ਦੀ" ਨਾਲ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਰਹੇਜ਼ ਕਰੋ, ਅਤੇ ਜੇ ਇੱਕ ਗੁੰਝਲਦਾਰ ਚਾਰਟ ਨੂੰ ਡੂੰਘੀ ਵਿਆਖਿਆ ਦੀ ਜ਼ਰੂਰਤ ਹੈ ਤਾਂ ਨੇਡ਼ਲੇ ਸਿਰਲੇਖ ਜਾਂ ਲੰਬੇ ਵਰਣਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+      </details>
+
+      <details>
+        <summary>ਕੀ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਚਿੱਤਰਾਂ ਵਿੱਚ ਅਲਟ ਟੈਕਸਟ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?</summary>
+        <p>ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼-ਚਿੱਤਰ ਤੱਤਾਂ ਦਾ ਕੋਈ ਮੂਲ ਅਲਟ ਗੁਣ ਨਹੀਂ ਹੁੰਦਾ। ਸਿਰਫ਼ ਸਜਾਵਟੀ ਪਿਛੋਕਡ਼ ਲਈ ਕਿਸੇ ਬਦਲਵੇਂ ਪਾਠ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ ਹੁੰਦੀ, ਜਦੋਂ ਕਿ ਜਾਣਕਾਰੀ ਭਰਪੂਰ ਸੀ. ਐੱਸ. ਐੱਸ. ਪਿਛੋਕਡ਼ ਗਰਾਫਿਕਸ ਨੂੰ ਜਾਂ ਤਾਂ ਅਰਥਪੂਰਨ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. &lt;ਆਈ. ਐੱਮ. ਜੀ.&gt; ਤੱਤਾਂ ਨਾਲ ਬਦਲਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਭੂਮਿਕਾ = "ਆਈ. ਐੱਮ. ਜੀ". ਅਤੇ ਇੱਕ ਵਰਣਨਯੋਗ ਏਰੀਆ-ਲੇਬਲ ਦਿੱਤਾ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ।</p>
+      </details>
+
+      <details>
+        <summary>imagedownloader.org ਪਹੁੰਚਯੋਗਤਾ alt ਟੈਕਸਟ ਆਡਿਟ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕਰਦਾ ਹੈ?</summary>
+        <p>ਜਦੋਂ ਕਿ ਸੀ. ਐੱਸ. ਵੀ. ਨਿਰਯਾਤ ਕੱਚੇ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਅਲਟ ਸਟਰਿੰਗਾਂ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ, ਲੇਖਕਾਂ ਨੂੰ ਅਜੇ ਵੀ ਸਹੀ ਵਰਣਨ ਲਿਖਣ ਲਈ ਅਸਲ ਗਰਾਫਿਕਸ ਦੇਖਣ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। imagedownloader.org ਤੁਹਾਨੂੰ ਇੱਕ ਪੰਨੇ ਉੱਤੇ ਹਰੇਕ ਪੇਸ਼ ਕੀਤੇ ਚਿੱਤਰ ਦਾ ਪੂਰਵਦਰਸ਼ਨ ਕਰਨ, ਛੋਟੇ ਯੂ. ਆਈ. ਆਈਕਾਨ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਵਿਜ਼ੂਅਲ ਕਿਊ. ਏ., ਓ. ਸੀ. ਆਰ. ਟੈਕਸਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਕਾਪੀਰਾਈਟਿੰਗ ਸਮੀਖਿਆ ਲਈ ਸਾਫ਼ ਜ਼ਿਪ ਬੈਚਾਂ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨ ਦਿੰਦਾ ਹੈ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
