@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇਃ ਕਿਹਡ਼ਾ ਐਕਸਟਰੈਕਸ਼ਨ ਢੰਗ ਜਿੱਤਦਾ ਹੈ?</title>
+  <meta name="description" content="ਨੁਕਸਾਨ ਰਹਿਤ ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੇਜ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਅੱਜ ਹੀ ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਓ!" />
+  <meta name="keywords" content="ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰਡ ਪੰਨੇ, ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਕੱਢਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕਰਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ ਬਨਾਮ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ., ਪੀ. ਡੀ. ਐੱਫ. ਜ਼ੋਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ, ਪੀ. ਡੀ. ਐੱਫ. ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਡੀ. ਪੀ. ਆਈ." />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/pdf-embedded-images-vs-rendered-pages" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇਃ ਕਿਹਡ਼ਾ ਐਕਸਟਰੈਕਸ਼ਨ ਢੰਗ ਜਿੱਤਦਾ ਹੈ?" />
+  <meta property="og:description" content="ਨੁਕਸਾਨ ਰਹਿਤ ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੇਜ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਅੱਜ ਹੀ ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਓ!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/pdf-embedded-images-vs-rendered-pages" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇਃ ਕਿਹਡ਼ਾ ਐਕਸਟਰੈਕਸ਼ਨ ਢੰਗ ਜਿੱਤਦਾ ਹੈ?" />
+  <meta name="twitter:description" content="ਨੁਕਸਾਨ ਰਹਿਤ ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੇਜ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਅੱਜ ਹੀ ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਓ!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇ",
+        "item": "https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇਃ ਕਿਹਡ਼ਾ ਐਕਸਟਰੈਕਸ਼ਨ ਢੰਗ ਜਿੱਤਦਾ ਹੈ?",
+    "description": "ਨੁਕਸਾਨ ਰਹਿਤ ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੇਜ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਅੱਜ ਹੀ ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਓ!",
+    "image": "https://imagedownloader.org/og/pdf-embedded-images-vs-rendered-pages.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣ ਅਤੇ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰਨ ਵਿਚਕਾਰ ਕਿਵੇਂ ਚੋਣ ਕਰਨੀ ਹੈ",
+    "description": "ਨੁਕਸਾਨ ਰਹਿਤ ਇੰਬੈੱਡਡ ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੀ. ਡੀ. ਐੱਫ. ਪੇਜ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨ ਲਈ ਤਕਨੀਕੀ ਫੈਸਲਾ ਅਤੇ ਐਗਜ਼ੀਕਿਊਸ਼ਨ ਵਰਕਫਲੋ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਆਡਿਟ PDF ਚਿੱਤਰ XObjects",
+        "text": "ਮੂਲ ਪਿਕਸਲ ਮਾਪ, ਸੰਕੁਚਨ ਫਿਲਟਰ, ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਪੀ. ਪੀ. ਆਈ. ਅਤੇ ਸਾਫਟ-ਮਾਸਕ ਅਲਫ਼ਾ ਚੈਨਲਾਂ ਦਾ ਮੁਆਇਨਾ ਕਰਨ ਲਈ ਆਪਣੀ ਪੀ. ਡੀ. ਐੱਫ. ਉੱਤੇ ਪੀ. ਡੀ. ਚਿੱਤਰ-ਸੂਚੀ ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਅਲੱਗ-ਥਲੱਗ ਫੋਟੋਆਂ ਨੂੰ ਬਿਨਾਂ ਕਿਸੇ ਨੁਕਸਾਨ ਦੇ ਕੱਢੋ",
+        "text": "ਨੇਟਿਵ ਰਾਸਟਰ ਫੋਟੋਆਂ ਅਤੇ ਸਕੈਨ ਨੂੰ ਦੁਬਾਰਾ ਸੰਕੁਚਿਤ ਕੀਤੇ ਬਿਨਾਂ ਐਕਸਟਰੈਕਟ ਕਰਨ ਲਈ pdfimages-al (ਜਾਂ CMYK ਅਤੇ SMASk ਸੰਪਤੀਆਂ ਲਈ-pNG) ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਵੈਕਟਰ-ਭਾਰੀ ਜਾਂ ਟਾਇਲਡ ਪੰਨਿਆਂ ਦਾ ਪਤਾ ਲਗਾਓ",
+        "text": "ਉਹਨਾਂ ਪੰਨਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ ਜਿੱਥੇ ਪੀ. ਡੀ. ਐੱਫ. ਆਈ. ਪੀ. ਡੀ. ਐੱਫ. page.get_drawings () ਜਾਂ ਵਿਜ਼ੂਅਲ ਇੰਸਪੈਕਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਜ਼ੀਰੋ ਆਬਜੈਕਟ ਜਾਂ ਪਤਲੀਆਂ ਹਰੀਜੱਟਲ ਸਟ੍ਰਿਪਸ ਦਿੰਦੇ ਹਨ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "300 ਤੋਂ 600 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਸੰਯੁਕਤ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰੋ",
+        "text": "ਵੈਕਟਰ ਚਾਰਟ, ਓਵਰਲੈੱਡ ਟੈਕਸਟ ਕਾਲਆਊਟ ਅਤੇ ਟਾਇਲਡ ਪੱਟੀਆਂ ਨੂੰ ਨੁਕਸਾਨ ਰਹਿਤ ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਰੀਸਟਰਾਇਜ਼ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ.-ਪੀ. ਐੱਨ. ਜੀ.-ਆਰ. 300 (ਜਾਂ ਸੰਘਣੀ ਯੋਜਨਾਬੰਦੀ ਲਈ 600) ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ਬਰਾਊਜ਼ਰਾਂ ਵਿੱਚ ਬੈਚ ਐਕਸਪੋਰਟ ਵੈੱਬ ਝਲਕ",
+        "text": "ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ ਪੂਰਵਦਰਸ਼ਨ ਜਾਂ PDF.js ਵੈੱਬ ਗੈਲਰੀਆਂ ਲਈ, imagedownloader.org ਜਾਂ ਇਸ ਦੇ ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨਾਲ ਜ਼ਿਪ ਆਰਕਾਈਵਜ਼ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕੀਤੀਆਂ ਗਈਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਸਕੈਨ ਅਤੇ ਡਾਊਨਲੋਡ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਅਤੇ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਵਿੱਚ ਮੁੱਖ ਅੰਤਰ ਕੀ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੰਬੈੱਡ ਕੀਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਚੇ ਰਾਸਟਰ ਚਿੱਤਰ XObjects ਤੋਂ ਉਹਨਾਂ ਦੇ ਮੂਲ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਕਾਪੀ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਰੈਂਡਰਿੰਗ ਪੰਨੇ ਇੱਕ ਚੁਣੇ ਹੋਏ DPI ਉੱਤੇ ਇੱਕ ਕੰਪੋਜ਼ਿਟ ਬਿਟਮੈਪ ਵਿੱਚ ਇੱਕ ਰਾਸਟਰਾਈਜ਼ਰ, ਫਲੈਟਨਿੰਗ ਟੈਕਸਟ, ਵੈਕਟਰਾਂ, ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਅਤੇ ਫੋਟੋਆਂ ਰਾਹੀਂ ਪੂਰੀ PDF ਸਮੱਗਰੀ ਸਟ੍ਰੀਮ ਨੂੰ ਚਲਾਉਂਦੇ ਹਨ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕਿਹਡ਼ਾ ਤਰੀਕਾ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਦੇ ਅੰਦਰ ਫੋਟੋਆਂ ਲਈ ਉੱਚ ਚਿੱਤਰ ਗੁਣਵੱਤਾ ਦਿੰਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣਾ ਫੋਟੋਆਂ ਲਈ ਉੱਚ ਗੁਣਵੱਤਾ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਹੀ ਸਟੋਰ ਕੀਤੇ ਪਿਕਸਲ ਮਾਪ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ ਜੇਪੀਈਜੀ ਪੀਡ਼੍ਹੀ ਪੁਨਰ ਸੰਕੁਚਨ ਤੋਂ ਬਚਦਾ ਹੈ। 150 ਜਾਂ 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਪੂਰੇ ਪੰਨੇ ਦੀ ਪੇਸ਼ਕਾਰੀ ਅਕਸਰ ਛੋਟੇ ਲੇਆਉਟ ਬਕਸਿਆਂ ਦੇ ਅੰਦਰ ਰੱਖੀਆਂ ਗਈਆਂ ਵੱਡੀਆਂ ਫੋਟੋਆਂ ਦੇ ਨਮੂਨੇ ਘਟਾਉਂਦੀ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਪੀ. ਡੀ. ਚਿੱਤਰ ਚਾਰਟ ਅਤੇ ਚਿੱਤਰਾਂ ਵਾਲੇ ਪੰਨਿਆਂ ਉੱਤੇ ਜ਼ੀਰੋ ਫਾਈਲਾਂ ਕਿਉਂ ਵਾਪਸ ਕਰਦੇ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਬਹੁਤ ਸਾਰੇ ਚਾਰਟ, ਫਲੋਚਾਰਟ ਅਤੇ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰ ਰਾਸਟਰ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਬਜਾਏ ਪੀ. ਡੀ. ਐੱਫ. ਵੈਕਟਰ ਮਾਰਗ ਅਤੇ ਫੌਂਟ ਗਲਾਈਫ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਨ। ਕਿਉਂਕਿ ਪੀ. ਡੀ. ਚਿੱਤਰ ਸਿਰਫ ਇੰਬੈੱਡਡ ਰਾਸਟਰ ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਕੱਢਦੇ ਹਨ, ਇਸ ਲਈ ਤੁਹਾਨੂੰ ਉਹਨਾਂ ਪੰਨਿਆਂ ਨੂੰ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ. ਨਾਲ ਪੇਸ਼ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਉਹਨਾਂ ਨੂੰ ਐੱਸ. ਵੀ. ਜੀ. ਵਿੱਚ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਪੀ. ਡੀ. ਐੱਫ. ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਵਜੋਂ ਪੇਸ਼ ਕਰਨ ਵੇਲੇ ਮੈਨੂੰ ਕਿਸ ਡੀ. ਪੀ. ਆਈ. ਦੀ ਵਰਤੋਂ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਹਲਕੇ ਭਾਰ ਵਾਲੇ ਸਕ੍ਰੀਨ ਪੂਰਵਦਰਸ਼ਨ ਲਈ 150 ਡੀ. ਪੀ. ਆਈ., ਸਪਸ਼ਟ ਪ੍ਰਕਾਸ਼ਨ ਅੰਕਡ਼ਿਆਂ, ਕੁਇਜ਼ ਚਿੱਤਰਾਂ ਅਤੇ ਓ. ਸੀ. ਆਰ. ਪਾਈਪਲਾਈਨਾਂ ਲਈ 300 ਡੀ. ਪੀ. ਆਈ. ਅਤੇ ਸਿਰਫ ਸੰਘਣੇ ਸੀ. ਏ. ਡੀ. ਯੋਜਨਾਬੰਦੀ ਜਾਂ ਛੋਟੇ ਤਕਨੀਕੀ ਲੇਬਲਾਂ ਲਈ 600 ਡੀ. ਪੀ. ਆਈ. ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਇੰਬੈੱਡਡ ਐਕਸਟਰੈਕਸ਼ਨ ਨੇ ਇੱਕ ਪੀਡੀਐੱਫ ਤਸਵੀਰ ਨੂੰ 20 ਪਤਲੇ ਖਿਤਿਜੀ ਟੁਕਡ਼ਿਆਂ ਵਿੱਚ ਕਿਉਂ ਵੰਡਿਆ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਕੁੱਝ ਪੀ. ਡੀ. ਐੱਫ. ਬਰਾਮਦਕਾਰ ਅਤੇ ਸਕੈਨਰ ਡਰਾਈਵਰ ਵੱਡੇ ਚਿੱਤਰਾਂ ਨੂੰ ਖਿਤਿਜੀ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟ ਬੈਂਡਾਂ ਵਿੱਚ ਟਾਈਪ ਕਰਦੇ ਹਨ ਤਾਂ ਜੋ ਯਾਦਦਾਸ਼ਤ ਨੂੰ ਬਚਾਇਆ ਜਾ ਸਕੇ। 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਪੇਜ ਜਾਂ ਬਾਉਂਡਿੰਗ ਬਾਕਸ ਨੂੰ ਪੇਸ਼ ਕਰਨਾ ਉਹਨਾਂ ਪੱਟੀਆਂ ਨੂੰ ਇੱਕ ਨਿਰਵਿਘਨ ਚਿੱਤਰ ਵਿੱਚ ਵਾਪਸ ਜੋਡ਼ਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਸਿੱਧੇ ਕਰੋਮ ਦੇ ਪੀਡੀਐੱਫ ਦਰਸ਼ਕ ਤੋਂ ਕੱਢ ਸਕਦੇ ਹਨ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਨਹੀਂ. ਕਰੋਮ ਅਤੇ ਐਜ ਇੱਕ ਸੈਂਡਬਾਕਸਡ ਪੀ. ਡੀ. ਐੱਫ. ਆਈ. ਐੱਮ. ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਪੀ. ਡੀ. ਐੱਫ. ਪੇਸ਼ ਕਰਦੇ ਹਨ ਜੋ ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਜਾਂਚ ਕਰਨ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਐਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ ਪੂਰਵਦਰਸ਼ਨ ਅਤੇ PDF.js ਗੈਲਰੀਆਂ ਉੱਤੇ imagedownloader.org ਜਾਂ ਸਾਡੇ ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ, ਜਾਂ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਕੱਚੀਆਂ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/pdf-embedded-images-vs-rendered-pages" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/pdf-embedded-images-vs-rendered-pages" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/pa/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/pdf-embedded-images-vs-rendered-pages" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/pdf-embedded-images-vs-rendered-pages" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/pdf-embedded-images-vs-rendered-pages" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/pdf-embedded-images-vs-rendered-pages" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/pdf-embedded-images-vs-rendered-pages" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/pdf-embedded-images-vs-rendered-pages" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/pdf-embedded-images-vs-rendered-pages" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/pdf-embedded-images-vs-rendered-pages" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਡੌਕੂਮੈਂਟ ਐਕਸਟਰੈਕਸ਼ਨ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਪੀਡੀਐੱਫ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇਃ ਕਿਹਡ਼ਾ ਐਕਸਟਰੈਕਸ਼ਨ ਢੰਗ ਜਿੱਤਦਾ ਹੈ?</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ PDF ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਰੈਂਡਰ ਕੀਤੇ ਪੰਨੇ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਜਦੋਂ ਮੁੱਲਾਂਕਣ ਕੀਤਾ ਜਾਂਦਾ ਹੈ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</strong>, ਐਬਸਟਰੈਕਟ ਇੰਬੈੱਡਡ <code>Image XObjects</code> (ਰਾਹੀਂ) <code>pdfimages -all</code> ਜਾਂ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ.) ਜਦੋਂ ਵੀ ਤੁਹਾਨੂੰ ਇੱਕਲੇ ਫੋਟੋਆਂ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ ਜਾਂ ਮੂਲ, ਨੁਕਸਾਨ ਰਹਿਤ ਪਿਕਸਲ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਸਕੈਨ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ। ਪੂਰੇ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰੋ (ਦੁਆਰਾ <code>pdftoppm -png -r 300</code>) ਜਦੋਂ ਤੁਹਾਨੂੰ ਵੈਕਟਰ ਚਾਰਟ, ਟੈਕਸਟ ਲੇਬਲ, ਕਲਿੱਪਿੰਗ ਮਾਸਕ, ਜਾਂ ਮਲਟੀ-ਲੇਅਰ ਲੇਆਉਟ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ ਜੋ ਇੱਕ ਸੰਯੁਕਤ ਬਿਟਮੈਪ ਵਿੱਚ ਫਲੈਟ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#core-architectural-difference" style="color: #06b6d4; text-decoration: none;">1. ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇਃ ਆਰਕੀਟੈਕਚਰਲ ਅੰਤਰ</a></li>
+      <li><a href="#resolution-dpi-quality-math" style="color: #06b6d4; text-decoration: none;">2. ਰੈਜ਼ੋਲੂਸ਼ਨ, ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਪੀ. ਪੀ. ਆਈ. ਅਤੇ ਪੁਨਰ ਸੰਕੁਚਨ ਗਣਿਤ</a></li>
+      <li><a href="#when-to-extract-embedded-images" style="color: #06b6d4; text-decoration: none;">3. ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕਦੋਂ ਕੱਢਣਾ ਹੈ (ਪੌਪਲਰ ਅਤੇ ਪਾਈਥਨ ਵਰਕਫਲੋ)</a></li>
+      <li><a href="#when-to-render-pdf-pages" style="color: #06b6d4; text-decoration: none;">4. ਪੀ. ਡੀ. ਐੱਫ. ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਕਦੋਂ ਪੇਸ਼ ਕਰਨਾ ਹੈ (ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਵਰਕਫਲੋ)</a></li>
+      <li><a href="#side-by-side-comparison-table" style="color: #06b6d4; text-decoration: none;">5. ਇੰਬੈੱਡਡ ਐਕਸਟਰੈਕਸ਼ਨ ਬਨਾਮ ਪੇਜ ਰੈਂਡਰਿੰਗ ਤੁਲਨਾ ਸਾਰਣੀ</a></li>
+      <li><a href="#edge-cases-and-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. ਕਿਨਾਰੇ ਦੇ ਕੇਸਃ ਟਾਇਲਡ ਪੱਟੀਆਂ, ਸਾਫਟ ਮਾਸਕ, ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਅੰਕਡ਼ੇ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="core-architectural-difference" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਪੀ. ਡੀ. ਐੱਫ. ਸ਼ਾਮਲ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇਃ ਆਰਕੀਟੈਕਚਰਲ ਅੰਤਰ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਦਸਤਾਵੇਜ਼ ਦੀ ਮੁਡ਼ ਵਰਤੋਂ ਦੌਰਾਨ ਜ਼ਿਆਦਾਤਰ ਗੁਣਵੱਤਾ ਦਾ ਨੁਕਸਾਨ ਇਸ ਲਈ ਹੁੰਦਾ ਹੈ ਕਿਉਂਕਿ ਟੀਮਾਂ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਨੂੰ ਫਲੈਟ ਜੇ. ਪੀ. ਈ. ਜੀ. ਦੇ ਸਟੈਕ ਵਜੋਂ ਮੰਨਦੀਆਂ ਹਨ। ਆਈ. ਐੱਸ. ਓ. 32000 ਦੇ ਤਹਿਤ, ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਸਮੱਗਰੀ ਦੀਆਂ ਧਾਰਾਵਾਂ, ਫੋਂਟਾਂ, ਵੈਕਟਰ ਮਾਰਗਾਂ ਅਤੇ ਬਾਈਨਰੀ ਅਟੈਚਮੈਂਟਾਂ ਦਾ ਇੱਕ ਆਬਜੈਕਟ ਗ੍ਰਾਫ ਹੁੰਦਾ ਹੈ। <strong>ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</strong> ਇਹ ਇਸ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਕਿ ਹਰੇਕ ਵਰਕਫਲੋ ਉਸ ਅੰਦਰੂਨੀ ਗ੍ਰਾਫ ਨੂੰ ਕਿਵੇਂ ਪਡ਼੍ਹਦਾ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਇੱਕ PDF ਦੇ ਅੰਦਰ ਕਿਵੇਂ ਰਹਿੰਦੇ ਹਨ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਫੋਟੋਆਂ, ਸਕੈਨ ਅਤੇ ਬਿਟਮੈਪ ਲੋਗੋ ਇੱਕ ਪੀਡੀਐੱਫ ਦੇ ਅੰਦਰ ਇਸ ਤਰ੍ਹਾਂ ਰਹਿੰਦੇ ਹਨ <strong>ਚਿੱਤਰ XObjects</strong> (<code>/Type /XObject</code>, <code>/Subtype /Image</code>) ਇੱਕ ਸਫ਼ੇ ਦੇ ਸਰੋਤ ਸ਼ਬਦਕੋਸ਼ ਦੁਆਰਾ ਹਵਾਲਾ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਹਰੇਕ ਆਬਜੈਕਟ ਸਫ਼ੇ ਦੇ ਲੇਆਉਟ ਤੋਂ ਸੁਤੰਤਰ ਆਪਣੇ ਮੂਲ ਮਾਪ, ਰੰਗ ਸਪੇਸ ਅਤੇ ਸਟ੍ਰੀਮ ਫਿਲਟਰ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>/DCTDecode</code>:</strong> ਸਟੈਂਡਰਡ ਜੇਪੀਈਜੀ ਸਟ੍ਰੀਮਜ਼ ਨੂੰ ਬਾਈਟ-ਫਾਰ-ਬਾਈਟ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਗਿਆ <code>.jpg</code> ਜ਼ੀਰੋ ਰੀ-ਇੰਕੋਡਿੰਗ ਨਾਲ ਫਾਈਲ।</li>
+      <li><strong><code>/JPXDecode</code>:</strong> ਆਰਕਾਈਵਲ ਰਸਾਲਿਆਂ ਅਤੇ ਮੈਡੀਕਲ ਇਮੇਜਿੰਗ ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਵਰਤੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਜੇ. ਪੀ. ਈ. ਜੀ. 2000 ਵੇਵਲੈੱਟ ਧਾਰਾਵਾਂ।</li>
+      <li><strong><code>/FlateDecode</code>:</strong> ਲਾਸਲੈੱਸ ਜ਼ਲਿਬ-ਕੰਪਰੈੱਸਡ ਆਰ. ਜੀ. ਬੀ., ਗਰੇਸਕੇਲ, ਜਾਂ ਇੰਡੈਕਸਡ ਬਫਰ, ਪਲੱਸ ਅਲੱਗ <code>/SMask</code> ਅਲਫ਼ਾ ਪਰਤਾਂ</li>
+      <li><strong><code>/CCITTFaxDecode</code> &amp; <code>/JBIG2Decode</code>:</strong> ਸਕੈਨਰਾਂ ਅਤੇ ਓ. ਸੀ. ਆਰ. ਪਾਈਪਲਾਈਨਾਂ ਦੁਆਰਾ ਤਿਆਰ ਕੀਤੇ ਗਏ ਸੰਖੇਪ 1-ਬਿੱਟ ਮੋਨੋਕ੍ਰੋਮ ਬਿਟਮੈਪ।</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਿਉਂਕਿ ਪਲੇਸਮੈਂਟ ਇੱਕ ਤਾਲਮੇਲ ਪਰਿਵਰਤਨ ਮੈਟ੍ਰਿਕਸ ਦੀ ਵਰਤੋਂ ਕਰਦੀ ਹੈ (<code>cm</code>), ਇੱਕ ਚਿੱਤਰ XObject ਅਕਸਰ ਆਪਣੇ ਆਨ-ਪੇਜ ਡਿਸਪਲੇਅ ਬਾਕਸ ਨਾਲੋਂ ਕਿਤੇ ਜ਼ਿਆਦਾ ਪਿਕਸਲ ਸਟੋਰ ਕਰਦਾ ਹੈ। ਕਦਮ-ਦਰ-ਕਦਮ ਐਕਸਟਰੈਕਸ਼ਨ ਕਮਾਂਡਾਂ ਲਈ, ਸਾਡੀ ਗਾਈਡ ਪਡ਼੍ਹੋ <a href="/pa/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</a> ਫਾਈਲਾਂ.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਜਦੋਂ ਤੁਸੀਂ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਸਫ਼ਾ ਪੇਸ਼ ਕਰਦੇ ਹੋ ਤਾਂ ਕੀ ਹੁੰਦਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਪੇਜ ਰੈਂਡਰਿੰਗ ਇੱਕ ਰਾਸਟਰਾਈਜ਼ਰ ਰਾਹੀਂ ਪੂਰੀ ਸਮੱਗਰੀ ਸਟ੍ਰੀਮ ਨੂੰ ਚਲਾਉਂਦੀ ਹੈ-ਜਿਵੇਂ ਕਿ ਪੌਪਲਰ ਸਪਲੈਸ਼, ਐਮਯੂਪੀਡੀਐੱਫ, ਘੋਸਟ ਸਕ੍ਰਿਪਟ, ਜਾਂ ਕਰੋਮ ਪੀਡੀਐੱਫਅਮ। ਇਹ ਵੈਕਟਰ ਬੇਜ਼ੀਅਰ ਕਰਵ, ਫੌਂਟ ਗਲਾਈਫ, ਡਰਾਪ ਸ਼ੈਡੋ, ਕਲਿੱਪਿੰਗ ਮਾਰਗ (<code>W n</code>), ਅਤੇ ਇੱਕ ਫਿਕਸਡ-ਡੀ. ਪੀ. ਆਈ. ਪਿਕਸਲ ਗਰਿੱਡ ਉੱਤੇ ਫੋਟੋਆਂ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ। ਤੁਸੀਂ ਆਬਜੈਕਟ ਨੂੰ ਵੱਖ ਕਰਨ ਅਤੇ ਮੂਲ ਸਰੋਤ ਮਾਪ ਦੀ ਕੀਮਤ ਉੱਤੇ ਸੰਪੂਰਨ ਲੇਆਉਟ ਵਫ਼ਾਦਾਰੀ ਪ੍ਰਾਪਤ ਕਰਦੇ ਹੋ।
+    </p>
+  </section>
+
+  <section id="resolution-dpi-quality-math" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਰੈਜ਼ੋਲੂਸ਼ਨ, ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਪੀ. ਪੀ. ਆਈ. ਅਤੇ ਪੁਨਰ ਸੰਕੁਚਨ ਗਣਿਤ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸਭ ਤੋਂ ਵੱਡੀ ਵਿਹਾਰਕ ਵੰਡ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</strong> ਪਿਕਸਲ ਗਣਿਤ ਵੱਲ ਆਉਂਦਾ ਹੈ। ਗਲਤ ਡੀ. ਪੀ. ਆਈ. ਚੁਣਨਾ ਸਮਝਾਉਂਦਾ ਹੈ <a href="/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">ਡਾਊਨਲੋਡ ਕੀਤੇ ਚਿੱਤਰ ਧੁੰਦਲੇ ਕਿਉਂ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ</a> ਬਰਾਮਦ ਤੋਂ ਬਾਅਦ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਮੂਲ ਪਿਕਸਲ ਮਾਪ ਬਨਾਮ ਟਾਰਗੇਟ ਰਾਸਟਰਾਈਜ਼ੇਸ਼ਨ ਡੀ. ਪੀ. ਆਈ.</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਮੰਨ ਲਓ ਕਿ ਇੱਕ ਕੈਟਾਲਾਗ ਇੱਕ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ <code>2400&times;1800</code> ਇੱਕ ਦੇ ਅੰਦਰ ਫੋਟੋ <code>3.0&times;2.25</code> 8 × 11 ਇੰਚ ਦੇ ਪੰਨੇ ਉੱਤੇ ਇੱਕ ਇੰਚ ਦਾ ਕਾਰਡ-ਇੱਕ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਘਣਤਾ <code>800 PPI</code>ਹਰੇਕ ਢੰਗ ਬਹੁਤ ਵੱਖਰਾ ਨਤੀਜਾ ਦਿੰਦਾ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਇੰਬੈੱਡਡ XObject ਐਕਸਟਰੈਕਸ਼ਨਃ</strong> ਸਹੀ ਠੀਕ ਕਰਦਾ ਹੈ <code>2400&times;1800</code> ਮਾਸਟਰ (4.32 ਐੱਮ. ਪੀ.) ਜ਼ੀਰੋ ਰੀਸੈਂਪਲਿੰਗ ਦੇ ਨਾਲ।</li>
+      <li><strong>150 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਪੇਜ ਰੈਂਡਰਃ</strong> ਇੱਕ ਪੈਦਾ ਕਰਦਾ ਹੈ <code>1275&times;1650</code> ਉਹ ਸਫ਼ਾ ਜਿੱਥੇ ਉਹ 3 ਇੰਚ ਦੀ ਫੋਟੋ ਸੰਕੁਚਿਤ ਹੋ ਜਾਂਦੀ ਹੈ <code>450&times;338</code> ਪਿਕਸਲ (0.15 ਐੱਮ. ਪੀ.)-ਅਸਲ ਵੇਰਵੇ ਦਾ 96 ਪ੍ਰਤੀਸ਼ਤ ਗੁਆ ਰਿਹਾ ਹੈ।</li>
+      <li><strong>300 ਡੀ. ਪੀ. ਆਈ.'ਤੇ ਪੇਜ ਰੈਂਡਰਃ</strong> ਇੱਕ ਪੈਦਾ ਕਰਦਾ ਹੈ <code>2550&times;3300</code> ਸਫ਼ਾ ਜਿੱਥੇ ਕੱਟਿਆ ਹੋਇਆ ਫੋਟੋ ਮਾਪਦਾ ਹੈ <code>900&times;675</code> ਪਿਕਸਲ (0.61 ਐੱਮ. ਪੀ.)-ਅਜੇ ਵੀ ਮੂਲ ਸੰਪਤੀ ਦਾ ਸੱਤਵਾਂ ਹਿੱਸਾ ਹੈ।</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਪੀਡ਼੍ਹੀ ਨੁਕਸਾਨ ਅਤੇ ਆਉਟਪੁੱਟ ਫਾਰਮੈਟ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੱਕ ਕੱਢ ਰਿਹਾ ਹੈ <code>/DCTDecode</code> ਸਟ੍ਰੀਮ ਕਾਪੀਆਂ ਮੂਲ ਜੇਪੀਈਜੀ ਬਲਾਕਾਂ ਨੂੰ ਛੂਹਣ ਤੋਂ ਰੋਕਦੀਆਂ ਹਨ, ਦੂਜੇ ਨੁਕਸਾਨਦੇਹ ਕੁਆਂਟਾਇਜ਼ੇਸ਼ਨ ਪਾਸ ਤੋਂ ਪਰਹੇਜ਼ ਕਰਦੀਆਂ ਹਨ। ਇਸ ਦੇ ਉਲਟ, ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ ਜੇਪੀਈਜੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲਣਾ ਕ੍ਰਿਸਪ ਟੈਕਸਟ ਅਤੇ ਪਤਲੇ ਚਾਰਟ ਗਰਿੱਡਲਾਈਨਾਂ ਦੇ ਦੁਆਲੇ ਰਿੰਗਿੰਗ ਕਲਾਕ੍ਰਿਤੀਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਕਰਦਾ ਹੈ। ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ ਹਮੇਸ਼ਾ ਨੁਕਸਾਨ ਰਹਿਤ ਪੀਐਨਜੀ ਜਾਂ ਵੈਬਪੀ-ਸੀ ਨੂੰ ਨਿਰਯਾਤ ਕਰੋ। <a href="/pa/blog/image-file-formats-explained" style="color: #38bdf8;">ਚਿੱਤਰ ਫਾਇਲ ਫਾਰਮੈਟ ਦੀ ਵਿਆਖਿਆ ਕੀਤੀ ਗਈ</a> ਫਾਰਮੈਟ ਟ੍ਰੇਡਆਫ ਲਈ।
+    </p>
+  </section>
+
+  <section id="when-to-extract-embedded-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕਦੋਂ ਕੱਢਣਾ ਹੈ (ਪੌਪਲਰ ਅਤੇ ਪਾਈਥਨ ਵਰਕਫਲੋ)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੰਬੈੱਡਡ ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਕੱਢੋ ਜਦੋਂ ਵੀ ਤੁਹਾਡਾ ਟੀਚਾ ਇੱਕ ਸਟੈਂਡਅਲੋਨ ਫੋਟੋ, ਮਾਈਕਰੋਸਕੋਪੀ ਪਲੇਟ, ਉਤਪਾਦ ਸ਼ਾਟ, ਜਾਂ ਬਿਨਾਂ ਓਵਰਲੈੱਡ ਵੈਕਟਰ ਲੇਬਲ ਦੇ ਚਿੱਤਰ ਹੋਵੇ। <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">ਨਵੀਂ ਕੁਇਜ਼ ਲਈ ਪੁਰਾਣੀਆਂ ਵਰਕਸ਼ੀਟਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਦੀ ਮੁਡ਼ ਵਰਤੋਂ ਕਰੋ</a> ਐਕਸਓਬਜੈਕਟ ਐਕਸਟਰੈਕਸ਼ਨ'ਤੇ ਭਰੋਸਾ ਕਰੋ ਤਾਂ ਜੋ ਸਾਫ਼ ਚਿੱਤਰ ਬਿਨਾਂ ਕਿਸੇ ਪੇਜ ਦੇ ਹਾਸ਼ੀਏ ਜਾਂ ਪ੍ਰਸ਼ਨ ਸੰਖਿਆ ਦੇ ਡਿਜੀਟਲ ਕੁਇਜ਼ ਵਿੱਚ ਆ ਜਾਣ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਕਦਮ 1: ਪੌਪਲਰ ਨਾਲ ਆਡਿਟ ਸਮੱਗਰੀ <code>pdfimages</code></h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਚਲਾਓ। <code>pdfimages -list</code> ਪਿਕਸਲ ਮਾਪ, ਰੰਗ ਸਪੇਸ, ਇੰਕੋਡਿੰਗ ਅਤੇ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਦਾ ਮੁਆਇਨਾ ਕਰਨ ਲਈ ਪਹਿਲਾਂ <code>x-ppi</code>/<code>y-ppi</code> ਕੱਢਣ ਤੋਂ ਪਹਿਲਾਂ. ਟਰਮੀਨਲ ਟੇਬਲ ਦੇ ਤਿੰਨ ਕਾਲਮਾਂ ਵੱਲ ਪੂਰਾ ਧਿਆਨ ਦਿਓਃ <code>type</code> ਮੁੱਖ ਨੂੰ ਵੱਖਰਾ ਕਰਦਾ ਹੈ <code>image</code> ਸਾਥੀ ਤੋਂ ਧਾਰਾਵਾਂ <code>smask</code> ਪਾਰਦਰਸ਼ਤਾ ਪਰਤਾਂ, <code>enc</code> ਇਹ ਦਰਸਾਉਂਦਾ ਹੈ ਕਿ ਕੀ ਸੰਪਤੀ ਘਾਟੇ ਵਿੱਚ ਹੈ <code>jpeg</code> ਜਾਂ ਨੁਕਸਾਨ ਰਹਿਤ <code>flate</code>, ਅਤੇ <code>ratio</code> ਫਲੈਗ ਭਾਰੀ ਸੰਕੁਚਿਤ ਸਕੈਨਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Inspect every embedded raster XObject
+pdfimages -list datasheet.pdf
+
+# Copy lossless native streams (JPG, JP2, PNG, JBIG2)
+mkdir -p embedded_out
+pdfimages -all datasheet.pdf embedded_out/asset
+
+# Normalize CMYK or indexed palettes into standard sRGB PNGs
+pdfimages -png datasheet.pdf embedded_out/asset_srgb</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜੇਕਰ <code>pdfimages -list</code> ਦਰਜਨਾਂ ਛੋਟੇ 1 × 1 ਜਾਂ 16 × 16 ਦੀ ਰਿਪੋਰਟ ਕਰਦਾ ਹੈ <code>flate</code> ਐਂਟਰੀਆਂ, ਉਹ ਅਸਲ ਫੋਟੋਆਂ ਦੀ ਬਜਾਏ UI ਸਪੇਸਰ ਭਰਨ ਜਾਂ ਗਰੇਡੀਐਂਟ ਮਾਸਕ ਹਨ-ਉਹਨਾਂ ਨੂੰ ਪਾਈਥਨ ਵਿੱਚ ਮਾਪ ਦੁਆਰਾ ਆਪਣੇ ਆਪ ਫਿਲਟਰ ਕਰੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਕਦਮ 2: ਪਾਈਥਨ (ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ.) ਵਿੱਚ ਆਟੋਮੈਟਿਕ ਪ੍ਰਤੀ-ਪੇਜ ਟ੍ਰਾਈਜ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਮਿਸ਼ਰਤ ਰਿਪੋਰਟਾਂ ਅਕਸਰ ਫੋਟੋਆਂ ਨੂੰ ਵੈਕਟਰ ਚਾਰਟ ਨਾਲ ਜੋਡ਼ਦੀਆਂ ਹਨ। ਸਵੈਚਾਲਿਤ ਕਰੋ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</strong> ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਪ੍ਰਤੀ ਪੰਨਾ (<code>fitz</code>):
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+import fitz  # pip install pymupdf
+
+def smart_pdf_extract(pdf_path: str, out_dir: str, render_dpi: int = 300) -&gt; None:
+    out = Path(out_dir)
+    (out / "embedded").mkdir(parents=True, exist_ok=True)
+    (out / "rendered").mkdir(parents=True, exist_ok=True)
+
+    doc = fitz.open(pdf_path)
+    seen_xrefs = set()
+
+    for page_num, page in enumerate(doc, start=1):
+        for img in page.get_images(full=True):
+            xref = img[0]
+            if xref in seen_xrefs:
+                continue
+            seen_xrefs.add(xref)
+            info = doc.extract_image(xref)
+            if info["width"] &gt;= 150 and info["height"] &gt;= 150:
+                (out / "embedded" / f"p{page_num:03d}_{xref}.{info['ext']}").write_bytes(info["image"])
+
+        if len(page.get_drawings()) &gt; 40:
+            pix = page.get_pixmap(dpi=render_dpi, alpha=False)
+            pix.save(out / "rendered" / f"p{page_num:03d}_{render_dpi}dpi.png")
+
+smart_pdf_extract("annual-report.pdf", "./output")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇਹ ਸਕ੍ਰਿਪਟ ਉੱਚ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਨੂੰ ਨਿਰਯਾਤ ਕਰਦੀ ਹੈ <code>embedded/</code> ਵੈਕਟਰ-ਭਾਰੀ ਚਿੱਤਰ ਪੰਨਿਆਂ ਨੂੰ ਰਾਸਟਰਾਇਜ਼ ਕਰਦੇ ਹੋਏ <code>rendered/</code> ਆਪਣੇ ਆਪ 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ।
+    </p>
+  </section>
+
+  <section id="when-to-render-pdf-pages" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਪੀ. ਡੀ. ਐੱਫ. ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਕਦੋਂ ਪੇਸ਼ ਕਰਨਾ ਹੈ (ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਵਰਕਫਲੋ)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਵੀ ਅਰਥ ਵੈਕਟਰ ਜਿਓਮੈਟਰੀ ਜਾਂ ਲੇਅਰਡ ਟੈਕਸਟ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ ਤਾਂ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰੋ। ਮੈਟਪਲੋਟਲੀਬ, ਆਰ, ਜਾਂ ਇਲਸਟਰੇਟਰ ਤੋਂ ਨਿਰਯਾਤ ਕੀਤੇ ਚਾਰਟ ਵਿੱਚ ਜ਼ੀਰੋ ਚਿੱਤਰ XObjects ਹੁੰਦੇ ਹਨ -<code>pdfimages</code> ਉਹਨਾਂ ਲਈ ਕੁਝ ਵੀ ਆਉਟਪੁੱਟ ਨਹੀਂ ਕਰਦਾ। ਬਲੂਪ੍ਰਿੰਟਸ, ਐਨੋਟੇਟਿਡ ਚਿੱਤਰਾਂ ਅਤੇ ਸਲਾਈਡ ਡੈੱਕਾਂ ਨੂੰ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਪੂਰੇ ਰੀਸਟਰਾਈਜ਼ੇਸ਼ਨ ਦੀ ਲੋਡ਼ ਹੁੰਦੀ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਨਾਲ ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਰੈਂਡਰਿੰਗ <code>pdftoppm</code></h3>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># Render pages 3 to 5 as 300 DPI PNGs (ideal for charts and OCR)
+pdftoppm -png -r 300 -f 3 -l 5 technical-spec.pdf ./pages/spec
+
+# Render fine CAD schematics at 600 DPI with cropped page box
+pdftoppm -png -r 600 -cropbox -singlefile -f 7 -l 7 blueprint.pdf ./pages/fig7</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਵਰਤੋਂ <code>300 DPI</code> ਤਿੱਖੇ 8-ਬਿੰਦੂ ਚਾਰਟ ਲੇਬਲ ਅਤੇ ਓ. ਸੀ. ਆਰ. ਸ਼ੁੱਧਤਾ ਲਈ; ਰਿਜ਼ਰਵ <code>600 DPI</code> ਸੰਘਣੇ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰਾਂ ਲਈ, ਕਿਉਂਕਿ ਡੀ. ਪੀ. ਆਈ. ਨੂੰ ਦੁੱਗਣਾ ਕਰਨ ਨਾਲ ਯਾਦਦਾਸ਼ਤ ਦੀ ਵਰਤੋਂ ਚਾਰ ਗੁਣਾ ਹੋ ਜਾਂਦੀ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਬਰਾਊਜ਼ਰ ਦਰਸ਼ਕ, PDF.js ਕੈਨਵਸ ਅਤੇ ਵੈੱਬ ਝਲਕ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਬਰਾਊਜ਼ਰ ਕਰੋਮ ਦੇ ਸੈਂਡਬਾਕਸਡ ਪੀ. ਡੀ. ਐੱਫ. ਆਈ. ਐੱਮ. ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਮੂਲ ਪੀ. ਡੀ. ਐੱਫ. ਨੂੰ ਅਲੱਗ ਕਰਦੇ ਹਨ, ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਨੂੰ ਪਡ਼੍ਹਨ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਹਾਲਾਂਕਿ, ਵੈੱਬ ਪੋਰਟਲ ਮੋਜ਼ੀਲਾ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਨ। <code>pdf.js</code> ਜਾਂ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਬਰੋਸ਼ਰ ਦਰਸ਼ਕ ਖੁਲਾਸਾ ਕਰਦੇ ਹਨ <code>&lt;canvas&gt;</code> ਲੇਅਰ, ਪੇਜ ਪੀ. ਐੱਨ. ਜੀ. ਅਤੇ ਇਨਲਾਈਨ ਐੱਸ. ਵੀ. ਜੀ. ਸਿੱਧੇ ਪੇਜ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਪਲੇਟਫਾਰਮ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਦੇ ਨਾਲ ਵੈੱਬ ਪੂਰਵਦਰਸ਼ਨ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਦੇ ਹਨ, ਤਾਂ ਉਹਨਾਂ ਪੇਸ਼ ਕੀਤੀਆਂ ਗਈਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਤੁਰੰਤ ਕੱਢ ਲਓ। <a href="/pa/" style="color: #38bdf8;">imagedownloader.org ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ</a> ਜਾਂ ਸਾਡੀ ਸਮੀਖਿਆ ਕਰੋ <a href="/pa/image-downloader" style="color: #38bdf8;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਸਮਰੱਥਾ</a>ਪ੍ਰਮਾਣਿਤ ਪੋਰਟਲਾਂ ਲਈ, ਦੀ ਵਰਤੋਂ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ</a> ਪੇਸ਼ ਕੀਤੀਆਂ ਗੈਲਰੀਆਂ ਨੂੰ ਜ਼ਿਪ ਆਰਕਾਈਵਜ਼ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ, ਜਾਂ ਸਾਡੇ ਉੱਤੇ ਬੈਚ ਟੀਅਰ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ ਪੰਨਾ</a>ਕਰੋਮ ਦੇ ਦਰਸ਼ਕ ਦੇ ਅੰਦਰ ਕੱਚੇ ਪੀ. ਡੀ. ਐੱਫ. ਬਾਈਨਰੀਆਂ ਲਈ, ਫਾਇਲ ਨੂੰ ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਰਾਹੀਂ ਸੁਰੱਖਿਅਤ ਕਰੋ ਅਤੇ ਚਲਾਓ। <code>pdfimages</code> ਜਾਂ <code>pdftoppm</code> ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ।
+    </p>
+  </section>
+
+  <section id="side-by-side-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਇੰਬੈੱਡਡ ਐਕਸਟਰੈਕਸ਼ਨ ਬਨਾਮ ਪੇਜ ਰੈਂਡਰਿੰਗ ਤੁਲਨਾ ਸਾਰਣੀ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਤੁਲਨਾ ਕਰੋ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</strong> ਅੱਠ ਉਤਪਾਦਨ ਮਾਪਦੰਡਾਂ ਵਿੱਚਃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ਤਕਨੀਕੀ ਕਾਰਕ</th>
+            <th style="padding: 14px 16px;">ਇੰਬੈੱਡ ਕੀਤਾ ਚਿੱਤਰ ਐਕਸਟਰੈਕਸ਼ਨ</th>
+            <th style="padding: 14px 16px;">ਪੇਸ਼ ਕੀਤਾ ਸਫ਼ਾ ਰੀਸਟਰਾਈਜ਼ੇਸ਼ਨ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪੀ. ਡੀ. ਐੱਫ. ਡਾਟਾ ਪਡ਼੍ਹੋ</td>
+            <td style="padding: 12px 16px;">ਵਿਅਕਤੀਗਤ <code>Image XObject</code> ਸਿਰਫ਼ ਧਾਰਾਵਾਂ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਸਫ਼ਾ ਸਮੱਗਰੀ ਸਟ੍ਰੀਮ (ਟੈਕਸਟ + ਵੈਕਟਰ + ਰਾਸਟਰ)</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਆਉਟਪੁੱਟ ਰੈਜ਼ੋਲੂਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਮੂਲ ਸਟੋਰ ਕੀਤੇ ਪਿਕਸਲ (100% ਅਸਲੀ)</td>
+            <td style="padding: 12px 16px;">ਟੀਚੇ ਵਾਲੇ ਡੀ. ਪੀ. ਆਈ. (150,300,600 ਡੀ. ਪੀ. ਆਈ.) ਦੁਆਰਾ ਨਿਸ਼ਚਿਤ ਕੀਤਾ ਗਿਆ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਸੰਕੁਚਨ ਗੁਣਵੱਤਾ</td>
+            <td style="padding: 12px 16px;">ਜੇਪੀਈਜੀ/ਜੇਪੀ2/ਫਲੈਟ ਉੱਤੇ ਜ਼ੀਰੋ ਪੀਡ਼੍ਹੀ ਦਾ ਨੁਕਸਾਨ</td>
+            <td style="padding: 12px 16px;">ਮੁਡ਼-ਰੀਸਟਰਾਈਜ਼ਡ; ਨੁਕਸਾਨ ਰਹਿਤ ਪੀ. ਐੱਨ. ਜੀ. ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਵੈਕਟਰ ਚਾਰਟ ਅਤੇ CAD</td>
+            <td style="padding: 12px 16px;">ਪੂਰੀ ਤਰ੍ਹਾਂ ਛੱਡਿਆ ਗਿਆ (0 ਫਾਇਲਾਂ ਆਉਟਪੁੱਟ)</td>
+            <td style="padding: 12px 16px;">ਚੁਣੇ ਹੋਏ ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਕੈਪਚਰ ਕੀਤਾ ਗਿਆ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਟੈਕਸਟ ਲੇਬਲ ਅਤੇ ਕਾਲਆਉਟ</td>
+            <td style="padding: 12px 16px;">ਬਾਹਰ ਰੱਖਿਆ ਗਿਆ (ਸਿਰਫ਼ ਨੰਗੀ ਪਿਛੋਕਡ਼ ਫੋਟੋ)</td>
+            <td style="padding: 12px 16px;">ਸਹੀ ਟਾਈਪੋਗ੍ਰਾਫਿਕ ਸਥਿਤੀ ਵਿੱਚ ਸ਼ਾਮਲ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਕਲਿੱਪਿੰਗ ਅਤੇ ਰੋਟੇਸ਼ਨਾਂ</td>
+            <td style="padding: 12px 16px;">ਨਜ਼ਰਅੰਦਾਜ਼ ਕੀਤਾ ਗਿਆ; ਬਿਨਾਂ ਕੱਟੇ ਹੋਏ ਕੱਚੇ ਸੰਪਤੀ ਨੂੰ ਆਉਟਪੁੱਟ ਕਰਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਸਹੀ ਢੰਗ ਨਾਲ ਲਾਗੂ ਕੀਤਾ ਗਿਆ ਜਿਵੇਂ ਕਿ ਦਰਸ਼ਕ ਵਿੱਚ ਵੇਖਿਆ ਗਿਆ ਹੈ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਟਾਇਲਡ ਪੱਟੀਆਂ</td>
+            <td style="padding: 12px 16px;">ਇੱਕ ਦ੍ਰਿਸ਼ ਨੂੰ ਪਤਲੇ ਖਿਤਿਜੀ ਬੈਂਡਾਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਸਾਰੀਆਂ ਪੱਟੀਆਂ ਨੂੰ ਇੱਕ ਨਿਰਵਿਘਨ ਬਿਟਮੈਪ ਵਿੱਚ ਸਿਲਾਈ ਕਰੋ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪ੍ਰਾਇਮਰੀ ਸੀਐੱਲਆਈ ਟੂਲਸ</td>
+            <td style="padding: 12px 16px;"><code>pdfimages -all</code>, ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. <code>extract_image</code></td>
+            <td style="padding: 12px 16px;"><code>pdftoppm -png -r 300</code>, ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. <code>get_pixmap</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-and-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਕਿਨਾਰੇ ਦੇ ਕੇਸਃ ਟਾਇਲਡ ਪੱਟੀਆਂ, ਸਾਫਟ ਮਾਸਕ, ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਅੰਕਡ਼ੇ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸਕੈਨਰਾਂ, ਪ੍ਰਿੰਟ ਦੁਕਾਨਾਂ ਅਤੇ ਸਪ੍ਰੈਡਸ਼ੀਟ ਟੂਲਸ ਤੋਂ ਅਸਲ-ਵਿਸ਼ਵ ਪੀ. ਡੀ. ਐੱਫ. ਚਾਰ ਆਮ ਕਿਨਾਰੇ ਦੇ ਮਾਮਲਿਆਂ ਨੂੰ ਟਰਿੱਗਰ ਕਰਦੇ ਹਨਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਟਾਇਲਡ ਖਿਤਿਜੀ ਚਿੱਤਰ ਪੱਟੀਆਂਃ</strong> ਵਿਰਾਸਤੀ ਪੀ. ਡੀ. ਐੱਫ. ਲੇਖਕ ਵੱਡੀਆਂ ਫੋਟੋਆਂ ਨੂੰ 16 ਜਾਂ 32 ਵਿੱਚ ਕੱਟਦੇ ਹਨ। <code>FlateDecode</code> ਬੈਂਡ. ਇੰਬੈੱਡਡ ਐਕਸਟਰੈਕਸ਼ਨ ਵਰਤੋਂ ਯੋਗ ਟੁਕਡ਼ੇ ਪੈਦਾ ਕਰਦਾ ਹੈ, ਜਦੋਂ ਕਿ 300-ਡੀ. ਪੀ. ਆਈ. ਰੈਂਡਰਿੰਗ ਉਹਨਾਂ ਨੂੰ ਨਿਰਵਿਘਨ ਢੰਗ ਨਾਲ ਸਿਲਾਈ ਕਰਦੀ ਹੈ।</li>
+      <li><strong>ਅਲੱਗ-ਅਲੱਗ <code>SMask</code> ਅਲਫ਼ਾ ਅਤੇ ਉਲਟ CMYK:</strong> ਪ੍ਰਿੰਟ ਪੀ. ਡੀ. ਐੱਫ. ਪਾਰਦਰਸ਼ਤਾ ਨੂੰ ਇੱਕ ਵੱਖਰੇ ਰੂਪ ਵਿੱਚ ਸਟੋਰ ਕਰਦੇ ਹਨ। <code>smask</code> ਸਟ੍ਰੀਮ ਅਤੇ ਇੰਬੈੱਡ <code>DeviceCMYK</code> ਉਲਟ ਡੀਕੋਡ ਐਰੇ ਦੇ ਨਾਲ ਜੇਪੀਈਜੀ. ਪਾਸ ਕਰੋ <code>pdfimages -png</code>, ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਵਿੱਚ ਕੰਪੋਜ਼ਿਟ ਮਾਸਕ, ਜਾਂ ਬਲੈਕ ਬਾਕਸ ਅਤੇ ਨੈਗੇਟਿਵ ਰੰਗਾਂ ਤੋਂ ਬਚਣ ਲਈ ਪੇਜ ਨੂੰ ਪੇਸ਼ ਕਰੋ।</li>
+      <li><strong>ਪਹਿਲਾਂ ਤੋਂ ਘਟਾਇਆ ਨਿਰਯਾਤਃ</strong> ਜੇ ਕੋਈ ਲੇਖਕ 72 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਨਿਰਯਾਤ ਕਰਦਾ ਹੈ, ਤਾਂ ਵਾਧਾ <code>pdftoppm -r</code> 600 ਡੀ. ਪੀ. ਆਈ. ਸਿਰਫ ਧੁੰਦਲੇ ਬਲਾਕਾਂ ਨੂੰ ਵਧਾਉਂਦਾ ਹੈ। ਤਸਦੀਕ ਕਰੋ <code>x-ppi</code> ਵਿੱਚ <code>pdfimages -list</code> ਸਭ ਤੋਂ ਪਹਿਲਾਂ।</li>
+      <li><strong>ਹਾਈਬ੍ਰਿਡ ਅੰਕਡ਼ੇਃ</strong> ਵਿਗਿਆਨਕ ਪਲੇਟਾਂ ਅਕਸਰ ਰਸਟਰ ਮਾਈਕ੍ਰੋਗ੍ਰਾਫ ਉੱਤੇ ਲੇਅਰ ਵੈਕਟਰ ਸਕੇਲ ਬਾਰ ਲਗਾਉਂਦੀਆਂ ਹਨ। ਕੱਚੇ ਨਮੂਨੇ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ XObject ਨੂੰ ਕੱਢੋ, ਜਾਂ ਪ੍ਰਕਾਸ਼ਨ ਦੇ ਅੰਕਡ਼ਿਆਂ ਲਈ ਫਸਲੀ ਖੇਤਰ ਨੂੰ ਪੇਸ਼ ਕਰੋ।</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਪੂਰੇ ਪੰਨਿਆਂ ਦੀ ਬਜਾਏ ਫਸਲਾਂ ਦੀ ਪੇਸ਼ਕਾਰੀ ਵਾਲੇ ਖੇਤਰ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਵਿੱਚ, ਲੰਘ ਰਿਹਾ ਹੈ <code>clip=fitz.Rect(x0, y0, x1, y1)</code> ਵਿੱਚ <code>page.get_pixmap(dpi=400, clip=rect)</code> ਆਲੇ ਦੁਆਲੇ ਦੇ ਹਾਸ਼ੀਏ ਉੱਤੇ ਰੈਮ ਨੂੰ ਬਰਬਾਦ ਕੀਤੇ ਬਿਨਾਂ 400 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਸਿਰਫ ਇੱਕ ਟਾਰਗੇਟ ਚਾਰਟ ਜਾਂ ਹਾਈਬ੍ਰਿਡ ਅੰਕਡ਼ੇ ਨੂੰ ਰਾਸਟਰਾਇਜ਼ ਕਰਦਾ ਹੈ।</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਸ਼ਾਮਲ ਚਿੱਤਰਾਂ ਅਤੇ ਪੇਸ਼ ਕੀਤੇ ਪੰਨਿਆਂ ਵਿੱਚ ਮੁੱਖ ਅੰਤਰ ਕੀ ਹੈ?</summary>
+        <p>ਇੰਬੈੱਡ ਕੀਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਚੇ ਰਾਸਟਰ ਚਿੱਤਰ XObjects ਤੋਂ ਉਹਨਾਂ ਦੇ ਮੂਲ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਕਾਪੀ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਰੈਂਡਰਿੰਗ ਪੰਨੇ ਇੱਕ ਚੁਣੇ ਹੋਏ DPI ਉੱਤੇ ਇੱਕ ਕੰਪੋਜ਼ਿਟ ਬਿਟਮੈਪ ਵਿੱਚ ਇੱਕ ਰਾਸਟਰਾਈਜ਼ਰ, ਫਲੈਟਨਿੰਗ ਟੈਕਸਟ, ਵੈਕਟਰਾਂ, ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਅਤੇ ਫੋਟੋਆਂ ਰਾਹੀਂ ਪੂਰੀ PDF ਸਮੱਗਰੀ ਸਟ੍ਰੀਮ ਨੂੰ ਚਲਾਉਂਦੇ ਹਨ।</p>
+      </details>
+      <details>
+        <summary>ਕਿਹਡ਼ਾ ਤਰੀਕਾ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਦੇ ਅੰਦਰ ਫੋਟੋਆਂ ਲਈ ਉੱਚ ਚਿੱਤਰ ਗੁਣਵੱਤਾ ਦਿੰਦਾ ਹੈ?</summary>
+        <p>ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣਾ ਫੋਟੋਆਂ ਲਈ ਉੱਚ ਗੁਣਵੱਤਾ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਹੀ ਸਟੋਰ ਕੀਤੇ ਪਿਕਸਲ ਮਾਪ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ ਜੇਪੀਈਜੀ ਪੀਡ਼੍ਹੀ ਪੁਨਰ ਸੰਕੁਚਨ ਤੋਂ ਬਚਦਾ ਹੈ। 150 ਜਾਂ 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਪੂਰੇ ਪੰਨੇ ਦੀ ਪੇਸ਼ਕਾਰੀ ਅਕਸਰ ਛੋਟੇ ਲੇਆਉਟ ਬਕਸਿਆਂ ਦੇ ਅੰਦਰ ਰੱਖੀਆਂ ਗਈਆਂ ਵੱਡੀਆਂ ਫੋਟੋਆਂ ਦੇ ਨਮੂਨੇ ਘਟਾਉਂਦੀ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਪੀ. ਡੀ. ਚਿੱਤਰ ਚਾਰਟ ਅਤੇ ਚਿੱਤਰਾਂ ਵਾਲੇ ਪੰਨਿਆਂ ਉੱਤੇ ਜ਼ੀਰੋ ਫਾਈਲਾਂ ਕਿਉਂ ਵਾਪਸ ਕਰਦੇ ਹਨ?</summary>
+        <p>ਬਹੁਤ ਸਾਰੇ ਚਾਰਟ, ਫਲੋਚਾਰਟ ਅਤੇ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰ ਰਾਸਟਰ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਬਜਾਏ ਪੀ. ਡੀ. ਐੱਫ. ਵੈਕਟਰ ਮਾਰਗ ਅਤੇ ਫੌਂਟ ਗਲਾਈਫ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਨ। ਕਿਉਂਕਿ ਪੀ. ਡੀ. ਚਿੱਤਰ ਸਿਰਫ ਇੰਬੈੱਡਡ ਰਾਸਟਰ ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਕੱਢਦੇ ਹਨ, ਇਸ ਲਈ ਤੁਹਾਨੂੰ ਉਹਨਾਂ ਪੰਨਿਆਂ ਨੂੰ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ. ਨਾਲ ਪੇਸ਼ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਉਹਨਾਂ ਨੂੰ ਐੱਸ. ਵੀ. ਜੀ. ਵਿੱਚ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਪੀ. ਡੀ. ਐੱਫ. ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਵਜੋਂ ਪੇਸ਼ ਕਰਨ ਵੇਲੇ ਮੈਨੂੰ ਕਿਸ ਡੀ. ਪੀ. ਆਈ. ਦੀ ਵਰਤੋਂ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ?</summary>
+        <p>ਹਲਕੇ ਭਾਰ ਵਾਲੇ ਸਕ੍ਰੀਨ ਪੂਰਵਦਰਸ਼ਨ ਲਈ 150 ਡੀ. ਪੀ. ਆਈ., ਸਪਸ਼ਟ ਪ੍ਰਕਾਸ਼ਨ ਅੰਕਡ਼ਿਆਂ, ਕੁਇਜ਼ ਚਿੱਤਰਾਂ ਅਤੇ ਓ. ਸੀ. ਆਰ. ਪਾਈਪਲਾਈਨਾਂ ਲਈ 300 ਡੀ. ਪੀ. ਆਈ. ਅਤੇ ਸਿਰਫ ਸੰਘਣੇ ਸੀ. ਏ. ਡੀ. ਯੋਜਨਾਬੰਦੀ ਜਾਂ ਛੋਟੇ ਤਕਨੀਕੀ ਲੇਬਲਾਂ ਲਈ 600 ਡੀ. ਪੀ. ਆਈ. ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਇੰਬੈੱਡਡ ਐਕਸਟਰੈਕਸ਼ਨ ਨੇ ਇੱਕ ਪੀਡੀਐੱਫ ਤਸਵੀਰ ਨੂੰ 20 ਪਤਲੇ ਖਿਤਿਜੀ ਟੁਕਡ਼ਿਆਂ ਵਿੱਚ ਕਿਉਂ ਵੰਡਿਆ?</summary>
+        <p>ਕੁੱਝ ਪੀ. ਡੀ. ਐੱਫ. ਬਰਾਮਦਕਾਰ ਅਤੇ ਸਕੈਨਰ ਡਰਾਈਵਰ ਵੱਡੇ ਚਿੱਤਰਾਂ ਨੂੰ ਖਿਤਿਜੀ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟ ਬੈਂਡਾਂ ਵਿੱਚ ਟਾਈਪ ਕਰਦੇ ਹਨ ਤਾਂ ਜੋ ਯਾਦਦਾਸ਼ਤ ਨੂੰ ਬਚਾਇਆ ਜਾ ਸਕੇ। 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਪੇਜ ਜਾਂ ਬਾਉਂਡਿੰਗ ਬਾਕਸ ਨੂੰ ਪੇਸ਼ ਕਰਨਾ ਉਹਨਾਂ ਪੱਟੀਆਂ ਨੂੰ ਇੱਕ ਨਿਰਵਿਘਨ ਚਿੱਤਰ ਵਿੱਚ ਵਾਪਸ ਜੋਡ਼ਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਸਿੱਧੇ ਕਰੋਮ ਦੇ ਪੀਡੀਐੱਫ ਦਰਸ਼ਕ ਤੋਂ ਕੱਢ ਸਕਦੇ ਹਨ?</summary>
+        <p>ਨਹੀਂ. ਕਰੋਮ ਅਤੇ ਐਜ ਇੱਕ ਸੈਂਡਬਾਕਸਡ ਪੀ. ਡੀ. ਐੱਫ. ਆਈ. ਐੱਮ. ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਪੀ. ਡੀ. ਐੱਫ. ਪੇਸ਼ ਕਰਦੇ ਹਨ ਜੋ ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਜਾਂਚ ਕਰਨ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਐਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ ਪੂਰਵਦਰਸ਼ਨ ਅਤੇ PDF.js ਗੈਲਰੀਆਂ ਉੱਤੇ imagedownloader.org ਜਾਂ ਸਾਡੇ ਕਰੋਮ ਅਤੇ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ, ਜਾਂ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਕੱਚੀਆਂ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

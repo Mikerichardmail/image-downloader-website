@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਪੂਰੇ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ। imagedownloader.org</title>
+  <meta name="description" content="ਜ਼ਿਪ ਅਨਜ਼ਿਪ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟਾਂ, ਜਾਂ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵਰਡ (. docx &amp;. doc) ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਮੂਲ ਗੁਣਵੱਤਾ ਨਾਲ ਕੱਢਣਾ ਸਿੱਖੋ। ਅੱਜ ਹੀ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਡਾਊਨਲੋਡ ਕਰੋ।" />
+  <meta name="keywords" content="ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਂਦੇ ਹਨ, ਡੌਕਐਕਸ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਂਦੇ ਹਨ, ਸ਼ਬਦ ਦਸਤਾਵੇਜ਼ ਤੋਂ ਸਾਰੇ ਚਿੱਤਰ ਕਿਵੇਂ ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ, ਵਰਡ ਮੀਡੀਆ ਫੋਲਡਰ ਜ਼ਿਪ, ਡੌਕ ਫਾਈਲ ਤੋਂ ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/how-to-extract-images-from-word" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਪੂਰੇ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ" />
+  <meta property="og:description" content="ਜ਼ਿਪ ਅਨਜ਼ਿਪ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟਾਂ, ਜਾਂ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵਰਡ (. docx &amp;. doc) ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਮੂਲ ਗੁਣਵੱਤਾ ਨਾਲ ਕੱਢਣਾ ਸਿੱਖੋ। ਅੱਜ ਹੀ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਡਾਊਨਲੋਡ ਕਰੋ।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-images-from-word.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/how-to-extract-images-from-word" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਪੂਰੇ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ" />
+  <meta name="twitter:description" content="ਜ਼ਿਪ ਅਨਜ਼ਿਪ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟਾਂ, ਜਾਂ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵਰਡ (. docx &amp;. doc) ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਮੂਲ ਗੁਣਵੱਤਾ ਨਾਲ ਕੱਢਣਾ ਸਿੱਖੋ। ਅੱਜ ਹੀ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਡਾਊਨਲੋਡ ਕਰੋ।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-images-from-word.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕੱਢੋ",
+        "item": "https://imagedownloader.org/blog/how-to-extract-images-from-word"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਪੂਰੇ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ",
+    "description": "ਜ਼ਿਪ ਅਨਜ਼ਿਪ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟਾਂ, ਜਾਂ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵਰਡ (. docx &. doc) ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਮੂਲ ਗੁਣਵੱਤਾ ਨਾਲ ਕੱਢਣਾ ਸਿੱਖੋ। ਅੱਜ ਹੀ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "image": "https://imagedownloader.org/og/how-to-extract-images-from-word.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਪੂਰੇ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ",
+    "description": "ਜ਼ਿਪ ਅਨਜ਼ਿਪ, ਪਾਈਥਨ ਸਕ੍ਰਿਪਟਾਂ, ਜਾਂ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵਰਡ (. docx &. doc) ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਮੂਲ ਗੁਣਵੱਤਾ ਨਾਲ ਕੱਢਣਾ ਸਿੱਖੋ। ਅੱਜ ਹੀ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਸ਼ਬਦ ਦਸਤਾਵੇਜ਼ ਦੀ ਇੱਕ ਕਾਪੀ ਉੱਤੇ ਕੰਮ ਕਰੋ",
+        "text": "ਇਸ ਦੇ ਡੱਬੇ ਦੀ ਜਾਂਚ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ. docx,. docm, ਜਾਂ. dotx ਫਾਇਲ ਨੂੰ ਡੁਪਲੀਕੇਟ ਕਰੋ। ਜੇ ਤੁਹਾਡੇ ਕੋਲ ਇੱਕ ਵਿਰਾਸਤੀ ਬਾਈਨਰੀ. doc ਫਾਈਲ ਹੈ, ਤਾਂ ਇਸ ਨੂੰ. docx ਵਿੱਚ ਪਹਿਲਾਂ ਵਰਡ ਵਿੱਚ ਜਾਂ ਲਿਬਰ ਆਫਿਸ ਹੈੱਡਲੈੱਸ ਨਾਲ ਬਦਲੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਸ਼ਬਦ/ਮੀਡੀਆ/ਤੱਕ ਪਹੁੰਚ ਲਈ ਓ. ਓ. ਐਕਸ. ਐੱਮ. ਐੱਲ. ਕੰਟੇਨਰ ਨੂੰ ਖੋਲ੍ਹੋ।",
+        "text": "ਕਾਪੀ ਕੀਤੇ. docx ਐਕਸਟੈਂਸ਼ਨ ਦਾ ਨਾਮ ਬਦਲ ਕੇ. ਜ਼ਿਪ ਰੱਖੋ (ਜਾਂ ਮੈਕੋਸ/ਲੀਨਕਸ ਉੱਤੇ ਜ਼ਿਪ ਨਾ ਚਲਾਓ ਜਾਂ ਪਾਵਰਸ਼ੇਲ ਵਿੱਚ ਐਕਸਪੈਂਡ-ਆਰਕਾਈਵ ਚਲਾਓ) ਅਤੇ ਸਾਰੇ ਇੰਬੈੱਡਡ ਪੀ. ਐੱਨ. ਜੀ., ਜੇ. ਪੀ. ਈ. ਜੀ., ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਈ. ਐੱਮ. ਐੱਫ. ਫਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਲਈ ਅੰਦਰੂਨੀ ਸ਼ਬਦ/ਮੀਡੀਆ/ਡਾਇਰੈਕਟਰੀ ਖੋਲ੍ਹੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਬੈਚ ਵਰਕਫਲੋ ਵਿੱਚ ਆਰਡਰ ਅਤੇ ਕਟੌਤੀ ਸੰਪਤੀਆਂ",
+        "text": "ਮਲਟੀ-ਡੌਕੂਮੈਂਟ ਪਾਈਪਲਾਈਨਾਂ ਲਈ, ਇੱਕ ਪਾਈਥਨ ਸਕ੍ਰਿਪਟ ਚਲਾਓ ਜੋ ਵਰਡ/_ ਰਿਲੇਸ/ਡੌਕੂਮੈਂਟ. ਐਕਸਐੱਮਐੱਲ. ਰਿਲੇਸ ਅਤੇ ਵਰਡ/ਡੌਕੂਮੈਂਟ. ਐਕਸਐੱਮਐੱਲ ਨੂੰ ਪਾਰਸ ਕਰਦੀ ਹੈ ਤਾਂ ਜੋ ਕੱਢੀਆਂ ਗਈਆਂ ਫਾਈਲਾਂ ਡੌਕੂਮੈਂਟ ਆਰਡਰ ਰੱਖ ਸਕਣ ਅਤੇ ਵਾਰ-ਵਾਰ ਸਿਰਲੇਖ ਲੋਗੋ ਨੂੰ ਐੱਸਐੱਚਏ-256 ਹੈਸ਼ ਦੁਆਰਾ ਕੱਟਿਆ ਜਾ ਸਕੇ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ਵੈਕਟਰ ਈ. ਐੱਮ. ਐੱਫ./ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ. ਗਰਾਫਿਕਸ ਅਤੇ ਵੈੱਬ ਝਲਕਾਂ ਨੂੰ ਬਦਲੋ",
+        "text": "ਇੰਕਸਕੈਪ ਸੀ. ਐੱਲ. ਆਈ. ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕੱਢੀਆਂ ਗਈਆਂ. ਈ. ਐੱਮ. ਐੱਫ. ਜਾਂ. ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ. ਚਾਰਟ ਫਾਈਲਾਂ ਨੂੰ ਐੱਸ. ਵੀ. ਜੀ. ਜਾਂ 300-ਡੀ. ਪੀ. ਆਈ. ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਬਦਲੋ, ਜਾਂ ਸਿਰਫ਼-ਦੇਖਣ ਵਾਲੇ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਪੇਜਾਂ ਤੋਂ ਕੱਢਣ ਵੇਲੇ imagedownloader.org ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵਰਡ ਦਸਤਾਵੇਜ਼ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਆਪਣੀ. docx ਫਾਇਲ ਨੂੰ ਕਾਪੀ ਕਰੋ,. docx ਤੋਂ. zip ਤੱਕ ਐਕਸਟੈਂਸ਼ਨ ਦਾ ਨਾਮ ਬਦਲੋ (ਜਾਂ ਜ਼ਿਪ ਹਟਾਓ), ਅਤੇ ਸ਼ਬਦ/ਮੀਡੀਆ/ਡਾਇਰੈਕਟਰੀ ਨੂੰ ਕੱਢੋ। ਹਰ ਇੰਬੈੱਡਡ PNG, ਜੇਪੀਈਜੀ, SVG, ਅਤੇ ਈਐਮਐਫ ਫਾਈਲ ਨੂੰ ਸਹੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਸੇਵ ਐਜ਼ ਪਿਕਚਰ ਇਨ ਵਰਡ ਜ਼ਿਪ ਵਿਧੀ ਨਾਲੋਂ ਘੱਟ ਗੁਣਵੱਤਾ ਕਿਉਂ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੱਕ ਚਿੱਤਰ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਨ ਅਤੇ'ਸੇਵ ਐਜ਼ ਪਿਕਚਰ'ਦੀ ਚੋਣ ਕਰਨ ਨਾਲ ਅਕਸਰ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਕ੍ਰੌਪਡ ਜਾਂ ਡਿਸਪਲੇ-ਸਕੇਲਡ ਕਾਪੀ ਇੱਕ ਫਾਈਲ ਬਰਾਮਦ ਹੁੰਦੀ ਹੈ।. docx ਅਕਾਇਵ ਤੋਂ ਸ਼ਬਦ/ਮੀਡੀਆ/ਕੱਢਣਾ ਸਾਰੇ ਅਸਲ ਅਣ-ਕ੍ਰੌਪਡ ਰਾਸਟਰ ਸਟ੍ਰੀਮਜ਼ ਨੂੰ ਥੋਕ ਵਿੱਚ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਮੈਂ ਜ਼ਿਪ ਰੀਨੇਮ ਟ੍ਰਿਕ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪੁਰਾਣੀ. doc ਫਾਇਲ ਤੋਂ ਚਿੱਤਰ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਨਹੀਂ. ਲੀਗੇਸੀ. ਡੌਕ ਫਾਇਲਾਂ ਇੱਕ ਓਪਨਐਕਸਐੱਮਐੱਲ ਜ਼ਿਪ ਕੰਟੇਨਰ ਦੀ ਬਜਾਏ ਇੱਕ ਬਾਈਨਰੀ ਓਐੱਲਈ2 ਫਾਰਮੈਟ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ। ਵਰਡ ਵਿੱਚ ਜਾਂ ਲਿਬਰ ਆਫਿਸ (ਸੋਫ਼ਿਸ-- ਹੈਡਲੈੱਸ-- ਕਨਵਰਟ-ਟੂ ਡੌਕਐਕਸ file.doc) ਰਾਹੀਂ ਪਹਿਲਾਂ. ਡੌਕ ਨੂੰ. ਡੌਕਐਕਸ ਵਿੱਚ ਬਦਲੋ, ਫਿਰ ਵਰਡ/ਮੀਡੀਆ/ਐਕਸਟਰੈਕਟ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੁਝ ਕੱਢੇ ਗਏ ਵਰਡ ਚਿੱਤਰਾਂ ਨੂੰ. ਈ. ਐੱਮ. ਐੱਫ. ਜਾਂ. ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ. ਫਾਈਲਾਂ ਵਜੋਂ ਕਿਉਂ ਸੁਰੱਖਿਅਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਵਰਡ ਸਟੋਰਾਂ ਨੇ ਐਕਸਲ ਚਾਰਟ, ਸਮਾਰਟ ਆਰਟ, ਇਕੁਏਸ਼ਨ ਗਰਾਫਿਕਸ ਅਤੇ ਪੁਰਾਣੇ ਵੈਕਟਰ ਕਲਿੱਪ ਆਰਟ ਨੂੰ ਵਿੰਡੋਜ਼ ਮੈਟਾਫਾਈਲਾਂ (. ਈ. ਐੱਮ. ਐੱਫ. ਜਾਂ. ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ.) ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸਟ ਕੀਤਾ ਹੈ। ਇੰਕਸਕੇਪ ਸੀ. ਐੱਲ. ਆਈ. ਜਾਂ ਲਿਬਰ ਆਫਿਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਸਾਫ਼-ਸੁਥਰੇ ਤਰੀਕੇ ਨਾਲ ਐੱਸ. ਵੀ. ਜੀ. ਜਾਂ 300-ਡੀ. ਪੀ. ਆਈ. ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਬਦਲੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਵਿੱਚ ਸਿਰਫ਼-ਵੇਖਣ ਵਾਲੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਜਦੋਂ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਵਿੱਚ ਸਥਾਨਕ ਡਾਉਨਲੋਡ ਨੂੰ ਅਯੋਗ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਦਸਤਾਵੇਜ਼ ਨੂੰ ਖੋਲ੍ਹੋ ਅਤੇ ਪੇਸ਼ ਕੀਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕੈਨ ਕਰਨ, UI ਆਈਕਾਨ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਇੱਕ ਜ਼ਿਪ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ imagedownloader.org ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੇਰੀ. docx ਫਾਇਲ ਵਿੱਚ ਸ਼ਬਦ/ਮੀਡੀਆ ਫੋਲਡਰ ਗੁੰਮ ਜਾਂ ਖਾਲੀ ਕਿਉਂ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਜਾਂ ਤਾਂ ਡੌਕੂਮੈਂਟ ਵਿੱਚ ਸਿਰਫ਼ ਮੂਲ ਵਰਡ ਵੈਕਟਰ ਆਕਾਰ ਅਤੇ ਟੈਕਸਟ ਬਾਕਸ ਹੁੰਦੇ ਹਨ, ਜਾਂ ਚਿੱਤਰ ਇੰਬੈੱਡ ਕਰਨ ਦੀ ਬਜਾਏ ਬਾਹਰੀ ਤੌਰ ਉੱਤੇ ਜੁਡ਼ੇ ਹੁੰਦੇ ਹਨ। ਰਿਮੋਟ ਚਿੱਤਰ ਯੂਆਰਐੱਲ ਲੱਭਣ ਲਈ ਟਾਰਗੇਟਮੋਡ = \"ਬਾਹਰੀ\" ਲਈ ਵਰਡ/_ ਰਿਲੇਸ/ਡੌਕੂਮੈਂਟ. ਐਕਸਐੱਮਐੱਲ. ਰਿਲੇਸ ਦੀ ਖੋਜ ਕਰੋ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-extract-images-from-word" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-extract-images-from-word" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/pa/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-extract-images-from-word" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-extract-images-from-word" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-extract-images-from-word" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-extract-images-from-word" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-extract-images-from-word" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-extract-images-from-word" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-extract-images-from-word" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-extract-images-from-word" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਡੌਕੂਮੈਂਟ ਐਕਸਟਰੈਕਸ਼ਨ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ ਵਰਡ ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਸਭ ਤੋਂ ਤੇਜ਼, ਉੱਚ-ਗੁਣਵੱਤਾ ਵਾਲਾ ਤਰੀਕਾ <strong>ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> (<code>.docx</code>) ਦਸਤਾਵੇਜ਼ ਨੂੰ ਜ਼ਿਪ ਅਕਾਇਵ ਦੇ ਰੂਪ ਵਿੱਚ ਖੋਲ ਰਿਹਾ ਹੈ ਨਾ ਕਿ ਵਿਅਕਤੀਗਤ ਤਸਵੀਰਾਂ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰ ਰਿਹਾ ਹੈ। ਫਾਈਲ ਨੂੰ ਡੁਪਲੀਕੇਟ ਕਰੋ, ਬਦਲੋ <code>.docx</code> ਨੂੰ <code>.zip</code> (ਜਾਂ ਚਲਾਓ <code>unzip doc.docx "word/media/*"</code>), ਅਤੇ ਕਾਪੀ ਕਰੋ <code>word/media/</code> ਫੋਲਡਰ. ਵਿਰਾਸਤ ਲਈ <code>.doc</code> ਫਾਇਲਾਂ ਨੂੰ ਇਸ ਵਿੱਚ ਬਦਲੋ <code>.docx</code> ਪਹਿਲਾਂ; ਸਿਰਫ਼-ਵੇਖਣ ਲਈ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਪੇਜਾਂ ਲਈ, ਵਰਤੋਂ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-word-stores-images" style="color: #06b6d4; text-decoration: none;">1. ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਵਰਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸਟੋਰ ਕਰਦਾ ਹੈ (. docx ਬਨਾਮ. doc ਅਤੇ ਸੰਕੁਚਨ)</a></li>
+      <li><a href="#zip-extraction-workflow" style="color: #06b6d4; text-decoration: none;">2. ਜ਼ਿਪ ਵਿਧੀ (ਵਿੰਡੋਜ਼, ਮੈਕ ਅਤੇ ਲੀਨਕਸ) ਰਾਹੀਂ ਵਰਡ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ।</a></li>
+      <li><a href="#browser-and-htm-workflows" style="color: #06b6d4; text-decoration: none;">3. ਵਰਡ ਔਨਲਾਈਨ, ਸ਼ੇਅਰਪੁਆਇੰਟ ਅਤੇ "ਵੈੱਬ ਪੇਜ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲੋ" ਕਾਰਜ ਪ੍ਰਵਾਹ</a></li>
+      <li><a href="#cli-and-python-automation" style="color: #06b6d4; text-decoration: none;">4. ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਪਾਈਥਨ ਨਾਲ ਬੈਚ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਡੌਕੂਮੈਂਟ-ਆਰਡਰ ਨਾਮਕਰਨ</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">5. ਸ਼ਬਦ ਚਿੱਤਰ ਕੱਢਣ ਦੇ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. ਈ. ਐੱਮ. ਐੱਫ. ਵੈਕਟਰਾਂ, ਕ੍ਰੌਪਡ ਫੋਟੋਆਂ, ਵਿਰਸੇ. ਡੌਕ ਅਤੇ ਲਿੰਕਡ ਮੀਡੀਆ ਦੀ ਸਮੱਸਿਆ ਦਾ ਹੱਲ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="how-word-stores-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਵਰਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸਟੋਰ ਕਰਦਾ ਹੈ (. docx ਬਨਾਮ. doc ਅਤੇ ਸੰਕੁਚਨ)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਦੇਖ ਰਹੇ ਹਨ <strong>ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> ਇੱਕ ਫੋਟੋ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਕੇ ਅਤੇ ਚੁੱਕ ਕੇ ਸ਼ੁਰੂ ਕਰੋ <em>ਚਿੱਤਰ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲੋ</em>, ਜਾਂ ਇੱਕ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣਾ। ਦੋਵੇਂ ਸ਼ਾਰਟਕੱਟ ਰੈਜ਼ੋਲੂਸ਼ਨ ਨੂੰ ਡੀਗਰੇਡ ਕਰਦੇ ਹਨ ਜਾਂ ਮਲਟੀ-ਚੈਪਟਰ ਰਿਪੋਰਟਾਂ ਅਤੇ ਤਕਨੀਕੀ ਮੈਨੂਅਲ ਉੱਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਟਾਲ ਕਰਦੇ ਹਨ। ਇਹ ਜਾਣਨਾ ਕਿ ਵਰਡ ਪੈਕੇਜਾਂ ਦੀਆਂ ਸੰਪਤੀਆਂ ਇਹ ਦੱਸਦੀਆਂ ਹਨ ਕਿ ਸਿੱਧੇ ਕੰਟੇਨਰ ਐਕਸਟਰੈਕਸ਼ਨ ਦੀ ਜਿੱਤ ਕਿਉਂ ਹੁੰਦੀ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਆਫਿਸ 2007 ਤੋਂ, ਆਧੁਨਿਕ ਵਰਡ ਫਾਇਲਾਂ (<code>.docx</code>, <code>.docm</code>, <code>.dotx</code>) ਦੀ ਪਾਲਣਾ ਕਰੋ <strong>ਈ. ਸੀ. ਐੱਮ. ਏ.-376 ਓਪਨਐਕਸ. ਐੱਮ. ਐੱਲ.</strong> ਸਟੈਂਡਰਡ-ਹਰ ਫਾਈਲ ਇੱਕ ਪੀ. ਕੇ. ਜ਼ੈੱਡ. ਆਈ. ਪੀ. ਅਕਾਇਵ ਹੈ ਜਿਸ ਵਿੱਚ ਐਕਸ. ਐੱਮ. ਐੱਲ. ਲੇਆਉਟ ਟਰੀਜ਼ ਅਤੇ ਇੱਕ ਬਾਈਨਰੀ ਮੀਡੀਆ ਡਾਇਰੈਕਟਰੀ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>word/media/</code>:</strong> ਇੰਬੈੱਡਡ ਫੋਟੋਆਂ, ਆਈਕਾਨ, ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਵੈਕਟਰ ਮੈਟਾਫਾਈਲਾਂ (<code>.emf</code> / <code>.wmf</code>) ਇੱਕਲੇ ਫਾਇਲ ਦੇ ਰੂਪ ਵਿੱਚ।</li>
+      <li><strong><code>word/_rels/document.xml.rels</code>:</strong> ਨਕਸ਼ੇ ਸਬੰਧ ਆਈ. ਡੀ. (ਜਿਵੇਂ ਕਿ <code>rId7</code>) ਫਾਇਲਾਂ ਵਿੱਚ <code>media/</code> ਜਾਂ ਬਾਹਰੀ ਯੂ. ਆਰ. ਐੱਲ.। ਸਿਰਲੇਖ ਅਤੇ ਫੁੱਟਰ ਸਮਾਨਾਂਤਰ ਵਰਤਦੇ ਹਨ। <code>header1.xml.rels</code> ਫਾਈਲਾਂ.</li>
+      <li><strong><code>word/document.xml</code>:</strong> ਦੁਆਰਾ ਚਿੱਤਰ ਰੱਖੋ <code>&lt;a:blip r:embed="rId7"/&gt;</code> ਨੋਡ, ਈ. ਐੱਮ. ਯੂ. ਵਿੱਚ ਡਿਸਪਲੇਅ ਅਕਾਰ (914,400 ਪ੍ਰਤੀ ਇੰਚ), ਅਤੇ ਗੈਰ-ਵਿਨਾਸ਼ਕਾਰੀ ਫਸਲ ਆਫਸੈੱਟ (<code>&lt;a:srcRect/&gt;</code>).</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਦੋ ਸ਼ਬਦ ਨਿਯਮ ਅੰਦਰ ਰੈਜ਼ੋਲੂਸ਼ਨ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਦੇ ਹਨ <code>word/media/</code>ਸਭ ਤੋਂ ਪਹਿਲਾਂ, ਹੇਠ <em>ਫਾਇਲ → ਵਿਕਲਪ → ਉੱਨਤ → ਚਿੱਤਰ ਦਾ ਆਕਾਰ ਅਤੇ ਗੁਣਵੱਤਾ</em>, ਸੁਰੱਖਿਅਤ ਕਰਨ ਉੱਤੇ ਵਰਡ 220 ਪੀਪੀਆਈ ਸੰਕੁਚਨ ਲਈ ਡਿਫਾਲਟ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਤੱਕ <em>ਫਾਇਲ ਵਿੱਚ ਚਿੱਤਰਾਂ ਨੂੰ ਸੰਕੁਚਿਤ ਨਾ ਕਰੋ</em> ਚੈੱਕ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਦੂਜਾ, ਵਰਡ ਫਸਲਾਂ ਨੂੰ ਗੈਰ-ਵਿਨਾਸ਼ਕਾਰੀ ਰੱਖਦਾ ਹੈ ਜਦੋਂ ਤੱਕ ਫਸਲ ਵਾਲੇ ਖੇਤਰਾਂ ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾਂਦਾਃ ਲੇਆਉਟ ਵਿੱਚ ਕੱਟਿਆ ਗਿਆ ਇੱਕ 4000 × 3000 ਫੋਟੋ ਅਜੇ ਵੀ ਬਿਨਾਂ ਕੱਟੇ ਬੈਠਾ ਹੈ। <code>word/media/</code>, ਜਿਵੇਂ ਕਿ ਪੈਕਿੰਗ ਵਿਵਹਾਰ ਵਿੱਚ <a href="/pa/blog/how-to-extract-original-images-from-powerpoint" style="color: #38bdf8;">ਪਾਵਰਪੁਆਇੰਟ ਤੋਂ ਅਸਲੀ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</a>ਇਸ ਦੇ ਉਲਟ, ਵਿਰਾਸਤੀ ਸ਼ਬਦ 97-2003 <code>.doc</code> ਫਾਈਲਾਂ ਬਾਈਨਰੀ OLE2 ਸਟੋਰੇਜ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਇਸ ਵਿੱਚ ਬਦਲਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ <code>.docx</code> ਛੱਡਣ ਤੋਂ ਪਹਿਲਾਂ।
+    </p>
+  </section>
+
+  <section id="zip-extraction-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਜ਼ਿਪ ਵਿਧੀ (ਵਿੰਡੋਜ਼, ਮੈਕ ਅਤੇ ਲੀਨਕਸ) ਰਾਹੀਂ ਵਰਡ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਐਕਸਟਰੈਕਟ ਕਰਨ ਲਈ ਤੁਹਾਨੂੰ ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਵਰਡ ਇੰਸਟਾਲ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ ਹੈ। <code>word/media/</code>ਸਟੈਂਡਰਡ ਜ਼ਿਪ ਟੂਲਸ ਵਾਲਾ ਕੋਈ ਵੀ ਓ. ਐੱਸ. ਹਰੇਕ ਇੰਬੈੱਡਡ ਸੰਪਤੀ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਖੋਲਦਾ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ ਏਃ ਵਿੰਡੋਜ਼ ਫਾਈਲ ਐਕਸਪਲੋਰਰ ਅਤੇ ਪਾਵਰਸ਼ੇਲ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਇੱਕ ਕਾਪੀ ਉੱਤੇ ਕੰਮ ਕਰੋ ਤਾਂ ਜੋ ਤੁਹਾਡਾ ਸਰੋਤ ਦਸਤਾਵੇਜ਼ ਬਰਕਰਾਰ ਰਹੇ। <em>ਫਾਇਲ ਨਾਂ ਐਕਸਟੈਂਸ਼ਨ</em> ਐਕਸਪਲੋਰਰ ਵਿੱਚ, ਨਾਮ ਬਦਲੋ <code>report-copy.docx</code> ਨੂੰ <code>report-copy.zip</code>, ਖੋਲ੍ਹੋ <code>word\media</code>, ਅਤੇ ਸਾਰੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਕਾਪੀ ਕਰੋ-ਜਾਂ ਇਸ ਪਾਵਰਸ਼ੇਲ ਸਨਿੱਪਟ ਨੂੰ ਬਿਨਾਂ ਹੱਥੀਂ ਨਾਮ ਬਦਲੇ ਚਲਾਓਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>Copy-Item ".\annual-report.docx" ".\temp-doc.zip"
+Expand-Archive ".\temp-doc.zip" -DestinationPath ".\temp-unpacked" -Force
+New-Item -ItemType Directory -Path ".\extracted-images" -Force | Out-Null
+Copy-Item ".\temp-unpacked\word\media\*" ".\extracted-images\"
+Remove-Item ".\temp-doc.zip", ".\temp-unpacked" -Recurse -Force</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ ਬੀਃ ਮੈਕੋਸ ਅਤੇ ਲੀਨਕਸ ਟਰਮੀਨਲ (ਜ਼ੀਰੋ ਨਾਮ ਬਦਲਣ ਦੀ ਜ਼ਰੂਰਤ ਹੈ)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਮੈਕੋਸ ਅਤੇ ਲੀਨਕਸ ਉੱਤੇ, <code>unzip</code> ਐਕਸਟੈਂਸ਼ਨ, ਖਿੱਚਣ ਦੀ ਪਰਵਾਹ ਕੀਤੇ ਬਿਨਾਂ ਜ਼ਿਪ ਸਿਰਲੇਖ ਪਡ਼੍ਹਦਾ ਹੈ <code>word/media/*</code> ਮੂਲ ਤੋਂ ਸਿੱਧਾ <code>.docx</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>unzip -l proposal.docx "word/media/*"
+mkdir -p ./word_assets
+unzip -j -o proposal.docx "word/media/*" -d ./word_assets</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਪਾਸਿੰਗ <code>-j</code> ਫੋਲਡਰ ਨੂੰ ਇਸ ਵਿੱਚ ਫਲੈਟ ਕਰਦਾ ਹੈ <code>./word_assets</code> ਜੇ. ਪੀ. ਈ. ਜੀ., ਪੀ. ਐੱਨ. ਜੀ., ਐੱਸ. ਵੀ. ਜੀ. ਅਤੇ ਈ. ਐੱਮ. ਐੱਫ. ਦੀ ਬਿੱਟ-ਫਾਰ-ਬਿੱਟ ਨਕਲ ਕਰਦੇ ਹੋਏ, ਐੱਕਸ. ਆਈ. ਐੱਫ. ਮੈਟਾਡੇਟਾ, ਆਈ. ਸੀ. ਸੀ. ਰੰਗ ਪ੍ਰੋਫਾਈਲਾਂ ਅਤੇ ਅਲਫ਼ਾ ਪਾਰਦਰਸ਼ਤਾ ਨੂੰ ਬਰਕਰਾਰ ਰੱਖਦੇ ਹੋਏ।
+    </p>
+  </section>
+
+  <section id="browser-and-htm-workflows" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਵਰਡ ਔਨਲਾਈਨ, ਸ਼ੇਅਰਪੁਆਇੰਟ ਅਤੇ "ਵੈੱਬ ਪੇਜ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲੋ" ਕਾਰਜ ਪ੍ਰਵਾਹ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਈ ਵਾਰ ਤੁਹਾਡੇ ਕੋਲ ਸਿਰਫ ਬਰਾਊਜ਼ਰ ਪਹੁੰਚ ਹੁੰਦੀ ਹੈ-ਜਿਵੇਂ ਕਿ ਸਿਰਫ-ਵੇਖਣ ਵਾਲੇ ਸ਼ੇਅਰਪੁਆਇੰਟ ਲਿੰਕ ਜਾਂ ਵਰਡ ਔਨਲਾਈਨ ਪੂਰਵਦਰਸ਼ਨ ਜਿੱਥੇ ਫਾਈਲ ਡਾਊਨਲੋਡ ਬਲੌਕ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਰਡ ਔਨਲਾਈਨ, ਸ਼ੇਅਰਪੁਆਇੰਟ ਅਤੇ ਵੈੱਬ ਡੌਕੂਮੈਂਟ ਦਰਸ਼ਕ ਤੋਂ ਐਕਸਟਰੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਬਰਾਊਜ਼ਰ-ਅਧਾਰਤ ਦਸਤਾਵੇਜ਼ ਦਰਸ਼ਕ ਪੰਨਿਆਂ ਨੂੰ ਡੀ. ਓ. ਐੱਮ. ਵਜੋਂ ਪੇਸ਼ ਕਰਦੇ ਹਨ <code>&lt;img&gt;</code> ਟੈਗ, ਬੈਕਗਰਾਊਂਡ ਸਪ੍ਰਾਈਟਸ, ਜਾਂ ਲਿਆਏ ਚਿੱਤਰ ਸਟ੍ਰੀਮਸ ਦੀ ਵਰਤੋਂ ਕਰੋ। <a href="/pa/" style="color: #38bdf8;">imagedownloader.org ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ</a> (ਜਾਂ ਸਾਡੀ ਖੋਜ ਕਰੋ <a href="/pa/image-downloader" style="color: #38bdf8;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲੇ ਦੀ ਸੰਖੇਪ ਜਾਣਕਾਰੀ</a>) ਜਨਤਕ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ਾਂ ਲਈ। ਪ੍ਰਮਾਣਿਕ ਮਾਈਕ੍ਰੋਸਾੱਫਟ 365 ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਟੈਬਾਂ ਲਈ, ਇੰਸਟਾਲ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ</a>:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਹਰ ਪੰਨੇ ਨੂੰ ਪਹਿਲਾਂ ਸਕ੍ਰੌਲ ਕਰੋ।</strong> ਜਦੋਂ ਤੁਸੀਂ ਸਕ੍ਰੌਲ ਕਰਦੇ ਹੋ ਤਾਂ ਵਰਡ ਔਨਲਾਈਨ ਆਲਸੀ ਪੇਜਾਂ ਨੂੰ ਲੋਡ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਸਾਰੇ ਅੰਕਡ਼ਿਆਂ ਨੂੰ ਮਾਊਂਟ ਕਰਨ ਲਈ ਦਸਤਾਵੇਜ਼ ਵਿੱਚੋਂ ਇੱਕ ਵਾਰ ਚੱਲੋ।</li>
+      <li><strong>ਫਿਲਟਰ UI ਆਈਕਾਨ ਆਊਟਃ</strong> ਘੱਟੋ-ਘੱਟ ਚੌਡ਼ਾਈ/ਉਚਾਈ ਸੈੱਟ ਕਰੋ (ਜਿਵੇਂ ਕਿ <code>150px</code>) ਰਿਬਨ ਆਈਕਾਨ ਅਤੇ ਟੂਲਬਾਰ ਗਰਾਫਿਕਸ ਨੂੰ ਛੱਡਣ ਲਈ।</li>
+      <li><strong>ਇੱਕ ਕਲੀਨ ਜ਼ਿਪ ਡਾਊਨਲੋਡ ਕਰੋ</strong> ਚੁਣੇ ਹੋਏ ਅੰਕਡ਼ਿਆਂ ਨੂੰ ਇਕੱਠੇ ਨਿਰਯਾਤ ਕਰੋ। ਉੱਚ-ਮਾਤਰਾ ਵਾਲੀਆਂ ਟੀਮਾਂ ਸਾਡੇ ਉੱਤੇ ਬੈਚ ਸੀਮਾਵਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰ ਸਕਦੀਆਂ ਹਨ <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ ਪੰਨਾ</a>.</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਗੂਗਲ ਵਰਕਸਪੇਸ ਵਿੱਚ ਵੀ ਕੰਮ ਕਰਨਾ? <a href="/pa/blog/how-to-extract-images-from-google-docs" style="color: #38bdf8;">ਗੂਗਲ ਡੌਕਸ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</a>, ਜਾਂ ਸਿੱਖੋ ਕਿ ਅਧਿਆਪਕ ਕਿਵੇਂ <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">ਨਵੀਂ ਕੁਇਜ਼ ਲਈ ਪੁਰਾਣੀਆਂ ਵਰਕਸ਼ੀਟਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਦੀ ਮੁਡ਼ ਵਰਤੋਂ ਕਰੋ</a> ਸਾਫ਼-ਸੁਥਰੇ ਢੰਗ ਨਾਲ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਬਿਲਟ-ਇਨ "ਵੈੱਬ ਪੇਜ ਦੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲੋ (. HTM)" ਵਿਕਲਪ (ਅਤੇ ਇਸ ਨੂੰ ਫਡ਼ੋ)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਡੈਸਕਟਾਪ ਵਰਡ ਵਿੱਚ, <em>ਫਾਈਲ → ਸੇਵ ਐਜ਼ → ਵੈੱਬ ਪੇਜ (*. ਐਚ. ਟੀ. ਐੱਮ.; *. ਐਚ. ਟੀ. ਐੱਮ. ਐੱਲ.)</em> ਇੱਕ ਬਣਾਉਂਦਾ ਹੈ <code>&lt;docname&gt;_files/</code> ਹਰੇਕ ਗ੍ਰਾਫਿਕ ਵਾਲਾ ਫੋਲਡਰ। ਧਿਆਨ ਦਿਓਃ ਵਰਡ ਦਾ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਨਿਰਯਾਤਕ ਨਿਯਮਿਤ ਤੌਰ ਉੱਤੇ ਲਿਖਦਾ ਹੈ। <em>ਡੁਪਲੀਕੇਟ ਜੋਡ਼ੇ</em> ਪ੍ਰਤੀ ਚਿੱਤਰ (ਇੱਕ ਅਸਲੀ ਪੀ. ਐੱਨ. ਜੀ. ਪਲੱਸ ਇੱਕ ਡਾਊਨਸਕੇਲਡ ਜੇ. ਪੀ. ਈ. ਜੀ. ਪੂਰਵਦਰਸ਼ਨ) ਅਤੇ'ਸਮਾਰਟ ਆਰਟ'ਨੂੰ ਰਾਸਟਰਾਇਜ਼ ਕਰਦਾ ਹੈ। <code>word/media/</code> ਜ਼ਿਪ ਵਿਧੀ ਜਦੋਂ ਵੀ ਤੁਹਾਡੇ ਕੋਲ ਹੋਵੇ <code>.docx</code> ਫਾਈਲ.
+    </p>
+  </section>
+
+  <section id="cli-and-python-automation" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਪਾਈਥਨ ਨਾਲ ਬੈਚ ਐਕਸਟਰੈਕਸ਼ਨ ਅਤੇ ਡੌਕੂਮੈਂਟ-ਆਰਡਰ ਨਾਮਕਰਨ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਅਨਜ਼ੀਪਿੰਗ <code>word/media/</code> ਇੱਕ ਸਿੰਗਲ ਦਸਤਾਵੇਜ਼ ਲਈ ਸ਼ਾਨਦਾਰ ਕੰਮ ਕਰਦਾ ਹੈ, ਪਰ ਦੋ ਸਮੱਸਿਆਵਾਂ ਪੈਮਾਨੇ ਉੱਤੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨਃ ਸ਼ਬਦ ਨਾਮ ਸੰਪਤੀਆਂ ਕ੍ਰਮਵਾਰ ਸੰਮਿਲਨ ਇਤਿਹਾਸ ਦੁਆਰਾ (<code>image14.png</code> ਸਫ਼ਾ 2 ਉੱਤੇ ਦਿਖਾਈ ਦੇ ਸਕਦਾ ਹੈ ਜਦੋਂ ਕਿ <code>image3.png</code> ਸਫ਼ਾ 18 ਉੱਤੇ ਲਿਜਾਇਆ ਗਿਆ ਸੀ), ਅਤੇ ਕਾਰਪੋਰੇਟ ਟੈਂਪਲੇਟਸ ਦਰਜਨਾਂ ਫਾਈਲਾਂ ਵਿੱਚ ਇੱਕੋ ਸਿਰਲੇਖ ਲੋਗੋ ਨੂੰ ਦੁਹਰਾਉਂਦੇ ਹਨ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਹੇਠਾਂ ਪਾਈਥਨ ਸਕ੍ਰਿਪਟ ਚੱਲਣ ਲਈ ਸਿਰਫ ਸਟੈਂਡਰਡ ਲਾਇਬ੍ਰੇਰੀ (ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦੇ ਪੈਕੇਜ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ) ਦੀ ਵਰਤੋਂ ਕਰਦੀ ਹੈ। <code>word/document.xml</code> ਸਹੀ ਪਡ਼੍ਹਨ ਦੇ ਕ੍ਰਮ ਵਿੱਚ, ਸਬੰਧਾਂ ਦੇ ਟੀਚਿਆਂ ਨੂੰ ਹੱਲ ਕਰੋ <code>word/_rels/document.xml.rels</code>, SHA-256 ਰਾਹੀਂ ਇੱਕੋ ਜਿਹੀਆਂ ਬਾਈਨਰੀਆਂ ਦੀ ਨਕਲ ਕਰੋ, ਅਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਨੰਬਰ ਵਾਲੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਸੰਭਾਲੋਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import hashlib
+import zipfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+NS = {
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+}
+
+def extract_docx_images_ordered(docx_path: str, out_dir: str, min_bytes: int = 2048) -&gt; int:
+    output = Path(out_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    seen_hashes = set()
+    saved = 0
+
+    with zipfile.ZipFile(docx_path, "r") as zf:
+        names = set(zf.namelist())
+        if "word/_rels/document.xml.rels" not in names or "word/document.xml" not in names:
+            return 0
+
+        rels_root = ET.fromstring(zf.read("word/_rels/document.xml.rels"))
+        rel_map = {}
+        for rel in rels_root:
+            if rel.attrib.get("TargetMode") == "External":
+                continue
+            target = rel.attrib.get("Target", "").lstrip("/")
+            if not target.startswith("word/"):
+                target = f"word/{target}"
+            rel_map[rel.attrib["Id"]] = target
+
+        doc_root = ET.fromstring(zf.read("word/document.xml"))
+        ordered_targets = []
+        for blip in doc_root.findall(".//a:blip", NS):
+            rid = blip.attrib.get(f"{{{NS['r']}}}embed")
+            if rid and rid in rel_map:
+                ordered_targets.append(rel_map[rid])
+
+        # Append any remaining header/footer/footnote media not in document.xml
+        for entry in sorted(names):
+            if entry.startswith("word/media/") and entry not in ordered_targets:
+                ordered_targets.append(entry)
+
+        for target in ordered_targets:
+            if target not in names:
+                continue
+            data = zf.read(target)
+            if len(data) &lt; min_bytes:
+                continue
+
+            digest = hashlib.sha256(data).hexdigest()
+            if digest in seen_hashes:
+                continue
+            seen_hashes.add(digest)
+
+            saved += 1
+            orig_name = Path(target).name
+            (output / f"{saved:03d}_{orig_name}").write_bytes(data)
+
+    return saved
+
+if __name__ == "__main__":
+    count = extract_docx_images_ordered("technical-manual.docx", "./ordered_media")
+    print(f"Extracted {count} unique images in document order.")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਉਸ ਸਕ੍ਰਿਪਟ ਵਿੱਚ ਦੋ ਸੂਖਮ ਸੁਰੱਖਿਆ ਉਪਾਵਾਂ ਵੱਲ ਧਿਆਨ ਦਿਓ। ਪਹਿਲਾਂ, ਚੈੱਕ ਕਰੋ <code>TargetMode == "External"</code> ਜਦੋਂ ਕੋਈ ਦਸਤਾਵੇਜ਼ ਰਿਮੋਟ ਵੈੱਬ ਚਿੱਤਰਾਂ ਨਾਲ ਲਿੰਕ ਕਰਦਾ ਹੈ ਤਾਂ ਉਹਨਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਦੀ ਬਜਾਏ ਕਰੈਸ਼ ਹੋਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਦੂਜਾ, ਬਾਕੀ ਨੂੰ ਸਾਫ਼ ਕਰਨਾ <code>word/media/</code> ਤੁਰਨ ਤੋਂ ਬਾਅਦ ਐਂਟਰੀਆਂ <code>document.xml</code> ਇਹ ਸੁਨਿਸ਼ਚਿਤ ਕਰੋ ਕਿ ਤੁਸੀਂ ਵਿਰਸੇ ਵਾਲੇ ਵੀ. ਐੱਮ. ਐੱਲ. ਦੇ ਅੰਦਰ ਰੱਖੇ ਗਏ ਚਿੱਤਰਾਂ ਨੂੰ ਕਦੇ ਨਹੀਂ ਛੱਡਦੇ। <code>&lt;v:imagedata/&gt;</code> ਟੈਗ, ਫੁਟਨੋਟ ਜਾਂ ਦਸਤਾਵੇਜ਼ ਸਿਰਲੇਖ।
+    </p>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਸ਼ਬਦ ਚਿੱਤਰ ਕੱਢਣ ਦੇ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸਹੀ ਤਕਨੀਕ ਚੁਣੋ <strong>ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> ਫਾਈਲ ਫਾਰਮੈਟ, ਪਹੁੰਚ ਅਨੁਮਤੀਆਂ ਅਤੇ ਬੈਚ ਵਾਲੀਅਮ ਦੇ ਅਧਾਰ ਉੱਤੇਃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ਵਿਧੀ/ਸੰਦ</th>
+            <th style="padding: 14px 16px;">ਮੂਲ ਗੁਣਵੱਤਾ</th>
+            <th style="padding: 14px 16px;">ਬਲਕ ਸਪੀਡ</th>
+            <th style="padding: 14px 16px;">ਅਣਕਹੇ ਮੂਲ</th>
+            <th style="padding: 14px 16px;">ਸਰਬੋਤਮ ਵਰਤੋਂ ਕੇਸ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;"><code>.docx</code> &rarr; <code>.zip</code> (<code>word/media/</code>)</td>
+            <td style="padding: 12px 16px;">100% ਨੁਕਸਾਨ ਰਹਿਤ ਸਟ੍ਰੀਮ</td>
+            <td style="padding: 12px 16px;">ਤੁਰੰਤ (ਸਾਰੀਆਂ ਸੰਪਤੀਆਂ)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਜਦੋਂ ਤੱਕ ਸ਼ੁੱਧ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ)</td>
+            <td style="padding: 12px 16px;">ਕੋਈ ਵੀ ਸਥਾਨਕ <code>.docx</code>, <code>.docm</code>, ਜਾਂ <code>.dotx</code></td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪਾਈਥਨ XML + <code>zipfile</code> ਸਕ੍ਰਿਪਟ</td>
+            <td style="padding: 12px 16px;">100% ਨੁਕਸਾਨ ਰਹਿਤ ਸਟ੍ਰੀਮ</td>
+            <td style="padding: 12px 16px;">ਬੈਚ-ਤਿਆਰ (100 + ਦਸਤਾਵੇਜ਼)</td>
+            <td style="padding: 12px 16px;">ਹਾਂ + ਡਿਡੁਪਲੀਕੇਟਡ</td>
+            <td style="padding: 12px 16px;">ਦਸਤਾਵੇਜ਼-ਆਰਡਰ ਨਾਮਕਰਨ ਅਤੇ ਪਾਈਪਲਾਈਨਾਂ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਵੈੱਬ ਪੇਜ ਵਜੋਂ ਸੰਭਾਲੋ (<code>.htm</code>)</td>
+            <td style="padding: 12px 16px;">ਮਿਕਸਡ (ਵੈੱਬ ਥੰਬਸ ਜੋਡ਼ਦਾ ਹੈ)</td>
+            <td style="padding: 12px 16px;">ਤੇਜ਼ (ਇੱਕ ਡੌਕ)</td>
+            <td style="padding: 12px 16px;">ਨਿਰਯਾਤ ਵਧਿਆ + ਭਰਿਆ ਹੋਇਆ</td>
+            <td style="padding: 12px 16px;">ਸਮਾਰਟ ਆਰਟ ਸਮੇਤ ਤੇਜ਼ ਡੈਸਕਟਾਪ ਐਕਸਪੋਰਟ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਵਰਡ ਔਨਲਾਈਨ + ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਮੈਚ ਵੈੱਬ ਸੰਪਤੀ ਦੀ ਸੇਵਾ ਕਰਦੇ ਹਨ</td>
+            <td style="padding: 12px 16px;">ਤੇਜ਼ ਜ਼ਿਪ ਡਾਊਨਲੋਡ</td>
+            <td style="padding: 12px 16px;">ਪੇਸ਼ ਕੀਤਾ ਫਸਲ ਦ੍ਰਿਸ਼</td>
+            <td style="padding: 12px 16px;">ਸਿਰਫ਼ ਸ਼ੇਅਰਪੁਆਇੰਟ ਅਤੇ ਵੈੱਬ ਡੌਕ ਵੇਖੋ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">"ਸੇਵ ਐਜ਼ ਪਿਕਚਰ" ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ</td>
+            <td style="padding: 12px 16px;">ਅਕਸਰ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਹੌਲੀ (1 ਦੁਆਰਾ 1)</td>
+            <td style="padding: 12px 16px;">ਨਹੀਂ (ਫਸਲ/ਪ੍ਰਭਾਵ ਲਾਗੂ ਹੁੰਦਾ ਹੈ)</td>
+            <td style="padding: 12px 16px;">ਪਹਿਲਾਂ ਤੋਂ ਹੀ ਸਟਾਈਲ ਕੀਤੇ ਗ੍ਰਾਫਿਕ ਨੂੰ ਫਡ਼ਨਾ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਈ. ਐੱਮ. ਐੱਫ. ਵੈਕਟਰਾਂ, ਕ੍ਰੌਪਡ ਫੋਟੋਆਂ, ਵਿਰਸੇ. ਡੌਕ ਅਤੇ ਲਿੰਕਡ ਮੀਡੀਆ ਦੀ ਸਮੱਸਿਆ ਦਾ ਹੱਲ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਵਾਸਤਵਿਕ ਸੰਸਾਰ ਦੇ ਕਾਰਪੋਰੇਟ ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਘੱਟ ਹੀ ਸਿਰਫ਼ ਸਾਫ਼ ਜੇਪੀਈਜੀ ਹੁੰਦੇ ਹਨ। ਗੁੰਝਲਦਾਰ ਵਰਡ ਫਾਈਲਾਂ ਤੋਂ ਸੰਪਤੀਆਂ ਕੱਢਣ ਵੇਲੇ ਇਹਨਾਂ ਚਾਰ ਵੱਖ-ਵੱਖ ਮਾਮਲਿਆਂ ਵੱਲ ਧਿਆਨ ਦਿਓਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਵਿਰਾਸਤ ਬਾਈਨਰੀ <code>.doc</code> ਫਾਇਲਾਂਃ</strong> ਕਿਉਂਕਿ ਸ਼ਬਦ 97-2003 <code>.doc</code> ਫਾਈਲਾਂ ਵਿੱਚ ਜ਼ਿਪ ਡਾਇਰੈਕਟਰੀ ਦੀ ਘਾਟ ਹੈ, ਬੈਚ-ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹਨਾਂ ਨੂੰ ਲਿਬਰ ਆਫਿਸ ਹੈੱਡਲੈੱਸ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਬਦਲੋ <code>unzip</code> ਜਾਂ ਪਾਈਥਨਃ <code>soffice --headless --convert-to docx *.doc</code>.</li>
+      <li><strong><code>.emf</code> ਅਤੇ <code>.wmf</code> ਵੈਕਟਰ ਮੈਟਾਫਾਈਲਾਂਃ</strong> ਪੇਸਟ ਕੀਤੇ ਐਕਸਲ ਚਾਰਟ, ਗਣਿਤਿਕ ਸਮੀਕਰਨਾਂ ਅਤੇ ਪੁਰਾਣੇ ਵੈਕਟਰ ਚਿੱਤਰਾਂ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਖੋਲ੍ਹੋ <code>image1.emf</code> ਜਾਂ <code>image2.wmf</code>, ਕਿਹਡ਼ਾ ਮੈਕੋਸ ਪੂਰਵਦਰਸ਼ਨ ਅਤੇ ਵੈੱਬ ਬਰਾਊਜ਼ਰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਪ੍ਰਦਰਸ਼ਿਤ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹਨ। ਇੰਕਸਕੇਪ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਿਕਸਲੇਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਉਹਨਾਂ ਨੂੰ ਸਾਫ਼-ਸੁਥਰੇ ਰੂਪ ਵਿੱਚ ਬਦਲੋਃ <code>inkscape chart.emf --export-type=svg --export-filename=chart.svg</code> (ਜਾਂ <code>--export-type=png --export-dpi=300</code>).</li>
+      <li><strong>ਦੋਹਰੇ ਐੱਸ. ਵੀ. ਜੀ. + ਪੀ. ਐੱਨ. ਜੀ. ਫਾਲਬੈਕ ਜੋਡ਼ੇਃ</strong> ਆਧੁਨਿਕ ਸ਼ਬਦ ਇੱਕ ਜੋਡ਼ਦਾ ਹੈ <code>.svg</code> ਇੱਕ ਆਟੋ-ਜਨਰੇਟਡ ਦੇ ਨਾਲ <code>.png</code> ਅੰਦਰ ਡਿੱਗਣਾ <code>word/media/</code> ਇਸ ਲਈ ਪੁਰਾਣੇ ਆਫਿਸ ਸੰਸਕਰਣ ਇਸ ਨੂੰ ਪੇਸ਼ ਕਰ ਸਕਦੇ ਹਨ। ਜੇ ਤੁਸੀਂ ਦੋਵਾਂ ਫਾਰਮੈਟਾਂ ਵਿੱਚ ਇੱਕੋ ਜਿਹੇ ਗਰਾਫਿਕਸ ਦੇਖਦੇ ਹੋ, ਤਾਂ ਰੱਖੋ <code>.svg</code> ਅਨੰਤ ਵੈਕਟਰ ਸਕੇਲਿੰਗ ਲਈ ਅਤੇ ਬੇਲੋਡ਼ੀ ਪੀ. ਐੱਨ. ਜੀ. ਨੂੰ ਰੱਦ ਕਰੋ।</li>
+      <li><strong>ਐਨੋਟੇਟਿਡ ਚਿੱਤਰ ਅਤੇ ਵਰਡ ਕਾਲਆਉਟਃ</strong> ਤੀਰ, ਟੈਕਸਟ ਲੇਬਲ ਅਤੇ ਕਾਲਆਉਟ ਬਕਸੇ ਤਿਆਰ ਕੀਤੇ ਗਏ ਹਨ। <em>ਸਿਖਰ'ਤੇ</em> ਵਰਡ ਲਾਈਵ ਦੇ ਅੰਦਰ ਇੱਕ ਫੋਟੋ ਦੇ ਰੂਪ ਵਿੱਚ ਡ੍ਰਾਇੰਗ ਐੱਮ. ਐੱਲ. ਐਕਸ. ਐੱਮ. ਐੱਲ. ਆਕਾਰ <code>document.xml</code>, ਅੰਦਰ ਨਹੀਂ <code>word/media/</code>ਫੋਟੋ ਨੂੰ ਕੈਪਚਰ ਕਰਨ ਲਈ ਇਸ ਦੇ ਕਾਲਆਉਟਸ ਨੂੰ ਇਕੱਠੇ ਫਲੈਟ ਕੀਤਾ ਗਿਆ ਹੈ, ਦਸਤਾਵੇਜ਼ ਨੂੰ ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰੋ ਅਤੇ ਸਾਡੀ ਗਾਈਡ ਦੀ ਪਾਲਣਾ ਕਰੋ <a href="/pa/blog/how-to-extract-images-from-pdf" style="color: #38bdf8;">ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</a> ਉੱਚ-ਡੀ. ਪੀ. ਆਈ. ਪੇਜ ਰੈਂਡਰਿੰਗ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ।</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਜਦੋਂ ਸ਼ਬਦ/ਮੀਡੀਆ/ਗੁੰਮ ਹੈ ਤਾਂ ਬਾਹਰੀ ਲਿੰਕਡ ਚਿੱਤਰਾਂ ਦੀ ਜਾਂਚ ਕਰੋ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ਜੇਕਰ ਏ. <code>.docx</code> ਸਕਰੀਨ ਉੱਤੇ ਤਸਵੀਰਾਂ ਦਿਖਾਉਂਦਾ ਹੈ ਪਰ ਕੋਈ ਨਹੀਂ <code>word/media/</code> ਫੋਲਡਰ, ਖੋਜ <code>word/_rels/document.xml.rels</code> ਲਈ <code>TargetMode="External"</code>ਲੇਖਕ ਨੇ ਇੰਬੈੱਡਡ ਬਾਈਨਰੀਆਂ ਦੀ ਬਜਾਏ ਰਿਮੋਟ ਲਿੰਕ ਸ਼ਾਮਲ ਕੀਤੇ-ਉਹਨਾਂ ਯੂਆਰਐਲ ਨੂੰ ਉਹਨਾਂ ਵਿੱਚ ਕਾਪੀ ਕਰੋ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਉਹਨਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਲਿਆਉਣ ਲਈ।</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>ਮੈਂ ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਵਰਡ ਦਸਤਾਵੇਜ਼ ਤੋਂ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਆਪਣੀ. docx ਫਾਇਲ ਨੂੰ ਕਾਪੀ ਕਰੋ,. docx ਤੋਂ. zip ਤੱਕ ਐਕਸਟੈਂਸ਼ਨ ਦਾ ਨਾਮ ਬਦਲੋ (ਜਾਂ ਜ਼ਿਪ ਹਟਾਓ), ਅਤੇ ਸ਼ਬਦ/ਮੀਡੀਆ/ਡਾਇਰੈਕਟਰੀ ਨੂੰ ਕੱਢੋ। ਹਰ ਇੰਬੈੱਡਡ PNG, ਜੇਪੀਈਜੀ, SVG, ਅਤੇ ਈਐਮਐਫ ਫਾਈਲ ਨੂੰ ਸਹੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ।</p>
+      </details>
+
+      <details>
+        <summary>ਸੇਵ ਐਜ਼ ਪਿਕਚਰ ਇਨ ਵਰਡ ਜ਼ਿਪ ਵਿਧੀ ਨਾਲੋਂ ਘੱਟ ਗੁਣਵੱਤਾ ਕਿਉਂ ਪੈਦਾ ਕਰਦਾ ਹੈ?</summary>
+        <p>ਇੱਕ ਚਿੱਤਰ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਨ ਅਤੇ'ਸੇਵ ਐਜ਼ ਪਿਕਚਰ'ਦੀ ਚੋਣ ਕਰਨ ਨਾਲ ਅਕਸਰ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਕ੍ਰੌਪਡ ਜਾਂ ਡਿਸਪਲੇ-ਸਕੇਲਡ ਕਾਪੀ ਇੱਕ ਫਾਈਲ ਬਰਾਮਦ ਹੁੰਦੀ ਹੈ।. docx ਅਕਾਇਵ ਤੋਂ ਸ਼ਬਦ/ਮੀਡੀਆ/ਕੱਢਣਾ ਸਾਰੇ ਅਸਲ ਅਣ-ਕ੍ਰੌਪਡ ਰਾਸਟਰ ਸਟ੍ਰੀਮਜ਼ ਨੂੰ ਥੋਕ ਵਿੱਚ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।</p>
+      </details>
+
+      <details>
+        <summary>ਕੀ ਮੈਂ ਜ਼ਿਪ ਰੀਨੇਮ ਟ੍ਰਿਕ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪੁਰਾਣੀ. doc ਫਾਇਲ ਤੋਂ ਚਿੱਤਰ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਨਹੀਂ. ਲੀਗੇਸੀ. ਡੌਕ ਫਾਇਲਾਂ ਇੱਕ ਓਪਨਐਕਸਐੱਮਐੱਲ ਜ਼ਿਪ ਕੰਟੇਨਰ ਦੀ ਬਜਾਏ ਇੱਕ ਬਾਈਨਰੀ ਓਐੱਲਈ2 ਫਾਰਮੈਟ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ। ਵਰਡ ਵਿੱਚ ਜਾਂ ਲਿਬਰ ਆਫਿਸ (ਸੋਫ਼ਿਸ-- ਹੈਡਲੈੱਸ-- ਕਨਵਰਟ-ਟੂ ਡੌਕਐਕਸ file.doc) ਰਾਹੀਂ ਪਹਿਲਾਂ. ਡੌਕ ਨੂੰ. ਡੌਕਐਕਸ ਵਿੱਚ ਬਦਲੋ, ਫਿਰ ਵਰਡ/ਮੀਡੀਆ/ਐਕਸਟਰੈਕਟ ਕਰੋ।</p>
+      </details>
+
+      <details>
+        <summary>ਕੁਝ ਕੱਢੇ ਗਏ ਵਰਡ ਚਿੱਤਰਾਂ ਨੂੰ. ਈ. ਐੱਮ. ਐੱਫ. ਜਾਂ. ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ. ਫਾਈਲਾਂ ਵਜੋਂ ਕਿਉਂ ਸੁਰੱਖਿਅਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?</summary>
+        <p>ਵਰਡ ਸਟੋਰਾਂ ਨੇ ਐਕਸਲ ਚਾਰਟ, ਸਮਾਰਟ ਆਰਟ, ਇਕੁਏਸ਼ਨ ਗਰਾਫਿਕਸ ਅਤੇ ਪੁਰਾਣੇ ਵੈਕਟਰ ਕਲਿੱਪ ਆਰਟ ਨੂੰ ਵਿੰਡੋਜ਼ ਮੈਟਾਫਾਈਲਾਂ (. ਈ. ਐੱਮ. ਐੱਫ. ਜਾਂ. ਡਬਲਿਊ. ਐੱਮ. ਐੱਫ.) ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸਟ ਕੀਤਾ ਹੈ। ਇੰਕਸਕੇਪ ਸੀ. ਐੱਲ. ਆਈ. ਜਾਂ ਲਿਬਰ ਆਫਿਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਸਾਫ਼-ਸੁਥਰੇ ਤਰੀਕੇ ਨਾਲ ਐੱਸ. ਵੀ. ਜੀ. ਜਾਂ 300-ਡੀ. ਪੀ. ਆਈ. ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਬਦਲੋ।</p>
+      </details>
+
+      <details>
+        <summary>ਮੈਂ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਵਿੱਚ ਸਿਰਫ਼-ਵੇਖਣ ਵਾਲੇ ਵਰਡ ਦਸਤਾਵੇਜ਼ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਜਦੋਂ ਵਰਡ ਔਨਲਾਈਨ ਜਾਂ ਸ਼ੇਅਰਪੁਆਇੰਟ ਵਿੱਚ ਸਥਾਨਕ ਡਾਉਨਲੋਡ ਨੂੰ ਅਯੋਗ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਦਸਤਾਵੇਜ਼ ਨੂੰ ਖੋਲ੍ਹੋ ਅਤੇ ਪੇਸ਼ ਕੀਤੇ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕੈਨ ਕਰਨ, UI ਆਈਕਾਨ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਇੱਕ ਜ਼ਿਪ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ imagedownloader.org ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+      </details>
+
+      <details>
+        <summary>ਮੇਰੀ. docx ਫਾਇਲ ਵਿੱਚ ਸ਼ਬਦ/ਮੀਡੀਆ ਫੋਲਡਰ ਗੁੰਮ ਜਾਂ ਖਾਲੀ ਕਿਉਂ ਹੈ?</summary>
+        <p>ਜਾਂ ਤਾਂ ਡੌਕੂਮੈਂਟ ਵਿੱਚ ਸਿਰਫ਼ ਮੂਲ ਵਰਡ ਵੈਕਟਰ ਆਕਾਰ ਅਤੇ ਟੈਕਸਟ ਬਾਕਸ ਹੁੰਦੇ ਹਨ, ਜਾਂ ਚਿੱਤਰ ਇੰਬੈੱਡ ਕਰਨ ਦੀ ਬਜਾਏ ਬਾਹਰੀ ਤੌਰ ਉੱਤੇ ਜੁਡ਼ੇ ਹੁੰਦੇ ਹਨ। ਰਿਮੋਟ ਚਿੱਤਰ ਯੂਆਰਐੱਲ ਲੱਭਣ ਲਈ ਟਾਰਗੇਟਮੋਡ = "ਬਾਹਰੀ" ਲਈ ਵਰਡ/_ ਰਿਲੇਸ/ਡੌਕੂਮੈਂਟ. ਐਕਸਐੱਮਐੱਲ. ਰਿਲੇਸ ਦੀ ਖੋਜ ਕਰੋ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

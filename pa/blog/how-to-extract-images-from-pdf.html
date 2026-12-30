@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ। imagedownloader.org</title>
+  <meta name="description" content="ਸਿੱਖੋ ਕਿ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ, ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਖਿੱਚੋ!" />
+  <meta name="keywords" content="ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਂਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਇੰਬੈੱਡ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਂਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ, ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ ਕੱਢੇ ਜਾਂਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ, ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ ਕੱਢੇ ਜਾਂਦੇ ਹਨ।" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/how-to-extract-images-from-pdf" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ" />
+  <meta property="og:description" content="ਸਿੱਖੋ ਕਿ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ, ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਖਿੱਚੋ!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-extract-images-from-pdf.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/how-to-extract-images-from-pdf" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ" />
+  <meta name="twitter:description" content="ਸਿੱਖੋ ਕਿ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ, ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਖਿੱਚੋ!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-extract-images-from-pdf.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ",
+        "item": "https://imagedownloader.org/blog/how-to-extract-images-from-pdf"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ",
+    "description": "ਸਿੱਖੋ ਕਿ ਪੀ. ਡੀ. ਐੱਫ. ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਪੂਰੀ ਰੈਜ਼ੋਲੂਸ਼ਨ'ਤੇ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ, ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਅਤੇ ਬਰਾਊਜ਼ਰ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ। ਸਾਡੀ ਗਾਈਡ ਨਾਲ ਸਾਫ਼ ਸੰਪਤੀਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਖਿੱਚੋ!",
+    "image": "https://imagedownloader.org/og/how-to-extract-images-from-pdf.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ",
+    "description": "ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ, ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਅਤੇ ਵੈੱਬ ਪ੍ਰੀਵਿ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਪੀ. ਡੀ. ਐੱਫ. ਦਸਤਾਵੇਜ਼ਾਂ ਤੋਂ ਨੁਕਸਾਨ ਰਹਿਤ ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਤਕਨੀਕੀ ਵਰਕਫਲੋ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਆਡਿਟ ਸ਼ਾਮਲ ਚਿੱਤਰ ਆਬਜੈਕਟ",
+        "text": "ਮੂਲ ਪਿਕਸਲ ਮਾਪਾਂ, ਕੰਪਰੈਸ਼ਨ ਫਿਲਟਰਾਂ (ਡੀ. ਸੀ. ਟੀ. ਡੀਕੋਡ, ਜੇ. ਪੀ. ਐਕਸ. ਡੀਕੋਡ, ਫਲੈਟ ਡੀਕੋਡ), ਰੰਗ ਸਥਾਨਾਂ ਅਤੇ ਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ ਆਪਣੇ ਟੀਚੇ ਵਾਲੇ ਪੀ. ਡੀ. ਐੱਫ. ਉੱਤੇ ਪੀ. ਡੀ. ਚਿੱਤਰ-ਸੂਚੀ ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਲਾਸਲੈੱਸ ਚਿੱਤਰ ਸਟ੍ਰੀਮਸ ਕੱਢੋ",
+        "text": "ਇੰਬੈੱਡਡ ਜੇ. ਪੀ. ਈ. ਜੀ., ਜੇ. ਪੀ. ਈ. ਜੀ. 2000, ਅਤੇ ਪੀ. ਐੱਨ. ਜੀ. ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਬਿਨਾਂ ਮੁਡ਼ ਸੰਕੁਚਿਤ ਕੀਤੇ ਸਿੱਧੇ ਡਿਸਕ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ pdfimage-------------------------------------------------------------------------------------------------------------------------------------- ਚਲਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਅਤੇ ਅਲਫ਼ਾ ਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਨੂੰ ਸੰਭਾਲੋ",
+        "text": "ਵੱਖਰੀਆਂ ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ. ਅਲਫ਼ਾ ਪਰਤਾਂ ਨੂੰ ਮਿਲਾਉਣ ਅਤੇ ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਪ੍ਰੋਫਾਈਲਾਂ ਨੂੰ ਸਟੈਂਡਰਡ ਐੱਸ. ਆਰ. ਜੀ. ਬੀ. ਆਰ. ਜੀ. ਬੀ. ਏ. ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਸਧਾਰਣ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ-ਪੀ. ਐੱਨ. ਜੀ. ਜਾਂ ਪਾਈਥਨ ਪਾਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਸਕ੍ਰਿਪਟ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "ਛੋਟੀਆਂ ਕਲਾਕ੍ਰਿਤੀਆਂ ਨੂੰ ਘਟਾਓ ਅਤੇ ਫਿਲਟਰ ਕਰੋ",
+        "text": "ਬੈਚ ਵਰਕਫਲੋ ਵਿੱਚ, ਪੀ. ਡੀ. ਐੱਫ. xref ਪਛਾਣਕਰਤਾਵਾਂ ਅਤੇ ਐੱਸ. ਐੱਚ. ਏ.-256 ਹੈਸ਼ ਨੂੰ ਟਰੈਕ ਕਰੋ ਜਦੋਂ ਕਿ ਵਾਰ-ਵਾਰ ਲੋਗੋ, ਸਪੇਸਰ ਭਰਨ ਅਤੇ ਬੁਲੇਟ ਆਈਕਾਨ ਨੂੰ ਬਾਹਰ ਕੱਢਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਪਿਕਸਲ ਥ੍ਰੈਸ਼ਹੋਲਡ ਸੈੱਟ ਕਰੋ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ਵੈਕਟਰ ਚਿੱਤਰਾਂ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਪੇਸ਼ ਕਰੋ",
+        "text": "ਰਾਸਟਰ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਬਜਾਏ ਪੀ. ਡੀ. ਐੱਫ. ਵੈਕਟਰ ਮਾਰਗਾਂ ਨਾਲ ਬਣੇ ਚਾਰਟ ਜਾਂ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰਾਂ ਲਈ, ਟੀਚੇ ਵਾਲੇ ਪੰਨੇ ਨੂੰ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ. ਨਾਲ 300 ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਰਾਸਟਰਾਇਜ਼ ਕਰੋ ਜਾਂ ਐੱਸ. ਵੀ. ਜੀ. ਨੂੰ ਐਕਸਪੋਰਟ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੰਬੈੱਡਡ ਚਿੱਤਰ XObject ਸਟ੍ਰੀਮ ਨੂੰ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣ ਦੀ ਬਜਾਏ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਪੌਪਲਰ ਦੀ pdfimage-al ਕਮਾਂਡ ਜਾਂ ਪਾਈਥਨ ਦੀ ਪਾਈਮਯੂਪੀਡੀਐੱਫ (ਫਿਟਜ਼) ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਖਿੱਚੋ। ਇਹ ਅਸਲ ਜੇਪੀਈਜੀ, ਜੇਪੀਈਜੀ 2000, ਜਾਂ ਨੁਕਸਾਨ ਰਹਿਤ ਫਲੈਟ ਰਾਸਟਰ ਬਾਈਟਾਂ ਨੂੰ ਅਛੂਤ ਕਾਪੀ ਕਰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੱਢੇ ਗਏ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਉਲਟਾ ਰੰਗ ਜਾਂ ਕਾਲਾ ਪਿਛੋਕਡ਼ ਕਿਉਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਉਲਟਾ ਰੰਗ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਇੱਕ ਪ੍ਰਿੰਟ ਪੀ. ਡੀ. ਐੱਫ. ਇੱਕ ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਜੇ. ਪੀ. ਈ. ਜੀ. ਨੂੰ ਇੱਕ ਕਸਟਮ ਡੀਕੋਡ ਐਰੇ ਨਾਲ ਜੋਡ਼ਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਕਾਲਾ ਪਿਛੋਕਡ਼ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਆਰ. ਜੀ. ਬੀ. ਪਿਕਸਲ ਅਤੇ ਅਲਫ਼ਾ ਪਾਰਦਰਸ਼ਤਾ (ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ.) ਨੂੰ ਵੱਖਰੇ ਤੌਰ'ਤੇ ਸਟੋਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਪੀ. ਡੀ. ਚਿੱਤਰਾਂ-ਪੀ. ਐੱਨ. ਜੀ. ਦੀ ਵਰਤੋਂ ਜਾਂ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ. ਨੂੰ ਕੰਪੋਜ਼ਿਟ ਕਰਨਾ ਦੋਵਾਂ ਮੁੱਦਿਆਂ ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਮੈਂ pdfimage ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵੈਕਟਰ ਗਰਾਫਿਕਸ ਅਤੇ ਚਾਰਟ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਨੰ. ਪੀ. ਡੀ. ਫਾਈਮੇਜ ਸਹੂਲਤ ਸਿਰਫ਼ ਇੰਬੈੱਡਡ ਰਾਸਟਰ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟਸ ਨੂੰ ਕੱਢਦੀ ਹੈ। ਵੈਕਟਰ ਚਾਰਟ ਜਾਂ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰਾਂ ਲਈ, ਉੱਚ ਡੀ. ਪੀ. ਆਈ.'ਤੇ ਪੇਸ਼ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ.-ਪੀ. ਐੱਨ. ਜੀ.-ਆਰ. 300 ਦੀ ਵਰਤੋਂ ਕਰੋ ਜਾਂ ਪੀ. ਡੀ. ਐੱਫ. 2 ਐੱਸ. ਵੀ. ਜੀ. ਜਾਂ ਇੰਕਸਕੇਪ ਨਾਲ ਐੱਸ. ਵੀ. ਜੀ. ਨੂੰ ਐਕਸਪੋਰਟ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਦੇ ਅੰਦਰ ਵੇਖੀ ਗਈ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਬਰਾਊਜ਼ਰ ਪੀ. ਡੀ. ਐੱਫ. ਦਰਸ਼ਕ ਸੈਂਡਬਾਕਸਡ ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਪੇਸ਼ ਕਰਦੇ ਹਨ, ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਨੂੰ ਪਡ਼੍ਹਨ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਪੀ. ਡੀ. ਐੱਫ. ਫਾਇਲ ਡਾਊਨਲੋਡ ਕਰੋ (ਜਾਂ ਇਸ ਨੂੰ ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਰੋ) ਅਤੇ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੀ. ਡੀ. ਚਿੱਤਰ ਚਲਾਓ, ਜਾਂ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ ਪੂਰਵਦਰਸ਼ਨ ਉੱਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਸੈਂਕਡ਼ੇ ਛੋਟੇ ਆਈਕਾਨ ਅਤੇ ਡੁਪਲੀਕੇਟ ਵਾਟਰਮਾਰਕ ਕੱਢਣ ਤੋਂ ਕਿਵੇਂ ਬਚ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਆਡਿਟ ਮਾਪ ਪਹਿਲਾਂ ਪੀ. ਡੀ. ਚਿੱਤਰਾਂ ਦੀ ਸੂਚੀ ਨਾਲ, ਜਾਂ ਇੱਕ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਸਕ੍ਰਿਪਟ ਚਲਾਓ ਜੋ 120 ਤੋਂ 150 ਪਿਕਸਲ ਤੋਂ ਛੋਟੇ ਚਿੱਤਰਾਂ ਨੂੰ ਛੱਡਦੇ ਹੋਏ ਵੇਖੀ ਗਈ ਐਕਸ. ਆਰ. ਈ. ਐੱਫ. ਆਈ. ਡੀ. ਅਤੇ ਐੱਸ. ਐੱਚ. ਏ.-256 ਹੈਸ਼ ਨੂੰ ਟਰੈਕ ਕਰਦੀ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਇੰਬੈੱਡਡ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣ ਅਤੇ ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕਰਨ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣਾ ਉਹਨਾਂ ਦੇ ਮੂਲ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਪੀਡੀਐੱਫ ਦੇ ਅੰਦਰ ਸਟੋਰ ਕੀਤੀ ਗਈ ਸਿਰਫ ਕੱਚੀ ਰਾਸਟਰ ਸੰਪਤੀਆਂ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰਨਾ ਟੈਕਸਟ, ਵੈਕਟਰਾਂ, ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਅਤੇ ਫੋਟੋਆਂ ਨੂੰ ਤੁਹਾਡੇ ਟੀਚੇ ਵਾਲੇ ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਇੱਕ ਸੰਯੁਕਤ ਬਿਟਮੈਪ ਵਿੱਚ ਫਲੈਟ ਕਰਦਾ ਹੈ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-extract-images-from-pdf" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-extract-images-from-pdf" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/pa/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-extract-images-from-pdf" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-extract-images-from-pdf" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-extract-images-from-pdf" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-extract-images-from-pdf" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-extract-images-from-pdf" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-extract-images-from-pdf" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-extract-images-from-pdf" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-extract-images-from-pdf" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਡੌਕੂਮੈਂਟ ਐਕਸਟਰੈਕਸ਼ਨ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ PDF ਫਾਈਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ PDF ਫਾਇਲਾਂ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਸਭ ਤੋਂ ਸਾਫ਼ ਤਰੀਕਾ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> ਰੈਜ਼ੋਲੂਸ਼ਨ ਗੁਆਏ ਬਿਨਾਂ ਫਾਈਲਾਂ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣ ਦੀ ਬਜਾਏ ਕੱਚੇ ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਧਾਰਾਵਾਂ ਨੂੰ ਖਿੱਚ ਰਹੀਆਂ ਹਨ। <code>pdfimages -all input.pdf ./out/img</code> ਨੁਕਸਾਨ ਰਹਿਤ ਕੱਢਣ ਲਈ ਪੌਪਲਰ ਰਾਹੀਂ, ਪਾਈਥਨ ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਦੀ ਵਰਤੋਂ ਕਰੋ (<code>fitz</code>) ਸੰਪਤੀਆਂ ਦੀ ਨਕਲ ਕਰਨ ਅਤੇ ਅਲਫ਼ਾ ਮਾਸਕ ਨੂੰ ਮਿਲਾਉਣ ਲਈ ਸਕ੍ਰਿਪਟ, ਜਾਂ ਵਰਤੋਂ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਵੈੱਬ-ਮੇਜ਼ਬਾਨੀ ਵਾਲੇ ਪੀ. ਡੀ. ਐੱਫ. ਪੂਰਵਦਰਸ਼ਨ ਲਈ।
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-pdfs-store-images" style="color: #06b6d4; text-decoration: none;">1. ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸਟੋਰ ਕਰਦੇ ਹਨ (ਅਤੇ ਸਕ੍ਰੀਨਸ਼ਾਟ ਦੀ ਖਰਾਬ ਗੁਣਵੱਤਾ ਕਿਉਂ)</a></li>
+      <li><a href="#browser-and-online-extraction" style="color: #06b6d4; text-decoration: none;">2. ਬਰਾਊਜ਼ਰ ਅਤੇ ਵੈੱਬ ਵਰਕਫਲੋ ਰਾਹੀਂ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ।</a></li>
+      <li><a href="#cli-pdfimages-workflow" style="color: #06b6d4; text-decoration: none;">3. ਪੌਪਲਰ ਨਾਲ ਨੁਕਸਾਨ ਰਹਿਤ ਸੀ. ਐੱਲ. ਆਈ. ਐਕਸਟਰੈਕਸ਼ਨ (ਪੀ. ਡੀ. ਚਿੱਤਰ)</a></li>
+      <li><a href="#python-batch-extraction" style="color: #06b6d4; text-decoration: none;">4. ਪਾਈਥਨ ਅਤੇ ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਨਾਲ ਆਟੋਮੈਟਿਕ ਬੈਚ ਐਕਸਟਰੈਕਸ਼ਨ</a></li>
+      <li><a href="#method-comparison-table" style="color: #06b6d4; text-decoration: none;">5. ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ ਕੱਢਣ ਦੇ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">6. ਅਲਫ਼ਾ ਮਾਸਕ, ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ., ਵੈਕਟਰਾਂ ਅਤੇ ਸਕੈਨਾਂ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="how-pdfs-store-images" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਸਟੋਰ ਕਰਦੇ ਹਨ (ਅਤੇ ਸਕ੍ਰੀਨਸ਼ਾਟ ਦੀ ਖਰਾਬ ਗੁਣਵੱਤਾ ਕਿਉਂ)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜੇ ਤੁਸੀਂ ਕਦੇ ਸਿਰਫ ਧੁੰਦਲੇ ਕਿਨਾਰਿਆਂ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਇੱਕ ਪੀਡੀਐੱਫ ਚਿੱਤਰ ਦਾ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲਿਆ ਹੈ, ਤਾਂ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਜਾਣਦੇ ਹੋ ਕਿ ਸਿੱਖਣਾ ਕਿਉਂ ਹੈ। <strong>ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> ਅੰਦਰੂਨੀ ਮਾਮਲੇ। ਆਈ. ਐੱਸ. ਓ. 32000 ਦੇ ਤਹਿਤ, ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਇੱਕ ਆਬਜੈਕਟ ਕੰਟੇਨਰ ਹੈ, ਨਾ ਕਿ ਇੱਕ ਫਲੈਟ ਬਿਟਮੈਪ। ਫੋਟੋਆਂ, ਸਕੈਨ ਅਤੇ ਲੋਗੋ ਸੁਤੰਤਰ ਬਾਈਨਰੀ ਦੇ ਰੂਪ ਵਿੱਚ ਅੰਦਰ ਰਹਿੰਦੇ ਹਨ। <strong>ਚਿੱਤਰ XObjects</strong> (<code>/Type /XObject</code>, <code>/Subtype /Image</code>) ਵੈਕਟਰ ਮਾਰਗਾਂ ਅਤੇ ਟੈਕਸਟ ਅਪਰੇਟਰਾਂ ਦੇ ਨਾਲ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਹਰੇਕ ਚਿੱਤਰ XObject ਸਫ਼ੇ ਉੱਤੇ ਡਿਸਪਲੇਅ ਪੈਮਾਨੇ ਦੀ ਪਰਵਾਹ ਕੀਤੇ ਬਿਨਾਂ ਆਪਣੇ ਮੂਲ ਪਿਕਸਲ ਮਾਪ ਅਤੇ ਸਟ੍ਰੀਮ ਇੰਕੋਡਿੰਗ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>/DCTDecode</code>:</strong> ਸਟੈਂਡਰਡ ਜੇਪੀਈਜੀ ਬਿਟਸਟ੍ਰੀਮਜ਼ ਨੇ ਬਿੱਟ-ਫਾਰ-ਬਿੱਟ ਦੀ ਨਕਲ ਜ਼ੀਰੋ ਰੀ-ਕੰਪਰੈਸ਼ਨ ਨੁਕਸਾਨ ਨਾਲ ਕੀਤੀ।</li>
+      <li><strong><code>/JPXDecode</code>:</strong> ਜੇਪੀਈਜੀ 2000 ਆਰਕਾਈਵਲ ਪ੍ਰਕਾਸ਼ਨਾਂ ਅਤੇ ਮੈਡੀਕਲ ਪੀਡੀਐੱਫ ਵਿੱਚ ਆਮ ਹੈ।</li>
+      <li><strong><code>/FlateDecode</code>:</strong> ਲਾਸਲੈੱਸ ਕੰਪਰੈੱਸਡ ਰਾਸਟਰ ਬਫਰ ਸਕ੍ਰੀਨਸ਼ਾਟ, ਇੰਡੈਕਸਡ ਗਰਾਫਿਕਸ ਅਤੇ ਵੱਖਰੇ ਅਲਫ਼ਾ ਮਾਸਕ ਲਈ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।</li>
+      <li><strong><code>/CCITTFaxDecode</code> &amp; <code>/JBIG2Decode</code>:</strong> ਦਸਤਾਵੇਜ਼ ਸਕੈਨਰਾਂ ਅਤੇ ਓ. ਸੀ. ਆਰ. ਪਾਈਪਲਾਈਨਾਂ ਦੁਆਰਾ ਤਿਆਰ ਕੀਤੀਆਂ 1-ਬਿੱਟ ਮੋਨੋਕ੍ਰੋਮ ਧਾਰਾਵਾਂ।</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਕਿਉਂਕਿ ਪੀ. ਡੀ. ਐੱਫ. ਪਲੇਸਮੈਂਟ ਇੱਕ ਤਾਲਮੇਲ ਪਰਿਵਰਤਨ ਮੈਟ੍ਰਿਕਸ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ ( <code>cm</code> ਓਪਰੇਟਰ), ਇੱਕ ਡਿਜ਼ਾਈਨਰ ਇੱਕ 3000x2000 ਫੋਟੋ ਨੂੰ ਇਸ ਦੇ ਸਟੋਰ ਕੀਤੇ ਪਿਕਸਲ ਨੂੰ ਘੱਟ ਕੀਤੇ ਬਿਨਾਂ 2 ਇੰਚ ਦੇ ਸਾਈਡਬਾਰ ਬਾਕਸ ਵਿੱਚ ਸੁੱਟ ਸਕਦਾ ਹੈ। ਇੱਕ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣਾ ਜਾਂ ਇੱਕ ਪੂਰੇ ਪੰਨੇ ਨੂੰ ਪੀ. ਐੱਨ. ਜੀ. ਦੇ ਰੂਪ ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰਨਾ ਤੁਹਾਡੇ ਦਰਸ਼ਕ ਨੂੰ ਮਾਨੀਟਰ ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਰੀਸਟਰਾਈਜ਼ ਕਰਨ ਲਈ ਮਜਬੂਰ ਕਰਦਾ ਹੈ, ਉਸ ਲੁਕਵੇਂ ਰੈਜ਼ੋਲੂਸ਼ਨ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ। ਇਸ ਦੇ ਉਲਟ, ਕੱਚੇ ਐਕਸਓਬਜੈਕਟ ਨੂੰ ਖਿੱਚਣਾ ਪੂਰੇ 3000x2000 ਮਾਸਟਰ ਨੂੰ ਕੱਢਦਾ ਹੈ-ਹਾਲਾਂਕਿ ਤੁਹਾਨੂੰ ਨੈਸਟਡ ਲਈ ਵੀ ਦੇਖਣਾ ਚਾਹੀਦਾ ਹੈ। <strong>ਫਾਰਮ XObjects</strong>, ਜੋ ਮੁਡ਼ ਵਰਤੋਂ ਯੋਗ ਹੈਡਰ ਗਰਾਫਿਕਸ ਜਾਂ ਮਲਟੀ-ਲੇਅਰ ਚਿੱਤਰਾਂ ਨੂੰ ਲਪੇਟਦਾ ਹੈ। ਸਾਡੀ ਤੁਲਨਾ ਵੇਖੋ <a href="/pa/blog/pdf-embedded-images-vs-rendered-pages" style="color: #38bdf8;">ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡਡ ਚਿੱਤਰ ਬਨਾਮ ਪੇਸ਼ ਕੀਤੇ ਪੰਨੇ</a> ਸਹੀ ਰਣਨੀਤੀ ਦੀ ਚੋਣ ਕਰਨ ਲਈ-ਖ਼ਾਸਕਰ ਜਦੋਂ ਸਿੱਖਿਅਕ <a href="/blog/reuse-images-from-old-worksheets-for-a-new-quiz" style="color: #38bdf8;">ਨਵੀਂ ਕੁਇਜ਼ ਲਈ ਪੁਰਾਣੀਆਂ ਵਰਕਸ਼ੀਟਾਂ ਤੋਂ ਚਿੱਤਰਾਂ ਦੀ ਮੁਡ਼ ਵਰਤੋਂ ਕਰੋ</a> ਕਲਾਕ੍ਰਿਤੀਆਂ ਦੇ ਰੀਸੈਂਪਲਿੰਗ ਤੋਂ ਬਿਨਾਂ।
+    </p>
+  </section>
+
+  <section id="browser-and-online-extraction" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਬਰਾਊਜ਼ਰ ਅਤੇ ਵੈੱਬ ਵਰਕਫਲੋ ਰਾਹੀਂ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਬਹੁਤ ਸਾਰੇ ਵਰਕਫਲੋ ਸਥਾਨਕ ਟਰਮੀਨਲ ਦੀ ਬਜਾਏ ਇੱਕ ਬਰਾਊਜ਼ਰ ਪੋਰਟਲ ਜਾਂ ਕਲਾਉਡ ਦਸਤਾਵੇਜ਼ ਦਰਸ਼ਕ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਵਿਧੀ ਏਃ ਵੈੱਬ-ਹੋਸਟਡ ਪੀ. ਡੀ. ਐੱਫ., ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਪੂਰਵਦਰਸ਼ਨ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਪਲੇਟਫਾਰਮ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਦੇ ਨਾਲ-ਨਾਲ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. 5 ਬਰੋਸ਼ਰ ਪੂਰਵਦਰਸ਼ਨ ਜਾਂ ਵੈੱਬ ਗੈਲਰੀਆਂ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਦੇ ਹਨ, ਤਾਂ ਇਸ ਦੀ ਵਰਤੋਂ ਕਰੋ। <a href="/pa/" style="color: #38bdf8;">imagedownloader.org ਵੈੱਬ ਐਕਸਟਰੈਕਟਰ</a> ਜਾਂ ਖੋਜ ਕਰੋ <a href="/pa/image-downloader" style="color: #38bdf8;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲੇ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਸੰਖੇਪ ਜਾਣਕਾਰੀ</a> ਪੇਸ਼ ਕੀਤੀ ਗਈ ਚਿੱਤਰ ਪਰਤਾਂ ਨੂੰ ਸਕੈਨ ਕਰਨ, ਆਈਕਾਨ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਇੱਕ ਜ਼ਿਪ ਅਕਾਇਵ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਪ੍ਰਮਾਣਿਤ ਪੋਰਟਲਾਂ ਜਾਂ PDF.js ਪੂਰਵਦਰਸ਼ਨ ਲਈ, ਇੰਸਟਾਲ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਕਸਟੈਂਸ਼ਨ</a>ਇੱਕ ਬਰਾਊਜ਼ਰ ਸੀਮਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖੋਃ ਕਰੋਮ ਦਾ ਬਿਲਟ-ਇਨ ਪੀ. ਡੀ. ਐੱਫ. ਆਈ. ਐੱਮ. ਦਰਸ਼ਕ ਇੱਕ ਸੈਂਡਬਾਕਸਡ ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਚਲਦਾ ਹੈ ਜਿੱਥੇ ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨ ਸਿੱਧੇ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਇਸ ਦੀ ਬਜਾਏ ਇਸ ਤੇਜ਼ ਬਰਾਊਜ਼ਰ ਵਰਕਫਲੋ ਦੀ ਪਾਲਣਾ ਕਰੋ।
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਵੈੱਬ ਪ੍ਰੀਵਿਊ ਲਈ ਪਹਿਲਾਂ ਚੈੱਕ ਕਰੋ</strong> ਜੇ ਹੋਸਟ ਦਸਤਾਵੇਜ਼ ਦੇ ਨਾਲ-ਨਾਲ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਪੰਨਿਆਂ ਜਾਂ ਐੱਸ. ਵੀ. ਜੀ. ਥੰਬਨੇਲਾਂ ਨੂੰ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਤਾਂ ਤੁਰੰਤ ਸਾਫ਼ ਜ਼ਿਪ ਆਰਕਾਈਵਜ਼ ਨੂੰ ਹਾਸਲ ਕਰਨ ਲਈ ਸਾਡੇ ਐਕਸਟੈਂਸ਼ਨ ਨਾਲ ਐਕਟਿਵ ਟੈਬ ਨੂੰ ਸਕੈਨ ਕਰੋ।</li>
+      <li><strong>ਸਰੋਤ ਦੀ ਪੀ. ਡੀ. ਐੱਫ. ਕੈਪਚਰ ਕਰੋ।</strong> ਪ੍ਰੈੱਸ ਕਰੋ <code>F12</code>, ਖੋਲ੍ਹੋ <strong>ਨੈੱਟਵਰਕ</strong> ਟੈਬ, ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ <code>pdf</code> ਜਾਂ <code>application/pdf</code>, ਅਤੇ ਅਸਲੀ ਪੀ. ਡੀ. ਐੱਫ. ਬਾਈਨਰੀ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਮੁਡ਼ ਲੋਡ ਕਰੋ-ਭਾਵੇਂ ਟੂਲਬਾਰ ਡਾਊਨਲੋਡ ਬਟਨ ਲੁਕੇ ਹੋਏ ਹੋਣ।</li>
+      <li><strong>ਲੋਸਲੈੱਸ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਕੱਢੋਃ</strong> ਪਾਸ ਜੋ ਸੰਭਾਲਿਆ ਗਿਆ <code>.pdf</code> ਫਾਈਲ ਵਿੱਚ <code>pdfimages</code> ਜਾਂ ਬਿੱਟ-ਐਕਸੈੱਟ ਸੰਪਤੀਆਂ ਲਈ ਪਾਈਥਨ (ਸੈਕਸ਼ਨ 3 ਅਤੇ 4)।</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">ਢੰਗ ਬੀਃ ਆਫਿਸ ਕਨਵਰਜ਼ਨ ਫਾਲਬੈਕ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਮਾਈਕ੍ਰੋਸਾੱਫਟ ਵਰਡ ਅਤੇ ਲਿਬਰ ਆਫਿਸ ਡਰਾਅ ਸਟੈਂਡਰਡ ਪੀ. ਡੀ. ਐੱਫ. ਨੂੰ ਆਯਾਤ ਕਰ ਸਕਦੇ ਹਨ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਸੰਭਾਲ ਸਕਦੇ ਹਨ <code>.docx</code>, ਤੁਹਾਨੂੰ ਅਣਜ਼ਿਪ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ <code>word/media/</code> ਫੋਲਡਰ ਜਿਵੇਂ ਕਿ ਸਾਡੀ ਗਾਈਡ ਵਿੱਚ ਦੱਸਿਆ ਗਿਆ ਹੈ <a href="/pa/blog/how-to-extract-images-from-word" style="color: #38bdf8;">ਸ਼ਬਦ ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</a>ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਪ੍ਰਿੰਟ ਲੇਆਉਟ ਲਈ ਇਸ ਫਾਲਬੈਕ ਤੋਂ ਬਚੋ, ਕਿਉਂਕਿ ਵਰਡ ਕਲਿੱਪ ਕੀਤੀਆਂ ਸੰਪਤੀਆਂ ਦਾ ਮੁਡ਼ ਨਮੂਨਾ ਲੈ ਸਕਦਾ ਹੈ। ਉੱਚ-ਮਾਤਰਾ ਵਾਲੀਆਂ ਟੀਮਾਂ ਸਾਡੇ ਉੱਤੇ ਬੈਚ ਸੀਮਾਵਾਂ ਦੀ ਜਾਂਚ ਕਰ ਸਕਦੀਆਂ ਹਨ। <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ ਪੰਨਾ</a>.
+    </p>
+  </section>
+
+  <section id="cli-pdfimages-workflow" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਪੌਪਲਰ ਨਾਲ ਨੁਕਸਾਨ ਰਹਿਤ ਸੀ. ਐੱਲ. ਆਈ. ਐਕਸਟਰੈਕਸ਼ਨ (ਪੀ. ਡੀ. ਚਿੱਤਰ)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਸਥਾਨਕ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਬਿੱਟ-ਫਾਰ-ਬਿੱਟ ਕੱਢਣ ਲਈ, <strong><code>pdfimages</code></strong> (ਪੌਪਲਰ ਸਹੂਲਤਾਂ) ਸਟੈਂਡਰਡ ਸੀ. ਐੱਲ. ਆਈ. ਟੂਲ ਹੈ। ਇਹ ਪੀ. ਡੀ. ਐੱਫ. ਕਰਾਸ-ਰੈਫਰੈਂਸ ਟੇਬਲ ਨੂੰ ਪਡ਼੍ਹਦਾ ਹੈ ਅਤੇ ਬਿਨਾਂ ਰੀ-ਇੰਕੋਡਿੰਗ ਦੇ ਇੰਬੈੱਡਡ ਰਾਸਟਰ ਸਟ੍ਰੀਮਜ਼ ਨੂੰ ਡੰਪ ਕਰਦਾ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਰਾਹੀਂ ਪੌਪਲਰ ਇੰਸਟਾਲ ਕਰੋ <code>brew install poppler</code> (ਮੈਕੋਸ), <code>sudo apt install poppler-utils</code> (ਉਬੁੰਟੂ/ਡੈਬੀਅਨ), ਜਾਂ <code>winget install oschwartz10612.Poppler</code> (ਵਿੰਡੋਜ਼), ਫਿਰ ਐਕਸਟਰੈਕਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਡਿਟਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code># 1. Inspect embedded image dimensions, color spaces, and filters
+pdfimages -list report.pdf
+
+# 2. Extract every image in its native format (JPG, JP2, PNG, JBIG2, CCITT)
+mkdir -p extracted_assets
+pdfimages -all report.pdf extracted_assets/fig
+
+# 3. Extract pages 4-12 as PNGs (normalizes CMYK &amp; indexed palettes)
+pdfimages -f 4 -l 12 -png report.pdf extracted_assets/page_fig
+
+# 4. Decrypt a password-protected PDF during extraction
+pdfimages -all -upw "MySecretPass" locked-report.pdf extracted_assets/fig</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਵਿੱਚ <code>pdfimages -list</code> ਆਉਟਪੁੱਟ, ਨਿਰੀਖਣ <code>width</code>, <code>height</code>, <code>color</code> (<code>rgb</code>, <code>cmyk</code>, <code>index</code>), ਅਤੇ <code>enc</code> (<code>jpeg</code>, <code>flate</code>, <code>jpx</code>). ਕਤਾਰਾਂ ਨੂੰ ਲੇਬਲ ਕੀਤਾ ਗਿਆ ਹੈ <code>smask</code> ਇਹ ਸਾਫਟ-ਮਾਸਕ ਅਲਫ਼ਾ ਚੈਨਲ ਹਨ ਜੋ ਪਿਛਲੇ ਚਿੱਤਰ ਨਾਲ ਜੋਡ਼ੇ ਗਏ ਹਨ।
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਹਮੇਸ਼ਾ ਪਾਸ ਕਰੋ <code>-all</code> ਜਾਂ <code>-png</code>:</strong> ਫਾਰਮੈਟ ਫਲੈਗਾਂ ਨੂੰ ਛੱਡਣ ਨਾਲ ਵੱਡੇ ਪੱਧਰ'ਤੇ ਕੰਪਰੈੱਸਡ ਆਉਟਪੁੱਟ ਮਿਲਦਾ ਹੈ। <code>.ppm</code> ਅਤੇ <code>.pbm</code> ਬਿਟਮੈਪ.</li>
+      <li><strong>ਚੈੱਕ ਕਰੋ <code>x-ppi</code> ਅਤੇ <code>y-ppi</code>:</strong> ਛੋਟੇ 1 × 1 ਜਾਂ 8 × 8 ਨੂੰ ਛੱਡੋ <code>flate</code> ਐਂਟਰੀਆਂ, ਜੋ ਕਿ ਗਰੇਡੀਐਂਟ ਸਟ੍ਰਿਪ ਜਾਂ ਸਪੇਸਰ ਫਿਲ ਹਨ।</li>
+      <li><strong>ਵਰਤੋਂ <code>pdftoppm</code> ਵੈਕਟਰਾਂ ਲਈਃ</strong> ਜੇਕਰ <code>-list</code> ਚਾਰਟ ਪੰਨਿਆਂ ਉੱਤੇ ਕੋਈ ਕਤਾਰ ਨਹੀਂ ਦਿੰਦਾ, ਉਹ ਗਰਾਫਿਕਸ ਵੈਕਟਰ ਮਾਰਗ ਹਨ, ਨਾ ਕਿ ਚਿੱਤਰ XObjects।</li>
+    </ol>
+  </section>
+
+  <section id="python-batch-extraction" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਪਾਈਥਨ ਅਤੇ ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਨਾਲ ਆਟੋਮੈਟਿਕ ਬੈਚ ਐਕਸਟਰੈਕਸ਼ਨ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਮਲਟੀ-ਪੀ. ਡੀ. ਐੱਫ. ਪਾਈਪਲਾਈਨਾਂ ਲਈ, ਵਾਰ-ਵਾਰ ਸਿਰਲੇਖ ਲੋਗੋ ਨੂੰ ਫਿਲਟਰ ਕਰਨਾ, ਛੋਟੇ ਆਈਕਾਨ ਛੱਡਣਾ ਅਤੇ ਸਪਲਿਟ ਅਲਫ਼ਾ ਮਾਸਕ ਨੂੰ ਮਿਲਾਉਣਾ, <strong>ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ.</strong> (<code>pip install pymupdf</code>) ਤੁਹਾਨੂੰ ਪੂਰਾ ਪ੍ਰੋਗਰਾਮਿਕ ਨਿਯੰਤਰਣ ਦਿੰਦਾ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਇਹ ਸਕ੍ਰਿਪਟ ਵਾਰ-ਵਾਰ ਕੀਤੀਆਂ ਸੰਪਤੀਆਂ ਦੀ ਨਕਲ ਕਰਦੀ ਹੈ <code>xref</code> ਅਤੇ SHA-256 ਹੈਸ਼, ਇੱਕ ਘੱਟੋ ਘੱਟ ਪਿਕਸਲ ਥਰੈਸ਼ਹੋਲਡ ਨੂੰ ਲਾਗੂ ਕਰਦਾ ਹੈ, ਅਤੇ ਕਿਸੇ ਵੀ ਕੰਪੋਜ਼ਿਟ ਨੂੰ ਜੋਡ਼ਦਾ ਹੈ <code>smask</code> ਇੱਕ ਸਾਫ਼ ਆਰ. ਜੀ. ਬੀ. ਏ. ਪੀ. ਐੱਨ. ਜੀ. ਵਿੱਚ ਪਾਰਦਰਸ਼ਤਾ ਪਰਤਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import hashlib
+from pathlib import Path
+import fitz  # PyMuPDF
+
+def extract_clean_pdf_images(pdf_path: str, out_dir: str, min_px: int = 120) -&gt; int:
+    output = Path(out_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    doc = fitz.open(pdf_path)
+
+    seen_xrefs, seen_hashes = set(), set()
+    saved_count = 0
+
+    for page_idx, page in enumerate(doc, start=1):
+        for img_info in page.get_images(full=True):
+            xref, smask_xref = img_info[0], img_info[1]
+            if xref in seen_xrefs:
+                continue
+            seen_xrefs.add(xref)
+
+            base = doc.extract_image(xref)
+            width, height = base["width"], base["height"]
+            if width &lt; min_px or height &lt; min_px:
+                continue
+
+            if smask_xref &gt; 0:
+                pix_base = fitz.Pixmap(doc, xref)
+                pix_mask = fitz.Pixmap(doc, smask_xref)
+                pix_rgba = fitz.Pixmap(pix_base, pix_mask)
+                if pix_rgba.n &gt; 4:
+                    pix_rgba = fitz.Pixmap(fitz.csRGB, pix_rgba)
+                img_bytes, ext = pix_rgba.tobytes("png"), "png"
+            else:
+                img_bytes, ext = base["image"], base["ext"]
+
+            digest = hashlib.sha256(img_bytes).hexdigest()
+            if digest in seen_hashes:
+                continue
+            seen_hashes.add(digest)
+
+            saved_count += 1
+            out_file = output / f"p{page_idx:03d}_xref{xref}_{width}x{height}.{ext}"
+            out_file.write_bytes(img_bytes)
+
+    return saved_count
+
+if __name__ == "__main__":
+    total = extract_clean_pdf_images("catalog.pdf", "./pdf_assets", min_px=150)
+    print(f"Extracted {total} unique high-res images.")</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <code>doc.extract_image(xref)</code> ਜਦੋਂ ਵੀ ਕੋਈ ਅਲਫ਼ਾ ਮਾਸਕ ਮੌਜੂਦ ਨਹੀਂ ਹੁੰਦਾ ਤਾਂ ਅਸਲੀ ਜੇਪੀਈਜੀ ਬਾਈਟਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਨਕਾਬਪੋਸ਼ ਲੋਗੋ ਸਫ਼ੇ ਨੰਬਰ ਅਤੇ ਮਾਪ ਦੁਆਰਾ ਲੇਬਲ ਕੀਤੇ ਆਰਜੀਬੀਏ ਪੀਐਨਜੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸਾਫ਼ ਨਿਰਯਾਤ ਕਰਦੇ ਹਨ। ਜੇ ਤੁਹਾਡਾ ਸਰਵਰ ਰਹਿਤ ਵਾਤਾਵਰਣ ਮੂਲ ਸੀ ਐਕਸਟੈਂਸ਼ਨਾਂ (ਜਿਵੇਂ ਕਿ ਹਲਕੇ ਭਾਰ ਵਾਲੇ ਏਡਬਲਯੂਐਸ ਲੈਂਬਡਾ ਵਰਕਰ) ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ, ਤਾਂ ਸ਼ੁੱਧ-ਪਾਈਥਨ <strong><code>pypdf</code></strong> (<code>page.images</code>) ਬੁਨਿਆਦੀ ਜੇ. ਪੀ. ਈ. ਜੀ. ਅਤੇ ਪੀ. ਐੱਨ. ਜੀ. ਕੱਢਣ ਲਈ ਇੱਕ ਜ਼ੀਰੋ-ਬਾਈਨਰੀ ਫਾਲਬੈਕ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ, ਹਾਲਾਂਕਿ ਇਸ ਵਿੱਚ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਦੀ ਤੇਜ਼ ਘਾਟ ਹੈ। <code>Pixmap</code> ਗੁੰਝਲਦਾਰ ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਅਤੇ ਸਾਫਟ-ਮਾਸਕ ਮਿਸ਼ਰਣਾਂ ਲਈ ਕੰਪੋਜ਼ਿਟਿੰਗ।
+    </p>
+  </section>
+
+  <section id="method-comparison-table" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰ ਕੱਢਣ ਦੇ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਆਪਣੇ ਵਰਕਫਲੋ ਨੂੰ ਇਸ ਲਈ ਮਿਲਾਓ <strong>ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢੇ ਜਾਣ</strong> ਤੁਹਾਡੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਅੰਦਰ ਸੰਪਤੀ ਢਾਂਚੇ ਲਈ ਫਾਈਲਾਂਃ
+    </p>
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">ਵਿਧੀ/ਸੰਦ</th>
+            <th style="padding: 14px 16px;">ਮੂਲ ਗੁਣਵੱਤਾ</th>
+            <th style="padding: 14px 16px;">ਅਲਫ਼ਾ ਅਤੇ CMYK</th>
+            <th style="padding: 14px 16px;">ਵੈਕਟਰ/ਚਾਰਟ</th>
+            <th style="padding: 14px 16px;">ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪੋਪਲਰ <code>pdfimages -all</code></td>
+            <td style="padding: 12px 16px;">ਨੁਕਸਾਨ ਰਹਿਤ ਮੂਲ ਧਾਰਾ</td>
+            <td style="padding: 12px 16px;">ਚੰਗਾ (ਵਰਤੋਂ) <code>-png</code> ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਲਈ)</td>
+            <td style="padding: 12px 16px;">ਨਹੀਂ (ਸਿਰਫ਼ ਰੇਸਟਰ XObjects)</td>
+            <td style="padding: 12px 16px;">ਸਥਾਨਕ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਤੇਜ਼, ਸਹੀ ਕੱਢਣਾ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪਾਈਥਨ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. (<code>fitz</code>)</td>
+            <td style="padding: 12px 16px;">ਲਾਸਲੈੱਸ + ਆਰ. ਜੀ. ਬੀ. ਏ. ਦਾ ਰਲੇਵਾਂ</td>
+            <td style="padding: 12px 16px;">ਸ਼ਾਨਦਾਰ (ਆਟੋ ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ. ਅਤੇ ਸੀ. ਐੱਸ.)</td>
+            <td style="padding: 12px 16px;">ਵਿਕਲਪਿਕ ਮਾਧਿਅਮ ਰਾਹੀਂ <code>get_pixmap</code></td>
+            <td style="padding: 12px 16px;">ਬੈਚ ਡਿਡੁਪਲੀਕੇਸ਼ਨ ਅਤੇ ਫਿਲਟਰਿੰਗ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਵੈੱਬ/ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਮੈਚ ਮੇਜ਼ਬਾਨੀ ਵੈੱਬ ਸੰਪਤੀ</td>
+            <td style="padding: 12px 16px;">ਬਰਾਊਜ਼ਰ-ਅਨੁਕੂਲ</td>
+            <td style="padding: 12px 16px;">ਇਨਲਾਈਨ ਐੱਸਵੀਜੀ ਨੂੰ ਵੀ ਕੈਪਚਰ ਕਰਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਡੌਕ ਪੂਰਵਦਰਸ਼ਨ ਅਤੇ ਵੈੱਬ ਦਰਸ਼ਕ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਅਡੋਬ ਐਕਰੋਬੈਟ/ਆਫਿਸ</td>
+            <td style="padding: 12px 16px;">ਚੰਗਾ (ਮੁਡ਼-ਇੰਕੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ)</td>
+            <td style="padding: 12px 16px;">ਨਿਰਯਾਤ ਪ੍ਰੀ-ਸੈੱਟ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਬਰਾਮਦ ਵਿੱਚ ਵਾਧਾ</td>
+            <td style="padding: 12px 16px;">ਗ਼ੈਰ-ਤਕਨੀਕੀ ਸਿੰਗਲ-ਫਾਈਲ ਸੰਪਾਦਨ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਪੋਪਲਰ <code>pdftoppm -r 300</code></td>
+            <td style="padding: 12px 16px;">ਟੀਚੇ ਵਾਲੇ ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਮੁਡ਼ ਨਮੂਨੇ ਲਏ ਗਏ</td>
+            <td style="padding: 12px 16px;">ਪੂਰਾ ਸੰਯੁਕਤ ਸਫ਼ਾ</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਵੈਕਟਰ + ਟੈਕਸਟ ਪੇਸ਼ ਕਰਦਾ ਹੈ)</td>
+            <td style="padding: 12px 16px;">ਵੈਕਟਰ ਚਾਰਟ, CAD ਅਤੇ ਸੰਯੁਕਤ ਪੰਨੇ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਅਲਫ਼ਾ ਮਾਸਕ, ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ., ਵੈਕਟਰਾਂ ਅਤੇ ਸਕੈਨਾਂ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਵਪਾਰਕ ਬਰੋਸ਼ਰ ਅਤੇ ਵਿਰਸੇ ਦੇ ਸਕੈਨ ਅਕਸਰ ਚਾਰ ਵਿਸ਼ੇਸ਼ ਐਕਸਟਰੈਕਸ਼ਨ ਵਿਲੱਖਣਤਾ ਨੂੰ ਟਰਿੱਗਰ ਕਰਦੇ ਹਨਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ਸਪਲਿਟ ਤੋਂ ਬਲੈਕ ਬਾਕਸ <code>SMask</code> ਅਲਫ਼ਾਃ</strong> ਪੀ. ਡੀ. ਐੱਫ. ਪਾਰਦਰਸ਼ੀ ਗਰਾਫਿਕਸ ਨੂੰ ਵੱਖਰੇ ਆਰ. ਜੀ. ਬੀ. ਅਤੇ ਅਪਾਰਦਰਸ਼ੀ ਵਸਤੂਆਂ ਵਜੋਂ ਸਟੋਰ ਕਰਦੇ ਹਨ। <code>pdfimages -png</code> ਜਾਂ ਸੱਚੀ ਪਾਰਦਰਸ਼ਤਾ ਨੂੰ ਬਹਾਲ ਕਰਨ ਲਈ ਪਾਈਮਯੂਪੀਡੀਐੱਫ ਰਾਹੀਂ ਮਾਸਕ ਨੂੰ ਮਿਲਾਓ।</li>
+      <li><strong>ਉਲਟ CMYK ਰੰਗਃ</strong> ਪੀ. ਡੀ. ਐੱਫ. ਇੰਬੈੱਡ ਪ੍ਰਿੰਟ ਕਰੋ <code>DeviceCMYK</code> ਉਲਟ ਨਾਲ ਜੇ. ਪੀ. ਈ. ਜੀ. <code>/Decode [1 0 1 0 1 0 1 0]</code> ਐਰੇ ਜੋ ਬਰਾਊਜ਼ਰਾਂ ਵਿੱਚ ਨਕਾਰਾਤਮਕ ਵਾਂਗ ਪੇਸ਼ ਕਰਦੇ ਹਨ। ਰਾਹੀਂ ਨਿਰਯਾਤ ਕਰੋ <code>pdfimages -png</code> ਜਾਂ ਇਮੇਜਮੈਜਿਕ ਨਾਲ ਸਧਾਰਣ ਬਣਾਓਃ <code>magick input.jpg -negate -colorspace sRGB fixed.png</code>.</li>
+      <li><strong>ਟਾਇਲਡ ਪੱਟੀਆਂ ਅਤੇ ਵੈਕਟਰ ਚਿੱਤਰਃ</strong> ਜਦੋਂ <code>pdfimages</code> ਖਿਤਿਜੀ ਟੁਕਡ਼ਿਆਂ ਨੂੰ ਆਊਟਪੁੱਟ ਕਰਦਾ ਹੈ ਜਾਂ ਵੈਕਟਰ ਚਾਰਟ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਟੀਚੇ ਵਾਲੇ ਪੰਨੇ ਨੂੰ 300 ਡੀ. ਪੀ. ਆਈ. ਨਾਲ ਰੀਸਟਰਾਇਜ਼ ਕਰਦਾ ਹੈ <code>pdftoppm -png -r 300 -f 5 -l 5 report.pdf chart</code> ਜਾਂ ਇਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ SVG ਵਿੱਚ ਬਦਲੋ <code>pdf2svg</code>.</li>
+      <li><strong>ਪੂਰੇ-ਪੰਨੇ ਦੀ ਸਕੈਨ ਕੀਤੀ ਹੋਈ ਪੀ. ਡੀ. ਐੱਫ.:</strong> ਜੇਕਰ ਇੱਕ ਪੂਰਾ ਸਫ਼ਾ ਇੱਕ ਸਿੰਗਲ 1-ਬਿੱਟ ਹੈ <code>JBIG2</code> ਜਾਂ <code>CCITT</code> ਚਿੱਤਰਾਂ ਅਤੇ ਪੈਰੇ ਦੋਵਾਂ ਨੂੰ ਸਕੈਨ ਕਰੋ, ਇਸ ਦੀ ਤਸਦੀਕ ਕਰੋ <code>x-ppi</code> ਘੱਟੋ ਘੱਟ 300 ਇੰਚ ਹੈ <code>pdfimages -list</code>, ਅੰਕਡ਼ਿਆਂ ਨੂੰ ਸਾਫ਼ ਕਰੋ, ਅਤੇ ਟੈਕਸਟ ਬਲਾਕਾਂ ਉੱਤੇ ਓ. ਸੀ. ਆਰ. ਚਲਾਓ-ਸਾਡੀ ਗਾਈਡ ਦੇਖੋ <a href="/pa/blog/how-to-extract-text-from-an-image" style="color: #38bdf8;">ਇੱਕ ਚਿੱਤਰ ਤੋਂ ਟੈਕਸਟ ਕਿਵੇਂ ਕੱਢਣਾ ਹੈ</a>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਦੁਬਾਰਾ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕਲਿੱਪਿੰਗ ਪਾਥ ਦੀ ਜਾਂਚ ਕਰੋ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">ਪੀ. ਡੀ. ਐੱਫ. ਅਕਸਰ ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਲਗਾਉਂਦੇ ਹਨ (<code>W n</code>) ਜੋ ਇੱਕ ਵੱਡੇ ਇੰਬੈੱਡਡ ਫੋਟੋ ਦੇ ਬਾਹਰੀ ਹਿੱਸਿਆਂ ਨੂੰ ਲੁਕਾਉਂਦਾ ਹੈ। ਹਮੇਸ਼ਾ ਕੱਢੀਆਂ ਗਈਆਂ ਫਾਈਲਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ-ਕਈ ਵਾਰ ਤੁਹਾਨੂੰ ਵਾਧੂ ਖੂਨ ਨਿਕਲਦਾ ਹੈ, ਅਤੇ ਕਈ ਵਾਰ ਤੁਹਾਨੂੰ ਲੁਕੇ ਹੋਏ ਹਾਸ਼ੀਏ ਨੂੰ ਦੁਬਾਰਾ ਕੱਟਣ ਦੀ ਜ਼ਰੂਰਤ ਹੁੰਦੀ ਹੈ।</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>ਮੈਂ ਗੁਣਵੱਤਾ ਗੁਆਏ ਬਿਨਾਂ ਇੱਕ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਇੰਬੈੱਡਡ ਚਿੱਤਰ XObject ਸਟ੍ਰੀਮ ਨੂੰ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣ ਦੀ ਬਜਾਏ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਪੌਪਲਰ ਦੀ pdfimage-al ਕਮਾਂਡ ਜਾਂ ਪਾਈਥਨ ਦੀ ਪਾਈਮਯੂਪੀਡੀਐੱਫ (ਫਿਟਜ਼) ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਖਿੱਚੋ। ਇਹ ਅਸਲ ਜੇਪੀਈਜੀ, ਜੇਪੀਈਜੀ 2000, ਜਾਂ ਨੁਕਸਾਨ ਰਹਿਤ ਫਲੈਟ ਰਾਸਟਰ ਬਾਈਟਾਂ ਨੂੰ ਅਛੂਤ ਕਾਪੀ ਕਰਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਕੱਢੇ ਗਏ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਉਲਟਾ ਰੰਗ ਜਾਂ ਕਾਲਾ ਪਿਛੋਕਡ਼ ਕਿਉਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ?</summary>
+        <p>ਉਲਟਾ ਰੰਗ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਇੱਕ ਪ੍ਰਿੰਟ ਪੀ. ਡੀ. ਐੱਫ. ਇੱਕ ਸੀ. ਐੱਮ. ਵਾਈ. ਕੇ. ਜੇ. ਪੀ. ਈ. ਜੀ. ਨੂੰ ਇੱਕ ਕਸਟਮ ਡੀਕੋਡ ਐਰੇ ਨਾਲ ਜੋਡ਼ਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਕਾਲਾ ਪਿਛੋਕਡ਼ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਆਰ. ਜੀ. ਬੀ. ਪਿਕਸਲ ਅਤੇ ਅਲਫ਼ਾ ਪਾਰਦਰਸ਼ਤਾ (ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ.) ਨੂੰ ਵੱਖਰੇ ਤੌਰ'ਤੇ ਸਟੋਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਪੀ. ਡੀ. ਚਿੱਤਰਾਂ-ਪੀ. ਐੱਨ. ਜੀ. ਦੀ ਵਰਤੋਂ ਜਾਂ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਵਿੱਚ ਐੱਸ. ਐੱਮ. ਐੱਸ. ਕੇ. ਨੂੰ ਕੰਪੋਜ਼ਿਟ ਕਰਨਾ ਦੋਵਾਂ ਮੁੱਦਿਆਂ ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਕੀ ਮੈਂ pdfimage ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਵੈਕਟਰ ਗਰਾਫਿਕਸ ਅਤੇ ਚਾਰਟ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਨੰ. ਪੀ. ਡੀ. ਫਾਈਮੇਜ ਸਹੂਲਤ ਸਿਰਫ਼ ਇੰਬੈੱਡਡ ਰਾਸਟਰ ਚਿੱਤਰ ਐਕਸਓਬਜੈਕਟਸ ਨੂੰ ਕੱਢਦੀ ਹੈ। ਵੈਕਟਰ ਚਾਰਟ ਜਾਂ ਸੀ. ਏ. ਡੀ. ਚਿੱਤਰਾਂ ਲਈ, ਉੱਚ ਡੀ. ਪੀ. ਆਈ.'ਤੇ ਪੇਸ਼ ਕਰਨ ਲਈ ਪੀ. ਡੀ. ਐੱਫ. ਟੀ. ਓ. ਪੀ. ਐੱਮ.-ਪੀ. ਐੱਨ. ਜੀ.-ਆਰ. 300 ਦੀ ਵਰਤੋਂ ਕਰੋ ਜਾਂ ਪੀ. ਡੀ. ਐੱਫ. 2 ਐੱਸ. ਵੀ. ਜੀ. ਜਾਂ ਇੰਕਸਕੇਪ ਨਾਲ ਐੱਸ. ਵੀ. ਜੀ. ਨੂੰ ਐਕਸਪੋਰਟ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਮੈਂ ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਦੇ ਅੰਦਰ ਵੇਖੀ ਗਈ ਪੀ. ਡੀ. ਐੱਫ. ਤੋਂ ਚਿੱਤਰ ਕਿਵੇਂ ਕੱਢ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਬਰਾਊਜ਼ਰ ਪੀ. ਡੀ. ਐੱਫ. ਦਰਸ਼ਕ ਸੈਂਡਬਾਕਸਡ ਪਲੱਗਇਨ ਫਰੇਮ ਦੇ ਅੰਦਰ ਪੇਸ਼ ਕਰਦੇ ਹਨ, ਡੀ. ਓ. ਐੱਮ. ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਐਕਸਓਬਜੈਕਟਸ ਨੂੰ ਪਡ਼੍ਹਨ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਪੀ. ਡੀ. ਐੱਫ. ਫਾਇਲ ਡਾਊਨਲੋਡ ਕਰੋ (ਜਾਂ ਇਸ ਨੂੰ ਦੇਵ ਟੂਲਸ ਨੈੱਟਵਰਕ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਰੋ) ਅਤੇ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੀ. ਡੀ. ਚਿੱਤਰ ਚਲਾਓ, ਜਾਂ ਐੱਚ. ਟੀ. ਐੱਮ. ਐੱਲ. ਦਸਤਾਵੇਜ਼ ਪੂਰਵਦਰਸ਼ਨ ਉੱਤੇ imagedownloader.org ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+      </details>
+      <details>
+        <summary>ਮੈਂ ਸੈਂਕਡ਼ੇ ਛੋਟੇ ਆਈਕਾਨ ਅਤੇ ਡੁਪਲੀਕੇਟ ਵਾਟਰਮਾਰਕ ਕੱਢਣ ਤੋਂ ਕਿਵੇਂ ਬਚ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਆਡਿਟ ਮਾਪ ਪਹਿਲਾਂ ਪੀ. ਡੀ. ਚਿੱਤਰਾਂ ਦੀ ਸੂਚੀ ਨਾਲ, ਜਾਂ ਇੱਕ ਪੀ. ਆਈ. ਐੱਮ. ਯੂ. ਪੀ. ਡੀ. ਐੱਫ. ਸਕ੍ਰਿਪਟ ਚਲਾਓ ਜੋ 120 ਤੋਂ 150 ਪਿਕਸਲ ਤੋਂ ਛੋਟੇ ਚਿੱਤਰਾਂ ਨੂੰ ਛੱਡਦੇ ਹੋਏ ਵੇਖੀ ਗਈ ਐਕਸ. ਆਰ. ਈ. ਐੱਫ. ਆਈ. ਡੀ. ਅਤੇ ਐੱਸ. ਐੱਚ. ਏ.-256 ਹੈਸ਼ ਨੂੰ ਟਰੈਕ ਕਰਦੀ ਹੈ।</p>
+      </details>
+      <details>
+        <summary>ਇੰਬੈੱਡਡ ਪੀ. ਡੀ. ਐੱਫ. ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣ ਅਤੇ ਪੰਨਿਆਂ ਨੂੰ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕਰਨ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?</summary>
+        <p>ਇੰਬੈੱਡਡ ਚਿੱਤਰਾਂ ਨੂੰ ਕੱਢਣਾ ਉਹਨਾਂ ਦੇ ਮੂਲ ਰੈਜ਼ੋਲੂਸ਼ਨ ਉੱਤੇ ਪੀਡੀਐੱਫ ਦੇ ਅੰਦਰ ਸਟੋਰ ਕੀਤੀ ਗਈ ਸਿਰਫ ਕੱਚੀ ਰਾਸਟਰ ਸੰਪਤੀਆਂ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਪੰਨਿਆਂ ਨੂੰ ਪੇਸ਼ ਕਰਨਾ ਟੈਕਸਟ, ਵੈਕਟਰਾਂ, ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਅਤੇ ਫੋਟੋਆਂ ਨੂੰ ਤੁਹਾਡੇ ਟੀਚੇ ਵਾਲੇ ਡੀ. ਪੀ. ਆਈ. ਉੱਤੇ ਇੱਕ ਸੰਯੁਕਤ ਬਿਟਮੈਪ ਵਿੱਚ ਫਲੈਟ ਕਰਦਾ ਹੈ।</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
