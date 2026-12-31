@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Punjabi (pa) | status: needs_review | humanReviewed: false -->
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ (ਪੂਰਾ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਗਾਈਡ)। imagedownloader.org</title>
+  <meta name="description" content="ਸਿੱਖੋ ਕਿ-WxH ਅਤੇ-ਸਕੇਲ ਕੀਤੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾ ਕੇ, REST API ਦੀ ਪੁੱਛਗਿੱਛ ਕਰਕੇ ਅਤੇ ਫਾਈਲਾਂ ਦੀ ਤਸਦੀਕ ਕਰਕੇ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ। ਅੱਜ ਸਾਡੇ ਮੁਫ਼ਤ ਟੂਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" />
+  <meta name="keywords" content="ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ, ਵਰਡਪਰੈਸ ਪੂਰੇ ਅਕਾਰ ਦੇ ਚਿੱਤਰ ਯੂਆਰਐਲ, ਸਕੇਲ ਕੀਤੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਓ ਵਰਡਪਰੈਸ, ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ ਅਸਲ ਚਿੱਤਰ ਅਪਲੋਡ ਕਰਦੀ ਹੈ, ਵਰਡਪਰੈਸ ਆਰਾਮ ਏਪੀਆਈ ਮੀਡੀਆ" />
+  <link rel="canonical" href="https://imagedownloader.org/pa/blog/recover-original-wordpress-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ (ਪੂਰਾ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਗਾਈਡ)" />
+  <meta property="og:description" content="ਸਿੱਖੋ ਕਿ-WxH ਅਤੇ-ਸਕੇਲ ਕੀਤੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾ ਕੇ, REST API ਦੀ ਪੁੱਛਗਿੱਛ ਕਰਕੇ ਅਤੇ ਫਾਈਲਾਂ ਦੀ ਤਸਦੀਕ ਕਰਕੇ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ। ਅੱਜ ਸਾਡੇ ਮੁਫ਼ਤ ਟੂਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" />
+  <meta property="og:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/pa/blog/recover-original-wordpress-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ (ਪੂਰਾ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਗਾਈਡ)" />
+  <meta name="twitter:description" content="ਸਿੱਖੋ ਕਿ-WxH ਅਤੇ-ਸਕੇਲ ਕੀਤੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾ ਕੇ, REST API ਦੀ ਪੁੱਛਗਿੱਛ ਕਰਕੇ ਅਤੇ ਫਾਈਲਾਂ ਦੀ ਤਸਦੀਕ ਕਰਕੇ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ। ਅੱਜ ਸਾਡੇ ਮੁਫ਼ਤ ਟੂਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/recover-original-wordpress-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ਘਰ",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ਬਲੌਗ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ",
+        "item": "https://imagedownloader.org/blog/recover-original-wordpress-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ (ਪੂਰਾ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਗਾਈਡ)",
+    "description": "ਸਿੱਖੋ ਕਿ-WxH ਅਤੇ-ਸਕੇਲ ਕੀਤੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾ ਕੇ, REST API ਦੀ ਪੁੱਛਗਿੱਛ ਕਰਕੇ ਅਤੇ ਫਾਈਲਾਂ ਦੀ ਤਸਦੀਕ ਕਰਕੇ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ। ਅੱਜ ਸਾਡੇ ਮੁਫ਼ਤ ਟੂਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "image": "https://imagedownloader.org/og/recover-original-wordpress-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/pa/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ",
+    "description": "ਮੂਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਤਕਨੀਕੀ ਗਾਈਡ-ਡਬਲਯੂਐਕਸਐੱਚ ਅਤੇ-ਸਕੇਲਡ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾ ਕੇ, ਸੀਡੀਐੱਨ ਨੂੰ ਖੋਲ ਕੇ, ਡਬਲਯੂਪੀ ਆਰਈਐੱਸਟੀ ਏਪੀਆਈ ਦੀ ਪੁੱਛਗਿੱਛ ਕਰਕੇ, ਅਤੇ ਡਬਲਯੂਪੀ-ਸੀਐੱਲਆਈ ਰਾਹੀਂ ਨਿਰਯਾਤ ਕਰਕੇ।",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ਐਜ ਸੀ. ਡੀ. ਐੱਨ. ਅਤੇ ਆਪਟੀਮਾਈਜ਼ਰ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਖੋਲ੍ਹੋ",
+        "text": "ਜੈੱਟਪੈਕ ਫੋਟੌਨ ਪ੍ਰੀਫਿਕਸ (i0.wp.com), ਕਲਾਉਡਫਲੇਅਰ/cdn-cgi/ਚਿੱਤਰ/ਹਿੱਸੇ, ਸ਼ੌਰਟ ਪਿਕਸਲ/ਸਪਾਈ/ਮਾਰਗ, ਅਤੇ ਟਰੇਲਿੰਗ. ਵੈੱਬਪੀ ਐਕਸਟੈਂਸ਼ਨਾਂ ਨੂੰ ਹਟਾਓ ਤਾਂ ਜੋ ਅੰਡਰਲਾਈੰਗ/ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ/ਅਪਲੋਡ/ਮਾਰਗ ਦਾ ਪਰਦਾਫਾਸ਼ ਕੀਤਾ ਜਾ ਸਕੇ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "ਸਟ੍ਰਿਪ ਵਰਡਪਰੈਸ ਡਾਇਮੈਨਸ਼ਨ ਅਤੇ-ਸਕੇਲਡ ਸਫਿਕਸ",
+        "text": "ਟਰੀਲਿੰਗ ਕਾਊਂਟਰਾਂ ਜਿਵੇਂ ਕਿ-1 ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦੇ ਹੋਏ ਫਾਈਲ ਐਕਸਟੈਂਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਟਰੇਲਿੰਗ-ਡਬਲਯੂਐਕਸਐੱਚ ਮਾਪ,-ਸਕੇਲਡ,-ਰੋਟੇਟਿਡ, ਜਾਂ-ਈ ਈਪੋਕ ਐਡੀਟਰ ਟੈਗ ਹਟਾਓ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ਵਰਡਪਰੈਸ ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏ. ਪੀ. ਆਈ. ਜਾਂ ਸਰਵਰ ਪੋਸਟਮੈਟਾ ਤੋਂ ਪੁੱਛੋ",
+        "text": "ਜਨਤਕ ਸਾਈਟਾਂ ਉੱਤੇ media_details.original_image ਲਈ ਨਿਰੀਖਣ/ਡਬਲਯੂਪੀ-ਜੇਸਨ/ਡਬਲਯੂਪੀ/ਵੀ2/ਮੀਡੀਆ, ਜਾਂ ਡਬਲਯੂਪੀ-ਸੀਐੱਲਆਈ ਰਾਹੀਂ ਡਬਲਯੂਪੀ _ ਗੇਟ _ ਓਰੀਜਨਲ _ ਇਮੇਜ _ ਪਾਥ () ਚਲਾਓ ਜਦੋਂ ਤੁਹਾਡੇ ਕੋਲ ਸਰਵਰ ਪਹੁੰਚ ਹੋਵੇ।"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "HTTP ਹੈਡਰ ਅਤੇ ਬਲਕ ਐਕਸਪੋਰਟ ਦੀ ਜਾਂਚ ਕਰੋ",
+        "text": "HTTP 200, ਚਿੱਤਰ/* ਸਮੱਗਰੀ-ਕਿਸਮ, ਅਤੇ ਵੱਡੇ ਬਾਈਟ ਅਕਾਰ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ HTTP HEAD ਚੈੱਕ ਚਲਾਓ, ਜਾਂ ਜ਼ਿਪ ਦੇ ਰੂਪ ਵਿੱਚ ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਗੈਲਰੀਆਂ ਨੂੰ ਫਿਲਟਰ ਕਰਨ ਅਤੇ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ imagedownloader.org ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਇੱਕ ਥੰਬਨੇਲ URL ਤੋਂ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਫਾਇਲ ਐਕਸਟੈਂਸ਼ਨ ਦੇ ਅੰਦਰ/ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ/ਅੱਪਲੋਡਸ/ਤੋਂ ਤੁਰੰਤ ਪਹਿਲਾਂ-300x200 ਜਾਂ-1024x683 ਵਰਗੇ ਪਿਛਲੇ ਮਾਪ ਵਾਲੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਓ। ਜੇਕਰ ਨਤੀਜੇ ਵਜੋਂ ਫਾਈਲ ਦਾ ਨਾਮ ਅਜੇ ਵੀ-ਸਕੇਲ ਵਿੱਚ ਖਤਮ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਸਰਵਰ ਤੋਂ ਪੂਰੀ ਅਣਕਹੇ ਅਪਲੋਡ ਦੀ ਬੇਨਤੀ ਕਰਨ ਲਈ-ਸਕੇਲ ਨੂੰ ਹਟਾਓ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਹਟਾਉਣਾ-ਸਕੇਲ ਕਈ ਵਾਰ 404 ਨਾ ਲੱਭੀ ਗਲਤੀ ਵਾਪਸ ਕਿਉਂ ਕਰਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਜਦੋਂ ਕਿ ਵਰਡਪਰੈਸ 5.3 + ਅਣ-ਸਕੇਲਡ ਮਾਸਟਰ ਨੂੰ ਡਿਫਾਲਟ ਰੂਪ ਵਿੱਚ-ਸਕੇਲਡ ਡੈਰੀਵੇਟਿਵ ਦੇ ਨਾਲ ਰੱਖਦਾ ਹੈ, ਡਿਸਕ-ਸੇਵਿੰਗ ਪਲੱਗਇਨ ਜਿਵੇਂ ਕਿ ਇਮਸੈਨਿਟੀ ਜਾਂ ਹੋਸਟ ਕਲੀਨਅਪ ਸਕ੍ਰਿਪਟਾਂ ਅਕਸਰ ਅਸਲ ਅੱਪਲੋਡ ਨੂੰ ਮਿਟਾ ਦਿੰਦੀਆਂ ਹਨ। ਉਸ ਸਥਿਤੀ ਵਿੱਚ,-ਸਕੇਲਡ 2560ਪੀਐਕਸ ਫਾਈਲ ਉੱਚਤਮ ਰੈਜ਼ੋਲੂਸ਼ਨ ਅਜੇ ਵੀ ਹੋਸਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਜਦੋਂ ਤੱਕ ਸਰਵਰ ਉੱਤੇ ਇੱਕ ਅਨੁਕੂਲਤਾ ਬੈਕਅੱਪ ਮੌਜੂਦ ਨਹੀਂ ਹੁੰਦਾ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਜਦੋਂ ਜੇਟਪੈਕ ਜਾਂ ਕਲਾਉਡਫਲੇਅਰ ਯੂਆਰਐਲ ਨੂੰ ਸੋਧਦਾ ਹੈ ਤਾਂ ਮੈਂ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰ ਕਿਵੇਂ ਲੱਭ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਸਟ੍ਰਿਪ ਪ੍ਰੌਕਸੀ ਅਗੇਤਰ ਜਿਵੇਂ ਕਿ https://i0.wp.com/ ਅਤੇ ਪੁੱਛਗਿੱਛ ਮਾਪਦੰਡ ਜਿਵੇਂ ਕਿ \"ਰੀਸਾਈਜ਼ = ਜਾਂ\" ਫਿਟ = ਜੇਟਪੈਕ ਲਈ, ਜਾਂ ਕਲਾਉਡਫਲੇਅਰ ਚਿੱਤਰ ਰੀਸਾਈਜ਼ਿੰਗ ਲਈ/cdn-cgi/ਇਮੇਜ /.../ਹਿੱਸੇ ਹਟਾਓ। ਇੱਕ ਵਾਰ ਤੁਹਾਡੇ ਕੋਲ ਕਲੀਨ/ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ/ਅਪਲੋਡ/ਯੂਆਰਐਲ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਕਿਸੇ ਵੀ-ਡਬਲਯੂਐਕਸਐੱਚ ਜਾਂ-ਸਕੇਲਡ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਓ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਕੀ ਵਰਡਪਰੈਸ ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏ. ਪੀ. ਆਈ. ਬਿਨਾਂ ਸੀਲ ਕੀਤੇ ਅਸਲ ਫਾਈਲ ਨਾਮ ਦਾ ਖੁਲਾਸਾ ਕਰ ਸਕਦੀ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਹਾਂ। ਪੁੱਛਣਾ/ਡਬਲਯੂ. ਪੀ.-ਜੇ. ਐੱਸ. ਐੱਨ./ਡਬਲਯੂ. ਪੀ./ਵੀ. 2/ਮੀਡੀਆ ਜਨਤਕ ਅਟੈਚਮੈਂਟਾਂ ਲਈ ਸਰੋਤ _ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਮੀਡੀਆ _ ਵੇਰਵੇ ਵਾਪਸ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਵਰਡਪਰੈਸ ਇੱਕ-ਸਕੇਲ ਕੀਤੀ ਕਾਪੀ ਤਿਆਰ ਕਰਦਾ ਹੈ, ਤਾਂ media_details.original_image ਫੀਲਡ ਉਸੇ ਅਪਲੋਡ ਡਾਇਰੈਕਟਰੀ ਦੇ ਅੰਦਰ ਅਣ-ਸੀਲ ਕੀਤੇ ਮਾਸਟਰ ਦਾ ਸਹੀ ਫਾਈਲ ਨਾਮ ਸਟੋਰ ਕਰਦੀ ਹੈ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਮੈਂ ਇੱਕ ਵਰਡਪਰੈਸ ਸਰਵਰ ਬੈਕਅੱਪ ਜਾਂ ਮਾਈਗ੍ਰੇਸ਼ਨ ਦੌਰਾਨ ਥੰਬਨੇਲ ਫਸਲਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਕਿਵੇਂ ਬਚ ਸਕਦਾ ਹਾਂ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਡਬਲਯੂਪੀ-ਸੀਐੱਲਆਈ ਦੀ ਵਰਤੋਂ ਡਬਲਯੂਪੀ _ ਗੇਟ _ ਓਰੀਜਨਲ _ ਇਮੇਜ _ ਪਾਥ () ਨਾਲ ਕਰੋ ਤਾਂ ਜੋ ਸਿਰਫ ਡਬਲਯੂਪੀ _ ਅਟੈਚਮੈਂਟ _ ਮੈਟਾਡੇਟਾ ਵਿੱਚ ਟਰੈਕ ਕੀਤੀਆਂ ਰਜਿਸਟਰਡ ਮੂਲ ਫਾਈਲਾਂ ਨੂੰ ਐਕਸਪੋਰਟ ਕੀਤਾ ਜਾ ਸਕੇ, ਜਾਂ ਨਵੇਂ ਹੋਸਟ ਉੱਤੇ ਡਬਲਯੂਪੀ ਮੀਡੀਆ ਰੀਜੈਨਰੇਟ ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ-ਡਬਲਯੂਐਕਸਐੱਚ,-ਸਕੇਲਡ ਅਤੇ-ਰੋਟੇਟਿਡ ਫਾਇਲਨਾਮਾਂ ਨੂੰ ਬਾਹਰ ਕੱਢਣ ਲਈ ਇੱਕ ਸਥਿਰ ਬੈਕਅੱਪ ਨੂੰ ਫਿਲਟਰ ਕਰੋ।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ਇੱਕ ਵਰਡਪਰੈਸ. ਜੇ. ਪੀ. ਜੀ. ਯੂ. ਆਰ. ਐੱਲ. ਮੇਰੇ ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ. ਪੀ. ਫਾਇਲ ਦੇ ਰੂਪ ਵਿੱਚ ਕਿਉਂ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ਅਨੁਕੂਲਤਾ ਪਲੱਗਇਨ'ਸਵੀਕਾਰ ਕਰੋ'ਬੇਨਤੀ ਸਿਰਲੇਖ ਦੀ ਜਾਂਚ ਕਰਨ ਅਤੇ ਵੈੱਬਪੀ ਬਾਈਟਾਂ ਨੂੰ ਅਸਲੀ. ਜੇ. ਪੀ. ਜੀ. ਯੂ. ਆਰ. ਐੱਲ. ਅਧੀਨ ਸੇਵਾ ਦੇਣ ਲਈ'ਨਗਿਨਕਸ'ਜਾਂ'ਕਲਾਉਡਫਲੇਅਰ'ਨੂੰ ਸੰਰਚਿਤ ਕਰਦੇ ਹਨ। ਤੁਸੀਂ'ਸਵੀਕਾਰਃ ਚਿੱਤਰ/ਜੇ. ਪੀ. ਈ. ਜੀ.','ਚਿੱਤਰ/ਪੀ. ਐੱਨ. ਜੀ.','*/*'ਨੂੰ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਵਿੱਚ ਭੇਜ ਕੇ ਜਾਂ'ਐਕਸਪੋਰਟ'ਉੱਤੇ'imagedownloader.org'ਨਾਲ ਬਦਲ ਕੇ ਸਹੀ'ਜੇ. ਪੀ. ਈ. ਜੀ. ਬਾਈਨਰੀ'ਪ੍ਰਾਪਤ ਕਰ ਸਕਦੇ ਹੋ।"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="pa_IN" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/recover-original-wordpress-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/recover-original-wordpress-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/pa/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/pa/">ਘਰ</a></li>
+        <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+        <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+        <li><a href="/pa/pricing">ਮੁੱਲ ਨਿਰਧਾਰਨ</a></li>
+        <li><a href="/pa/blog">ਬਲੌਗ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>PA</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/recover-original-wordpress-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/recover-original-wordpress-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/recover-original-wordpress-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/recover-original-wordpress-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/recover-original-wordpress-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/recover-original-wordpress-images" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/recover-original-wordpress-images" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/recover-original-wordpress-images" hreflang="pa" class="active">ਪੰਜਾਬੀ (PA)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        <a href="/pa/pricing" class="btn btn-outline-cyan">ਪ੍ਰੋ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ਸੀ. ਐੱਮ. ਐੱਸ. ਅਤੇ ਰਿਕਵਰੀ imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ (ਪੂਰਾ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਗਾਈਡ)</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>imagedownloader.org ਟੀਮ ਦੁਆਰਾ</span>
+      <span>•</span>
+      <span>ਦਸੰਬਰ 2026 ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</span>
+      <span>•</span>
+      <span>9 ਮਿੰਟ ਪਡ਼੍ਹੇ</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ਤੁਰੰਤ ਉੱਤਰਃ ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      ਨੂੰ <strong>ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ</strong>, ਸਟ੍ਰਿਪ ਤਿਆਰ ਕੀਤੇ ਅਕਾਰ ਦੇ ਪਿਛੇਤਰ ਜਿਵੇਂ ਕਿ <code>-300x200</code>, <code>-1024x683</code>, ਜਾਂ <code>-scaled</code> ਫਾਈਲ ਐਕਸਟੈਂਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ <code>/wp-content/uploads/</code>, ਜਿਵੇਂ ਕਿ ਸੀ. ਡੀ. ਐੱਨ. ਪ੍ਰੌਕਸੀਆਂ ਨੂੰ ਖੋਲ੍ਹੋ <code>i0.wp.com</code>, ਜਾਂ ਪੁੱਛਗਿੱਛ <code>/wp-json/wp/v2/media</code> ਲਈ <code>original_image</code> ਮੈਟਾਡੇਟਾ। ਸਮੁੱਚੀਆਂ ਗੈਲਰੀਆਂ ਜਾਂ ਪਰਵਾਸ ਲਈ, ਪੂਰੇ ਆਕਾਰ ਦੀਆਂ ਸੰਪਤੀਆਂ ਨੂੰ ਸਕੈਨ ਅਤੇ ਨਿਰਯਾਤ ਕਰੋ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a>.
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">ਸਮੱਗਰੀ ਦੀ ਸਾਰਣੀ</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#how-wordpress-stores-image-variants" style="color: #06b6d4; text-decoration: none;">1. ਕਿਵੇਂ ਵਰਡਪਰੈਸ ਚਿੱਤਰ ਡੈਰੀਵੇਟਿਵਜ਼ ਤਿਆਰ ਕਰਦਾ ਹੈ ਅਤੇ ਸਟੋਰ ਕਰਦਾ ਹੈ</a></li>
+      <li><a href="#strip-wordpress-filename-suffixes" style="color: #06b6d4; text-decoration: none;">2. ਸਟ੍ਰਿਪ ਡਾਇਮੈਨਸ਼ਨ,-ਸਕੇਲਡ ਅਤੇ ਸੀ. ਡੀ. ਐੱਨ. ਸਫਿਕਸ ਸੁਰੱਖਿਅਤ</a></li>
+      <li><a href="#query-wp-rest-api-and-sitemaps" style="color: #06b6d4; text-decoration: none;">3. ਵਰਡਪਰੈਸ ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏ. ਪੀ. ਆਈ. ਅਤੇ ਸਾਈਟਮੈਪਸ ਰਾਹੀਂ ਮਾਸਟਰ ਯੂ. ਆਰ. ਐੱਲ. ਕੱਢੋ।</a></li>
+      <li><a href="#recover-wordpress-images-server-side" style="color: #06b6d4; text-decoration: none;">4. ਬੈਕਅੱਪ, ਡਬਲਯੂ. ਪੀ.-ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਪੋਸਟਮੈਟਾ ਤੋਂ ਮੂਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ।</a></li>
+      <li><a href="#bulk-recovery-and-verification-workflow" style="color: #06b6d4; text-decoration: none;">5. ਬਲਕ ਵੈਰੀਫਿਕੇਸ਼ਨ, ਟੂਲਿੰਗ ਅਤੇ ਵਿਧੀ ਦੀ ਤੁਲਨਾ</a></li>
+      <li><a href="#troubleshooting-missing-originals" style="color: #06b6d4; text-decoration: none;">6. ਗੁੰਮ ਹੋਏ ਮੂਲ, 404 ਅਤੇ ਵੈੱਬਪੀ ਰੀਰਾਈਟਸ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</a></li>
+    </ul>
+  </div>
+
+  <section id="how-wordpress-stores-image-variants" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. ਕਿਵੇਂ ਵਰਡਪਰੈਸ ਚਿੱਤਰ ਡੈਰੀਵੇਟਿਵਜ਼ ਤਿਆਰ ਕਰਦਾ ਹੈ ਅਤੇ ਸਟੋਰ ਕਰਦਾ ਹੈ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਤੁਸੀਂ ਵਰਡਪਰੈਸ ਮੀਡੀਆ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਇੱਕ ਉੱਚ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਫੋਟੋ ਅੱਪਲੋਡ ਕਰਦੇ ਹੋ, ਤਾਂ ਸੀ. ਐੱਮ. ਐੱਸ. ਘੱਟ ਹੀ ਪੋਸਟ ਸਮੱਗਰੀ ਦੇ ਅੰਦਰ ਉਸ ਸਹੀ ਬਾਈਨਰੀ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ। ਇਸ ਦੀ ਬਜਾਏ, ਇਹ ਮਲਟੀਪਲ ਰੀਸਾਈਜ਼ਡ ਡੈਰੀਵੇਟਿਵਜ਼ ਨੂੰ ਵਰਡਪਰੈਸ ਮੀਡੀਆ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਲਿਖਦਾ ਹੈ। <code>/wp-content/uploads/YYYY/MM/</code> ਅਤੇ ਜਵਾਬਦੇਹ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ <code>srcset</code> ਛੋਟੀਆਂ ਫਸਲਾਂ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੇ ਹੋਏ ਮਾਰਕਅਪ। ਸਿੱਖਣਾ ਕਿ ਕਿਵੇਂ ਕਰਨਾ ਹੈ <strong>ਅਸਲੀ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ</strong> ਹਰੇਕ ਫਾਈਲ ਨਾਮ ਸੰਮੇਲਨ ਨੂੰ ਸਮਝਣ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਜੋ ਵਰਡਪਰੈਸ ਗ੍ਰਹਿਣ ਅਤੇ ਸੰਪਾਦਨ ਦੌਰਾਨ ਬਣਾਉਂਦਾ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਇੱਕ ਸਟੈਂਡਰਡ ਇੰਸਟਾਲੇਸ਼ਨ ਉੱਤੇ, ਇੱਕ ਸਿੰਗਲ ਅੱਪਲੋਡ ਨਾਮ ਦਿੱਤਾ ਗਿਆ ਹੈ <code>product-shot.jpg</code> (ਉਦਾਹਰਨ ਲਈ, 4000 × 3000 ਪਿਕਸਲ) ਡਿਸਕ ਉੱਤੇ ਕਈ ਵੱਖਰੀਆਂ ਫਾਈਲਾਂ ਤਿਆਰ ਕਰਦਾ ਹੈਃ
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>ਕੋਰ ਇੰਟਰਮੀਡੀਏਟ ਸਾਈਜ਼ਃ</strong> ਵਰਡਪਰੈਸ ਤਿਆਰ ਕਰਦਾ ਹੈ <code>thumbnail</code> (<code>-150x150</code>), <code>medium</code> (<code>-300x225</code>), <code>medium_large</code> (<code>-768x576</code>), ਅਤੇ <code>large</code> (<code>-1024x768</code>), ਪਲੱਸ <code>1536x1536</code> ਅਤੇ <code>2048x2048</code> ਜਵਾਬਦੇਹ ਅਕਾਰ.</li>
+      <li><strong>ਥੀਮ ਅਤੇ ਵੂ-ਕਾਮਰਸ ਫਸਲਾਂਃ</strong> ਥੀਮ ਇਸ ਰਾਹੀਂ ਕਸਟਮ ਅਕਾਰ ਰਜਿਸਟਰ ਕਰਦੇ ਹਨ <code>add_image_size()</code>, ਜਿਵੇਂ ਕਿ ਪਿਛੇਤਰ ਸ਼ਾਮਲ ਕਰਨਾ <code>-600x600</code> ਜਾਂ <code>-1200x630</code>.</li>
+      <li><strong>ਵਰਡਪਰੈਸ 5.3 + <code>-scaled</code> ਥ੍ਰੈਸ਼ਹੋਲਡਃ</strong> 2560ਪੀਐਕਸ ਤੋਂ ਵੱਧ ਚਿੱਤਰਾਂ ਦਾ ਅਕਾਰ ਘਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ <code>product-shot-scaled.jpg</code> ਜਨਤਕ "ਪੂਰਾ" URL ਦੇ ਰੂਪ ਵਿੱਚ, ਜਦੋਂ ਕਿ <code>product-shot.jpg</code> ਡਿਸਕ ਉੱਤੇ ਲਿੰਕ ਰਹਿਤ ਰਹਿੰਦਾ ਹੈ।</li>
+      <li><strong>ਸੰਪਾਦਕ ਅਤੇ ਰੋਟੇਸ਼ਨ ਟੋਕਨਃ</strong> ਮੀਡੀਆ ਲਾਇਬ੍ਰੇਰੀ ਸੰਪਾਦਨ ਇੱਕ ਯੁਗ ਟੈਗ ਜੋਡ਼ਦਾ ਹੈ ਜਿਵੇਂ ਕਿ <code>-e1733619204112</code>; EXIF ਸਥਿਤੀ ਫਿਕਸ ਇੱਕ ਬਣਾਉਂਦੇ ਹਨ <code>-rotated</code> ਫਾਈਲ.</li>
+      <li><strong>ਟੱਕਰ ਕਾਊਂਟਰਃ</strong> ਡੁਪਲੀਕੇਟ ਫਾਈਲ ਨਾਮ ਸ਼ਾਮਲ ਕਰੋ <code>-1</code> ਅਯਾਮ ਪਿਛੇਤਰ ਤੋਂ ਪਹਿਲਾਂ (<code>product-shot-1-300x225.jpg</code>), ਬਣਾਉਣਾ <code>product-shot-1.jpg</code> ਅਧਾਰ ਫਾਈਲ.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਜੇ ਇੱਕ ਬਲੌਗ ਫੋਟੋ ਉੱਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਇੱਕ ਨਰਮ 768ਪੀਐਕਸ ਫਾਈਲ ਸੰਭਾਲੀ ਗਈ ਹੈ, ਤਾਂ ਸਮੀਖਿਆ ਕਰੋ <a href="/pa/blog/why-downloaded-images-look-blurry" style="color: #38bdf8;">ਡਾਊਨਲੋਡ ਕੀਤੇ ਚਿੱਤਰ ਧੁੰਦਲੇ ਕਿਉਂ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ</a> ਅਤੇ ਸਾਡੀ ਵਿਆਪਕ ਗਾਈਡ <a href="/pa/blog/find-full-size-images-instead-of-thumbnails" style="color: #38bdf8;">ਥੰਬਨੇਲ ਦੀ ਬਜਾਏ ਪੂਰੇ ਆਕਾਰ ਦੇ ਚਿੱਤਰ ਲੱਭੋ</a> ਹੇਠਾਂ ਵਰਡਪਰੈਸ-ਵਿਸ਼ੇਸ਼ ਕੱractionਣ ਵਿੱਚ ਗੋਤਾ ਲਗਾਉਣ ਤੋਂ ਪਹਿਲਾਂ.
+    </p>
+  </section>
+
+  <section id="strip-wordpress-filename-suffixes" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">2. ਸਟ੍ਰਿਪ ਡਾਇਮੈਨਸ਼ਨ,-ਸਕੇਲਡ ਅਤੇ ਸੀ. ਡੀ. ਐੱਨ. ਸਫਿਕਸ ਸੁਰੱਖਿਅਤ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਲਗਭਗ 80 ਪ੍ਰਤੀਸ਼ਤ ਜਨਤਕ ਵਰਡਪਰੈਸ ਸਾਈਟਾਂ ਉੱਤੇ, ਅਣਕੱਟਿਆ ਹੋਇਆ ਮਾਸਟਰ ਬਿਲਕੁਲ ਉਸੇ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਬੈਠਦਾ ਹੈ ਜਿਵੇਂ ਪੇਸ਼ ਕੀਤਾ ਥੰਬਨੇਲ। ਯੂਆਰਐਲ ਪਰਿਵਰਤਨ ਨੂੰ ਉਲਟਾਉਣ ਨਾਲ ਤੁਸੀਂ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਸਿੱਧੇ ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਜਾਂ ਟਰਮੀਨਲ ਵਿੱਚ ਪ੍ਰਬੰਧਕ ਪਹੁੰਚ ਤੋਂ ਬਿਨਾਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦੇ ਹੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਮੁਡ਼ ਲਿਖਤ-WxH,-ਸਕੇਲਡ, ਅਤੇ-ਘੁੰਮਾਇਆ ਫਾਈਲ ਨਾਮ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      DevTools: turning ਵਿੱਚ URL ਦੀ ਜਾਂਚ ਕਰੋ। <code>studio-desk-1024x683.jpg</code> ਵਿੱਚ <code>studio-desk.jpg</code> ਜਾਂ ਹਟਾਉਣਾ <code>-scaled</code> ਤੋਂ <code>studio-desk-scaled.jpg</code> ਅਕਸਰ 2560ਪੀਐਕਸ ਕੈਪ ਤੋਂ ਕੱਚੇ 5000ਪੀਐਕਸ + ਅੱਪਲੋਡ'ਤੇ ਬਰਕਰਾਰ ਐੱਕਸਆਈਐੱਫ ਡੇਟਾ ਦੇ ਨਾਲ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਦੋ ਕਿਨਾਰੇ ਵਾਲੇ ਮਾਮਲਿਆਂ ਨੂੰ ਵੇਖੋਃ ਕਦੇ ਵੀ ਸਟਰਿਪ ਟੱਕਰ ਕਾਊਂਟਰਾਂ ਨੂੰ ਨਾ ਦੇਖੋ <code>-1</code>, ਅਤੇ ਨੋਟ ਕਰੋ ਕਿ ਸਿਰਫ ਹਟਾਉਣਾ <code>-768x512</code> ਤੋਂ <code>photo-e1733619204112-768x512.jpg</code> ਸੰਪਾਦਿਤ ਮਾਸਟਰ ਦਿੰਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਕੱਟਣਾ <code>-e1733619204112-768x512</code> ਪ੍ਰੀ-ਐਡੀਟ ਅੱਪਲੋਡ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਂਦਾ ਹੈ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਜੈੱਟਪੈਕ ਫੋਟੌਨ, ਕਲਾਊਡਫਲੇਅਰ ਅਤੇ ਆਪਟੀਮਾਈਜ਼ਰ ਸੀ. ਡੀ. ਐੱਨ. ਨੂੰ ਖੋਲਣਾ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਪਰਫਾਰਮੈਂਸ ਪਲੱਗਇਨ ਵਰਡਪਰੈਸ ਅੱਪਲੋਡ ਪਾਥ ਨੂੰ ਐਜ ਪ੍ਰੌਕਸੀ ਯੂ. ਆਰ. ਐੱਲ. ਦੇ ਅੰਦਰ ਲਪੇਟਦੇ ਹਨ। ਡਾਇਮੈਨਸ਼ਨ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹਨਾਂ ਲੇਅਰਾਂ ਨੂੰ ਖੋਲ੍ਹੋਃ
+    </p>
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px; margin-bottom: 18px;">
+      <ul style="color: #d1d5db; line-height: 1.8; margin: 0; padding-left: 20px;">
+        <li><strong>ਜੈੱਟਪੈਕ ਸਾਈਟ ਐਕਸਲੇਟਰ (<code>i0.wp.com</code> - <code>i3.wp.com</code>):</strong> ਹਟਾਓ <code>https://i0.wp.com/</code> ਅਗੇਤਰ ਅਤੇ ਪੱਟੀ ਪੁੱਛਗਿੱਛ ਮਾਪਦੰਡ ਜਿਵੇਂ ਕਿ <code>?fit=1200%2C800&amp;ssl=1</code> ਜਾਂ <code>?resize=600%2C400</code> ਮੂਲ HTTPS URL ਨੂੰ ਦੁਬਾਰਾ ਬਣਾਉਣ ਲਈ।</li>
+        <li><strong>ਕਲਾਉਡਫਲੇਅਰ ਚਿੱਤਰ ਦਾ ਆਕਾਰ ਬਦਲਣਾਃ</strong> ਹਟਾਓ <code>/cdn-cgi/image/width=800,format=auto,quality=80/</code> ਤੁਰੰਤ ਪਹਿਲਾਂ ਦਾ ਮਾਰਗ ਹਿੱਸਾ <code>wp-content/uploads/...</code>.</li>
+        <li><strong>ਛੋਟੇ ਪਿਕਸਲ ਅਨੁਕੂਲ ਚਿੱਤਰ (<code>cdn.shortpixel.ai</code>):</strong> ਪੈਰਾਮੀਟਰ ਬਲਾਕ ਤੋਂ ਬਾਅਦ ਮੂਲ URL ਕੱਢੋ (ਉਦਾਹਰਨ ਲਈ, ਬਾਅਦ ਵਿੱਚ)। <code>/spai/w_800+q_glossy+ret_img+to_webp/</code>).</li>
+        <li><strong>ਈਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡਬਲਯੂਡ</strong> ਜੇਕਰ ਇੱਕ URL ਖਤਮ ਹੁੰਦਾ ਹੈ <code>photo-768x512.jpg.webp</code> ਜਾਂ <code>photo-768x512.png.webp</code>, ਦੋਵੇਂ ਪਿੱਛੇ ਛੱਡੋ <code>.webp</code> ਅਤੇ ਸ. <code>-768x512</code> ਟੈਸਟ ਕਰਨ ਲਈ ਪਿਛੇਤਰ <code>photo.jpg</code>.</li>
+      </ul>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ਐਕਟਿਵ ਪੇਜ ਉੱਤੇ ਸਾਰੇ ਵਰਡਪਰੈਸ ਅਪਲੋਡ ਯੂ. ਆਰ. ਐੱਲ. ਨੂੰ ਐਕਸਟਰੈਕਟ ਕਰਨ ਅਤੇ ਆਪਣੇ ਆਪ ਹੀ ਕਲੀਨ ਕੈਂਡੀਡੇਟ ਮੂਲ ਯੂ. ਆਰ. ਐੱਲ. ਤਿਆਰ ਕਰਨ ਲਈ ਕਰੋਮ ਜਾਂ ਫਾਇਰਫਾਕਸ ਡਿਵਟੂਲਜ਼ ਕੰਸੋਲ ਵਿੱਚ ਇਸ ਰੀਡ-ਓਨਲੀ ਸਨਿੱਪਟ ਨੂੰ ਚਲਾਓਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 0;"><code>const candidates = new Set();
+const normalizeWpUrl = (raw) =&gt; {
+  try {
+    let clean = raw.replace(/^https?://i[0-3].wp.com//i, 'https://');
+    clean = clean.replace(//cdn-cgi/image/[^/]+//i, '/');
+    clean = clean.replace(/^https?://cdn.shortpixel.ai/spai/[^/]+//i, '');
+    const u = new URL(clean, location.href);
+    u.search = '';
+    u.pathname = u.pathname
+      .replace(/(.(?:jpe?g|png|gif)).webp$/i, '$1')
+      .replace(/(?:-d+xd+|-scaled|-rotated|-ed{10,14})+(?=.[a-z0-9]+$)/gi, '');
+    return u.href;
+  } catch { return null; }
+};
+document.querySelectorAll('img, source, a[href*="/wp-content/uploads/"]').forEach(el =&gt; {
+  const vals = [el.src, el.href, el.dataset?.src, el.dataset?.large_image, el.srcset];
+  vals.filter(Boolean).flatMap(v =&gt; v.split(',').map(s =&gt; s.trim().split(/s+/)[0])).forEach(url =&gt; {
+    if (url.includes('/wp-content/uploads/')) {
+      const orig = normalizeWpUrl(url);
+      if (orig) candidates.add(orig);
+    }
+  });
+});
+console.table([...candidates]);</code></pre>
+  </section>
+
+  <section id="query-wp-rest-api-and-sitemaps" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. ਵਰਡਪਰੈਸ ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏ. ਪੀ. ਆਈ. ਅਤੇ ਸਾਈਟਮੈਪਸ ਰਾਹੀਂ ਮਾਸਟਰ ਯੂ. ਆਰ. ਐੱਲ. ਕੱਢੋ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਫਰੰਟ-ਐਂਡ ਟੈਂਪਲੇਟਸ ਅਕਸਰ ਬੇਲੋਡ਼ੀਆਂ ਫਾਇਲਨਾਮਾਂ ਨੂੰ ਲੁਕਾਉਂਦੇ ਹਨ ਜਾਂ ਆਲਸੀ ਸਲਾਈਡਰਾਂ ਰਾਹੀਂ ਚਿੱਤਰਾਂ ਨੂੰ ਲੋਡ ਕਰਦੇ ਹਨ। ਐਚ. ਟੀ. ਐਮ. ਐਲ. ਪੋਸਟ ਨੂੰ ਪੋਸਟ ਦੁਆਰਾ ਸਕ੍ਰੈਪ ਕਰਨ ਦੀ ਬਜਾਏ, ਵਰਡਪਰੈਸ ਦੇ ਬਿਲਟ-ਇਨ ਜੇ. ਐਸ. ਓ. ਐਨ. ਐਂਡਪੁਆਇੰਟਸ ਅਤੇ ਐਕਸ. ਐਮ. ਐਲ. ਸਾਈਟਮੈਪਾਂ ਨੂੰ ਸਿੱਧੇ ਸੀ. ਐਮ. ਐਸ. ਕੈਟਾਲਾਗ ਤੋਂ ਪੂਰੇ-ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਮੀਡੀਆ ਦੀ ਗਿਣਤੀ ਕਰਨ ਲਈ ਪੁੱਛਗਿੱਛ ਕਰੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਸਰੋਤ _ ਯੂਆਰਐਲ ਅਤੇ ਮੂਲ _ ਚਿੱਤਰ ਲਈ ਪੁੱਛਗਿੱਛ/ਡਬਲਯੂਪੀ-ਜੇਸਨ/ਡਬਲਯੂਪੀ/ਵੀ2/ਮੀਡੀਆ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਜ਼ਿਆਦਾਤਰ ਜਨਤਕ ਵਰਡਪਰੈਸ ਸਥਾਪਨਾਵਾਂ'ਤੇ REST API ਦਾ ਪਰਦਾਫਾਸ਼ ਕਰਦੀਆਂ ਹਨ <code>/wp-json/wp/v2/media</code>ਜੇ. ਐੱਸ. ਓ. ਐੱਨ. ਐਰੇ ਵਿੱਚ ਹਰੇਕ ਆਈਟਮ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ <code>source_url</code> (ਆਮ ਤੌਰ ਉੱਤੇ ਪੂਰਾ ਜਾਂ <code>-scaled</code> ਯੂਆਰਐਲ) ਪਲੱਸ ਏ <code>media_details</code> ਆਬਜੈਕਟ। ਜਦੋਂ ਵਰਡਪਰੈਸ 5.3 + ਨੇ ਇੱਕ ਬਣਾਇਆ <code>-scaled</code> ਸੰਸਕਰਣ, <code>media_details.original_image</code> ਉਸੇ ਅਪਲੋਡ ਫੋਲਡਰ ਦੇ ਅੰਦਰ ਸਹੀ ਬੇਲੋਡ਼ੀ ਫਾਈਲ ਦਾ ਨਾਮ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ।
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>curl -s "https://example.com/wp-json/wp/v2/media?per_page=100&amp;page=1"   | jq -r '.[] | .source_url as $src | if .media_details.original_image then ($src | sub("[^/]+$"; .media_details.original_image)) else $src end'</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਚੈੱਕ ਕਰੋ <code>X-WP-TotalPages</code> ਵੱਡੀਆਂ ਲਾਇਬ੍ਰੇਰੀਆਂ ਨੂੰ ਪੇਜ ਕਰਨ ਲਈ ਸਿਰਲੇਖ, ਜਾਂ ਨਾਲ ਫਿਲਟਰ ਕਰੋ <code>?parent=POST_ID</code> ਇੱਕ ਲੇਖ ਦੇ ਮੀਡੀਆ ਲਈ। ਜੇਕਰ REST ਪਹੁੰਚ HTTP 401 ਜਾਂ 403 ਦਿੰਦੀ ਹੈ, ਤਾਂ ਇਸ ਦੀ ਬਜਾਏ XML ਅੰਤਮ ਬਿੰਦੂਆਂ ਦੀ ਵਰਤੋਂ ਕਰੋ।
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਐਕਸ. ਐੱਮ. ਐੱਲ. ਸਾਈਟਮੈਪ, ਅਟੈਚਮੈਂਟ ਪੇਜ ਅਤੇ ਆਰ. ਐੱਸ. ਐੱਸ. ਫੀਡ ਦੀ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ।</h3>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>ਵਰਡਪਰੈਸ ਕੋਰ ਅਤੇ ਐਸਈਓ ਸਾਈਟਮੈਪਃ</strong> ਨਿਰੀਖਣ ਕਰੋ। <code>/wp-sitemap.xml</code> ਜਾਂ <code>/sitemap_index.xml</code> (ਯੋਆਸਟ ਐੱਸ. ਈ. ਓ. ਅਤੇ ਰੈਂਕ ਮੈਥ)। ਪੋਸਟ ਸਾਈਟਮੈਪ ਵਿੱਚ ਅਕਸਰ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ <code>&lt;image:loc&gt;</code> ਟੈਗ ਬਿਨਾਂ ਕੱਟੇ ਵਿਸ਼ੇਸ਼ ਚਿੱਤਰਾਂ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੇ ਹਨ, ਜਦੋਂ ਕਿ <code>attachment-sitemap.xml</code> ਇਕੱਲੇ ਮੀਡੀਆ ਪੰਨਿਆਂ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ।</li>
+      <li><strong>ਅਟੈਚਮੈਂਟ ਪਰਮਲਿੰਕਃ</strong> ਦੌਰਾ ਕਰਨਾ <code>https://example.com/?attachment_id=1234</code> ਅਕਸਰ ਇੱਕ ਕੱਟਿਆ ਹੋਇਆ ਪੇਸ਼ ਕਰਦਾ ਹੈ <code>&lt;a href&gt;</code> ਲਿੰਕ ਜਾਂ <code>og:image</code> ਮੈਟਾ ਟੈਗ ਸਿੱਧਾ ਮਾਸਟਰ ਫਾਈਲ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ।</li>
+      <li><strong>ਆਰ. ਐੱਸ. ਐੱਸ. ਅਤੇ ਐਟਮ ਫੀਡਃ</strong> ਸ਼ਾਮਲ ਕਰੋ <code>/feed/</code> ਕਿਸੇ ਵੀ ਪੋਸਟ ਜਾਂ ਸ਼੍ਰੇਣੀ ਦੇ ਯੂ. ਆਰ. ਐੱਲ. ਲਈ; ਸਿੰਡੀਕੇਸ਼ਨ ਫੀਡ ਅਕਸਰ ਪੂਰੇ ਆਕਾਰ ਦੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਦੇ ਹਨ। <code>&lt;media:content&gt;</code> ਜਾਂ <code>&lt;enclosure&gt;</code> ਟੈਗ ਉਦੋਂ ਵੀ ਲਗਾਏ ਜਾਂਦੇ ਹਨ ਜਦੋਂ ਵੈੱਬ ਥੀਮ ਉਨ੍ਹਾਂ ਨੂੰ ਹਮਲਾਵਰ ਢੰਗ ਨਾਲ ਪੇਸ਼ ਕਰਦਾ ਹੈ।</li>
+    </ul>
+  </section>
+
+  <section id="recover-wordpress-images-server-side" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ਬੈਕਅੱਪ, ਡਬਲਯੂ. ਪੀ.-ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਪੋਸਟਮੈਟਾ ਤੋਂ ਮੂਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰੋ।</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜਦੋਂ ਤੁਸੀਂ ਬਚਾਅ ਜਾਂ ਮਾਈਗ੍ਰੇਸ਼ਨ ਦੌਰਾਨ ਸਰਵਰ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਦੇ ਹੋ, ਤਾਂ ਯੂਆਰਐਲ ਦਾ ਅੰਦਾਜ਼ਾ ਲਗਾਉਣ ਦੀ ਬਜਾਏ ਮਾਸਟਰ ਸਰਵਰ-ਸਾਈਡ ਨੂੰ ਕੱਢੋ। <a href="/pa/blog/website-image-inventory" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਚਿੱਤਰ ਸੂਚੀ ਗਾਈਡ</a> ਅਤੇ <a href="/pa/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਮਾਈਗ੍ਰੇਸ਼ਨ ਚਿੱਤਰ QA ਚੈੱਕਲਿਸਟ</a> ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਪੁੱਛਗਿੱਛ _ ਡਬਲਯੂ. ਪੀ. _ ਅਟੈਚਮੈਂਟ _ ਮੈਟਾਡੇਟਾ ਅਤੇ ਡਬਲਯੂ. ਪੀ.-ਸੀ. ਐੱਲ. ਆਈ. ਰਾਹੀਂ ਮੂਲ ਨਿਰਯਾਤ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      ਵਰਡਪਰੈਸ ਅੰਦਰ ਹਰੇਕ ਅੱਪਲੋਡ ਨੂੰ ਟਰੈਕ ਕਰਦਾ ਹੈ <code>wp_postmeta</code> ਦੋ ਕੁੰਜੀਆਂ ਦੀ ਵਰਤੋਂ ਕਰਨਾਃ <code>_wp_attached_file</code> (ਪ੍ਰਾਇਮਰੀ ਜਾਂ ਸਬੰਧਤ ਮਾਰਗ <code>-scaled</code> ਫਾਈਲ) ਅਤੇ <code>_wp_attachment_metadata</code> (ਇੱਕ ਲਡ਼ੀਵਾਰ PHP ਐਰੇ ਜਿਸ ਵਿੱਚ <code>file</code>, <code>original_image</code>, ਅਤੇ ਸਾਰੇ ਰਜਿਸਟਰਡ <code>sizes</code>). ਐੱਸ. ਐੱਸ. ਐੱਚ. ਅਤੇ ਡਬਲਿਊ. ਪੀ.-ਸੀ. ਐੱਲ. ਆਈ. ਪਹੁੰਚ ਨਾਲ, ਤੁਸੀਂ ਵਿਚਕਾਰਲੀਆਂ ਫਸਲਾਂ ਦੀ ਨਕਲ ਕਰਨ ਦੀ ਬਜਾਏ ਸਹੀ ਮੂਲ ਮਾਰਗਾਂ ਨੂੰ ਸਾਫ਼-ਸੁਥਰੇ ਤਰੀਕੇ ਨਾਲ ਸੂਚੀਬੱਧ ਕਰ ਸਕਦੇ ਹੋਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># Print true original file path for every image attachment via WP-CLI
+wp eval '
+$ids = get_posts(["post_type" =&gt; "attachment", "post_mime_type" =&gt; "image", "posts_per_page" =&gt; -1, "fields" =&gt; "ids"]);
+foreach ($ids as $id) {
+  $meta = wp_get_attachment_metadata($id);
+  $orig = function_exists("wp_get_original_image_path") ? wp_get_original_image_path($id) : get_attached_file($id);
+  if ($orig &amp;&amp; file_exists($orig)) echo $orig . PHP_EOL;
+}
+' &gt; original-images.txt</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਜੇ ਤੁਹਾਡੇ ਕੋਲ ਸਿਰਫ ਇੱਕ ਸਥਿਰ ਬੈਕਅੱਪ ਲਈ ਕੱਚੇ ਸ਼ੈੱਲ ਦੀ ਪਹੁੰਚ ਹੈ <code>wp-content/uploads/</code> ਪੀ. ਐੱਚ. ਪੀ. ਜਾਂ ਮਾਈਐੱਸ. ਕਿਊ. ਐੱਲ. ਤੋਂ ਬਿਨਾਂ, ਤੁਸੀਂ ਆਰਕਾਈਵ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤਿਆਰ ਕੀਤੇ ਥੰਬਨੇਲ ਅਤੇ ਸਕੇਲ ਕੀਤੇ ਡੁਪਲੀਕੇਟ ਨੂੰ ਬਾਹਰ ਕੱਢ ਸਕਦੇ ਹੋ। <code>find</code> ਅਤੇ <code>rsync</code>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>find wp-content/uploads -type f -regextype posix-extended   -iregex '.*.(jpe?g|png|gif|webp|avif)$'   ! -iregex '.*-([0-9]+x[0-9]+|scaled|rotated|e[0-9]{10,14}).(jpe?g|png|gif|webp|avif)$'   &gt; filtered-originals.txt</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਆਪਟੀਮਾਈਜ਼ਰ ਬੈਕਅੱਪ ਡਾਇਰੈਕਟਰੀਆਂ ਅਤੇ ਵੈੱਬ ਆਰਕਾਈਵਜ਼ ਦੀ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      ਲੋਸੀ ਆਪਟੀਮਾਈਜ਼ਰ ਅਕਸਰ ਪ੍ਰੀ-ਕੰਪਰੈੱਸਡ ਫਾਈਲਾਂ ਨੂੰ ਅੰਦਰ ਰੱਖਦੇ ਹਨ। <code>ShortpixelBackups/</code>, <code>ew-backup/</code>, <code>backup-originals/</code>, ਜਾਂ ਅਪਡਰਾਫਟਪਲੱਸ <code>uploads.zip</code> ਅਕਾਇਵਜ਼। ਜੇਕਰ ਮੂਲ ਨੂੰ ਕਈ ਸਾਲ ਪਹਿਲਾਂ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ ਸੀ, ਤਾਂ ਵੇਅਬੈਕ ਮਸ਼ੀਨ ਸੀ. ਡੀ. ਐਕਸ. ਏ. ਪੀ. ਆਈ. (<code>web.archive.org/cdx/search/cdx?url=example.com/wp-content/uploads/*&amp;output=json</code>) ਆਰਕਾਈਵ ਕੀਤੀਆਂ ਗੈਰ-ਕੱਟੀਆਂ ਕਾਪੀਆਂ ਲਈ।
+    </p>
+  </section>
+
+  <section id="bulk-recovery-and-verification-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ਬਲਕ ਵੈਰੀਫਿਕੇਸ਼ਨ, ਟੂਲਿੰਗ ਅਤੇ ਵਿਧੀ ਦੀ ਤੁਲਨਾ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਉਮੀਦਵਾਰ ਯੂਆਰਐਲ ਇਕੱਠੇ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਸਥਾਨਕ ਫੋਲਡਰਾਂ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖਣ ਜਾਂ ਨਵੇਂ ਸੀਐਮਐਸ ਵਿੱਚ ਆਯਾਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਹਰ ਫਾਈਲ ਦੀ ਤਸਦੀਕ ਕਰੋ। ਐਚਟੀਟੀਪੀ ਭੇਜੋ <code>HEAD</code> ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਬੇਨਤੀਆਂ <code>HTTP 200</code> ਸਥਿਤੀ, ਇੱਕ <code>image/*</code> <code>Content-Type</code>, ਅਤੇ ਇੱਕ ਸਖਤੀ ਨਾਲ ਵੱਡਾ <code>Content-Length</code> ਥੰਬਨੇਲ ਨਾਲੋਂਃ
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 18px;"><code>curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk-scaled.jpg" | grep -iE "HTTP/|content-type|content-length"
+curl -sI "https://example.com/wp-content/uploads/2026/08/studio-desk.jpg" | grep -iE "HTTP/|content-type|content-length"</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 18px;">
+      ਸਕ੍ਰਿਪਟਾਂ ਤੋਂ ਬਿਨਾਂ ਕਈ ਪੰਨਿਆਂ ਵਿੱਚ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ, ਕਿਸੇ ਵੀ ਜਨਤਕ ਯੂਆਰਐਲ ਨੂੰ ਸਕ੍ਰਿਪਟਾਂ ਵਿੱਚ ਪੇਸਟ ਕਰੋ। <a href="/pa/image-downloader" style="color: #38bdf8;">ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਟੂਲ</a> ਉੱਤੇ <a href="/pa/" style="color: #38bdf8;">imagedownloader.org</a> ਅਤੇ ਘੱਟੋ-ਘੱਟ ਪਿਕਸਲ ਚੌਡ਼ਾਈ ਨਾਲ ਫਿਲਟਰ ਕਰੋ। ਪ੍ਰਮਾਣਿਤ ਸਾਈਟਾਂ ਜਾਂ ਵੂਕਾਮਰਸ ਕੈਟਾਲਾਗ ਲਈ, ਸਾਡੀ ਵਰਤੋਂ ਕਰੋ <a href="/pa/chrome-extension" style="color: #38bdf8;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a> ਜਾਂ <a href="/pa/firefox-extension" style="color: #38bdf8;">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a> ਡੀ. ਓ. ਐੱਮ./ਨੂੰ ਹੱਲ ਕਰਨ ਲਈ<code>srcset</code> ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਇੱਕ ਜ਼ਿਪ ਨਿਰਯਾਤ (ਉੱਚ ਬੈਚ ਸੀਮਾਵਾਂ) <a href="/pa/pricing" style="color: #38bdf8;">ਪ੍ਰੋ ਕੀਮਤ</a>).
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 12px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 13px 16px; color: #38bdf8;">ਰਿਕਵਰੀ ਵਿਧੀ</th>
+            <th style="padding: 13px 16px;">ਪਹੁੰਚ ਦੀ ਲੋਡ਼ ਹੈ</th>
+            <th style="padding: 13px 16px;">ਬਾਈਪਾਸ <code>-scaled</code></th>
+            <th style="padding: 13px 16px;">ਸਰਬੋਤਮ ਵਰਤੋਂ ਕੇਸ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਸਫਿਕਸ ਅਤੇ ਸੀ. ਡੀ. ਐੱਨ. ਸਟਰਿਪਿੰਗ</td>
+            <td style="padding: 12px 16px;">ਸਿਰਫ਼ ਜਨਤਕ ਯੂ. ਆਰ. ਐੱਲ.</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (ਜੇਕਰ ਮੂਲ ਬਰਕਰਾਰ ਹੈ)</td>
+            <td style="padding: 12px 16px;">ਵਿਅਕਤੀਗਤ ਬਲੌਗ ਪੋਸਟਾਂ ਅਤੇ ਜੇਟਪੈਕ ਸਾਈਟਾਂ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਡਬਲਿਊ. ਪੀ. ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏਪੀਆਈ (<code>/wp/v2/media</code>)</td>
+            <td style="padding: 12px 16px;">ਜਨਤਕ ਜੇ. ਐੱਸ. ਓ. ਐੱਨ. ਅੰਤਮ ਬਿੰਦੂ</td>
+            <td style="padding: 12px 16px;">ਹਾਂ (<code>original_image</code>)</td>
+            <td style="padding: 12px 16px;">ਸਾਈਟ-ਵਿਆਪਕ ਮੀਡੀਆ ਆਡਿਟ ਅਤੇ ਸਕ੍ਰਿਪਟਾਂ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਡਬਲਯੂ. ਪੀ.-ਸੀ. ਐੱਲ. ਆਈ. ਅਤੇ ਪੋਸਟਮੈਟਾ</td>
+            <td style="padding: 12px 16px;">ਐੱਸਐੱਸਐੱਚ/ਡੀਬੀ ਪ੍ਰਬੰਧਕ</td>
+            <td style="padding: 12px 16px;">100% ਅਧਿਕਾਰਤ</td>
+            <td style="padding: 12px 16px;">ਪਰਵਾਸ, ਸਫ਼ਾਈ ਅਤੇ ਪੂਰਾ ਬੈਕਅੱਪ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ਆਪਟੀਮਾਈਜ਼ਰ ਬੈਕਅੱਪ ਫੋਲਡਰ</td>
+            <td style="padding: 12px 16px;">SFTP/ਸਰਵਰ ਡਿਸਕ</td>
+            <td style="padding: 12px 16px;">ਪ੍ਰੀ-ਲੌਸੀ ਮਾਸਟਰ ਨੂੰ ਬਹਾਲ ਕਰਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਓਵਰ-ਕੰਪਰੈੱਸਡ ਸ਼ਾਰਟ ਪਿਕਸਲ/ਇਮੇਜੀਫਾਈ ਸਾਈਟਾਂ</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">imagedownloader.org ਐਕਸਟੈਂਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਬਰਾਊਜ਼ਰ ਸ਼ੈਸ਼ਨ</td>
+            <td style="padding: 12px 16px;">ਸਭ ਤੋਂ ਵੱਡੇ ਡੀ. ਓ. ਐੱਮ./ਯੂ. ਆਰ. ਐੱਲ. ਦਾ ਹੱਲ ਕਰਦਾ ਹੈ</td>
+            <td style="padding: 12px 16px;">ਪ੍ਰਮਾਣਿਤ ਗੈਲਰੀਆਂ ਅਤੇ ਥੋਕ ਜ਼ਿਪ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-missing-originals" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. ਗੁੰਮ ਹੋਏ ਮੂਲ, 404 ਅਤੇ ਵੈੱਬਪੀ ਰੀਰਾਈਟਸ ਦਾ ਸਮੱਸਿਆ ਨਿਵਾਰਣ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ਇੱਥੋਂ ਤੱਕ ਕਿ ਸਹੀ ਰੀਜੈਕਸ ਨਿਯਮਾਂ ਦੇ ਨਾਲ, ਸਰਵਰ ਸੰਰਚਨਾਵਾਂ ਅਤੇ ਕਲੀਨਅੱਪ ਪਲੱਗਇਨ ਰਿਕਵਰੀ ਵਿੱਚ ਵਿਘਨ ਪਾ ਸਕਦੇ ਹਨ। ਇਹਨਾਂ ਚਾਰ ਅਸਫਲਤਾ ਢੰਗਾਂ ਲਈ ਵੇਖੋਃ
+    </p>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ਪ੍ਰੋ ਟਿਪਃ ਜਦੋਂ <code>-scaled</code> ਇੱਕੋ ਇੱਕ ਬਚੀ ਹੋਈ ਫਾਈਲ ਹੈ</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        ਪਲੱਗਇਨ ਜਿਵੇਂ ਕਿ ਇਮਸੈਨਿਟੀ, ਸ਼ਾਰਟ ਪਿਕਸਲ, ਜਾਂ ਕਸਟਮ <code>big_image_size_threshold</code> ਫਿਲਟਰ ਡਿਸਕ ਦੀ ਥਾਂ ਨੂੰ ਬਚਾਉਣ ਲਈ ਬਿਨਾਂ ਸੀਲ ਕੀਤੇ ਮਾਸਟਰ ਨੂੰ ਓਵਰਰਾਈਟ ਜਾਂ ਸ਼ੁੱਧ ਕਰ ਸਕਦੇ ਹਨ। ਜੇ ਕੱਟਿਆ ਜਾ ਰਿਹਾ ਹੈ <code>-scaled</code> ਵਾਪਸੀ <code>HTTP 404</code>, ਵਾਪਸ ਆ ਜਾਓ <code>-scaled</code> (2560ਪੀਐਕਸ) ਜਾਂ <code>-2048x...</code> ਸੰਪਤੀ ਨੂੰ ਸੁੱਟਣ ਦੀ ਬਜਾਏ, ਅਤੇ ਤਸਦੀਕ ਕਰੋ ਕਿ ਇਹ ਇੱਕ ਸਾਫਟ-404 ਐਚ. ਟੀ. ਐਮ. ਐਲ. ਰੀਡਾਇਰੈਕਟ ਰਿਟਰਨਿੰਗ ਸਥਿਤੀ ਨਹੀਂ ਹੈ। <code>200</code>.
+      </p>
+    </div>
+
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong><code>.jpg</code> ਯੂਆਰਐੱਲ ਵੈੱਬਪੀ ਬਾਈਟ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈਃ</strong> ਨਾਗਿੰਕਸ ਜਾਂ ਅਪਾਚੇ ਦੁਬਾਰਾ ਲਿਖਣ ਦੇ ਨਿਯਮ ਬਰਾਊਜ਼ਰ ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ <code>Accept: image/avif,image/webp,*/*</code> ਸਿਰਲੇਖ ਅਤੇ ਚੁੱਪਚਾਪ ਵੈੱਬਪੀ ਪੇਲੋਡ ਨੂੰ ਬਦਲੋ। ਮੂਲ ਜੇਪੀਈਜੀ ਜਾਂ ਪੀਐਨਜੀ ਨੂੰ ਸੀਯੂਆਰਐਲ ਵਿੱਚ ਇਸ ਨਾਲ ਦਬਾਓ <code>-H "Accept: image/jpeg,image/png,*/*"</code>.</li>
+      <li><strong>HTTP 403 ਹੌਟਲਿੰਕ ਸੁਰੱਖਿਆਃ</strong> ਪ੍ਰਬੰਧਿਤ ਵਰਡਪਰੈਸ ਮੇਜ਼ਬਾਨ ਇੱਕ ਮੇਲ ਦੀ ਘਾਟ ਵਾਲੀਆਂ ਸਿੱਧੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਰੋਕਦੇ ਹਨ <code>Referer</code> ਸਿਰਲੇਖ. ਪਾਸ ਕਰੋ <code>-e "https://target-site.com/"</code> ਆਪਣੇ ਐਕਟਿਵ ਬਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਦੇ ਅੰਦਰ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਵਿੱਚ ਜਾਂ ਡਾਊਨਲੋਡ ਕਰੋ।</li>
+      <li><strong>ਆਫਲੋਡ ਕੀਤੇ S3 ਜਾਂ R2 ਮੀਡੀਆ ਬਾਲਟੀਆਂਃ</strong> ਡਬਲਯੂ. ਪੀ. ਆਫਲੋਡ ਮੀਡੀਆ ਵਰਗੇ ਪਲੱਗਇਨ ਫਾਈਲਾਂ ਨੂੰ ਇਸ ਤੋਂ ਹਟਾਉਂਦੇ ਹਨ। <code>/wp-content/uploads/</code> ਕਲਾਊਡਫ੍ਰੰਟ, ਐਮਾਜ਼ਾਨ ਐੱਸ3, ਜਾਂ ਕਲਾਊਡਫਲੇਅਰ ਆਰ2 ਉੱਤੇ ਵੀ ਅਜਿਹਾ ਹੀ ਕਰੋ। <code>-WxH</code> ਅਤੇ <code>-scaled</code> ਬਾਲਟੀ ਮਾਰਗ ਤੋਂ ਨਿਯਮਾਂ ਨੂੰ ਹਟਾਉਣਾ, ਜਦੋਂ ਤੱਕ ਕਲਾਉਡਫ੍ਰੰਟ ਪੁੱਛਗਿੱਛ ਸਤਰ ਉੱਤੇ ਦਸਤਖਤ ਨਹੀਂ ਕੀਤੇ ਜਾਂਦੇ (<code>?Signature=</code>) ਸੋਧਾਂ ਨੂੰ ਰੋਕਣਾ।</li>
+      <li><strong>ਕਸਟਮ ਅੱਪਲੋਡ ਮਾਰਗਃ</strong> ਸੁਰੱਖਿਆ-ਸਖ਼ਤ ਵਰਡਪਰੈਸ ਸਾਈਟਾਂ ਦਾ ਨਾਮ ਬਦਲਿਆ ਗਿਆ <code>wp-content/uploads</code> ਨੂੰ <code>/media/</code> ਜਾਂ <code>/assets/</code> ਰਾਹੀਂ <code>UPLOADS</code> ਸਥਿਰਤਾ; ਰਿਸ਼ਤੇਦਾਰ ਦੀ ਜਾਂਚ ਕਰੋ <code>YYYY/MM/filename</code> ਫੋਲਡਰ ਦੇ ਨਾਮ ਉੱਤੇ ਸਖਤੀ ਨਾਲ ਭਰੋਸਾ ਕਰਨ ਦੀ ਬਜਾਏ ਪੈਟਰਨ।</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>ਮੈਂ ਇੱਕ ਥੰਬਨੇਲ URL ਤੋਂ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰਾਂ ਨੂੰ ਕਿਵੇਂ ਮੁਡ਼ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਫਾਇਲ ਐਕਸਟੈਂਸ਼ਨ ਦੇ ਅੰਦਰ/ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ/ਅੱਪਲੋਡਸ/ਤੋਂ ਤੁਰੰਤ ਪਹਿਲਾਂ-300x200 ਜਾਂ-1024x683 ਵਰਗੇ ਪਿਛਲੇ ਮਾਪ ਵਾਲੇ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਓ। ਜੇਕਰ ਨਤੀਜੇ ਵਜੋਂ ਫਾਈਲ ਦਾ ਨਾਮ ਅਜੇ ਵੀ-ਸਕੇਲ ਵਿੱਚ ਖਤਮ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਸਰਵਰ ਤੋਂ ਪੂਰੀ ਅਣਕਹੇ ਅਪਲੋਡ ਦੀ ਬੇਨਤੀ ਕਰਨ ਲਈ-ਸਕੇਲ ਨੂੰ ਹਟਾਓ।</p>
+      </details>
+
+      <details>
+        <summary>ਹਟਾਉਣਾ-ਸਕੇਲ ਕਈ ਵਾਰ 404 ਨਾ ਲੱਭੀ ਗਲਤੀ ਵਾਪਸ ਕਿਉਂ ਕਰਦਾ ਹੈ?</summary>
+        <p>ਜਦੋਂ ਕਿ ਵਰਡਪਰੈਸ 5.3 + ਅਣ-ਸਕੇਲਡ ਮਾਸਟਰ ਨੂੰ ਡਿਫਾਲਟ ਰੂਪ ਵਿੱਚ-ਸਕੇਲਡ ਡੈਰੀਵੇਟਿਵ ਦੇ ਨਾਲ ਰੱਖਦਾ ਹੈ, ਡਿਸਕ-ਸੇਵਿੰਗ ਪਲੱਗਇਨ ਜਿਵੇਂ ਕਿ ਇਮਸੈਨਿਟੀ ਜਾਂ ਹੋਸਟ ਕਲੀਨਅਪ ਸਕ੍ਰਿਪਟਾਂ ਅਕਸਰ ਅਸਲ ਅੱਪਲੋਡ ਨੂੰ ਮਿਟਾ ਦਿੰਦੀਆਂ ਹਨ। ਉਸ ਸਥਿਤੀ ਵਿੱਚ,-ਸਕੇਲਡ 2560ਪੀਐਕਸ ਫਾਈਲ ਉੱਚਤਮ ਰੈਜ਼ੋਲੂਸ਼ਨ ਅਜੇ ਵੀ ਹੋਸਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਜਦੋਂ ਤੱਕ ਸਰਵਰ ਉੱਤੇ ਇੱਕ ਅਨੁਕੂਲਤਾ ਬੈਕਅੱਪ ਮੌਜੂਦ ਨਹੀਂ ਹੁੰਦਾ।</p>
+      </details>
+
+      <details>
+        <summary>ਜਦੋਂ ਜੇਟਪੈਕ ਜਾਂ ਕਲਾਉਡਫਲੇਅਰ ਯੂਆਰਐਲ ਨੂੰ ਸੋਧਦਾ ਹੈ ਤਾਂ ਮੈਂ ਅਸਲ ਵਰਡਪਰੈਸ ਚਿੱਤਰ ਕਿਵੇਂ ਲੱਭ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਸਟ੍ਰਿਪ ਪ੍ਰੌਕਸੀ ਅਗੇਤਰ ਜਿਵੇਂ ਕਿ https://i0.wp.com/ ਅਤੇ ਪੁੱਛਗਿੱਛ ਮਾਪਦੰਡ ਜਿਵੇਂ ਕਿ "ਰੀਸਾਈਜ਼ = ਜਾਂ" ਫਿਟ = ਜੇਟਪੈਕ ਲਈ, ਜਾਂ ਕਲਾਉਡਫਲੇਅਰ ਚਿੱਤਰ ਰੀਸਾਈਜ਼ਿੰਗ ਲਈ/cdn-cgi/ਇਮੇਜ /.../ਹਿੱਸੇ ਹਟਾਓ। ਇੱਕ ਵਾਰ ਤੁਹਾਡੇ ਕੋਲ ਕਲੀਨ/ਡਬਲਯੂਪੀ-ਸਮੱਗਰੀ/ਅਪਲੋਡ/ਯੂਆਰਐਲ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਕਿਸੇ ਵੀ-ਡਬਲਯੂਐਕਸਐੱਚ ਜਾਂ-ਸਕੇਲਡ ਪਿਛੇਤਰ ਨੂੰ ਹਟਾਓ।</p>
+      </details>
+
+      <details>
+        <summary>ਕੀ ਵਰਡਪਰੈਸ ਆਰ. ਈ. ਐੱਸ. ਟੀ. ਏ. ਪੀ. ਆਈ. ਬਿਨਾਂ ਸੀਲ ਕੀਤੇ ਅਸਲ ਫਾਈਲ ਨਾਮ ਦਾ ਖੁਲਾਸਾ ਕਰ ਸਕਦੀ ਹੈ?</summary>
+        <p>ਹਾਂ। ਪੁੱਛਣਾ/ਡਬਲਯੂ. ਪੀ.-ਜੇ. ਐੱਸ. ਐੱਨ./ਡਬਲਯੂ. ਪੀ./ਵੀ. 2/ਮੀਡੀਆ ਜਨਤਕ ਅਟੈਚਮੈਂਟਾਂ ਲਈ ਸਰੋਤ _ ਯੂ. ਆਰ. ਐੱਲ. ਅਤੇ ਮੀਡੀਆ _ ਵੇਰਵੇ ਵਾਪਸ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਵਰਡਪਰੈਸ ਇੱਕ-ਸਕੇਲ ਕੀਤੀ ਕਾਪੀ ਤਿਆਰ ਕਰਦਾ ਹੈ, ਤਾਂ media_details.original_image ਫੀਲਡ ਉਸੇ ਅਪਲੋਡ ਡਾਇਰੈਕਟਰੀ ਦੇ ਅੰਦਰ ਅਣ-ਸੀਲ ਕੀਤੇ ਮਾਸਟਰ ਦਾ ਸਹੀ ਫਾਈਲ ਨਾਮ ਸਟੋਰ ਕਰਦੀ ਹੈ।</p>
+      </details>
+
+      <details>
+        <summary>ਮੈਂ ਇੱਕ ਵਰਡਪਰੈਸ ਸਰਵਰ ਬੈਕਅੱਪ ਜਾਂ ਮਾਈਗ੍ਰੇਸ਼ਨ ਦੌਰਾਨ ਥੰਬਨੇਲ ਫਸਲਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਕਿਵੇਂ ਬਚ ਸਕਦਾ ਹਾਂ?</summary>
+        <p>ਡਬਲਯੂਪੀ-ਸੀਐੱਲਆਈ ਦੀ ਵਰਤੋਂ ਡਬਲਯੂਪੀ _ ਗੇਟ _ ਓਰੀਜਨਲ _ ਇਮੇਜ _ ਪਾਥ () ਨਾਲ ਕਰੋ ਤਾਂ ਜੋ ਸਿਰਫ ਡਬਲਯੂਪੀ _ ਅਟੈਚਮੈਂਟ _ ਮੈਟਾਡੇਟਾ ਵਿੱਚ ਟਰੈਕ ਕੀਤੀਆਂ ਰਜਿਸਟਰਡ ਮੂਲ ਫਾਈਲਾਂ ਨੂੰ ਐਕਸਪੋਰਟ ਕੀਤਾ ਜਾ ਸਕੇ, ਜਾਂ ਨਵੇਂ ਹੋਸਟ ਉੱਤੇ ਡਬਲਯੂਪੀ ਮੀਡੀਆ ਰੀਜੈਨਰੇਟ ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ-ਡਬਲਯੂਐਕਸਐੱਚ,-ਸਕੇਲਡ ਅਤੇ-ਰੋਟੇਟਿਡ ਫਾਇਲਨਾਮਾਂ ਨੂੰ ਬਾਹਰ ਕੱਢਣ ਲਈ ਇੱਕ ਸਥਿਰ ਬੈਕਅੱਪ ਨੂੰ ਫਿਲਟਰ ਕਰੋ।</p>
+      </details>
+
+      <details>
+        <summary>ਇੱਕ ਵਰਡਪਰੈਸ. ਜੇ. ਪੀ. ਜੀ. ਯੂ. ਆਰ. ਐੱਲ. ਮੇਰੇ ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਇੱਕ ਵੈੱਬ. ਪੀ. ਫਾਇਲ ਦੇ ਰੂਪ ਵਿੱਚ ਕਿਉਂ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ?</summary>
+        <p>ਅਨੁਕੂਲਤਾ ਪਲੱਗਇਨ'ਸਵੀਕਾਰ ਕਰੋ'ਬੇਨਤੀ ਸਿਰਲੇਖ ਦੀ ਜਾਂਚ ਕਰਨ ਅਤੇ ਵੈੱਬਪੀ ਬਾਈਟਾਂ ਨੂੰ ਅਸਲੀ. ਜੇ. ਪੀ. ਜੀ. ਯੂ. ਆਰ. ਐੱਲ. ਅਧੀਨ ਸੇਵਾ ਦੇਣ ਲਈ'ਨਗਿਨਕਸ'ਜਾਂ'ਕਲਾਉਡਫਲੇਅਰ'ਨੂੰ ਸੰਰਚਿਤ ਕਰਦੇ ਹਨ। ਤੁਸੀਂ'ਸਵੀਕਾਰਃ ਚਿੱਤਰ/ਜੇ. ਪੀ. ਈ. ਜੀ.','ਚਿੱਤਰ/ਪੀ. ਐੱਨ. ਜੀ.','*/*'ਨੂੰ ਸੀ. ਯੂ. ਆਰ. ਐੱਲ. ਵਿੱਚ ਭੇਜ ਕੇ ਜਾਂ'ਐਕਸਪੋਰਟ'ਉੱਤੇ'imagedownloader.org'ਨਾਲ ਬਦਲ ਕੇ ਸਹੀ'ਜੇ. ਪੀ. ਈ. ਜੀ. ਬਾਈਨਰੀ'ਪ੍ਰਾਪਤ ਕਰ ਸਕਦੇ ਹੋ।</p>
+      </details>
+
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">ਕੀ ਤੁਹਾਨੂੰ ਸੈਂਕਡ਼ੇ ਯੂ. ਆਰ. ਐੱਲ. ਤੋਂ ਬਲਕ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਜ਼ਰੂਰਤ ਹੈ?</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">ਫੁੱਲ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਫੋਟੋਆਂ ਕੱਢੋ, ਸੱਜੇ-ਕਲਿੱਕ ਨੂੰ ਅਸਮਰੱਥ ਕਰੋ, ਅਤੇ ਹਜ਼ਾਰਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਸਕਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਜ਼ਿਪ ਫਾਈਲਾਂ ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/pa/" class="btn btn-primary" style="padding: 12px 28px;">ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਟੂਲ ਦੀ ਵਰਤੋਂ ਕਰੋ</a>
+          <a href="/pa/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/pa/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org ਲੋਗੋ" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ਇੱਕ ਮੁਫ਼ਤ ਚਿੱਤਰ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਲਾ ਹੈ-ਇੱਕ ਵੈੱਬ ਟੂਲ ਅਤੇ ਬਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ ਜੋ ਡਿਜ਼ਾਈਨਰਾਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਖੋਜਕਰਤਾਵਾਂ ਲਈ ਕਿਸੇ ਵੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਚਿੱਤਰਾਂ ਨੂੰ ਥੋਕ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। ਕਨਵਰਟਰਵਰਡ ਟੂ ਪੀ. ਡੀ. ਐੱਫ. ਲੈਬਜ਼ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="ਗੂਗਲ ਪਲੇ'ਤੇ ਚਿੱਤਰ ਡਾਉਨਲੋਡਰ ਡਾਊਨਲੋਡ ਕਰੋ">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="ਇਸ ਨੂੰ ਗੂਗਲ ਪਲੇ'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਐਕਸਟੈਂਸ਼ਨਾਂ</div>
+          <ul>
+            <li><a href="/pa/chrome-extension">ਕਰੋਮ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/firefox-extension">ਫਾਇਰਫਾਕਸ ਐਡੌਨ</a></li>
+            <li><a href="/pa/edge-extension">ਐਜ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/brave-extension">ਬਹਾਦਰ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+            <li><a href="/pa/opera-extension">ਓਪੇਰਾ ਐਕਸਟੈਂਸ਼ਨ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਕਾਨੂੰਨੀ</div>
+          <ul>
+            <li><a href="/pa/privacy-policy">ਨਿੱਜਤਾ ਨੀਤੀ</a></li>
+            <li><a href="/pa/terms-of-service">ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">ਸਮਰਥਨ</div>
+          <ul>
+            <li><a href="/pa/about">ਸਾਡੇ ਬਾਰੇ</a></li>
+            <li><a href="/pa/contact">ਸੰਪਰਕ ਸਹਾਇਤਾ</a></li>
+            <li><a href="/pa/pricing">ਪ੍ਰੋ ਕੀਮਤ</a></li>
+            <li><a href="/install">ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+            <li><a href="/uninstall">ਐਕਸਟੈਂਸ਼ਨ ਅਣਇੰਸਟਾਲ ਕੀਤੀ ਗਈ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</p>
+        <p>ਗੁਪਤਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ।</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

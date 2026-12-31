@@ -303,7 +303,7 @@
 
     <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ਟੀਅਰ ਏਃ ਮੂਲ ਭੰਡਾਰਨ ਅਤੇ ਪ੍ਰਬੰਧਕ ਏਪੀਆਈ ਨਿਰਯਾਤ</h3>
     <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
-      <li><strong>ਸ਼ਾਪੀਫਾਈਃ</strong> ਪ੍ਰਸ਼ਨਾਵਲੀ ਪ੍ਰਬੰਧਕ ਗਰਾਫ਼ਕਿਊਐੱਲ (<code>MediaImage.image.url</code> ਆਰਗੂਮੈਂਟਾਂ ਨੂੰ ਬਦਲੇ ਬਿਨਾਂ) ਜਾਂ ਸੀ. ਡੀ. ਐੱਨ. ਨੂੰ ਸਾਡੇ ਪ੍ਰਤੀ ਸੀ. ਐੱਸ. ਵੀ. ਨਿਰਯਾਤ ਤੋਂ ਝੰਡੇ ਦਾ ਆਕਾਰ ਬਦਲੋ <a href="/blog/shopify-image-backup-guide" style="color: #38bdf8;">ਸ਼ਾਪੀਫਾਈ ਚਿੱਤਰ ਬੈਕਅੱਪ ਗਾਈਡ</a>.</li>
+      <li><strong>ਸ਼ਾਪੀਫਾਈਃ</strong> ਪ੍ਰਸ਼ਨਾਵਲੀ ਪ੍ਰਬੰਧਕ ਗਰਾਫ਼ਕਿਊਐੱਲ (<code>MediaImage.image.url</code> ਆਰਗੂਮੈਂਟਾਂ ਨੂੰ ਬਦਲੇ ਬਿਨਾਂ) ਜਾਂ ਸੀ. ਡੀ. ਐੱਨ. ਨੂੰ ਸਾਡੇ ਪ੍ਰਤੀ ਸੀ. ਐੱਸ. ਵੀ. ਨਿਰਯਾਤ ਤੋਂ ਝੰਡੇ ਦਾ ਆਕਾਰ ਬਦਲੋ <a href="/pa/blog/shopify-image-backup-guide" style="color: #38bdf8;">ਸ਼ਾਪੀਫਾਈ ਚਿੱਤਰ ਬੈਕਅੱਪ ਗਾਈਡ</a>.</li>
       <li><strong>ਵੂ ਕਾਮਰਸ/ਵਰਡਪਰੈਸਃ</strong> ਸਿੰਕ ਕਰੋ <code>wp-content/uploads/</code> ਰਾਹੀਂ <code>rsync</code>, ਤਿਆਰ ਕੀਤੇ ਥੰਬਨੇਲਾਂ ਦੇ ਮੇਲ ਨੂੰ ਛੱਡ ਕੇ <code>-[0-9]+x[0-9]+\.(jpg|png|webp)$</code>ਵਿੱਚ ਖਤਮ ਹੋਣ ਵਾਲੀਆਂ ਫਾਇਲਾਂ ਲਈ <code>-scaled.jpg</code> (ਵਰਡਪਰੈਸ ਦੀ 2560ਪੀਐਕਸ ਕੈਪ), ਜਦੋਂ ਡਿਸਕ ਉੱਤੇ ਮੌਜੂਦ ਹੋਵੇ ਤਾਂ ਬਿਨਾਂ ਸੀਲ ਕੀਤੀ ਭੈਣ-ਭਰਾ ਦੀ ਫਾਈਲ ਪ੍ਰਾਪਤ ਕਰੋ।</li>
       <li><strong>ਮੈਗੇਂਟੋ 2/ਓਪਨਕਾਰਟਃ</strong> ਆਰਕਾਈਵ <code>pub/media/catalog/product/</code> ਜਦੋਂ ਕਿ ਬਾਹਰ ਕੱਢਣਾ <code>pub/media/catalog/product/cache/</code>, ਜੋ ਰੀਸਾਈਜ਼ਡ ਅਤੇ ਵਾਟਰਮਾਰਕਡ ਡੈਰੀਵੇਟਿਵ ਰੱਖਦਾ ਹੈ।</li>
     </ul>
@@ -455,7 +455,7 @@ add_filter('big_image_size_threshold', fn() =&gt; 4096);</code></pre>
   <section id="post-migration-qa-verification" style="margin-bottom: 40px;">
     <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">ਕਦਮ 4: ਆਟੋਮੈਟਿਕ ਵੈਰੀਫਿਕੇਸ਼ਨ, ਰੀਡਾਇਰੈਕਟ ਅਤੇ ਸੀ. ਡੀ. ਐੱਨ. ਕੈਸ਼ ਚੈੱਕ</h2>
     <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
-      ਮੁੱਠੀ ਭਰ ਪੰਨਿਆਂ ਦੀ ਸਪਾਟ-ਚੈੱਕਿੰਗ ਲੰਬੀ ਪੂਛ ਵਾਲੇ ਐਸ. ਕੇ. ਯੂ. ਉੱਤੇ ਚੁੱਪ ਡਾਊਨਸਕੇਲਿੰਗ ਤੋਂ ਖੁੰਝ ਜਾਂਦੀ ਹੈ। ਸਟੇਜਿੰਗ ਦੇ ਵਿਰੁੱਧ ਇੱਕ ਸਵੈਚਾਲਿਤ ਪਿਕਸਲ-ਅਤੇ-ਹੈਡਰ ਆਡਿਟ ਚਲਾਓ ਅਤੇ ਸਾਡੇ ਪੰਨਿਆਂ ਨੂੰ ਪੂਰਾ ਕਰੋ। <a href="/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਮਾਈਗ੍ਰੇਸ਼ਨ ਚਿੱਤਰ QA ਚੈੱਕਲਿਸਟ</a> ਡੀ. ਐੱਨ. ਐੱਸ. ਨੂੰ ਫਲਿਪ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।
+      ਮੁੱਠੀ ਭਰ ਪੰਨਿਆਂ ਦੀ ਸਪਾਟ-ਚੈੱਕਿੰਗ ਲੰਬੀ ਪੂਛ ਵਾਲੇ ਐਸ. ਕੇ. ਯੂ. ਉੱਤੇ ਚੁੱਪ ਡਾਊਨਸਕੇਲਿੰਗ ਤੋਂ ਖੁੰਝ ਜਾਂਦੀ ਹੈ। ਸਟੇਜਿੰਗ ਦੇ ਵਿਰੁੱਧ ਇੱਕ ਸਵੈਚਾਲਿਤ ਪਿਕਸਲ-ਅਤੇ-ਹੈਡਰ ਆਡਿਟ ਚਲਾਓ ਅਤੇ ਸਾਡੇ ਪੰਨਿਆਂ ਨੂੰ ਪੂਰਾ ਕਰੋ। <a href="/pa/blog/website-migration-image-qa-checklist" style="color: #38bdf8;">ਵੈੱਬਸਾਈਟ ਮਾਈਗ੍ਰੇਸ਼ਨ ਚਿੱਤਰ QA ਚੈੱਕਲਿਸਟ</a> ਡੀ. ਐੱਨ. ਐੱਸ. ਨੂੰ ਫਲਿਪ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।
     </p>
     <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code>node -e "
 import('sharp').then(async ({ default: sharp }) =&gt; {

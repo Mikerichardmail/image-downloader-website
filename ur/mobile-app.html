@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Urdu (ur) | status: needs_review | humanReviewed: false -->
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>امیج سرچ امیج ڈاؤنلوڈر-اینڈرائیڈ ایپ ڈاؤن لوڈ کریں</title>
+  <meta name="description" content="اینڈرائیڈ کے لیے مفت امیج سرچ امیج ڈاؤنلوڈر موبائل ایپ ڈاؤن لوڈ کریں۔ کسی بھی ویب سائٹ کے یو آر ایل کو نکالنے، سائز، فارمیٹ کے لحاظ سے فلٹر کرنے اور تصاویر کو براہ راست اپنے فون پر بلک ڈاؤن لوڈ کرنے کے لیے چسپاں کریں۔" />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://imagedownloader.org/ur/mobile-app" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+  
+  <style>
+    /* Standalone Landing Page Overrides */
+    .app-hero {
+      padding: 120px 0 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .app-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.15;
+    }
+    
+    .app-hero-desc {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 35px auto;
+    }
+    
+    .badge-container {
+      display: inline-block;
+      transition: var(--transition);
+    }
+    
+    .badge-container:hover {
+      transform: translateY(-4px);
+      filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.4));
+    }
+    
+    /* Phone Showcase Mockups */
+    .showcase-wrapper {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      overflow-x: auto;
+      padding: 30px 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent-indigo) var(--bg-secondary);
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+      border-radius: 10px;
+    }
+    
+    .showcase-wrapper::-webkit-scrollbar-thumb {
+      background: var(--accent-indigo);
+      border-radius: 10px;
+    }
+    
+    .phone-mockup {
+      flex: 0 0 280px;
+      height: 560px;
+      background: #000;
+      border: 12px solid #2d3748;
+      border-radius: 36px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.15);
+      overflow: hidden;
+      scroll-snap-align: center;
+      transition: var(--transition);
+    }
+    
+    .phone-mockup:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6), 0 0 40px rgba(6, 182, 212, 0.25);
+    }
+    
+    /* Speaker Notch */
+    .phone-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 110px;
+      height: 18px;
+      background: #2d3748;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      z-index: 10;
+    }
+    
+    .phone-mockup img {
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      display: block;
+    }
+    
+    /* App Features Grid */
+    .features-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 50px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .feature-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 35px;
+      transition: var(--transition);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-indigo);
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .feature-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.1);
+      color: var(--accent-indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    
+    .feature-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+    
+    /* Guide section */
+    .guide-section {
+      padding: 80px 0;
+    }
+    
+    .steps-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .step-item {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    
+    .step-num {
+      flex: 0 0 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-cyan) 100%);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    }
+    
+    .step-content h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    
+    .step-content p {
+      color: var(--text-secondary);
+    }
+    
+    /* FAQ Section */
+    .faq-section {
+      padding: 80px 0;
+      background: var(--bg-secondary);
+    }
+    
+    .faq-grid {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 25px;
+    }
+    
+    .faq-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--accent-cyan);
+    }
+    
+    .faq-item p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Minimal Header/Footer to stay standalone (as requested) */
+    .standalone-header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-color);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+    }
+    
+    .standalone-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .standalone-footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      background: var(--bg-primary);
+    }
+    
+    .standalone-footer p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    
+    .standalone-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    
+    .standalone-footer-links a {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+    
+    .standalone-footer-links a:hover {
+      color: var(--accent-cyan);
+    }
+  </style>
+
+  <!-- Structured SEO Data for MobileApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "تصویر ڈاؤنلوڈر",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.imagedownloader",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "320"
+    }
+  }
+  </script>
+  <meta property="og:locale" content="ur_PK" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/mobile-app" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/mobile-app" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/mobile-app" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/mobile-app" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/mobile-app" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/mobile-app" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/mobile-app" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/mobile-app" />
+  <link rel="alternate" hreflang="ur" href="https://imagedownloader.org/ur/mobile-app" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/mobile-app" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <a class="skip-link" href="#main">مواد پر جائیں</a>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- STANDALONE HEADER -->
+  <header class="standalone-header">
+    <div class="container">
+      <a href="/ur/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" class="btn btn-outline-cyan">ایپ ڈاؤن لوڈ کریں</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="app-hero">
+      <div class="container">
+        <div class="hero-tag" style="margin-bottom: 25px;">
+          مفت اینڈرائڈ ایپلیکیشن
+        </div>
+        <h1 style="display: inline-flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;">
+          <img src="/images/app-logo.webp" alt="امیج ڈاؤنلوڈر ایپ کا لوگو" width="64" height="64" style="border-radius: 16px; box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25); border: 1.5px solid rgba(255,255,255,0.08);" />
+          <span>تصویر ڈاؤنلوڈر</span>
+        </h1>
+        <p class="app-hero-desc">کسی بھی ویب پیج سے تصاویر نکالیں، دیکھیں، فلٹر کریں اور ڈاؤن لوڈ کریں۔ ایک ٹیپ میں زپ فائل میں پیک کیا گیا۔ رفتار، کارکردگی اور سادگی کے لیے بنایا گیا۔ چاہے آپ تحقیق کر رہے ہوں، موڈ بورڈ بنا رہے ہوں، یا اثاثے محفوظ کر رہے ہوں، ہماری موبائل ایپ آپ کو براہ راست اپنے فون سے ویب گرافکس پر مکمل کنٹرول دیتی ہے۔</p>
+        
+        <div class="badge-container">
+          <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" target="_blank" rel="noopener" aria-label="اسے گوگل پلے پر حاصل کریں">
+            <img loading="lazy" src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="اسے گوگل پلے اسٹور پر حاصل کریں" width="185" height="55" style="border-radius: 6px;" />
+          </a>
+        </div>
+
+        <!-- Screenshots device showcase carousel -->
+        <div class="showcase-wrapper">
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot1.webp" alt="امیج سرچ امیج ڈاؤنلوڈر ایپ اسکرین شاٹ-ویب یو آر ایل ایکسٹرکشن اسکرین" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot2.webp" alt="امیج سرچ امیج ڈاؤنلوڈر ایپ اسکرین شاٹ-سائز فلٹرز کے ساتھ گرڈ گیلری کی فہرست" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot3.webp" alt="امیج سرچ امیج ڈاؤنلوڈر ایپ اسکرین شاٹ-فلٹر کریں اور ترتیبات مینو کو ترتیب دیں" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot4.webp" alt="امیج سرچ امیج ڈاؤنلوڈر ایپ اسکرین شاٹ-متعدد فائلوں کا انتخاب" loading="lazy" />
+          </div>
+          <div class="phone-mockup">
+            <img src="/images/screenshots/screenshot5.webp" alt="امیج سرچ امیج ڈاؤنلوڈر ایپ اسکرین شاٹ-زپ کی پیش رفت کا نوٹیفکیشن ڈاؤن لوڈ کرنا" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEEP DIVE INTRODUCTION -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-top: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px; text-align: center;">
+        <h2>اینڈرائیڈ کے لیے حتمی اثاثہ سکریپنگ یوٹیلیٹی</h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          موبائل ڈیوائس پر تصاویر کو محفوظ کرنا تاریخی طور پر ایک مشکل کام رہا ہے۔ اینڈرائیڈ کروم یا فائر فاکس جیسے معیاری براؤزرز پر، ایک تصویر ڈاؤن لوڈ کرنے کے لیے طویل دبانے کی ضرورت ہوتی ہے، سیاق و سباق کے مینو کے لوڈ ہونے کا انتظار کرنا، "تصویر ڈاؤن لوڈ کریں" پر ٹیپ کرنا، اور پھر صفحہ پر موجود ہر انفرادی فائل کے لیے عمل کو دہرانا۔ یہ ایڈہاک طریقہ سست ہے، فائلوں کو عام طور پر نام دیتا ہے، اور آپ کی گیلری کو بے ترتیب کرتا ہے۔
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-top: 15px;">
+          دی۔ <strong>امیج سرچ امیج ڈاؤنلوڈر ایپ</strong> اس ورک فلو کی نئی تعریف کرتا ہے۔ اصلی وقت میں بنیادی پیج سورس کو تجزیہ کرکے، ہماری یوٹیلیٹی خود بخود تمام سرایت شدہ گرافکس، اسٹائل شیٹ کے پس منظر، ایس وی جی آئیکنز، اور ان لائن لے آؤٹ کی شناخت کرتی ہے۔ ایک بار نکالنے کے بعد، آپ بصری اثاثوں کو فلٹر کر سکتے ہیں، انہیں ہائی ریزولوشن میں پیش نظارہ کر سکتے ہیں، اور انہیں ایک صاف زپ فائل میں پیک کر سکتے ہیں۔ یہ ڈیجیٹل فنکاروں، ویب ڈویلپرز، اسٹاک ڈیزائنرز، اور حرکت پر کام کرنے والے مواد مینیجرز کے لیے بہترین ساتھی ٹول ہے۔
+        </p>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title">تصاویر کو بلک سیو کرنے کے لیے آپ کو درکار ہر چیز</h2>
+        <div class="features-grid">
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <h3>براہ راست یو آر ایل نکالنا</h3>
+            <p>بس کسی بھی یو آر ایل کو براہ راست ان پٹ بار میں پیسٹ کریں۔ ہمارا سکریپنگ انجن پیج کا ڈھانچہ لاتا ہے اور سیکنڈوں میں تمام دستیاب اثاثوں کی پیش نظارہ گیلری دکھاتا ہے۔</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+            </div>
+            <h3>اسمارٹ سائز اور ٹائپ فلٹر</h3>
+            <p>آئیکنز کو بلاک کرنے اور سپیسر پکسلز کو ٹریک کرنے کے لیے اونچائی اور چوڑائی کی حد مقرر کریں۔ فائل کی توسیع کے ذریعے اثاثوں کو فلٹر کریں بشمول پی این جی، جے پی جی، جے پی ای جی، ڈبلیو ای بی پی، اور ایس وی جی فارمیٹس۔</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="21 8 21 21 3 21 3 8"></polyline>
+                <rect x="1" y="3" width="22" height="5"></rect>
+                <line x1="10" y1="12" x2="14" y2="12"></line>
+              </svg>
+            </div>
+            <h3>خودکار زپ اور ڈاؤن لوڈ کریں</h3>
+            <p>اپنی ٹارگٹ امیجز کو منتخب کریں یا اثاثوں کو کمپریسڈ زپ فائل میں پیک کرنے کے لیے "سلیکٹ آل" پر کلک کریں۔ اس سے آپ کی اینڈرائڈ ڈاؤنلوڈز ڈائرکٹری منظم اور صاف رہتی ہے۔</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <h3>پنچ ٹو زوم گیلری</h3>
+            <p>ہمارے فل اسکرین ویوئر کو کھولنے کے لیے فہرست میں موجود کسی بھی تصویر کے تھمب نیل پر ٹیپ کریں۔ طول و عرض چیک کریں، میٹا ڈیٹا کا معائنہ کریں، اور محفوظ کرنے سے پہلے پکسل کے معیار کی تصدیق کے لیے زوم ان کریں۔</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                <polyline points="16 6 12 2 8 6"></polyline>
+                <line x1="12" y1="2" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h3>براؤزر اشتراک انضمام</h3>
+            <p>یو آر ایل کو دستی طور پر کاپی پیسٹ کرنے کی ضرورت نہیں ہے۔ صرف کروم، بریو، یا فائر فاکس میں "شیئر" بٹن کو ٹیپ کریں اور فوری طور پر سکریپ کرنے کے لیے "امیج ڈاؤنلوڈر" کو منتخب کریں۔</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>100% کلائنٹ سائیڈ پروسیسنگ</h3>
+            <p>ہم آپ کی بینڈوتھ اور سیکیورٹی کا احترام کرتے ہیں۔ تمام سکریپنگ اور تبادلے ایپلی کیشن رن ٹائم کے اندر مقامی طور پر چلتے ہیں۔ آپ کے ڈاؤن لوڈ کا کوئی لاگ محفوظ نہیں ہوتا ہے۔</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASE DOMAIN SPECIFICS -->
+    <section style="padding: 60px 0; background: rgba(255,255,255,0.01); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">مقبول ویب ڈومینز کے لیے سکریپنگ آپٹیمائزیشن</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          مختلف ویب سائٹیں بصری مواد فراہم کرنے کے لیے مختلف میکانزم استعمال کرتی ہیں۔ کچھ روایتی تصویری ٹیگز کے اندر تصاویر لوڈ کرتے ہیں، جبکہ دیگر انہیں پس منظر کے انداز، شیڈو ڈی او ایم ترتیبات میں سرایت کرتے ہیں، یا انہیں جے ایس او این پے لوڈ کے طور پر متحرک طور پر لوڈ کرتے ہیں۔ ہماری ایپ میں ویب کے مقبول ترین بصری پلیٹ فارمز کے لیے بہتر بلٹ ان فلٹرز شامل ہیں:
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 30px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">1. پنٹیرسٹ بورڈ اور پن سکریپر</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              پنٹیرسٹ ڈیزائنرز کے لیے ایک اہم مرکز ہے، لیکن فون پر بورڈوں سے تصاویر کو محفوظ کرنا بہت سست ہے۔ ہماری ایپ کے ذریعے آپ کسی بھی عوامی پنٹیرسٹ بورڈ یا صارف پروفائل کا یو آر ایل کاپی کر سکتے ہیں، اسے پیسٹ کر سکتے ہیں، اور ایک ساتھ درجنوں اعلی معیار کی پن امیجز نکال سکتے ہیں۔ ایپ کا کھرچنے والا پنٹیرسٹ کے تھمب نیل لنکس کو ان کے ماسٹر ایچ ڈی سورس یو آر ایل پر واپس حل کرتا ہے، جس سے آپ کمپریسڈ تھمب نیلز کو بائی پاس کر سکتے ہیں اور اعلی ترین معیار کی فائلوں کو براہ راست اپنے اینڈرائڈ ڈیوائس پر محفوظ کر سکتے ہیں۔
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">2. ای کامرس پروڈکٹ لسٹنگ (ایمیزون، شاپی فائی، علی ایکسپریس)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              ای کامرس ڈویلپرز اور پروڈکٹ ڈیزائنرز کو اکثر مسابقتی آڈٹ یا ماک اپ ڈیزائنز کے لیے بصری اثاثوں کو محفوظ کرنے کی ضرورت ہوتی ہے۔ جب آپ شاپائف اسٹورز، وو کامرس پلیٹ فارمز، یا ایمیزون سے پروڈکٹ لسٹنگ پیجز کو سکریپ کرتے ہیں، تو ایپ پروڈکٹ کیروزل کو اسکین کرتی ہے اور تمام مختلف قسم کی تصاویر نکالتی ہے۔ طول و عرض سلائیڈر کا استعمال کرکے، آپ چھوٹے کارٹ آئیکنز، ادائیگی کے بیج، اور حفاظتی لاگ کو فلٹر کر سکتے ہیں، جس سے صرف صاف، اعلی ریزولوشن والی مصنوعات کی تصاویر رہ جاتی ہیں۔
+            </p>
+          </div>
+          
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 10px;">3. فوٹو گرافی اور آرٹ پورٹ فولیو (بیہانس، ڈریبل، انسپلش)</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              آف لائن موڈ بورڈ بنانے والے فنکاروں کے لیے یا حوالہ امیجری جمع کرنے والے طلباء کے لیے، بیہانس اور ڈرببل بھرپور وسائل ہیں۔ چونکہ یہ پلیٹ فارم پوائنٹر ایونٹ اوورلے کا استعمال کرتے ہوئے فائلوں کی حفاظت کرتے ہیں (عام رائٹ کلک کی بچت کو روکتے ہیں)، ہماری ایپ بنیادی ماخذ عناصر کو پڑھ کر ان بصری اوورلے کو نظرانداز کرتی ہے۔ آپ مکمل تخلیقی گیلریوں کو کھرچ سکتے ہیں اور اسکرین پکڑنے کے بغیر درست فائل کے طول و عرض کو محفوظ کر سکتے ہیں جو بصری معیار کو کم کرتے ہیں۔
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE APP VS DESKTOP EXTENSION COMPARISON -->
+    <section style="padding: 60px 0; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">موبائل ایپ بمقابلہ ڈیسک ٹاپ ایکسٹینشنز</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
+          آپ کی سکریپنگ کی ضروریات کے مطابق، آپ ہمارے براؤزر ایکسٹینشنز یا ہماری مقامی موبائل ایپلی کیشن کو استعمال کرنے کو ترجیح دے سکتے ہیں۔ ذیل میں اس بات کی تفصیلی تفصیل دی گئی ہے کہ وہ آپ کے اثاثوں کو جمع کرنے کے ورک فلو کو بہتر بنانے میں آپ کی مدد کے لیے کس طرح موازنہ کرتے ہیں:
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-indigo); margin-bottom: 10px;">امیج ماسٹر موبائل ایپ</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>چلتے پھرتے پورٹیبل اثاثے جمع کرنا</li>
+              <li>زپ آرکائیوز کو اپنی موبائل میموری میں مرتب کرتا ہے</li>
+              <li>سسٹم وسیع "شیئر" بٹن براؤزر انضمام</li>
+              <li>صفر فعال اسکین حدود کے ساتھ ہمیشہ کے لیے مفت</li>
+              <li>فعال سیشن کوکیز کی ضرورت والے صفحات کو کھرچ نہیں سکتا</li>
+            </ul>
+          </div>
+          <div style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 20px; border-radius: var(--radius-md);">
+            <h3 style="color: var(--accent-cyan); margin-bottom: 10px;">ڈیسک ٹاپ ایکسٹینشنز سوٹ</h3>
+            <ul style="list-style: none; padding: 0; line-height: 1.8; font-size: 0.9rem; color: var(--text-secondary);">
+              <li>فعال کوکی تصدیق شدہ پورٹل صفحات کو سکریپ کرتا ہے</li>
+              <li>ڈیسک ٹاپ کی بورڈ شارٹ کٹ کے ساتھ مربوط کرتا ہے</li>
+              <li>ڈاؤن لوڈ ہونے پر ویب پی گرافکس کو پی این جی/جے پی جی میں تبدیل کرتا ہے</li>
+              <li>خودکار آٹو سکرولنگ آپشنز کی حمایت کرتا ہے</li>
+              <li>کسٹم ریگولر ایکسپریشن (ریجیکس) نامی کلیدیں</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED USER MANUAL -->
+    <section class="guide-section" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <h2 class="section-title">مرحلہ وار موبائل سکریپنگ واک تھرو</h2>
+        <div class="steps-container">
+          
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>یو آر ایل شیئر یا پیسٹ کریں</h3>
+              <p>کروم یا فائر فاکس پر کسی ویب سائٹ کو براؤز کرتے وقت، مینو (تین نقطے) کو ٹیپ کریں اور "شیئر" پر کلک کریں۔ ایپ کی فہرست سے "امیج ڈاؤنلوڈر" کا انتخاب کریں۔ متبادل طور پر، ویب سائٹ کا لنک کاپی کریں، امیج ڈاؤنلوڈر ایپ لانچ کریں، اور ایڈریس بار میں یو آر ایل کو پیسٹ کریں۔</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>فلٹر ترتیب دیں اور تفصیلات دیکھیں</h3>
+              <p>صفحہ لوڈ ہونے کے بعد، ایپ تمام تصویری عناصر کو دکھاتی ہے۔ کم سے کم طول و عرض مقرر کرنے کے لیے ریزولوشن سلائیڈر کا استعمال کریں (مثال کے طور پر، آئیکنز کو فلٹر کرنے کے لیے 200 پی ایکس سے نیچے کی تصاویر کو نظر انداز کریں)۔ اپنے پروجیکٹ کی ضروریات کی بنیاد پر پی این جی، جے پی جی، یا ڈبلیو ای بی پی باکسز کو چیک کر کے فائل ایکسٹینشنز کو منتخب کریں۔</p>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>بیچ برآمد کریں اور محفوظ کریں</h3>
+              <p>جن تصاویر کو آپ رکھنا چاہتے ہیں ان کے ساتھ والے منتخب خانوں کو ٹیک کریں، یا "سب کو منتخب کریں" پر ٹیپ کریں۔ منتخب کریں کہ آیا آپ اثاثوں کو براہ راست اپنے گیلری فولڈر میں محفوظ کرنا چاہتے ہیں یا انہیں زپ آرکائیو میں مرتب کرنا چاہتے ہیں۔ نکالنا شروع کرنے کے لیے "منتخب کردہ ڈاؤن لوڈ کریں" بٹن پر ٹیپ کریں۔</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED FILTER PARAMETERS -->
+    <section style="padding: 60px 0; background: var(--bg-primary); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">اعلی درجے کی سائز اور ذمہ دار سکریپس</h2>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          ذمہ دار ویب ڈیزائن کے طریقوں کا مطلب ہے کہ ٹارگٹ ویب سائٹس صارف کی اسکرین کی چوڑائی کے لحاظ سے مختلف امیج سائز پیش کرتی ہیں۔ یہ ایچ ٹی ایم ایل 5 کا استعمال کرتے ہوئے کیا جاتا ہے۔ <code>srcset</code> خاصیت۔ جب ایک عام موبائل براؤزر کسی پیج کو لوڈ کرتا ہے، تو یہ ڈیٹا کو محفوظ کرنے کے لیے صرف سب سے چھوٹی ترتیب کا سائز حاصل کرتا ہے۔
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">
+          ہمارے <strong>تصویر ڈاؤنلوڈر اینڈرائڈ ایپ</strong> مختلف طریقے سے کام کرتا ہے۔ صرف آپ کی اسکرین پر دکھائے گئے بصری عنصر کو ڈاؤن لوڈ کرنے کے بجائے، ہمارا کھرچنے والا پوری چیز کو تجزیہ کرتا ہے۔ <code>srcset</code> صف۔ یہ ویب سرور (اکثر ہائی ڈیفینیشن 1080p، 2K، یا 4K متغیرات) کے ذریعہ اعلان کردہ زیادہ سے زیادہ ریزولوشن ورژن کی شناخت کرتا ہے اور موبائل ڈیفالٹ کو اوور رائڈ کرتا ہے۔ یہ اس بات کی ضمانت دیتا ہے کہ آپ دستیاب سب سے زیادہ ریزولوشن والے اثاثے ڈاؤن لوڈ کر رہے ہیں، جو ڈیسک ٹاپ پریزنٹیشنز اور پرنٹ میڈیا پروڈکشن کے لیے بہترین ہیں۔
+        </p>
+      </div>
+    </section>
+
+    <!-- TROUBLESHOOTING GUIDE -->
+    <section style="padding: 80px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="max-width: 800px;">
+        <h2 class="section-title">موبائل ڈاؤن لوڈ کے مسائل کا ازالہ</h2>
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">اجازت سے انکار شدہ غلطیاں</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">اگر آپ کو تصاویر کو محفوظ کرتے وقت لکھنے میں غلطیوں کا سامنا کرنا پڑتا ہے، تو اپنے اینڈرائڈ سسٹم کی ترتیبات میں ایپلی کیشن کی اجازتوں کو چیک کریں۔ یقینی بنائیں کہ ایپ کو "فائلیں اور میڈیا" یا "اسٹوریج" پر لکھنے کی اجازت ہے۔ اینڈرائڈ 13 اور اس سے اوپر پر، آپ کو میڈیا فائلوں کو خاص طور پر محفوظ کرنے کی اجازت دینی ہوگی۔</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">سست بھری ہوئی تصاویر دکھائی نہیں دے رہی ہیں</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">کچھ جدید ویب سائٹیں صرف اس وقت تصاویر لوڈ کرتی ہیں جب آپ صفحہ کو نیچے سکرول کرتے ہیں۔ اگر آپ گیلری کے ایک لمبے صفحے کو کھرچتے ہیں اور صرف چند تھمب نیل دیکھتے ہیں تو ایپ کے براؤزر سینڈ باکس کے اندر ویب سائٹ کو کھولنے کی کوشش کریں اور ایکسٹریکشن کمانڈ چلانے سے پہلے امیج لوڈنگ کو متحرک کرنے کے لیے نیچے سکرول کریں۔</p>
+          </div>
+           <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">سماجی فیڈز پر سکریپر کی ناکامی</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">سوشل نیٹ ورکس (جیسے انسٹاگرام یا نجی فیس بک گروپس) لاگ ان اسکرینوں کے پیچھے اپنے گرافکس کی حفاظت کرتے ہیں۔ چونکہ ہماری موبائل ایپ کلین سکریپر سینڈ باکس پر کام کرتی ہے، اس لیے یہ ان اثاثوں کو نہیں پڑھ سکتی جن کے لیے اکاؤنٹ کوکیز کی ضرورت ہوتی ہے۔ ان صورتوں کے لیے، ہم اپنے ڈیسک ٹاپ کروم ایکسٹینشن کو استعمال کرنے کی سفارش کرتے ہیں جہاں آپ لاگ ان ہیں۔</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">سلو سیلولر ڈیٹا نیٹ ورکس پر ٹائم آؤٹ</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">3 جی یا 4 جی ایل ٹی ای کنکشن پر میڈیا بھاری بلاگز یا فوٹو ڈیٹا بیس کو سکریپ کرتے وقت، درخواست کا وقت ختم ہو سکتا ہے۔ بینڈوتھ کو بہتر بنانے کے لیے، ایپ کی ترتیبات میں'تھمب نیلز کو خارج کریں'چیک باکس کو فعال کریں۔ یہ ایپ کو بیک وقت پیش نظارہ کنکشن کے درجنوں شروع کرنے سے روکتا ہے، جس کے نتیجے میں بہت تیز سکریپر عمل ہوتا ہے۔</p>
+          </div>
+          <div>
+            <h3 style="color: var(--accent-cyan); font-size: 1.25rem; margin-bottom: 8px;">فائل اوور رائٹنگ اور خودکار نام کی شکلیں</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">ڈیفالٹ طور پر، اگر ایک ہی نام کی تصویر موجود ہے، تو اینڈرائیڈ ایک نمبر پریفیکس (مثال کے طور پر تصویر (1). جے پی جی) شامل کرے گا۔ آپ ایپ سیٹنگز پینل میں اس رویے کو اپنی مرضی کے مطابق بنا سکتے ہیں۔ موجودہ فائلوں کو خود بخود اوور رائٹ کرنے کا انتخاب کریں، یا ڈاؤن لوڈ کو ترتیب شدہ سیٹوں میں گروپ کرنے کے لیے اپنی مرضی کے مطابق نام ٹیگ پریفیکس (مثال کے طور پر ProjectMoodBoard_001.png) سیٹ کریں۔</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">اکثر پوچھے گئے سوالات</h2>
+        <div class="faq-grid">
+          
+          <div class="faq-item">
+            <h3>کیا امیج سرچ امیج ڈاؤنلوڈر ایپ مفت ہے؟</h3>
+            <p>جی ہاں، ایپلیکیشن 100% ڈاؤن لوڈ کرنے اور استعمال کرنے کے لیے مفت ہے۔ کوئی سبسکرپشن، روزانہ اسکین کی حدود، یا پوشیدہ فیس نہیں ہیں۔ ہم اپنی گمروڈ ڈیسک ٹاپ ایکسٹینشن خریداریوں کے ذریعے ترقیاتی اخراجات کی حمایت کرتے ہیں۔</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>کیا یہ ایپلیکیشن انسٹال کرنے کے لیے محفوظ ہے؟</h3>
+            <p>یہ ایپلیکیشن باضابطہ گوگل پلے اسٹور کے ذریعے تقسیم کی جاتی ہے اور گوگل پلے پروٹیکٹ سیکیورٹی اسکریننگ سے گزرتی ہے تاکہ یہ یقینی بنایا جا سکے کہ یہ صاف، محفوظ اور میلویئر یا وائرس سے پاک ہے۔</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>تصویر کے کن فارمیٹس کی حمایت کی جاتی ہے؟</h3>
+            <p>ہماری موبائل ایپ تمام عام امیج ایکسٹینشنز کو نکالتی اور محفوظ کرتی ہے۔ اس میں معیاری رسٹر فارمیٹس جیسے پی این جی، جے پی جی، جے پی ای جی، اور جی آئی ایف، جدید ویب کمپریشن فارمیٹس جیسے ڈبلیو ای بی پی، اور ویکٹر گرافکس جیسے ایس وی جی شامل ہیں۔ آئیکنز (آئی سی او) اور بٹ میپس (بی ایم پی) بھی مکمل طور پر معاون ہیں۔</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>میری ڈاؤن لوڈ کی گئی تصاویر اینڈرائیڈ پر کہاں محفوظ ہیں؟</h3>
+            <p>ڈیفالٹ طور پر، فائلیں آپ کے آلے کے پرائمری اسٹوریج میں "ڈاؤن لوڈ/امیج ڈاؤن لوڈر" ڈائرکٹری کے تحت محفوظ کی جاتی ہیں۔ زپ آرکائیوز کو "ڈاؤن لوڈ" فولڈر میں محفوظ کیا جائے گا، جس تک آپ کسی بھی معیاری اینڈرائڈ فائلوں کے مینیجر کا استعمال کرتے ہوئے آسانی سے رسائی حاصل کر سکتے ہیں۔</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>کیا اس ایپلیکیشن کا کوئی آئی او ایس ورژن ہے؟</h3>
+            <p>فائل ڈاؤن لوڈ اور براؤزر ایکسٹینشن شیئرنگ کے حوالے سے ایپل آئی او ایس پلیٹ فارم سینڈ باکس پابندیوں کی وجہ سے، ہم ایپل ایپ اسٹور پر مقامی آئی او ایس ایپ تقسیم نہیں کرتے ہیں۔ تاہم، آئی او ایس صارفین ہمارے آن لائن سکریپر ویب انٹرفیس کو براہ راست سفاری یا کروم سے استعمال کر سکتے ہیں۔</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STANDALONE FOOTER -->
+  <footer class="standalone-footer">
+    <div class="container">
+      <p>© 2026 imagedownloader.org. تمام حقوق محفوظ ہیں۔ کنورٹر ورڈ ٹو پی ڈی ایف لیبز کے ذریعہ بنایا گیا۔</p>
+      <div class="standalone-footer-links">
+        <a href="/ur/">گھر</a>
+        <a href="/ur/privacy-policy">پرائیویسی پالیسی</a>
+        <a href="/ur/terms-of-service">سروس کی شرائط</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
