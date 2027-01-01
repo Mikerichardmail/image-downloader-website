@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Urdu (ur) | status: needs_review | humanReviewed: false -->
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>بلک ایکسٹریکشن کے دوران شبیہیں اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ۔ imagedownloader.org</title>
+  <meta name="description" content="طول و عرض کے قواعد، مائیم فلٹرز، ڈیو ٹولز، اور سی ایل آئی اسکرپٹ کا استعمال کرتے ہوئے ویب سائٹ کی تصاویر کو بلک ڈاؤن لوڈ کرتے وقت آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ سیکھیں۔ مفت آزمائیں!" />
+  <meta name="keywords" content="آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ، ٹریکنگ پکسلز بلک ڈاؤن لوڈ کو فلٹر کرنا، ویب سائٹ آئیکنز امیج ڈاؤنلوڈر کو خارج کرنا، 1x1 ٹریکنگ پکسلز کو ہٹانا، امیج نکالنے کو صاف کرنا" />
+  <link rel="canonical" href="https://imagedownloader.org/ur/blog/how-to-filter-icons-and-tracking-pixels" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="بلک ایکسٹریکشن کے دوران آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ" />
+  <meta property="og:description" content="طول و عرض کے قواعد، مائیم فلٹرز، ڈیو ٹولز، اور سی ایل آئی اسکرپٹ کا استعمال کرتے ہوئے ویب سائٹ کی تصاویر کو بلک ڈاؤن لوڈ کرتے وقت آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ سیکھیں۔ مفت آزمائیں!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ur/blog/how-to-filter-icons-and-tracking-pixels" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="بلک ایکسٹریکشن کے دوران آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ" />
+  <meta name="twitter:description" content="طول و عرض کے قواعد، مائیم فلٹرز، ڈیو ٹولز، اور سی ایل آئی اسکرپٹ کا استعمال کرتے ہوئے ویب سائٹ کی تصاویر کو بلک ڈاؤن لوڈ کرتے وقت آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ سیکھیں۔ مفت آزمائیں!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "گھر",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "بلاگ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ",
+        "item": "https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "بلک ایکسٹریکشن کے دوران آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ",
+    "description": "طول و عرض کے قواعد، مائیم فلٹرز، ڈیو ٹولز، اور سی ایل آئی اسکرپٹ کا استعمال کرتے ہوئے ویب سائٹ کی تصاویر کو بلک ڈاؤن لوڈ کرتے وقت آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ سیکھیں۔ مفت آزمائیں!",
+    "image": "https://imagedownloader.org/og/how-to-filter-icons-and-tracking-pixels.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ur/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "بلک امیج ایکسٹریکشن کے دوران آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ",
+    "description": "طول و عرض کے قواعد، مائیم فلٹرز، ڈیو ٹولز، اور سی ایل آئی اسکرپٹ کا استعمال کرتے ہوئے ویب سائٹ کی تصاویر کو بلک ڈاؤن لوڈ کرتے وقت آئیکنز اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ سیکھیں۔",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "سست لوڈ شدہ امیج پلیس ہولڈرز کو حل کرنے کے لیے سکرول کریں",
+        "text": "صفحہ کو اسکرول کریں تاکہ 1x1 بیس 64 سست لوڈ اسٹب کسی بھی سائز کے فلٹر کے چلنے سے پہلے مکمل ریزولوشن والے یو آر ایل میں تبدیل ہو جائیں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "کم از کم اندرونی چوڑائی اور اونچائی کے قوانین کا اطلاق کریں",
+        "text": "قدرتی چوڑائی اور قدرتی اونچائی کو کم از کم 150 پی ایکس سے 200 پی ایکس مقرر کریں تاکہ 1 ایکس 1 بیکنز اور 16 پی ایکس-64 پی ایکس نیویگیشن آئیکنز کو ہٹا دیا جا سکے۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "فائل سائز کا فرش اور پہلو تناسب کیپ نافذ کریں",
+        "text": "فی تصویر کم از کم 10 کے بی کی ضرورت ہے اور ریٹنا یو آئی بیج اور 1 پی ایکس ڈیوائڈر سٹرپس کو چھوڑنے کے لیے 8:1 سے اوپر کے انتہائی پہلو تناسب کو مسترد کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "مائیم ٹائپ، فائل ایکسٹینشن، اور ٹریکر بلاک لسٹ کے ذریعے فلٹر کریں",
+        "text": ". ico فائلیں، 1x1 GIFs، چھوٹے ان لائن SVGs، اور تجزیاتی میزبان نام جیسے google-analytics.com، doubleclick.net، اور facebook.com/tr کو خارج کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ڈیو ٹولز، پلے رائٹ، یا ازگر میں خودکار صفائی کریں",
+        "text": "صاف تصویر کے آرکائیو کو برآمد کرنے کے لیے کروم ڈیو ٹولز 10k سے بڑے فلٹرز، پلے رائٹ ریکویسٹ انٹرسیپشن، یا تکیا پوسٹ پروسیسنگ اسکرپٹ کا استعمال کریں۔"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "کم از کم تصویر کے کون سے طول و عرض ویب سائٹ کے آئیکنز اور ٹریکنگ پکسلز کو بہترین طریقے سے فلٹر کرتے ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "کم از کم قدرتی چوڑائی اور کم از کم قدرتی اونچائی دونوں کو 150 پی ایکس-200 پی ایکس پر ترتیب دینے سے تمام 1 ایکس 1 ٹریکنگ پکسلز، 16 پی ایکس-48 پی ایکس نیویگیشن آئیکنز، اور چھوٹے ریٹنگ بیج کو ہٹا دیا جاتا ہے جبکہ ادارتی تھمب نیلز اور پروڈکٹ فوٹو گرافی کو برقرار رکھا جاتا ہے۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "تصاویر ڈاؤن لوڈ کرنے سے پہلے میں 1x1 ٹریکنگ پکسل کی شناخت کیسے کر سکتا ہوں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ڈی او ایم میں تصویر کی قدرتی چوڑائی اور قدرتی اونچائی چیک کریں (دونوں برابر 1 یا 0)، ڈیو ٹولز نیٹ ورک میں رسپانس سائز کا معائنہ کریں (عام طور پر 1 کے بی کے تحت)، اور تجزیاتی اختتامی نکات جیسے/ٹر،/کلیکٹ، doubleclick.net، یا google-analytics.com دیکھیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "سست بھری ہوئی ویب سائٹیں ایسی کیوں نظر آتی ہیں کہ ان کے پاس صرف 1x1 پلیس ہولڈر جی آئی ایف ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "بہت سی سائٹیں ایس آر سی ایٹریبیوٹ میں 1x1 بیس 64 جی آئی ایف اسٹب رکھتی ہیں اور ڈیٹا-ایس آر سی یا انٹرسیکشن آبزرور کال بیکس کے اندر حقیقی ہائی ریزولوشن یو آر ایل کو موخر کرتی ہیں۔ اپنے طول و عرض کے فلٹر کو چلانے سے پہلے ہمیشہ پیج پر سکرول کریں یا سست ایٹریبیوٹ کو ہائیڈریٹ کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا میں بڑی ایس وی جی عکاسی یا لوگو رکھتے ہوئے آئیکنز کو فلٹر کر سکتا ہوں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "جی ہاں۔ ان لائن اور بیرونی ایس وی جیز کی پیمائش باؤنڈنگ باکس طول و عرض (مثال کے طور پر، ایس وی جیز> = 200 پی ایکس چوڑا رکھنا) کے ذریعے کریں اور بٹن، نیو، یا ایریا سے چھپے ہوئے یو آئی کنٹینرز کے اندر واقع ویکٹرز کو خارج کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "میں بغیر کسی توسیع کے کروم ڈیو ٹولز نیٹ ورک میں ٹریکنگ پکسلز کو کیسے خارج کر سکتا ہوں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نیٹ ورک پینل کھولیں، آئی ایم جی فلٹر پر کلک کریں، اور چھوٹے بیکنز اور ٹیلی میٹری کی درخواستوں کو چھپانے کے لیے منفی ڈومین فلٹرز جیسے-ڈومین: *. گوگل-analytics.com-ڈومین: www.facebook.com کے ساتھ 10k سے بڑا ٹائپ کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا فائل کے سائز کے لحاظ سے فلٹر کرنا ہی تمام UI آئیکنز کو ہٹا دیتا ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "عام طور پر، چھوٹے 1 کے بی-4 کے بی آئیکون کے لیے ہاں، لیکن ہائی ریزولوشن پی این جی اسپرائٹ شیٹس یا غیر کمپریسڈ 3 ایکس ریٹنا بیج 15 کے بی سے زیادہ ہو سکتے ہیں۔ 10 کے بی فائل سائز کے فرش کو 200x200 پی ایکس طول و عرض کی حد اور یو آر ایل کے راستے کے استثناء کے ساتھ جوڑنا زیادہ صاف نتائج فراہم کرتا ہے۔"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ur_PK" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="ur" href="https://imagedownloader.org/ur/blog/how-to-filter-icons-and-tracking-pixels" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-filter-icons-and-tracking-pixels" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ur/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ur/">گھر</a></li>
+        <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+        <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+        <li><a href="/ur/pricing">قیمتوں کا تعین</a></li>
+        <li><a href="/blog">بلاگ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>UR</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-filter-icons-and-tracking-pixels" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-filter-icons-and-tracking-pixels" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-filter-icons-and-tracking-pixels" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-filter-icons-and-tracking-pixels" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-filter-icons-and-tracking-pixels" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-filter-icons-and-tracking-pixels" hreflang="pa">ਪੰਜਾਬੀ (PA)</a></li>
+            <li><a href="/ur/blog/how-to-filter-icons-and-tracking-pixels" hreflang="ur" class="active">اردو (UR)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ایکسٹینشن انسٹال کریں</a>
+        <a href="/ur/pricing" class="btn btn-outline-cyan">پرو حاصل کریں</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">ورک فلو آپٹیمائزیشن imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">شبیہیں اور ٹریکنگ پکسلز کو فلٹر کرنے کا طریقہ: بلک امیج ایکسٹریکشن گائیڈ کو صاف کریں</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>بذریعہ imagedownloader.org ٹیم</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>دسمبر 2026 کو اپ ڈیٹ کیا گیا</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>9 منٹ پڑھیں</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 10px; font-size: 18px;">فوری جواب: شبیہیں فلٹر کرنے اور پکسلز کا سراغ لگانے کا طریقہ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      سیکھنا <strong>آئیکنز اور ٹریکنگ پکسلز کو کیسے فلٹر کیا جائے</strong> تین پرتوں والے قوانین پر آتا ہے: کم از کم قدرتی جہتوں کو نافذ کرنا (<code>&gt;= 150&times;150px</code> یا <code>200&times;200px</code>)، فائل سائز کا فرش سیٹ کریں (<code>&gt;= 10 KB</code>)، اور بلاک کریں <code>.ico</code> فائلیں، <code>1&times;1</code> بیس 64 جی آئی ایف، اور تجزیاتی ڈومین۔ ان فلٹرز کو خودکار بنائیں <a href="/ur/" style="color: #38bdf8;">imagedownloader.org</a>، ہمارے <a href="/ur/image-downloader" style="color: #38bdf8;">امیج ڈاؤنلوڈر ورک اسپیس</a>، ڈیو ٹولز، یا پلے رائٹ۔
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 14px;">مشمولات کی میز</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#why-noise-pollutes-exports" style="color: #06b6d4; text-decoration: none;">1. UI شبیہیں اور ٹریکنگ پکسلز آلودہ بلک ڈاؤن لوڈ کیوں کرتے ہیں</a></li>
+      <li><a href="#extension-and-online-filtering" style="color: #06b6d4; text-decoration: none;">ایکسٹینشنز اور آن لائن ٹولز کے ساتھ آئیکنز اور ٹریکنگ پکسلز کو کیسے فلٹر کیا جائے</a></li>
+      <li><a href="#devtools-console-filter-script" style="color: #06b6d4; text-decoration: none;">کروم ڈیو ٹولز کے ذریعے لائیو ڈی او ایم اور نیٹ ورک لیئر کو فلٹر کرنا</a></li>
+      <li><a href="#cli-and-playwright-filtering" style="color: #06b6d4; text-decoration: none;">4. سی ایل آئی پائپ لائنز میں خودکار فلٹرنگ: پلے رائٹ اور ازگر</a></li>
+      <li><a href="#filtering-rules-comparison" style="color: #06b6d4; text-decoration: none;">5. فلٹر کرنے کے قواعد اور طریقہ کار کا موازنہ میٹرکس</a></li>
+      <li><a href="#edge-cases-troubleshooting" style="color: #06b6d4; text-decoration: none;">6. معمولی معاملات اور دشواریوں کا سراغ لگانا جھوٹے مثبت</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">7. اکثر پوچھے جانے والے سوالات</a></li>
+    </ul>
+  </div>
+
+  <section id="why-noise-pollutes-exports" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. UI شبیہیں اور ٹریکنگ پکسلز آلودہ بلک ڈاؤن لوڈ کیوں کرتے ہیں</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ای کامرس کیٹلاگ، ساس لینڈنگ پیجز، اور نیوز سائٹس پر، حقیقی مواد کی فوٹو گرافی اکثر بھری ہوئی تصویری درخواستوں کا 25 فیصد سے کم بنتی ہے۔ برآمد سے پہلے کے قوانین کے بغیر، ایک بلک زپ آرکائیو بیکن، نیویگیشن کروم، اور پلیس ہولڈر اسٹب سے بھر جاتا ہے۔
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      بصری شور کی چار قسمیں تقریبا تمام نکالنے کی بے ترتیبی کا سبب بنتی ہیں:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>1 × 1 ٹریکنگ پکسلز اور بیکنز:</strong> میٹا پکسل، گوگل اینالٹکس، لنکڈ ان انسائٹ ٹیگ، اور اشتہاری نیٹ ورک غیر مرئی فائر کرتے ہیں۔ <code>1&times;1</code> جی آئی ایف یا پی این جی درخواستیں (مثال کے طور پر، <code>/tr?id=...</code> یا <code>/collect</code>) تاثرات لاگ کرنے کے لیے۔</li>
+      <li><strong>یو آئی مائیکرو آئیکنز اور کروم:</strong> شیورون، اسٹار ریٹنگ، سوشل شیئر بٹن، اور ادائیگی کے بیج عام طور پر پھیلے ہوتے ہیں۔ <code>12&times;12px</code> کرنے کے لیے <code>48&times;48px</code>، یا اس تک <code>128&times;128px</code> ریٹنا متغیرات کے لیے۔</li>
+      <li><strong>سست لوڈ شمرز اور سپیسرز:</strong> فریم ورک اکثر 1 × 1 بیس 64 جی آئی ایف رکھتے ہیں (<code>R0lGODlhAQABAIAAAAAAAP...</code>) یا اندر چھوٹا دھندلا ہوا ایس وی جی <code>src</code> حقیقی یو آر ایل میں تبادلوں کو اسکرول کرنے سے پہلے۔</li>
+      <li><strong>پسندیدہ اور اسپرائٹس:</strong> براؤزر <code>.ico</code> فائلیں، ایپل ٹچ آئیکنز، اور سی ایس ایس اسپرائیٹ شیٹس میٹا ڈیٹا اور اسٹائل شیٹس میں بیٹھتی ہیں۔ اگر آپ جان بوجھ کر اس کے بجائے برانڈ آئیکن چاہتے ہیں، تو ہماری گائیڈ پڑھیں <a href="/ur/blog/how-to-download-website-logo-favicon-and-social-image" style="color: #38bdf8;">ویب سائٹ کے لوگو، فیویکن، اور سماجی تصاویر ڈاؤن لوڈ کرنا</a>.</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کیونکہ براؤزر ایک حاصل کرتے ہیں <code>1&times;1</code> بیکن اور اے <code>4000&times;3000</code> اسی امیج پائپ لائن کے ذریعے ہیرو فوٹو، جاننا <strong>آئیکنز اور ٹریکنگ پکسلز کو کیسے فلٹر کیا جائے</strong> پیشگی طور پر گندا برآمدات کو روکتا ہے۔
+    </p>
+  </section>
+
+  <section id="extension-and-online-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">ایکسٹینشنز اور آن لائن ٹولز کے ساتھ آئیکنز اور ٹریکنگ پکسلز کو کیسے فلٹر کیا جائے</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ڈاؤن لوڈ کیے گئے سینکڑوں تھمب نیلز کو دستی طور پر ترتیب دینے سے وقت ضائع ہوتا ہے۔ سمارٹ ایکسٹریکٹر کے استعمال سے آپ اپنی زپ بنانے سے پہلے میموری میں موجود UI کروم اور بیکنز کو مسترد کر سکتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">مرحلہ 1: قدرتی طول و عرض اور فائل سائز کی حد کو نافذ کریں</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ہمارے ساتھ ٹارگٹ پیج کھولیں <a href="/ur/chrome-extension" style="color: #38bdf8;">کروم ایکسٹینشن</a> یا <a href="/ur/firefox-extension" style="color: #38bdf8;">فائر فاکس ایکسٹینشن</a>، یا کسی عوامی یو آر ایل کو اس میں چسپاں کریں <a href="/ur/" style="color: #38bdf8;">imagedownloader.org</a>تین فلٹر لگائیں:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>کم از کم چوڑائی اور اونچائی (150 پی ایکس-200 پی ایکس):</strong> اندرونی طور پر فلٹر کریں <code>naturalWidth</code> اور <code>naturalHeight</code>سی ایس ایس سائز نہیں۔ اے <code>200&times;200px</code> فرش 1 × 1 پکسلز، 16 × 16 گلیفس، اور چھوٹے اوتار کو ختم کرتا ہے۔</li>
+      <li><strong>10 کے بی فائل سائز کم از کم:</strong> ریٹنا <code>2x</code> شبیہیں اکثر یہاں بھیجی جاتی ہیں <code>128&times;128px</code> یا <code>192&times;192px</code>، کم پکسل کٹوف کو بائی پاس کرتے ہوئے۔ کیونکہ فلیٹ UI شبیہیں مضبوطی سے کمپریس کرتی ہیں، a <code>10 KB</code> بائٹ منیم انہیں تصاویر کو چھوئے بغیر کاٹ دیتا ہے۔</li>
+      <li><strong>پہلو تناسب کیپ:</strong> اوپر کے تناسب کو مسترد کرنا <code>8:1</code> 1 پی ایکس افقی تقسیم کنندگان اور پتلی میلان سلاخوں کو گراتا ہے۔</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">مرحلہ 2: مائیم ٹائپ، فارمیٹ اور یو آر ایل پاتھ کے ذریعے فلٹر کریں</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اگلا، اندر فارمیٹ ٹوگلز کو بہتر بنائیں <a href="/ur/image-downloader" style="color: #38bdf8;">امیج ڈاؤنلوڈر ورک اسپیس</a>:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>ICO اور چھوٹے GIF کو غیر فعال کریں:</strong> خارج کریں <code>.ico</code> فیویکونز غیر مشروط اور غیر چیک شدہ <code>.gif</code> جب تک کہ حرکت پذیری پر قبضہ نہ کیا جائے، کیونکہ میراث ٹریکر اب بھی 1 × 1 جی آئی ایف پیش کرتے ہیں۔</li>
+      <li><strong>ایس وی جی نکالنے کو کنٹرول کریں:</strong> ٹگل آف کریں <code>SVG</code> صرف تصویر کی برآمدات کے لیے، یا چھوٹے بٹن آئیکن چھوڑتے وقت بڑے خاکے رکھنے کے لیے باؤنڈنگ باکس کے ذریعے ایس وی جی کو فلٹر کریں۔</li>
+      <li><strong>UI پاتھ کلیدی الفاظ کو بلاک کریں:</strong> شامل یو آر ایل کو خارج کریں <code>/icons/</code>, <code>/favicon</code>, <code>/sprites/</code>, <code>/pixel</code>، یا <code>/analytics</code>.</li>
+    </ul>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border-left: 4px solid #38bdf8; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">بیچ ٹپ: ملٹی-یو آر ایل ملازمتوں میں صاف فلٹرز کا تحفظ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">بڑے کیٹلاگ نکالنے والی ٹیمیں ہمارا جائزہ لے سکتی ہیں <a href="/ur/pricing" style="color: #38bdf8;">پرو پرائسنگ پلان</a> بیچ یو آر ایل میں محفوظ شدہ فلٹر پیش سیٹ کے لیے-یا اس پر ہماری وسیع تر گائیڈ پڑھیں <a href="/ur/blog/how-to-download-assets-from-websites" style="color: #38bdf8;">ویب سائٹس سے اثاثے ڈاؤن لوڈ کرنے کا طریقہ</a>.</span>
+    </div>
+  </section>
+
+  <section id="devtools-console-filter-script" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">کروم ڈیو ٹولز کے ذریعے لائیو ڈی او ایم اور نیٹ ورک لیئر کو فلٹر کرنا</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جب ہچکچاہٹ والے سنگل پیج ایپلی کیشنز کو ڈیبگ کرتے ہیں یا تھرڈ پارٹی ٹریکرز کو دستی طور پر آڈٹ کرتے ہیں، تو براؤزر ڈویلپر ٹولز آپ کو نیٹ ورک اور ڈی او ایم کی حدود میں امیج پے لوڈ کا معائنہ کرنے اور فلٹر کرنے دیتا ہے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">طریقہ اے: نیٹ ورک پینل میں منفی ڈومین اور سائز آپریٹرز</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      پریس کریں <code>F12</code> (<code>Cmd+Option+I</code> میک او ایس پر)، کھولیں <strong>نیٹ ورک</strong> ٹیب، فعال کریں <strong>کیش کو غیر فعال کریں</strong>، کو منتخب کریں <strong>آئی ایم جی</strong> گولی کو فلٹر کریں، اور صفحہ کو دوبارہ لوڈ کریں۔ مندرجہ ذیل فلٹر کا اظہار براہ راست نیٹ ورک سرچ بار میں چسپاں کریں:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>larger-than:10k -domain:*.google-analytics.com -domain:*.doubleclick.net -domain:www.facebook.com -domain:px.ads.linkedin.com -.ico -.svg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کروم ڈیو ٹولز مقامی طور پر تشخیص کرتا ہے <code>larger-than:10k</code> منتقل شدہ رسپانس بائٹس کے خلاف، فوری طور پر 43 بائٹ ٹریکنگ GIFs، 1 × 1 PNG پکسلز، اور چھوٹے UI اسپرائٹس کو چھپائیں۔ <code>-domain:</code> استثناء ایڈ نیٹ ورک بیکنز کو نظر سے باہر رکھتے ہیں یہاں تک کہ اگر وہ پھولے ہوئے ٹریکنگ پے لوڈ واپس کرتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">طریقہ بی: صاف تصویر کی دریافت کے لیے ڈیو ٹولز کنسول اسکرپٹ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      آئیکنز، ان لائن بیس 64 سپیسرز، اور ٹریکر اینڈ پوائنٹ کو ہٹاتے ہوئے پیش کردہ ڈی او ایم سے مواد کی تصاویر کی صاف، کٹوتی شدہ فہرست نکالنے کے لیے، اس ٹکڑے کو اس میں چلائیں <strong>کنسول</strong>:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>(() =&gt; {
+  const MIN_WIDTH = 180;
+  const MIN_HEIGHT = 180;
+  const MIN_BYTES = 8192; // 8 KB when Timing-Allow-Origin exposes size
+  const TRACKER_RE = /(google-analytics|doubleclick|facebook.com/tr|linkedin.com/px|bat.bing|analytics|beacon|pixel|1x1)/i;
+  const ICON_PATH_RE = /(/icons?/|/sprites?/|favicon|apple-touch-icon|.ico($|?))/i;
+
+  const sizeMap = new Map(
+    performance.getEntriesByType('resource').map((r) =&gt; [r.name, r.decodedBodySize || r.encodedBodySize || 0])
+  );
+
+  const clean = new Map();
+
+  for (const img of document.querySelectorAll('img')) {
+    const src = img.currentSrc || img.src;
+    if (!src || src.startsWith('data:')) continue;
+    if (TRACKER_RE.test(src) || ICON_PATH_RE.test(src)) continue;
+
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    if (w &lt; MIN_WIDTH || h &lt; MIN_HEIGHT) continue;
+
+    const ratio = w / h;
+    if (ratio &gt; 8 || ratio &lt; 0.125) continue;
+
+    const bytes = sizeMap.get(src) || 0;
+    if (bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES) continue;
+
+    clean.set(src, { width: w, height: h, kb: bytes ? (bytes / 1024).toFixed(1) : 'CORS-hidden' });
+  }
+
+  console.table([...clean.entries()].map(([url, meta]) =&gt; ({ url, ...meta })));
+})();</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جانچ پڑتال <code>bytes &gt; 0 &amp;&amp; bytes &lt; MIN_BYTES</code> اہم ہے: ایک کے بغیر کراس اصل سی ڈی این <code>Timing-Allow-Origin</code> ہیڈر کی واپسی <code>0</code> کے لیے <code>decodedBodySize</code>، لہذا صفر اقدار کو چھوڑنا درست تھرڈ پارٹی فوٹوز کی حفاظت کرتا ہے۔
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-filtering" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. سی ایل آئی پائپ لائنز میں خودکار فلٹرنگ: پلے رائٹ اور ازگر</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      انجینئرنگ ٹیموں کے لیے شیڈول اثاثہ بیک اپ چلانے یا صاف بصری ڈیٹا سیٹ بنانے کے لیے، ایچ ٹی ٹی پی رسپانس اور بائنری ہیڈر تہوں پر فلٹر کرنا اس بات کی ضمانت دیتا ہے کہ صفر یو آئی کلاٹر ڈسک تک پہنچتا ہے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">پلے رائٹ میں ٹریکرز کو ترک کرنا اور جوابات کو فلٹر کرنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      ہیڈ لیس پلے رائٹ میں، باہر جانے والی درخواستوں کو اس کے ساتھ انٹرسیپٹ کریں <code>page.route()</code> بینڈوتھ استعمال کرنے سے پہلے معلوم ٹیلی میٹری ڈومینز کو ختم کرنا، پھر تصویر کی ایم آئی ایم ای اقسام اور اندر پے لوڈ بائٹ کی لمبائی کی توثیق کرنا۔ <code>response</code> سننے والا:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const BLOCKED_HOSTS = ['google-analytics.com', 'doubleclick.net', 'facebook.com', 'ads.linkedin.com', 'clarity.ms'];
+const MIN_BYTES = 10240; // 10 KB minimum
+const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+
+const outDir = './clean-images';
+fs.mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const page = await browser.newPage();
+
+await page.route('**/*', (route) =&gt; {
+  const url = route.request().url();
+  if (BLOCKED_HOSTS.some((host) =&gt; url.includes(host))) {
+    return route.abort();
+  }
+  return route.continue();
+});
+
+page.on('response', async (res) =&gt; {
+  if (res.status() !== 200 || res.request().resourceType() !== 'image') return;
+  const mime = (res.headers()['content-type'] || '').split(';')[0].trim().toLowerCase();
+  if (!ALLOWED_MIME.has(mime)) return;
+
+  const body = await res.body();
+  if (body.length &lt; MIN_BYTES) return; // Drops 1x1 pixels and tiny UI icons
+
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  const base = path.basename(new URL(res.url()).pathname).replace(/[^a-zA-Z0-9._-]/g, '_') || 'image';
+  const filename = base.endsWith('.' + ext) ? base : `${base}.${ext}`;
+  fs.writeFileSync(path.join(outDir, filename), body);
+});
+
+await page.goto('https://example.com', { waitUntil: 'networkidle' });
+await page.evaluate(() =&gt; window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+await browser.close();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 24px; margin-bottom: 12px;">پائیتھن اور تکیا کے ساتھ پوسٹ ڈاؤن لوڈ کلین اپ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      اگر آپ نے پہلے ہی کسی ڈائرکٹری کی عکاسی کی ہے <code>wget</code> یا غیر فلٹر شدہ سکریپ وراثت میں ملا ہے، اس کا استعمال کرتے ہوئے ایک مختصر ازگر رسم الخط چلائیں <code>Pillow</code> اس سے چھوٹی کسی بھی ڈاؤن لوڈ کی گئی فائل کو قرنطینہ کرنے کے لیے <code>200&times;200px</code> یا <code>10 KB</code>- اور ایک تخلیق کرنے کے بارے میں ہماری گائیڈ چیک کریں <a href="/blog/website-image-inventory" style="color: #38bdf8;">ویب سائٹ امیج انوینٹری</a> جو کچھ باقی ہے اس کا جائزہ لینا:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.6; margin: 16px 0 20px;"><code>from pathlib import Path
+from PIL import Image, UnidentifiedImageError
+
+src_dir = Path('./raw-images')
+junk_dir = Path('./filtered-junk')
+junk_dir.mkdir(exist_ok=True)
+
+for file in src_dir.iterdir():
+    if not file.is_file():
+        continue
+    if file.suffix.lower() in {'.ico', '.cur'} or file.stat().st_size &lt; 10240:
+        file.rename(junk_dir / file.name)
+        continue
+    try:
+        with Image.open(file) as img:
+            w, h = img.size
+            if w &lt; 200 or h &lt; 200 or max(w / h, h / w) &gt; 8:
+                file.rename(junk_dir / file.name)
+    except UnidentifiedImageError:
+        file.rename(junk_dir / file.name)</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کچرے کو قرنطینہ کرنا <code>./filtered-junk</code> فوری طور پر حذف کرنے کے بجائے آپ کو ضرورت پڑنے پر کوئی چھوٹا سا جائز بیج بازیافت کرنے دیتا ہے۔
+    </p>
+  </section>
+
+  <section id="filtering-rules-comparison" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. فلٹر کرنے کے قواعد اور طریقہ کار کا موازنہ میٹرکس</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کوئی بھی ہیورسٹک ہر آئیکن، اسپرائٹ، اور ٹریکنگ بیکن کو صاف طور پر نہیں پکڑتا ہے۔ موازنہ کریں کہ ہر فلٹرینگ پرت کس طرح برتاؤ کرتی ہے تاکہ آپ اپنے اسٹیک کے لیے صحیح اصولوں کو یکجا کر سکیں:
+    </p>
+
+    <div style="overflow-x: auto; margin: 20px 0 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; background: rgba(255, 255, 255, 0.02);">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">فلٹر کرنے کا اصول</th>
+            <th style="padding: 14px 16px;">شور مٹا دیا گیا</th>
+            <th style="padding: 14px 16px;">جھوٹا مثبت خطرہ</th>
+            <th style="padding: 14px 16px;">ان لائن ایس وی جی پکڑتا ہے؟</th>
+            <th style="padding: 14px 16px;">بہترین پرت</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">اندرونی طول و عرض (<code>&gt;= 200px</code>)</td>
+            <td style="padding: 12px 16px;">1 × 1 پکسلز، 16-64 px UI شبیہیں، فیویکونز</td>
+            <td style="padding: 12px 16px;">کم (چھوٹے اوتار چھوڑ سکتے ہیں)</td>
+            <td style="padding: 12px 16px;">کے ذریعے <code>getBoundingClientRect()</code></td>
+            <td style="padding: 12px 16px;">توسیع/ڈی او ایم</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">فائل سائز کا فرش (<code>&gt;= 10 KB</code>)</td>
+            <td style="padding: 12px 16px;">ریٹنا 2x شبیہیں، 43 بائٹ GIF بیکن</td>
+            <td style="padding: 12px 16px;">کم میڈیم (چھوٹے ویب پی لوگو)</td>
+            <td style="padding: 12px 16px;">نہیں (سیریلائزڈ لمبائی استعمال کریں)</td>
+            <td style="padding: 12px 16px;">نیٹ ورک/سی ایل آئی</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ڈومین اور پاتھ بلاک لسٹ</td>
+            <td style="padding: 12px 16px;">اشتھاراتی پکسلز، <code>/icons/</code>, <code>/sprites/</code></td>
+            <td style="padding: 12px 16px;">بہت کم</td>
+            <td style="padding: 12px 16px;">نہیں۔</td>
+            <td style="padding: 12px 16px;">ڈرامہ نگار/نیٹ ورک</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">مائیم اور فارمیٹ اجازت فہرست</td>
+            <td style="padding: 12px 16px;"><code>.ico</code>, <code>.cur</code>، ٹریکنگ GIFs، SVGs</td>
+            <td style="padding: 12px 16px;">کم (اگر خارج کر دیا جائے تو ویکٹر آرٹ کو گرا دیتا ہے)</td>
+            <td style="padding: 12px 16px;">ہاں (بلاکس) <code>svg+xml</code>)</td>
+            <td style="padding: 12px 16px;">توسیع/سی ایل آئی</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px 16px; font-weight: 600;">پہلو تناسب اور ڈی او ایم سیاق و سباق</td>
+            <td style="padding: 12px 16px;">1 پی ایکس ڈیویڈرز، <code>&lt;button&gt;</code> &amp; <code>&lt;nav&gt;</code> آئیکنز</td>
+            <td style="padding: 12px 16px;">کم (پینوراما کے لیے ایڈجسٹ کریں)</td>
+            <td style="padding: 12px 16px;">ہاں۔</td>
+            <td style="padding: 12px 16px;">ڈوم/کنسول</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="edge-cases-troubleshooting" style="margin-bottom: 42px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. معمولی معاملات اور دشواریوں کا سراغ لگانا جھوٹے مثبت</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      آئیکن اور پکسل فلٹرز کو ٹیون کرتے وقت پیداوار کے ان چار نقصانات پر نظر رکھیں:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>سستے سے بھرے ہوئے <code>1&times;1</code> چٹانیں:</strong> اگر کوئی تصویر بیس 64 جی آئی ایف ڈالتی ہے <code>src</code> اور اصلی یو آر ایل کو موخر کرتا ہے <code>data-src</code>سکرولنگ سے پہلے فلٹر کرنا حقیقی تصاویر کو گرا دیتا ہے۔ پہلے سکرول کریں یا استعمال کریں <a href="/ur/chrome-extension" style="color: #38bdf8;">ہمارے براؤزر کی توسیع</a> موخر یو آر ایل کو حل کرنے کے لیے۔</li>
+      <li><strong>بڑی سی ایس ایس اسپرائیٹ شیٹس:</strong> ملٹی آئکن اسپرائیٹ پی این جی پیمائش کر سکتے ہیں <code>480&times;240px</code> اور وزن <code>35 KB</code>کے لیے فائل نام کے استثناء شامل کریں <code>sprite</code> اور <code>icon-set</code>.</li>
+      <li><strong>اندرونی سائز کے بغیر ان لائن ایس وی جی:</strong> ان لائن کی پیمائش کریں <code>&lt;svg&gt;</code> عناصر کے ساتھ <code>getBoundingClientRect()</code> اور ویکٹر کو اندر چھوڑ دیں <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code>، یا <code>aria-hidden="true"</code>.</li>
+      <li><strong>انتہائی وسیع ہیرو بینرز:</strong> پینورامک ہیڈر ایک سے تجاوز کر سکتے ہیں <code>6:1</code> تناسب ؛ اپنے پہلو تناسب کی حد کو بڑھائیں <code>8:1</code> یا <code>10:1</code> جب مکمل خون والے بینرز کو محفوظ کر رہے ہوں۔</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin: 20px 0;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">تجویز کردہ ڈیفالٹ پیش سیٹ</strong>
+      <span style="color: #e5e7eb; font-size: 14.5px; line-height: 1.6;">یکجا کریں <code>minWidth &gt;= 200px</code>, <code>minHeight &gt;= 200px</code>، اور <code>minFileSize &gt;= 10 KB</code>، روکتے ہوئے <code>.ico</code>, <code>data:</code> یو آر آئی، اور تجزیاتی میزبان۔ یہ 98 ٪ + یو آئی کروم اور ٹریکنگ پکسلز کو صاف طور پر ہٹا دیتا ہے۔</span>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">7. اکثر پوچھے جانے والے سوالات</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>کم از کم تصویر کے کون سے طول و عرض ویب سائٹ کے آئیکنز اور ٹریکنگ پکسلز کو بہترین طریقے سے فلٹر کرتے ہیں؟</summary>
+        <p>کم از کم قدرتی چوڑائی اور کم از کم قدرتی اونچائی دونوں کو 150 پی ایکس-200 پی ایکس پر ترتیب دینے سے تمام 1 ایکس 1 ٹریکنگ پکسلز، 16 پی ایکس-48 پی ایکس نیویگیشن آئیکنز، اور چھوٹے ریٹنگ بیج کو ہٹا دیا جاتا ہے جبکہ ادارتی تھمب نیلز اور پروڈکٹ فوٹو گرافی کو برقرار رکھا جاتا ہے۔</p>
+      </details>
+      <details>
+        <summary>تصاویر ڈاؤن لوڈ کرنے سے پہلے میں 1x1 ٹریکنگ پکسل کی شناخت کیسے کر سکتا ہوں؟</summary>
+        <p>ڈی او ایم میں تصویر کی قدرتی چوڑائی اور قدرتی اونچائی چیک کریں (دونوں برابر 1 یا 0)، ڈیو ٹولز نیٹ ورک میں رسپانس سائز کا معائنہ کریں (عام طور پر 1 کے بی کے تحت)، اور تجزیاتی اختتامی نکات جیسے/ٹر،/کلیکٹ، doubleclick.net، یا google-analytics.com دیکھیں۔</p>
+      </details>
+      <details>
+        <summary>سست بھری ہوئی ویب سائٹیں ایسی کیوں نظر آتی ہیں کہ ان کے پاس صرف 1x1 پلیس ہولڈر جی آئی ایف ہیں؟</summary>
+        <p>بہت سی سائٹیں ایس آر سی ایٹریبیوٹ میں 1x1 بیس 64 جی آئی ایف اسٹب رکھتی ہیں اور ڈیٹا-ایس آر سی یا انٹرسیکشن آبزرور کال بیکس کے اندر حقیقی ہائی ریزولوشن یو آر ایل کو موخر کرتی ہیں۔ اپنے طول و عرض کے فلٹر کو چلانے سے پہلے ہمیشہ پیج پر سکرول کریں یا سست ایٹریبیوٹ کو ہائیڈریٹ کریں۔</p>
+      </details>
+      <details>
+        <summary>کیا میں بڑی ایس وی جی عکاسی یا لوگو رکھتے ہوئے آئیکنز کو فلٹر کر سکتا ہوں؟</summary>
+        <p>جی ہاں۔ ان لائن اور بیرونی ایس وی جیز کی پیمائش باؤنڈنگ باکس طول و عرض (مثال کے طور پر، ایس وی جیز&gt; = 200 پی ایکس چوڑا رکھنا) کے ذریعے کریں اور بٹن، نیو، یا ایریا سے چھپے ہوئے یو آئی کنٹینرز کے اندر واقع ویکٹرز کو خارج کریں۔</p>
+      </details>
+      <details>
+        <summary>میں بغیر کسی توسیع کے کروم ڈیو ٹولز نیٹ ورک میں ٹریکنگ پکسلز کو کیسے خارج کر سکتا ہوں؟</summary>
+        <p>نیٹ ورک پینل کھولیں، آئی ایم جی فلٹر پر کلک کریں، اور چھوٹے بیکنز اور ٹیلی میٹری کی درخواستوں کو چھپانے کے لیے منفی ڈومین فلٹرز جیسے-ڈومین: *. گوگل-analytics.com-ڈومین: www.facebook.com کے ساتھ 10k سے بڑا ٹائپ کریں۔</p>
+      </details>
+      <details>
+        <summary>کیا فائل کے سائز کے لحاظ سے فلٹر کرنا ہی تمام UI آئیکنز کو ہٹا دیتا ہے؟</summary>
+        <p>عام طور پر، چھوٹے 1 کے بی-4 کے بی آئیکون کے لیے ہاں، لیکن ہائی ریزولوشن پی این جی اسپرائٹ شیٹس یا غیر کمپریسڈ 3 ایکس ریٹنا بیج 15 کے بی سے زیادہ ہو سکتے ہیں۔ 10 کے بی فائل سائز کے فرش کو 200x200 پی ایکس طول و عرض کی حد اور یو آر ایل کے راستے کے استثناء کے ساتھ جوڑنا زیادہ صاف نتائج فراہم کرتا ہے۔</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">سینکڑوں یو آر ایل سے بلک ڈاؤن لوڈ کرنے کی ضرورت ہے؟</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">مکمل ریزولوشن والی تصاویر نکالیں، رائٹ کلک کو بائی پاس کریں، اور سیکنڈوں میں ہزاروں تصاویر کو صاف زپ فائلوں کے طور پر ڈاؤن لوڈ کریں۔</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ur/" class="btn btn-primary" style="padding: 12px 28px;">مفت آن لائن ٹول استعمال کریں</a>
+          <a href="/ur/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">کروم ایکسٹینشن انسٹال کریں</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ur/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ایک مفت امیج ڈاؤنلوڈر ہے-ایک ویب ٹول اور براؤزر ایکسٹینشن جو ڈیزائنرز، ڈویلپرز، اور محققین کے لیے کسی بھی ویب سائٹ سے بڑی تعداد میں امیجز ڈاؤن لوڈ کرنے کے لیے ہے۔ کنورٹر ورڈ ٹو پی ڈی ایف لیبز کے ذریعے بنایا گیا۔</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="گوگل پلے پر امیج ڈاؤنلوڈر ڈاؤن لوڈ کریں">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="اسے گوگل پلے پر حاصل کریں" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">توسیعات</div>
+          <ul>
+            <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+            <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+            <li><a href="/ur/edge-extension">کنارے کی توسیع</a></li>
+            <li><a href="/ur/brave-extension">بہادر توسیع</a></li>
+            <li><a href="/ur/opera-extension">اوپیرا ایکسٹینشن</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">قانونی</div>
+          <ul>
+            <li><a href="/ur/privacy-policy">پرائیویسی پالیسی</a></li>
+            <li><a href="/ur/terms-of-service">سروس کی شرائط</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">سپورٹ</div>
+          <ul>
+            <li><a href="/ur/about">ہمارے بارے میں</a></li>
+            <li><a href="/ur/contact">رابطہ سپورٹ</a></li>
+            <li><a href="/ur/pricing">پرو پرائسنگ</a></li>
+            <li><a href="/install">ایکسٹینشن نصب کی گئی</a></li>
+            <li><a href="/uninstall">ایکسٹینشن غیر انسٹال شدہ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org۔ تمام حقوق محفوظ ہیں۔</p>
+        <p>پرائیویسی کو ذہن میں رکھتے ہوئے بنایا گیا۔ کوئی ٹریکر نہیں۔</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

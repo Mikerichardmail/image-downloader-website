@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Urdu (ur) | status: needs_review | humanReviewed: false -->
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ: EXIF، GPS اور XMP گائیڈ۔ imagedownloader.org</title>
+  <meta name="description" content="ExifTool، Windows، macOS، اور IOS کا استعمال کرتے ہوئے معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو ہٹانا سیکھیں۔ GPS اور EXIF کو محفوظ طریقے سے ہٹا دیں-ہمارے مفت ویب ٹول کو آزمائیں!" />
+  <meta name="keywords" content="تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے، ایگزف ڈیٹا کو ہٹا دیا جائے، تصاویر سے جی پی ایس کو ہٹایا جائے، ایگزفٹول میٹا ڈیٹا کو ہٹایا جائے، فوٹو میٹا ڈیٹا ونڈوز میک آئی فون کو حذف کیا جائے" />
+  <link rel="canonical" href="https://imagedownloader.org/ur/blog/how-to-remove-metadata-from-photos" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ: EXIF، GPS اور XMP گائیڈ" />
+  <meta property="og:description" content="ExifTool، Windows، macOS، اور IOS کا استعمال کرتے ہوئے معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو ہٹانا سیکھیں۔ GPS اور EXIF کو محفوظ طریقے سے ہٹا دیں-ہمارے مفت ویب ٹول کو آزمائیں!" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-remove-metadata-from-photos.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ur/blog/how-to-remove-metadata-from-photos" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ: EXIF، GPS اور XMP گائیڈ" />
+  <meta name="twitter:description" content="ExifTool، Windows، macOS، اور IOS کا استعمال کرتے ہوئے معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو ہٹانا سیکھیں۔ GPS اور EXIF کو محفوظ طریقے سے ہٹا دیں-ہمارے مفت ویب ٹول کو آزمائیں!" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-remove-metadata-from-photos.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "گھر",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "بلاگ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ",
+        "item": "https://imagedownloader.org/blog/how-to-remove-metadata-from-photos"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ: EXIF، GPS اور XMP گائیڈ",
+    "description": "ExifTool، Windows، macOS، اور IOS کا استعمال کرتے ہوئے معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو ہٹانا سیکھیں۔ GPS اور EXIF کو محفوظ طریقے سے ہٹا دیں-ہمارے مفت ویب ٹول کو آزمائیں!",
+    "image": "https://imagedownloader.org/og/how-to-remove-metadata-from-photos.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ur/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے",
+    "description": "ExifTool، Windows، macOS، اور IOS کا استعمال کرتے ہوئے معیار کو کھونے کے بغیر تصاویر سے میٹا ڈیٹا کو ہٹانا سیکھیں۔ GPS اور EXIF کو محفوظ طریقے سے ہٹا دیں-ہمارے مفت ویب ٹول کو آزمائیں!",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "اصل کا بیک اپ لیں اور موجودہ ٹیگز کا معائنہ کریں",
+        "text": "اپنی تصاویر کو کام کرنے والے فولڈر میں کاپی کریں اور فائلوں میں ترمیم کرنے سے پہلے ExifTool یا EXIF ناظرین کا استعمال کرتے ہوئے سرایت شدہ EXIF، GPS، XMP، IPTC، اور ICC بلاکس کا معائنہ کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "لاس لیس یا ری-انکوڈ ہٹانے کا طریقہ منتخب کریں",
+        "text": "لاس لیس بیچ ہٹانے کے لیے ڈیسک ٹاپ پر ایگزف ٹول، فوری سنگل فائل کلین اپ کے لیے ونڈوز فائل ایکسپلورر پراپرٹیز، یا لوکیشن ٹیگز کو ہٹانے کے لیے میک او ایس/آئی او ایس شیئر آپشنز کا استعمال کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "آئی سی سی رنگین پروفائلز اور واقفیت کو محفوظ رکھیں",
+        "text": "ایگزف ٹول میں-ٹیگزفرومفائل @-آئی سی سی _ پروفائل-اوریئنٹیشن لگائیں (یا پہلے آٹو اورینٹ پکسلز) تاکہ تصاویر ایک طرف نہ گھومیں یا ڈسپلے پی 3 رنگ کی درستگی سے محروم نہ ہوں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "اشاعت سے پہلے آؤٹ پٹ ہیڈر کی تصدیق کریں",
+        "text": "جی پی ایس کوآرڈینیٹس، میکر نوٹ، سرایت شدہ تھمب نیلز، اور ایکس ایم پی ایڈیٹ ہسٹوریز کو مکمل طور پر ہٹا دیا گیا ہے اس کی تصدیق کرنے کے لیے صاف شدہ فائلوں پر ایکزیفٹول-G1-a-s چلائیں۔"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "تصاویر سے میٹا ڈیٹا کو ہٹانے کا تیز ترین نقصان سے پاک طریقہ کیا ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "کمانڈ لائن میں ایگزف ٹول کا استعمال سب سے تیز نقصان سے پاک طریقہ ہے۔ ایگزفٹول-آل =-ٹیگزفرومفائل @-آئی سی سی _ پروفائل-اوریئنٹیشن-اوور رائٹ _ اوریجنل photo.jpg سٹرپس جی پی ایس، ای ایکس آئی ایف، ایکس ایم پی، اور آئی پی ٹی سی بلاکس کو براہ راست فائل کنٹینر سے پکسلز کو دوبارہ انکوڈنگ کیے بغیر بلاک کرتا ہے، جبکہ درست رنگ اور تصویر کی گردش کو محفوظ رکھتا ہے۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا EXIF میٹا ڈیٹا کو ہٹانے سے فوٹو امیج کے معیار میں کمی آتی ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نہیں، اگر آپ کنٹینر سطح کا ٹول جیسے ایگزف ٹول، ونڈوز پراپرٹیز، یا میک او ایس پری ویو لوکیشن ہٹانے کا استعمال کرتے ہیں، تو کمپریسڈ پکسل ڈیٹا اچھوتا ہے۔ کوالٹی نقصان صرف اس وقت ہوتا ہے جب کوئی ٹول ڈی کوڈ کرتا ہے اور تصویر کو دوبارہ انکوڈ کرتا ہے-جیسے کہ امیج میجک کو بغیر نقصان کے جھنڈوں کے تبدیل کرنا یا ایچ ٹی ایم ایل 5 کینوس پر ڈرائنگ کرنا۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "EXIF میٹا ڈیٹا کو ہٹانے کے بعد میری تصاویر ایک طرف کیوں گھومتی ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "کیمرے اور فون اکثر سینسر پکسلز کو افقی طور پر ذخیرہ کرتے ہیں اور EXIF ہیڈر کے اندر ایک گردش پرچم (واقفیت 1 سے 8) لکھتے ہیں۔ اگر کوئی اسٹرائپر پہلے پکسلز کو جسمانی طور پر گھومے بغیر واقفیت ٹیگ کو حذف کر دیتا ہے، تو براؤزر اور ناظرین خام رخ کو ظاہر کرتے ہیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "فوٹو میٹا ڈیٹا کو صاف کرتے وقت کیا مجھے آئی سی سی کا رنگین پروفائل رکھنا چاہیے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "جی ہاں، خاص طور پر ڈسپلے پی 3 یا ایڈوب آر جی بی میں شوٹ کی گئی تصاویر کے لیے۔ تصویر کو ایس آر جی بی میں تبدیل کیے بغیر آئی سی سی پروفائل کے حصے کو اتارنے سے جلد کے رنگ اور سنترپت رنگ دھندلے نظر آسکتے ہیں یا رنگین منظم براؤزر میں دھل جاتے ہیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا سوشل میڈیا پلیٹ فارم خود بخود EXIF اور GPS ڈیٹا چھین لیتے ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "انسٹاگرام، ایکس، فیس بک، اور ڈسکارڈ جیسے بڑے پلیٹ فارم عام طور پر سرور سائیڈ ٹرانسکوڈنگ کے دوران ایی ایکس آئی ایف اور جی پی ایس ہیڈر کو ہٹا دیتے ہیں۔ تاہم، دستاویزات کے طور پر فائلیں بھیجتے وقت ای میل اٹیچمنٹ، میسجنگ ایپس، سیلف ہوسٹڈ ورڈ پریس بلاگ، اور را کلاؤڈ لنکس مکمل میٹا ڈیٹا کو بے نقاب کر سکتے ہیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "میں کیسے تصدیق کر سکتا ہوں کہ تمام جی پی ایس اور کیمرہ ٹیگز اصل میں ختم ہو چکے ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ایکزیفٹول-G1-a-s clean-photo.jpg کا استعمال کرتے ہوئے سکریبڈ آؤٹ پٹ کا معائنہ کریں یا اپنے OS یا کسی EXIF ویوئر میں فائل کی خصوصیات کو چیک کریں۔ اگر کوئی GPSLatitude، M लेकर نوٹ، تھمب نیل امیج، یا XMP ہسٹری بلاکس باقی ہیں، تو-تمام = کے ساتھ ایکزیف ٹول کو دوبارہ چلائیں اور صرف پڑھنے کی اجازتوں کے لیے چیک کریں۔"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ur_PK" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="ur" href="https://imagedownloader.org/ur/blog/how-to-remove-metadata-from-photos" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-remove-metadata-from-photos" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ur/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ur/">گھر</a></li>
+        <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+        <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+        <li><a href="/ur/pricing">قیمتوں کا تعین</a></li>
+        <li><a href="/blog">بلاگ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>UR</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-remove-metadata-from-photos" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-remove-metadata-from-photos" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-remove-metadata-from-photos" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-remove-metadata-from-photos" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-remove-metadata-from-photos" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-remove-metadata-from-photos" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-remove-metadata-from-photos" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-remove-metadata-from-photos" hreflang="pa">ਪੰਜਾਬੀ (PA)</a></li>
+            <li><a href="/ur/blog/how-to-remove-metadata-from-photos" hreflang="ur" class="active">اردو (UR)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ایکسٹینشن انسٹال کریں</a>
+        <a href="/ur/pricing" class="btn btn-outline-cyan">پرو حاصل کریں</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">پرائیویسی اور میٹا ڈیٹا imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">تصاویر سے میٹا ڈیٹا کو ہٹانے کا طریقہ: مکمل EXIF، GPS اور XMP گائیڈ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>بذریعہ imagedownloader.org ٹیم</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>دسمبر 2026 کو اپ ڈیٹ کیا گیا</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>9 منٹ پڑھیں</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">فوری جواب: تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      سیکھنے کے لیے <strong>تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</strong> معیار کو کھونے کے بغیر، پکسلز کو دوبارہ محفوظ کرنے کے بجائے بائنری کنٹینر کو صاف کریں۔ ڈیسک ٹاپ پر چلائیں <code>exiftool -all= -tagsfromfile @ -ICC_Profile -Orientation -overwrite_original photo.jpg</code> رنگ اور گردش کو محفوظ رکھتے ہوئے جی پی ایس، کیمرہ سیریلز، اور ایکس ایم پی ڈیٹا کو بغیر کسی نقصان کے مٹانے کے لیے۔ ونڈوز پر، استعمال کریں <strong>پراپرٹیز → تفصیلات → پراپرٹیز اور ذاتی معلومات کو ہٹائیں</strong>آئی فون پر، ٹیپ کریں <strong>شیئر کریں → آپشنز → لوکیشن آف</strong>.
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">مشمولات کی میز</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-metadata-lives-inside-photos" style="color: #06b6d4; text-decoration: none;">تصاویر کے اندر کیا میٹا ڈیٹا رہتا ہے (EXIF، IPTC، XMP اور ICC)</a></li>
+      <li><a href="#built-in-os-methods" style="color: #06b6d4; text-decoration: none;">بلٹ ان او ایس ٹولز کا استعمال کرتے ہوئے تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</a></li>
+      <li><a href="#exiftool-cli-workflows" style="color: #06b6d4; text-decoration: none;">3. سی ایل آئی کے ذریعے نقصان کے بغیر میٹا ڈیٹا ہٹانا (ایگزٹ ٹول، امیج میجک اور ازگر)</a></li>
+      <li><a href="#tool-comparison-table" style="color: #06b6d4; text-decoration: none;">4. فوٹو میٹا ڈیٹا ہٹانے کے طریقے موازنہ ٹیبل</a></li>
+      <li><a href="#edge-cases-and-pitfalls" style="color: #06b6d4; text-decoration: none;">5. نازک کنارے کے معاملات: تھمب نیلز، آئی سی سی پروفائلز اور گردش</a></li>
+      <li><a href="#bulk-audit-and-download-workflow" style="color: #06b6d4; text-decoration: none;">6. پیمانے پر صاف ویب اثاثوں کا آڈٹ کرنا اور نکالنا</a></li>
+      <li><a href="#troubleshooting-metadata-removal" style="color: #06b6d4; text-decoration: none;">7. میٹا ڈیٹا ہٹانے میں دشواریوں کا سراغ لگانا</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. اکثر پوچھے جانے والے سوالات</a></li>
+    </ul>
+  </div>
+
+  <section id="what-metadata-lives-inside-photos" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">تصاویر کے اندر کیا میٹا ڈیٹا رہتا ہے (EXIF، IPTC، XMP اور ICC)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ہر ڈیجیٹل تصویر ایک بائنری کنٹینر ہے جس میں وضاحتی ہیڈرز کے ساتھ پکسل بٹ اسٹریمز ہوتے ہیں۔ جاننا <strong>تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</strong> پرائیویسی سے لیک ہونے والے بلاکس کو رینڈرنگ ٹیگز سے الگ کرنے سے شروع ہوتا ہے۔ فائلوں کو صاف کرنے سے پہلے، ہمارے ٹیگز کا استعمال کرتے ہوئے بے نقاب ہیڈرز کا معائنہ کریں۔ <a href="/blog/how-to-view-exif-data" style="color: #38bdf8;">EXIF ڈیٹا کو دیکھنے کے بارے میں گائیڈ</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      جے پی ای جی، پی این جی، ویب پی، اور ایچ ای آئی سی کے پار (دیکھیں <a href="/blog/image-file-formats-explained" style="color: #38bdf8;">تصویری فائل فارمیٹس کی وضاحت کی گئی</a>)، میٹا ڈیٹا الگ الگ مارکر میں رہتا ہے:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>EXIF (<code>APP1</code> جے پی ای جی میں، <code>eXIf</code> پی این جی میں، <code>EXIF</code> ویب پی میں):</strong> اسٹور کیمرہ میک/ماڈل، لینس سیریل، شٹر سپیڈ، آئی ایس او، ٹائم اسٹیمپ، سرایت شدہ 160 × 120 <code>ThumbnailImage</code> پیش نظارہ، اور درست <code>GPSLatitude</code>/<code>GPSLongitude</code> کوآرڈینیٹ۔</li>
+      <li><strong>میکر نوٹ اور وینڈر بلابز:</strong> ایپل، کینن، سونی، اور سیمسنگ کے لکھے ہوئے ملکیتی بائنری ٹیگز جن میں شٹر کاؤنٹس، فوکس پوائنٹس، یا لائیو فوٹو یو یو آئی ڈیز ہیں۔</li>
+      <li><strong>ایکس ایم پی (ایکسٹینسیبل میٹا ڈیٹا پلیٹ فارم):</strong> ایکس ایم ایل پیکٹ اندر <code>APP1</code> یا پی این جی <code>iTXt</code> لائٹ روم/فوٹوشاپ ایڈیٹ ہسٹری، سافٹ ویئر ورژن، اور مقامی راستوں کو ریکارڈ کرنے والے حصے۔</li>
+      <li><strong>آئی پی ٹی سی/آئی آئی ایم (<code>APP13</code>):</strong> لائسنسنگ فیلڈز جیسے تخلیق کار کا نام، رابطہ ای میل، مطلوبہ الفاظ، اور کاپی رائٹ نوٹس۔</li>
+      <li><strong>آئی سی سی پروفائل (<code>APP2</code> / <code>iCCP</code>):</strong> درست براؤزر کلر رینڈرنگ کے لیے کلر اسپیس ٹیبلز (ایس آر جی بی، ڈسپلے پی 3، ایڈوب آر جی بی) درکار ہیں۔</li>
+    </ul>
+  </section>
+
+  <section id="built-in-os-methods" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">بلٹ ان او ایس ٹولز کا استعمال کرتے ہوئے تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      فائلوں کو ای میل کرنے یا آن لائن پوسٹ کرنے سے پہلے فوری طور پر صاف کرنے کے لیے، مقامی او ایس ٹولز اضافی سافٹ ویئر کے بغیر بنیادی ٹیگز کو ہٹا دیتے ہیں، حالانکہ ہر ایک میں فارمیٹ کے فرق ہوتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ونڈوز 11 اور ونڈوز 10: فائل ایکسپلورر پراپرٹیز</h3>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 14px; padding-left: 24px;">
+      <li>ایک یا زیادہ منتخب کریں <code>.jpg</code> فائلیں، دائیں کلک کریں، اور کھولیں <strong>خصوصیات → تفصیلات</strong>.</li>
+      <li>کلک کریں <strong>خصوصیات اور ذاتی معلومات کو ہٹا دیں</strong> مکالمے کے نچلے حصے میں۔</li>
+      <li>منتخب کریں <strong>تمام ممکنہ خصوصیات کو ہٹا کر ایک کاپی بنائیں</strong> اپنا اصل رکھنے کے لیے، یا حذف کرنے کے لیے منتخب فیلڈز کا انتخاب کریں۔</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>حد بندی:</strong> ونڈوز ایکسپلورر جے پی ای جی کو قابل اعتماد طریقے سے سنبھالتا ہے، لیکن اکثر پی این جی چھوڑ دیتا ہے <code>tEXt</code>/<code>eXIf</code> ٹکڑے، ویب پی، ایچ ای آئی سی، اور نیسٹڈ ایکس ایم پی بلاکس۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">میک او ایس: پری ویو انسپکٹر اینڈ فوٹوز ایکسپورٹ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      میں <strong>پیش نظارہ</strong>، پریس کریں <code>Cmd + I</code>، کھولیں <strong>(ا)</strong> معلومات۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔ <strong>جی پی ایس</strong> ٹیب، اور کلک کریں <strong>مقام کی معلومات کو ہٹا دیں</strong>میں۔ <strong>تصویریں</strong>، منتخب کریں <strong>فائل → برآمد → تصاویر برآمد کریں</strong> اور غیر چیک کریں <strong>مقام کی معلومات</strong>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>حد بندی:</strong> میک او ایس پری ویو اور فوٹوز صرف جی پی ایس کوآرڈینیٹس کو ہٹا دیتے ہیں ؛ کیمرہ ماڈل، لینس میٹا ڈیٹا، اور ٹائم اسٹیمپ برقرار رہتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">آئی فون (آئی او ایس) اور اینڈرائڈ شیئر شیٹ کنٹرول</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      پر <strong>آئی او ایس</strong>، ٹیپ کریں <strong>اشتراک کریں → اختیارات</strong> اور غیر فعال کریں <strong>مقام</strong> بھیجنے سے پہلے ؛ یا تصویر پر سوائپ کریں، ٹیپ کریں <strong>مقام کو ایڈجسٹ کریں</strong>، اور چن لیں <strong>کوئی مقام نہیں</strong>پر۔ <strong>Android</strong>، فعال کریں <strong>تصویر کے مقام کو ہٹا دیں</strong> کے تحت <strong>گوگل فوٹوز سیٹنگز → شیئرنگ</strong> مشترکہ لنکس کے لیے، اور خام اٹیچمنٹ بھیجنے سے پہلے مقامی گیلری کی تفصیلات چیک کریں۔
+    </p>
+  </section>
+
+  <section id="exiftool-cli-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">3. سی ایل آئی کے ذریعے نقصان کے بغیر میٹا ڈیٹا ہٹانا (ایگزٹ ٹول، امیج میجک اور ازگر)</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ہزاروں فائلوں کو صاف کرنے والے ڈویلپرز، صحافیوں، اور ای کامرس ٹیموں کے لیے، سی ایل آئی پائپ لائنز جی یو آئی کلکس کو شکست دیتی ہیں۔ ہمیشہ فرق کریں۔ <strong>نقصان کے بغیر کنٹینر ایڈیٹنگ</strong> سے <strong>پکسل ری انکوڈنگ</strong>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">ایگزف ٹول: لاس لیس اسکربنگ کے لیے گولڈ اسٹینڈرڈ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      فل ہاروی <strong>ExifTool</strong> کنٹینر مارکر کو دوبارہ لکھتا ہے (<code>APP1</code>, <code>APP13</code>، پی این جی کے حصے، آر آئی ایف ایف کے ویب پی کے حصے، اور ایچ ای آئی سی کے بکس) کمپریسڈ ڈی سی ٹی امیج بلاکس کو ڈی کوڈ کیے بغیر، صفر نسل کے نقصان کو یقینی بناتے ہیں:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># 1. Strip ALL metadata into a separate clean directory (keeps originals untouched)
+exiftool -all= -r -o ./clean/ ./raw-photos/
+
+# 2. Recommended web-publishing command: wipe EXIF/GPS/XMP/IPTC, keep ICC color &amp; Orientation
+exiftool -all= -tagsfromfile @ -ICC_Profile -Orientation -overwrite_original *.jpg
+
+# 3. Verify zero sensitive tags remain (shows group names and raw tag keys)
+exiftool -G1 -a -s ./clean/sample.jpg</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      گزر رہا ہے۔ <code>-tagsfromfile @ -ICC_Profile -Orientation</code> پہلے تمام پرائیویسی ٹیگز کو مٹا دیتا ہے، پھر ماخذ فائل سے صرف رنگین پروفائل اور گردش کو بحال کرتا ہے (<code>@</code>)۔ اگر آپ فوٹو گرافی پورٹ فولیو کے لیے لینس اور شٹر کی ترتیبات رکھتے ہوئے صرف جی پی ایس ٹیگز کو ہٹانا پسند کرتے ہیں، تو استعمال کریں۔ <code>exiftool -gps:all= -xmp:geotag= photo.jpg</code> اس کے بجائے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-top: 22px; margin-bottom: 10px;">امیج میجک اور ازگر (دوبارہ انکوڈنگ پائپ لائنز)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 12px;">
+      اثاثوں کا سائز تبدیل کرتے وقت یا کمپریس کرتے وقت (دیکھیں <a href="/ur/blog/how-to-compress-images-without-losing-quality" style="color: #38bdf8;">معیار کو کھونے کے بغیر تصاویر کو کیسے کمپریس کیا جائے</a>)، ہیڈر اتارنے سے پہلے آٹو اورینٹ پکسلز:
+    </p>
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 16px; overflow-x: auto; color: #e2e8f0; font-size: 13.5px; line-height: 1.55; margin-bottom: 16px;"><code># ImageMagick: bake orientation into pixels, remove EXIF/XMP/IPTC while keeping ICC profile
+magick input.jpg -auto-orient +profile "!icc,*" -quality 88 output.jpg
+
+# Python (Pillow): create a clean pixel buffer, auto-transposed, preserving ICC if present
+from PIL import Image, ImageOps
+with Image.open("input.jpg") as im:
+    clean = ImageOps.exif_transpose(im)
+    icc = im.info.get("icc_profile")
+    clean.save("output.jpg", quality=90, optimize=True, **( {"icc_profile": icc} if icc else {} ))</code></pre>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      نوٹ کریں کہ امیج میجک کا <code>-strip</code> ہٹاتا ہے <code>ICC_Profile</code> بھی۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔ <code>+profile "!icc,*"</code> رنگ کی درستگی کو برقرار رکھتا ہے۔ خودکار Node.js بلڈ پائپ لائنز میں، شارپ اسی طرح کا برتاؤ کرتا ہے: پہلے سے طے شدہ طور پر یہ آؤٹ پٹ پر EXIF/XMP کو اسٹرپ کرتا ہے جب تک کہ <code>withMetadata()</code> کال کیا جاتا ہے، اور آپ زنجیر بنا سکتے ہیں <code>.rotate().keepIccProfile()</code> محفوظ طریقے سے پکانے کے لیے۔
+    </p>
+  </section>
+
+  <section id="tool-comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. فوٹو میٹا ڈیٹا ہٹانے کے طریقے موازنہ ٹیبل</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      صفائی کے ورک فلو کا انتخاب کرنے سے پہلے مقامی او ایس خصوصیات کا سی ایل آئی اور پروگراماتی ٹولز سے موازنہ کریں:
+    </p>
+    <div style="overflow-x: auto; margin-top: 16px; margin-bottom: 16px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; color: #e5e7eb; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(6, 182, 212, 0.08);">
+            <th style="padding: 12px 14px; color: #38bdf8;">طریقہ/ٹول</th>
+            <th style="padding: 12px 14px;">معاون فارمیٹس</th>
+            <th style="padding: 12px 14px;">سٹرپس GPS + XMP + میکر نوٹ</th>
+            <th style="padding: 12px 14px;">آئی سی سی/گردش کو محفوظ رکھتا ہے</th>
+            <th style="padding: 12px 14px;">نقصان کے بغیر (کوئی دوبارہ انکوڈ نہیں)</th>
+            <th style="padding: 12px 14px;">بیچ آٹومیشن</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 11px 14px; font-weight: 600;">ExifTool CLI</td>
+            <td style="padding: 11px 14px;">جے پی ای جی، پی این جی، ویب پی، ایچ ای آئی سی، اے وی آئی ایف، را</td>
+            <td style="padding: 11px 14px;">ہاں (کے ذریعے مکمل کریں) <code>-all=</code>)</td>
+            <td style="padding: 11px 14px;">ہاں (کے ساتھ) <code>-tagsfromfile @</code>)</td>
+            <td style="padding: 11px 14px;">ہاں۔</td>
+            <td style="padding: 11px 14px;">مکمل تکراری اور CSV</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 11px 14px; font-weight: 600;">ونڈوز کی خصوصیات</td>
+            <td style="padding: 11px 14px;">جے پی ای جی (محدود پی این جی/ویب پی)</td>
+            <td style="padding: 11px 14px;">جزوی (کچھ XMP کی کمی ہے)</td>
+            <td style="padding: 11px 14px;">عام طور پر</td>
+            <td style="padding: 11px 14px;">ہاں۔</td>
+            <td style="padding: 11px 14px;">صرف کثیر منتخب GUI</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 11px 14px; font-weight: 600;">میک او ایس پیش نظارہ/تصاویر</td>
+            <td style="padding: 11px 14px;">جے پی ای جی، ایچ ای آئی سی، پی این جی، ٹی آئی ایف ایف</td>
+            <td style="padding: 11px 14px;">صرف GPS (کیمرہ EXIF رکھتا ہے)</td>
+            <td style="padding: 11px 14px;">ہاں۔</td>
+            <td style="padding: 11px 14px;">ہاں (پیش نظارہ)/برآمدات مختلف ہوتی ہیں</td>
+            <td style="padding: 11px 14px;">شارٹ کٹ/فوٹو ایکسپورٹ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 11px 14px; font-weight: 600;">آئی او ایس/اینڈرائڈ شیئر</td>
+            <td style="padding: 11px 14px;">ایچ ای آئی سی، جے پی ای جی</td>
+            <td style="padding: 11px 14px;">جی پی ایس بند (آئی او ایس شیئر ہونے پر ماڈل رکھتا ہے)</td>
+            <td style="padding: 11px 14px;">ہاں۔</td>
+            <td style="padding: 11px 14px;">شیئر کے ہدف پر منحصر ہے</td>
+            <td style="padding: 11px 14px;">دستی شیئر شیٹ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 11px 14px; font-weight: 600;">امیج میجک/شارپ</td>
+            <td style="padding: 11px 14px;">جے پی ای جی، پی این جی، ویب پی، اے وی آئی ایف، ٹی آئی ایف ایف</td>
+            <td style="padding: 11px 14px;">ہاں۔</td>
+            <td style="padding: 11px 14px;">ہاں (کے ساتھ) <code>-auto-orient</code>)</td>
+            <td style="padding: 11px 14px;">نہیں (پکسلز کو دوبارہ انکوڈ کرتا ہے)</td>
+            <td style="padding: 11px 14px;">شیل/نوڈ پائپ لائنز</td>
+          </tr>
+          <tr>
+            <td style="padding: 11px 14px; font-weight: 600;">براؤزر کینوس/تکیا</td>
+            <td style="padding: 11px 14px;">جے پی ای جی، پی این جی، ویب پی</td>
+            <td style="padding: 11px 14px;">ہاں (بفرز ڈراپ ہیڈر)</td>
+            <td style="padding: 11px 14px;">دستی ٹرانسپوز/آئی سی سی کاپی</td>
+            <td style="padding: 11px 14px;">نہیں (جے پی ای جی/ویب پی کے لیے نقصان دہ)</td>
+            <td style="padding: 11px 14px;">تحریر قابل</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 0;">
+      عملی نکات پر غور کریں: جب بھی آپ کو طول و عرض کو تبدیل کرنے یا فارمیٹس کو تبدیل کرنے کی ضرورت نہ ہو، تو ایکزیف ٹول کا انتخاب کریں تاکہ کمپریسڈ جے پی ای جی یا ویب پی پکسلز تھوڑا سا ایک جیسے رہیں جبکہ تمام نجی ہیڈر غائب ہو جائیں۔
+    </p>
+  </section>
+
+  <section id="edge-cases-and-pitfalls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. نازک کنارے کے معاملات: تھمب نیلز، آئی سی سی پروفائلز اور گردش</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اندھا دھند ہیڈر اتارنا-یا جزوی اسٹرپرز پر انحصار کرنا-باریک پرائیویسی لیکس اور بصری رجعتوں کو متعارف کراتا ہے جو پروڈکشن لے آؤٹ کو توڑ دیتے ہیں۔
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>سرایت شدہ EXIF تھمب نیل لیک:</strong> کیمرے اندر 160x120 جے پی ای جی پیش نظارہ سرایت کرتے ہیں <code>APP1</code>کسی چہرے یا پلیٹ کو بنیادی ایڈیٹر میں بغیر اپ ڈیٹ کیے کاٹنا۔ <code>ThumbnailImage</code> غیر کٹے ہوئے اصل کو ہیڈر کے اندر چھپا دیتا ہے ؛ <code>exiftool -all=</code> اسے مکمل طور پر مسح کر دیں۔</li>
+      <li><strong>مسنگ اورینٹیشن ٹیگز سے سائیڈ ویز فوٹوز:</strong> فونز زمین کی تزئین کے سینسر کی ترتیب میں پکسلز کو محفوظ کرتے ہیں اور ان پر انحصار کرتے ہیں <code>EXIF:Orientation</code> (مثال کے طور پر، <code>6</code> = 90 سی ڈبلیو گھماؤ)۔ حذف کیا جا رہا ہے <code>Orientation</code> گھومنے والے پکسلز کے بغیر (<code>jpegtran -copy none -perfect -rotate</code> یا <code>magick -auto-orient</code>) پورٹریٹ شاٹس کو ایک طرف پلٹ دیتا ہے۔</li>
+      <li><strong>دھوئے ہوئے آؤٹ ڈسپلے P3 رنگ:</strong> جدید فون وسیع گیموٹ ڈسپلے پی 3 کی تصاویر کھینچتے ہیں۔ سٹرپنگ <code>ICC_Profile</code> ایس آر جی بی میں تبدیل کیے بغیر رنگ کے زیر انتظام براؤزرز میں سرخ اور سبز رنگ کو کم کر دیتا ہے۔</li>
+      <li><strong>میسجنگ ایپ "دستاویز" ٹریپ:</strong> انسٹاگرام، ایکس، اور معیاری وٹس ایپ فوٹو ای میل، ایئر ڈراپ، یا وٹس ایپ/ٹیلیگرام کے ذریعے فائلیں بھیجتے ہوئے پٹی EXIF بھیجتی ہے۔ <em>ایک دستاویز کے طور پر</em> جی پی ایس کے ساتھ خام فائلیں فراہم کرتا ہے۔</li>
+      <li><strong>کاپی رائٹ اور انتساب احتیاط:</strong> ملکیت چھپانے کے لیے آئی پی ٹی سی کریڈٹ میٹا ڈیٹا کو کبھی بھی تیسرے فریق کی تصاویر سے نہ نکالیں۔ <a href="/blog/is-it-legal-to-download-images-from-websites" style="color: #38bdf8;">کیا ویب سائٹس سے تصاویر ڈاؤن لوڈ کرنا قانونی ہے</a> بیرونی میڈیا کو دوبارہ استعمال کرنے سے پہلے۔</li>
+    </ul>
+  </section>
+
+  <section id="bulk-audit-and-download-workflow" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. پیمانے پر صاف ویب اثاثوں کا آڈٹ کرنا اور نکالنا</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      براہ راست ویب سائٹ کا آڈٹ کرنے والی یا مصنوعات کے کیٹلاگ کو منتقل کرنے والی ٹیمیں اکثر عملے کے جی پی ایس کوآرڈینیٹ یا لائٹ روم کی تاریخ کو شائع شدہ اثاثوں کے اندر تلاش کرتی ہیں۔ لانچ سے پہلے فوری سی ایل آئی آڈٹ کے ساتھ بلک ایکسٹریکشن کو یکجا کریں:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>لائیو پیج میڈیا نکالیں:</strong> ہمارے یو آر ایل میں ایک عوامی یو آر ایل چسپاں کریں <a href="/ur/image-downloader" style="color: #38bdf8;">امیج ڈاؤنلوڈر ٹول</a> پر <a href="/ur/" style="color: #38bdf8;">imagedownloader.org</a>، یا استعمال کریں <a href="/ur/chrome-extension" style="color: #38bdf8;">کروم ایکسٹینشن</a> یا <a href="/ur/firefox-extension" style="color: #38bdf8;">فائر فاکس ایڈون</a> اسٹیجنگ پورٹلز پر (زیادہ بیچ کی حدود کے ساتھ) <a href="/ur/pricing" style="color: #38bdf8;">پرو قیمتوں کا تعین</a>) زپ آرکائیو میں مکمل سائز کی فائلوں کو محفوظ کرنے کے لیے۔</li>
+      <li><strong>غیر زپ شدہ ڈائرکٹری کو اسکین کریں:</strong> دوڑنا۔ <code>exiftool -csv -GPSPosition -Make -Model -Software -Creator ./extracted/ &gt; metadata-audit.csv</code> محل وقوع یا ڈیوائس ٹیگز کو بے نقاب کرنے والی فائلوں کو جھنڈا لگانے کے لیے۔</li>
+      <li><strong>نشان زد فائلوں کو بغیر کسی نقصان کے صاف کریں:</strong> عمل کریں <code>exiftool -all= -tagsfromfile @ -ICC_Profile -Orientation -o ./sanitized/ ./extracted/</code> اور صاف فائلوں کو اپنے سی ڈی این میں دوبارہ اپ لوڈ کریں۔</li>
+    </ol>
+  </section>
+
+  <section id="troubleshooting-metadata-removal" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. میٹا ڈیٹا ہٹانے میں دشواریوں کا سراغ لگانا</h2>
+    <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 18px 20px; border-radius: 8px; margin-bottom: 18px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">انتباہ: چلانے سے پہلے کاپیز پر ٹیسٹ کریں-اوور رائٹ _ اوریجنل</strong>
+      <p style="margin: 0; color: #e5e7eb; font-size: 14.5px; line-height: 1.65;">
+        را فارمیٹس (سی آر 3، این ای ایف، اے آر ڈبلیو، ڈی این جی) کے لیے، چل رہا ہے <code>-all=</code> را ایڈیٹرز کے لیے درکار انشانکن میزیں مٹا سکتے ہیں۔ خام منفی کو صرف پڑھنے کے لیے رکھیں اور برآمد شدہ جے پی ای جی، پی این جی، ویب پی، یا اے وی آئی ایف ڈیلیوری ایبلز کو صاف کریں۔
+      </p>
+    </div>
+    <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
+      <li><strong>پی این جی ٹیکسٹ چنکس جے پی ای جی اسٹرائپرز سے بچتے ہیں:</strong> اے آئی ٹولز اور اسکرین شاٹ ایپس پی این جی میں پرامپٹ کو سرایت کرتے ہیں <code>tEXt</code>/<code>iTXt</code> ٹکڑے۔ استعمال کریں <code>exiftool -all=</code> یا <code>pngcrush -rem alla -rem text</code> ونڈوز ایکسپلورر کے بجائے۔</li>
+      <li><strong>ونڈوز یونیکوڈ راستے کی ناکامیاں:</strong> اگر ExifTool پاور شیل یا سی ایم ڈی میں محرک فائل ناموں پر ناکام ہو جاتا ہے، تو پاس کریں <code>-charset filename=UTF8</code>.</li>
+      <li><strong>سی 2 پی اے/مواد کی اسناد باقی ہیں:</strong> نئے کیمرے میں ثبوت ظاہر ہوتے ہیں <code>JUMBF</code> بکس۔ جزوی حذف کرتا ہے جیسے <code>-EXIF:all=</code> JUMBF کو برقرار رکھیں ؛ استعمال کریں <code>-all=</code> جب مکمل صفائی کی ضرورت ہو۔</li>
+      <li><strong>JPEG <code>APP1</code> سائز کی حدود:</strong> خراب شدہ فوٹوشاپ <code>APP13</code> یا بڑے سائز کے ایکس ایم پی بلاکس سنگل ٹیگ ڈیلیٹ کو توڑ سکتے ہیں ؛ چل رہا ہے <code>exiftool -all= -tagsfromfile @ -ICC_Profile -Orientation</code> صاف ہیڈرز کو دوبارہ تعمیر کرتا ہے۔</li>
+    </ul>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. اکثر پوچھے جانے والے سوالات</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>تصاویر سے میٹا ڈیٹا کو ہٹانے کا تیز ترین نقصان سے پاک طریقہ کیا ہے؟</summary>
+        <p>کمانڈ لائن میں ایگزف ٹول کا استعمال سب سے تیز نقصان سے پاک طریقہ ہے۔ ایگزفٹول-آل =-ٹیگزفرومفائل @-آئی سی سی _ پروفائل-اوریئنٹیشن-اوور رائٹ _ اوریجنل photo.jpg سٹرپس جی پی ایس، ای ایکس آئی ایف، ایکس ایم پی، اور آئی پی ٹی سی بلاکس کو براہ راست فائل کنٹینر سے پکسلز کو دوبارہ انکوڈنگ کیے بغیر بلاک کرتا ہے، جبکہ درست رنگ اور تصویر کی گردش کو محفوظ رکھتا ہے۔</p>
+      </details>
+
+      <details>
+        <summary>کیا EXIF میٹا ڈیٹا کو ہٹانے سے فوٹو امیج کے معیار میں کمی آتی ہے؟</summary>
+        <p>نہیں، اگر آپ کنٹینر سطح کا ٹول جیسے ایگزف ٹول، ونڈوز پراپرٹیز، یا میک او ایس پری ویو لوکیشن ہٹانے کا استعمال کرتے ہیں، تو کمپریسڈ پکسل ڈیٹا اچھوتا ہے۔ کوالٹی نقصان صرف اس وقت ہوتا ہے جب کوئی ٹول ڈی کوڈ کرتا ہے اور تصویر کو دوبارہ انکوڈ کرتا ہے-جیسے کہ امیج میجک کو بغیر نقصان کے جھنڈوں کے تبدیل کرنا یا ایچ ٹی ایم ایل 5 کینوس پر ڈرائنگ کرنا۔</p>
+      </details>
+
+      <details>
+        <summary>EXIF میٹا ڈیٹا کو ہٹانے کے بعد میری تصاویر ایک طرف کیوں گھومتی ہیں؟</summary>
+        <p>کیمرے اور فون اکثر سینسر پکسلز کو افقی طور پر ذخیرہ کرتے ہیں اور EXIF ہیڈر کے اندر ایک گردش پرچم (واقفیت 1 سے 8) لکھتے ہیں۔ اگر کوئی اسٹرائپر پہلے پکسلز کو جسمانی طور پر گھومے بغیر واقفیت ٹیگ کو حذف کر دیتا ہے، تو براؤزر اور ناظرین خام رخ کو ظاہر کرتے ہیں۔</p>
+      </details>
+
+      <details>
+        <summary>فوٹو میٹا ڈیٹا کو صاف کرتے وقت کیا مجھے آئی سی سی کا رنگین پروفائل رکھنا چاہیے؟</summary>
+        <p>جی ہاں، خاص طور پر ڈسپلے پی 3 یا ایڈوب آر جی بی میں شوٹ کی گئی تصاویر کے لیے۔ تصویر کو ایس آر جی بی میں تبدیل کیے بغیر آئی سی سی پروفائل کے حصے کو اتارنے سے جلد کے رنگ اور سنترپت رنگ دھندلے نظر آسکتے ہیں یا رنگین منظم براؤزر میں دھل جاتے ہیں۔</p>
+      </details>
+
+      <details>
+        <summary>کیا سوشل میڈیا پلیٹ فارم خود بخود EXIF اور GPS ڈیٹا چھین لیتے ہیں؟</summary>
+        <p>انسٹاگرام، ایکس، فیس بک، اور ڈسکارڈ جیسے بڑے پلیٹ فارم عام طور پر سرور سائیڈ ٹرانسکوڈنگ کے دوران ایی ایکس آئی ایف اور جی پی ایس ہیڈر کو ہٹا دیتے ہیں۔ تاہم، دستاویزات کے طور پر فائلیں بھیجتے وقت ای میل اٹیچمنٹ، میسجنگ ایپس، سیلف ہوسٹڈ ورڈ پریس بلاگ، اور را کلاؤڈ لنکس مکمل میٹا ڈیٹا کو بے نقاب کر سکتے ہیں۔</p>
+      </details>
+
+      <details>
+        <summary>میں کیسے تصدیق کر سکتا ہوں کہ تمام جی پی ایس اور کیمرہ ٹیگز اصل میں ختم ہو چکے ہیں؟</summary>
+        <p>ایکزیفٹول-G1-a-s clean-photo.jpg کا استعمال کرتے ہوئے سکریبڈ آؤٹ پٹ کا معائنہ کریں یا اپنے OS یا کسی EXIF ویوئر میں فائل کی خصوصیات کو چیک کریں۔ اگر کوئی GPSLatitude، M लेकर نوٹ، تھمب نیل امیج، یا XMP ہسٹری بلاکس باقی ہیں، تو-تمام = کے ساتھ ایکزیف ٹول کو دوبارہ چلائیں اور صرف پڑھنے کی اجازتوں کے لیے چیک کریں۔</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">سینکڑوں یو آر ایل سے بلک ڈاؤن لوڈ کرنے کی ضرورت ہے؟</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">مکمل ریزولوشن والی تصاویر نکالیں، رائٹ کلک کو بائی پاس کریں، اور سیکنڈوں میں ہزاروں تصاویر کو صاف زپ فائلوں کے طور پر ڈاؤن لوڈ کریں۔</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ur/" class="btn btn-primary" style="padding: 12px 28px;">مفت آن لائن ٹول استعمال کریں</a>
+          <a href="/ur/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">کروم ایکسٹینشن انسٹال کریں</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ur/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ایک مفت امیج ڈاؤنلوڈر ہے-ایک ویب ٹول اور براؤزر ایکسٹینشن جو ڈیزائنرز، ڈویلپرز، اور محققین کے لیے کسی بھی ویب سائٹ سے بڑی تعداد میں امیجز ڈاؤن لوڈ کرنے کے لیے ہے۔ کنورٹر ورڈ ٹو پی ڈی ایف لیبز کے ذریعے بنایا گیا۔</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="گوگل پلے پر امیج ڈاؤنلوڈر ڈاؤن لوڈ کریں">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="اسے گوگل پلے پر حاصل کریں" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">توسیعات</div>
+          <ul>
+            <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+            <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+            <li><a href="/ur/edge-extension">کنارے کی توسیع</a></li>
+            <li><a href="/ur/brave-extension">بہادر توسیع</a></li>
+            <li><a href="/ur/opera-extension">اوپیرا ایکسٹینشن</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">قانونی</div>
+          <ul>
+            <li><a href="/ur/privacy-policy">پرائیویسی پالیسی</a></li>
+            <li><a href="/ur/terms-of-service">سروس کی شرائط</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">سپورٹ</div>
+          <ul>
+            <li><a href="/ur/about">ہمارے بارے میں</a></li>
+            <li><a href="/ur/contact">رابطہ سپورٹ</a></li>
+            <li><a href="/ur/pricing">پرو پرائسنگ</a></li>
+            <li><a href="/install">ایکسٹینشن نصب کی گئی</a></li>
+            <li><a href="/uninstall">ایکسٹینشن غیر انسٹال شدہ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org۔ تمام حقوق محفوظ ہیں۔</p>
+        <p>پرائیویسی کو ذہن میں رکھتے ہوئے بنایا گیا۔ کوئی ٹریکر نہیں۔</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

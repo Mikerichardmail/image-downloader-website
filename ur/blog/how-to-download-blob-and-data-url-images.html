@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Urdu (ur) | status: needs_review | humanReviewed: false -->
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ (ڈیو ٹولز، جے ایس اور ایکسٹینشن گائیڈ)۔ imagedownloader.org</title>
+  <meta name="description" content="ڈیو ٹولز، جاوا اسکرپٹ، پلے رائٹ، یا ایکسٹینشنز کا استعمال کرتے ہوئے بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ سیکھیں۔ بیس 64 اور بلب: اثاثوں کو نکال کر ہمارے ٹول کو تیزی سے آزمائیں۔" />
+  <meta name="keywords" content="بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ، بلب امیج ڈاؤن لوڈ کرنا، ڈیٹا یو آر ایل امیج کو محفوظ کرنا، بیس 64 امیج نکالنا، بلب یو آر ایل امیج ڈاؤنلوڈر، کینوس بلب نکالنے کا طریقہ" />
+  <link rel="canonical" href="https://imagedownloader.org/ur/blog/how-to-download-blob-and-data-url-images" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ (ڈیو ٹولز، جے ایس اور ایکسٹینشن گائیڈ)" />
+  <meta property="og:description" content="ڈیو ٹولز، جاوا اسکرپٹ، پلے رائٹ، یا ایکسٹینشنز کا استعمال کرتے ہوئے بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ سیکھیں۔ بیس 64 اور بلب: اثاثوں کو نکال کر ہمارے ٹول کو تیزی سے آزمائیں۔" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ur/blog/how-to-download-blob-and-data-url-images" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ (ڈیو ٹولز، جے ایس اور ایکسٹینشن گائیڈ)" />
+  <meta name="twitter:description" content="ڈیو ٹولز، جاوا اسکرپٹ، پلے رائٹ، یا ایکسٹینشنز کا استعمال کرتے ہوئے بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ سیکھیں۔ بیس 64 اور بلب: اثاثوں کو نکال کر ہمارے ٹول کو تیزی سے آزمائیں۔" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "گھر",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "بلاگ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "بلب اور ڈیٹا یو آر ایل امیجز کو ڈاؤن لوڈ کرنے کا طریقہ",
+        "item": "https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ (ڈیو ٹولز، جے ایس اور ایکسٹینشن گائیڈ)",
+    "description": "ڈیو ٹولز، جاوا اسکرپٹ، پلے رائٹ، یا ایکسٹینشنز کا استعمال کرتے ہوئے بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ سیکھیں۔ بیس 64 اور بلب: اثاثوں کو نکال کر ہمارے ٹول کو تیزی سے آزمائیں۔",
+    "image": "https://imagedownloader.org/og/how-to-download-blob-and-data-url-images.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ur/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "بلب اور ڈیٹا یو آر ایل امیجز کو ڈاؤن لوڈ کرنے کا طریقہ",
+    "description": "ڈیو ٹولز، جاوا اسکرپٹ، پلے رائٹ، یا ایکسٹینشنز کا استعمال کرتے ہوئے بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ سیکھیں۔ بیس 64 اور بلب: اثاثوں کو نکال کر ہمارے ٹول کو تیزی سے آزمائیں۔",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "امیج سورس اسکیم کا معائنہ کریں",
+        "text": "براؤزر ڈیو ٹولز کھولیں اور چیک کریں کہ آیا ٹارگٹ امیج ایس آر سی یا سی ایس ایس بیک گراؤنڈ ان میموری بلب: پوائنٹر یا ان لائن ڈیٹا: امیج/* پے لوڈ استعمال کرتا ہے۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "نیٹ ورک ٹیب میں اپ اسٹریم پے لوڈ حاصل کریں",
+        "text": "ڈیو ٹولز نیٹ ورک ٹیب میں محفوظ لاگ ان کو فعال کریں، صفحہ کو دوبارہ لوڈ کریں، اور بلب بنانے سے پہلے سورس بائٹس کا پتہ لگانے کے لیے آئی ایم جی یا فیچ/ایکس ایچ آر ردعمل کا معائنہ کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "ان پیج ایکسٹریکشن اسکرپٹ یا ایکسٹینشن چلائیں",
+        "text": "فعال بلب حاصل کریں: یو آر ایل یا ڈی کوڈ ڈیٹا: ڈیو ٹولز کنسول یا imagedownloader.org براؤزر ایکسٹینشن کا استعمال کرتے ہوئے اسی اصل سیاق و سباق کے اندر تار۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "منسوخ شدہ بلابوں کے لیے ہک تخلیق آبجیکٹ یو آر ایل",
+        "text": "اگر سائٹ پیش کرنے کے فورا بعد بلب یو آر ایل کو منسوخ کر دیتی ہے، تو گیلری کو لوڈ کرنے سے پہلے URL.createObjectURL لپیٹ لیں تاکہ بنیادی بلب قابل رسائی رہے۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "ڈیکوڈ شدہ اثاثوں کو مناسب مائیم ایکسٹینشنز کے ساتھ محفوظ کریں",
+        "text": "ہر بلب مائیم ٹائپ کو اس کے مماثل ایکسٹینشن (. png,. jpg,. webp,. svg,. avif) میں نقشہ بنائیں اور انفرادی طور پر ڈاؤن لوڈ کریں یا ایک زپ فائل کے طور پر پیکیج کریں۔"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "میں کرل یا نئے براؤزر ٹیب کا استعمال کرتے ہوئے بلب: امیج یو آر ایل کیوں ڈاؤن لوڈ نہیں کر سکتا؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "بلب: یو آر ایل ایک اوریجن اسکوپڈ پوائنٹر ہے جسے URL.createObjectURL () نے بنایا ہے جو فعال ٹیب کی میموری میں بائنری ڈیٹا کا حوالہ دیتا ہے۔ اس عین براؤزر سیشن اور اوریجن کے باہر، پوائنٹر کچھ بھی حل نہیں کرتا ہے۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "بلب: یو آر ایل اور ڈیٹا: یو آر ایل امیج میں کیا فرق ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ڈیٹا: یو آر ایل امیج پے لوڈ کو براہ راست ایچ ٹی ایم ایل یا سی ایس ایس (عام طور پر بیس 64 یا یو ٹی ایف-8 ایس وی جی ٹیکسٹ) کے اندر سرایت کرتا ہے۔ ایک بلب: یو آر ایل ایک مختصر پوائنٹر ہے جو موجودہ دستاویز کی ملکیت میں موجود میموری بلب یا فائل آبجیکٹ کا حوالہ دیتا ہے۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "میں نیٹ کو کیسے ٹھیک کروں:: ERR _ FILE _ NOT _ FOUND جب بلب: URL لاتا ہوں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "اس غلطی کا مطلب ہے کہ پیش کرنے کے بعد صفحہ جسے URL.revokeObjectURL () کہا جاتا ہے۔ اصل ردعمل کو ڈیو ٹولز نیٹ ورک ٹیب میں پکڑو، یا امیج لوڈ کو متحرک کرنے سے پہلے ہک URL.createObjectURL کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا براؤزر ایکسٹینشنز بلب اور ڈیٹا یو آر ایل امیجز کو بلک میں ڈاؤن لوڈ کر سکتی ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "جی ہاں۔ مواد کے اسکرپٹ فعال ٹیب کے اصل کے اندر چلتے ہیں، جس سے ایکسٹینشنز کو ڈیٹا پڑھنے کی اجازت ملتی ہے: یو آر آئی، فعال بلب: یو آر ایل کو بفر میں لائیں، اور نکالی گئی فائلوں کو زپ آرکائیو میں پیک کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "canvas.toBlob () کچھ ویب سائٹس پر سیکیورٹی ایرر کیوں ڈالتا ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "سی او آر ایس ہیڈرز کے بغیر کراس اوریجن امیج کھینچنا ایچ ٹی ایم ایل 5 کینوس کو داغدار کرتا ہے۔ ایک ہی اوریجن پالیسی بلوب () اور ٹو ڈیٹا یو آر ایل () پکسل ریڈز کو بلاک کرتی ہے، اس لیے اس کے بجائے نیٹ ورک ٹیب سے اصل اثاثہ نکال لیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا بیس 64 ڈیٹا یو آر ایل امیجز معیاری امیج فائلوں کے مقابلے میں نقصان سے پاک ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "جی ہاں۔ بیس 64 ایک بائنری ٹو ٹیکسٹ انکوڈنگ اسکیم ہے، نقصان دہ کمپریشن نہیں۔ بیس 64 ڈیٹا کو ڈی کوڈ کرنا: امیج/پی این جی یا ڈیٹا: امیج/ویب پی سٹرنگ صحیح اصل بائٹس کو بحال کرتا ہے۔"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ur_PK" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="ur" href="https://imagedownloader.org/ur/blog/how-to-download-blob-and-data-url-images" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-download-blob-and-data-url-images" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ur/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ur/">گھر</a></li>
+        <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+        <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+        <li><a href="/ur/pricing">قیمتوں کا تعین</a></li>
+        <li><a href="/blog">بلاگ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>UR</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-download-blob-and-data-url-images" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-download-blob-and-data-url-images" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-download-blob-and-data-url-images" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-download-blob-and-data-url-images" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-download-blob-and-data-url-images" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-download-blob-and-data-url-images" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-download-blob-and-data-url-images" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-download-blob-and-data-url-images" hreflang="pa">ਪੰਜਾਬੀ (PA)</a></li>
+            <li><a href="/ur/blog/how-to-download-blob-and-data-url-images" hreflang="ur" class="active">اردو (UR)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ایکسٹینشن انسٹال کریں</a>
+        <a href="/ur/pricing" class="btn btn-outline-cyan">پرو حاصل کریں</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">تکنیکی اخراج imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">بلب اور ڈیٹا یو آر ایل امیجز کو ڈاؤن لوڈ کرنے کا طریقہ: مکمل تکنیکی گائیڈ</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>بذریعہ imagedownloader.org ٹیم</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>دسمبر 2026 کو اپ ڈیٹ کیا گیا</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>9 منٹ پڑھیں</span>
+    </div>
+  </header>
+
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">فوری جواب: بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.65;">
+      حل کرنے کے لیے <strong>بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ</strong>یو آر ایل کو بیرونی فیچر پر منتقل کرنے کے بجائے انہیں فعال ٹیب کے اصل کے اندر نکال لیں۔ ڈیو ٹولز کھولیں (<code>F12</code>) معائنہ کرنے کے لیے <code>data:</code> عناصر میں پے لوڈ یا نیٹ ورک میں اپ اسٹریم بائٹس، چلائیں <code>fetch(blobUrl)</code> کنسول میں، یا استعمال کریں <a href="/ur/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org کروم ایکسٹینشن</a> بیس 64 کو ڈی کوڈ کرنے اور لائیو کیپچر کرنے کے لیے <code>blob:</code> اثاثے بلک میں۔
+    </p>
+  </div>
+
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">مشمولات کی میز</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#understanding-blob-and-data-urls" style="color: #06b6d4; text-decoration: none;">1. کیوں بلب اور ڈیٹا یو آر ایل امیجز معیاری ڈاؤنلوڈرز کو توڑ دیتے ہیں</a></li>
+      <li><a href="#browser-devtools-extraction" style="color: #06b6d4; text-decoration: none;">طریقہ 1: براؤزر ڈیو ٹولز سے بلب اور ڈیٹا یو آر ایل نکالنا</a></li>
+      <li><a href="#javascript-console-automation" style="color: #06b6d4; text-decoration: none;">طریقہ 2: بلک ایکسٹریکشن کے لیے ان پیج جاوا اسکرپٹ کنسول اسکرپٹ</a></li>
+      <li><a href="#extensions-and-online-tools" style="color: #06b6d4; text-decoration: none;">طریقہ 3: براؤزر ایکسٹینشن کے ساتھ خودکار اخراج</a></li>
+      <li><a href="#cli-and-playwright-workflows" style="color: #06b6d4; text-decoration: none;">طریقہ 4: Node.js، ازگر، اور پلے رائٹ آٹومیشن</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">6. موازنہ: صحیح ایکسٹریکشن ورک فلو کا انتخاب کرنا۔</a></li>
+      <li><a href="#troubleshooting-edge-cases" style="color: #06b6d4; text-decoration: none;">7. خرابیوں کا سراغ لگانا منسوخ شدہ بلابز، داغدار کینوس اور بیچ کی حدود</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. اکثر پوچھے جانے والے سوالات</a></li>
+    </ul>
+  </div>
+
+  <section id="understanding-blob-and-data-urls" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. کیوں بلب اور ڈیٹا یو آر ایل امیجز معیاری ڈاؤنلوڈرز کو توڑ دیتے ہیں</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جدید ویب ایپس-بشمول اے آئی جنریٹرز، کلاؤڈ فوٹو ایڈیٹرز، اور ری ایکٹ گیلریاں-اکثر پیش کرتے ہیں <code>src="blob:https://example.com/9f8c2a1b-..."</code> یا <code>src="data:image/webp;base64,UklGR..."</code> جامد ایچ ٹی ٹی پی ایس لنکس کے بجائے۔ سمجھنا <strong>بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ</strong> یہ جاننے کے ساتھ شروع ہوتا ہے کہ کیوں <code>curl</code> اور سرور سائیڈ سکریپر دونوں اسکیموں پر ناکام ہو جاتے ہیں۔
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اے۔ <code>blob:</code> یو آر ایل (ڈبلیو 3 سی فائل اے پی آئی) نیٹ ورک کا اختتامی نقطہ نہیں ہے۔ خفیہ کردہ بائٹس لانے یا ایکسپورٹ کرنے کے بعد <code>&lt;canvas&gt;</code>، جاوا اسکرپٹ کالز <code>URL.createObjectURL(blob)</code> اوریجن باؤنڈ میموری پوائنٹر بنانے کے لیے۔ ٹیب کو بند کرنا یا کال کرنا <code>URL.revokeObjectURL()</code> اسے تباہ کر دیتا ہے، لہذا اس براؤزر سیشن کے باہر بیرونی ٹولز کو پروٹوکول کی غلطیاں موصول ہوتی ہیں۔
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اے۔ <code>data:</code> یو آر ایل (آر ایف سی 2397) پورے پے لوڈ کو ان لائن کے ذریعے سرایت کرتا ہے <code>data:[&lt;mediatype&gt;][;base64],&lt;data&gt;</code>بیس 64 کے بڑے تار سینکڑوں کلو بائٹس تک پھیل سکتے ہیں، جس کی وجہ سے بے وقوف سکریپرز یو آر ایل کو کاٹ سکتے ہیں یا یو ٹی ایف-8 ان لائن ایس وی جی کو چھوڑ سکتے ہیں۔ وسیع تر اینٹی سکریپنگ دفاع کے لیے، ہماری گائیڈ دیکھیں <a href="/ur/blog/download-images-from-protected-websites" style="color: #38bdf8; text-decoration: underline;">محفوظ ویب سائٹس سے تصاویر ڈاؤن لوڈ کرنا</a>.
+    </p>
+  </section>
+
+  <section id="browser-devtools-extraction" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">طریقہ 1: براؤزر ڈیو ٹولز سے بلب اور ڈیٹا یو آر ایل نکالنا</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جب آپ کو صرف چند مخصوص اثاثوں کی ضرورت ہوتی ہے اور صفر تھرڈ پارٹی ٹولز چاہتے ہیں، تو کرومیم ڈیو ٹولز یا فائر فاکس ڈویلپر ٹولز براہ راست خام میموری اور نیٹ ورک پے لوڈ کا معائنہ کر سکتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">بلب یو آر ایل کے پیچھے ماخذ پے لوڈ کو پکڑنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کیونکہ ہر ایک <code>blob:</code> تصویر کا آغاز کہیں سے ہونا چاہیے-ایک اے پی آئی رسپانس، ویب ساکٹ فریم، یا کلائنٹ سائیڈ رینڈرنگ-ڈیو ٹولز نیٹ ورک پینل عام طور پر اپ اسٹریم کو آبجیکٹ یو آر ایل بننے سے پہلے ہی پکڑ لیتا ہے:
+    </p>
+    <ol style="color: #d1d5db; line-height: 1.8; margin-bottom: 20px; padding-left: 24px;">
+      <li>پریس کریں <strong>F12</strong> (ونڈوز/لینکس) یا <strong>سی ایم ڈی + آپشن + I</strong> (macOS) ڈیو ٹولز کھولنے کے لیے، پھر منتخب کریں <strong>نیٹ ورک</strong> ٹیب۔</li>
+      <li>چیک کریں <strong>لاگ محفوظ کریں</strong> اور کیش کو عارضی طور پر غیر فعال کریں تاکہ براؤزر دوبارہ لوڈ ہونے پر تازہ پے لوڈ کی درخواست کرے۔</li>
+      <li>صفحہ کو دوبارہ لوڈ کریں یا گیلری ایکشن کو متحرک کریں (جیسے ہائی ریزولوشن پری ویو میں زوم کرنا)۔</li>
+      <li>کے ذریعے فلٹر کریں <strong>آئی ایم جی</strong> سب سے پہلے ؛ اگر سائٹ بلب کو جمع کرنے سے پہلے خفیہ کردہ یا بائنری حصوں کو ڈاؤن لوڈ کرتی ہے، تو فلٹر کو اس میں تبدیل کریں <strong>Fetch/XHR</strong> یا <strong>تمام</strong> اور ترتیب دیں <strong>سائز</strong>.</li>
+      <li>ایک بڑی اندراج پر کلک کریں، کھولیں <strong>پیش نظارہ</strong> یا <strong>جواب</strong> یہ تصدیق کرنے کے لیے ٹیب کہ یہ آپ کی تصویر ہے، پھر درخواست پر رائٹ کلک کریں اور منتخب کریں <strong>نئے ٹیب میں کھولیں</strong> یا <strong>سب کو ہار کے طور پر محفوظ کریں</strong>.</li>
+    </ol>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">عناصر کے پینل سے ان لائن ڈیٹا یو آر ایل امیجز کو محفوظ کرنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کے لیے <code>data:image/*</code> ایچ ٹی ایم ایل ٹیگز یا سی ایس ایس میں سرایت شدہ اثاثے <code>background-image</code> قواعد، کھولیں <strong>عناصر</strong> (یا <strong>انسپکٹر</strong>) ٹیب کریں اور بصری تصویر پر کلک کرنے کے لیے عنصر چننے والے کا استعمال کریں۔ دائیں کلک کریں <code>data:...</code> ایٹریبیوٹ ویلیو، منتخب کریں <strong>نئے ٹیب میں کھولیں</strong>، اور دبائیں <strong>سی ٹی آر ایل + ایس</strong> (یا <strong>سی ایم ڈی + ایس</strong>) ڈی کوڈ شدہ فائل کو اس کی مناسب توسیع کے ساتھ محفوظ کرنے کے لیے۔
+    </p>
+  </section>
+
+  <section id="javascript-console-automation" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">طریقہ 2: بلک ایکسٹریکشن کے لیے ان پیج جاوا اسکرپٹ کنسول اسکرپٹ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      دستی بچت درجنوں گیلریوں پر تیزی سے ٹوٹ جاتی ہے <code>blob:</code> تھمب نیل یا بیس 64 پیش نظارہ۔ ڈیو ٹولز میں ایک مختصر اسکرپٹ چلانا <strong>کنسول</strong> فعال آبجیکٹ یو آر ایل کو حل کرنے اور بیس 64 سٹرنگ کو بائنری میں ڈی کوڈ کرنے کے لیے جاوا اسکرپٹ کو مکمل اجازت دیتے ہوئے، صفحہ کے ایک ہی اصل سیاق و سباق کے اندر انجام دیتا ہے۔ <code>Blob</code> ڈاؤن لوڈ کریں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">بلب، ڈیٹا یو آر ایل، اور کینوس امیجز کے لیے یونیفائیڈ کنسول اسکرپٹ</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      مندرجہ ذیل ES6 ٹکڑے ٹکڑے کے اسکین نظر آتے ہیں <code>&lt;img&gt;</code> عناصر اور سی ایس ایس <code>background-image</code> دونوں کے لیے اقدار <code>blob:</code> اور <code>data:</code> اسکیمیں، دریافت شدہ ایم آئی ایم ای ٹائپ کو درست فائل ایکسٹینشن میں نقشہ بناتی ہیں، اور ڈاؤن لوڈ کی قطاریں لرز اٹھتی ہیں تاکہ براؤزر بیک وقت بچت نہ کرے:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(async () =&gt; {
+  const mimeToExt = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/gif': 'gif',
+    'image/avif': 'avif',
+    'image/svg+xml': 'svg'
+  };
+
+  const sources = new Set();
+  document.querySelectorAll('img').forEach(img =&gt; {
+    const src = img.currentSrc || img.src;
+    if (src &amp;&amp; (src.startsWith('blob:') || src.startsWith('data:image/'))) {
+      sources.add(src);
+    }
+  });
+
+  document.querySelectorAll('*').forEach(el =&gt; {
+    const bg = getComputedStyle(el).backgroundImage;
+    const match = bg &amp;&amp; bg.match(/url(["']?((?:blob:|data:image/)[^"')]+)["']?)/i);
+    if (match) sources.add(match[1]);
+  });
+
+  let index = 1;
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      const blob = await res.blob();
+      const ext = mimeToExt[blob.type] || 'bin';
+      const objectUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objectUrl;
+      a.download = `extracted-asset-${index++}.${ext}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(objectUrl);
+      await new Promise(r =&gt; setTimeout(r, 250));
+    } catch (err) {
+      console.warn('Skipped revoked or blocked source:', url, err);
+    }
+  }
+  console.log(`Processed ${index - 1} blob/data images.`);
+})();</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">بلب کی منسوخی سے پہلے ہک کرنا URL.createObjectURL</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      پرائیویسی پر مرکوز ناظرین بعض اوقات کال کرتے ہیں <code>URL.revokeObjectURL(url)</code> فورا اندر <code>img.onload</code> ہینڈلر۔ جب ایسا ہوتا ہے، دوڑنا <code>fetch(blobUrl)</code> بعد میں ناکام ہو جاتا ہے <code>ERR_FILE_NOT_FOUND</code>آپ اس ہلکے ہلکے ہک کو کنسول (یا یوزرسکرپٹ) میں چسپاں کر کے تخلیق کے وقت بلب کو روک سکتے ہیں۔ <em>اس سے پہلے</em> گیلری کے ذریعے اسکرولنگ یا کلک کرنا:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>(() =&gt; {
+  window.__capturedBlobs = [];
+  const origCreate = URL.createObjectURL;
+  URL.createObjectURL = function (obj) {
+    const url = origCreate.call(this, obj);
+    if (obj instanceof Blob &amp;&amp; obj.type.startsWith('image/')) {
+      window.__capturedBlobs.push({ url, blob: obj, type: obj.type });
+    }
+    return url;
+  };
+})();</code></pre>
+
+    <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px;">
+      <strong style="color: #38bdf8; display: block; margin-bottom: 6px;">پرو ٹپ: ہک کرنے کے بعد پکڑے گئے بلب کو برآمد کرنا</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        کیونکہ۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔ <code>window.__capturedBlobs</code> بنیادی کا براہ راست حوالہ برقرار رکھتا ہے <code>Blob</code> میموری میں موجود آبجیکٹ، یو آر ایل سٹرنگ کو منسوخ کرنے سے امیج بائٹس کو مزید نقصان نہیں پہنچتا۔ ایک بار براؤزنگ ختم کرنے کے بعد، دوبارہ دہرائیں <code>window.__capturedBlobs</code> اور ہر ایک کو پاس کریں <code>item.blob</code> ایک تازہ میں <code>URL.createObjectURL(item.blob)</code> اسے صاف ستھرا محفوظ کرنے کے لیے کال کریں۔
+      </p>
+    </div>
+  </section>
+
+  <section id="extensions-and-online-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">طریقہ 3: براؤزر ایکسٹینشن کے ساتھ خودکار اخراج</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ڈیو ٹولز میں اسکرپٹ چسپاں کرنا سیلف-ایکس ایس ایس انتباہات کو متحرک کرتا ہے اور ملٹی پیج کے کام کو سست کرتا ہے۔ وقف شدہ ایکسٹینشنز حل کرتی ہیں <strong>بلب اور ڈیٹا یو آر ایل امیجز ڈاؤن لوڈ کرنے کا طریقہ</strong> ایم آئی ایم ای میپنگ، طول و عرض کے فلٹرز، اور زپ پیکیجنگ کو خود بخود سنبھالنے کے لیے فعال ٹیب میں ایک الگ تھلگ مواد اسکرپٹ چلا کر۔
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کے ساتھ <a href="/ur/chrome-extension" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org کروم ایکسٹینشن</a> یا <a href="/ur/firefox-extension" style="color: #38bdf8; text-decoration: underline;">فائر فاکس ایڈ آن</a>آپ 1x1 کو خارج کر سکتے ہیں <code>data:image/gif</code> ٹریکرز اور زپ کے طور پر لائیو اثاثے برآمد کریں۔ معیاری عوامی یو آر ایل کے لیے، ہمارے یو آر ایل کو آزمائیں۔ <a href="/ur/" style="color: #38bdf8; text-decoration: underline;">مفت آن لائن ایکسٹریکٹر</a> یا وہ <a href="/ur/image-downloader" style="color: #38bdf8; text-decoration: underline;">امیج ڈاؤنلوڈر ٹول کٹ</a>.
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      ڈائنامک فیڈز پر، ایکسٹینشن اسکین کو ہماری گائیڈ کے ساتھ جوڑیں <a href="/ur/blog/download-images-from-infinite-scroll-galleries" style="color: #38bdf8; text-decoration: underline;">لامحدود اسکرول گیلریوں سے تصاویر ڈاؤن لوڈ کرنا</a>، یا دیکھیں <a href="/ur/pricing" style="color: #38bdf8; text-decoration: underline;">imagedownloader.org پرو منصوبے</a> ہائی والیوم بیچ آٹومیشن کے لیے۔
+    </p>
+  </section>
+
+  <section id="cli-and-playwright-workflows" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">طریقہ 4: Node.js، ازگر، اور پلے رائٹ آٹومیشن</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      آرکائیول پائپ لائنز یا کیو اے ویژول-ریگریشن سکریپر بنانے والے انجینئروں کو اکثر دستی کلکس کے بجائے دہرائے جانے والے کمانڈ لائن ورک فلوز کی ضرورت ہوتی ہے۔ اس بات پر منحصر ہے کہ صفحہ ان لائن استعمال کرتا ہے یا نہیں۔ <code>data:</code> یو آر آئی یا رن ٹائم <code>blob:</code> یو آر ایل، آپ کے ٹولنگ کا انتخاب اہم ہے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">Node.js میں بیس 64 اور SVG ڈیٹا یو آر ایل کو ڈی کوڈنگ کرنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اگر آپ کا ایچ ٹی ایم ایل کھرچنے والا پہلے ہی خام نکالا ہوا ہے <code>data:</code> سٹرنگ، آپ کو براؤزر کی بالکل بھی ضرورت نہیں ہے۔ مائیم ٹائپ اور انکوڈنگ فلیگ کو پے لوڈ سے الگ کرنے کے لیے ہیڈر کو تجزیہ کریں، پھر بیس 64 بائٹس یا فیصد انکوڈڈ یو ٹی ایف-8 ایس وی جی مارک اپ کو ڈی کوڈ کریں:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>import fs from 'node:fs';
+
+function saveDataUrl(dataUrl, outputBaseName) {
+  const match = dataUrl.match(/^data:(image\/[a-z0-9.+-]+)(;base64)?,([\s\S]+)$/i);
+  if (!match) throw new Error('Invalid image data URL');
+
+  const [, mime, isBase64, payload] = match;
+  const ext = mime.split('/')[1].replace('+xml', '');
+  const buffer = isBase64
+    ? Buffer.from(payload, 'base64')
+    : Buffer.from(decodeURIComponent(payload), 'utf8');
+
+  fs.writeFileSync(`${outputBaseName}.${ext}`, buffer);
+}</code></pre>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 12px;">پلے رائٹ کے ساتھ لائیو بلاب یو آر ایل کی گرفتاری</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کیونکہ۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔ <code>blob:</code> یو آر ایل صرف جاوا اسکرپٹ رن ٹائم کے اندر موجود ہوتے ہیں، پلے رائٹ جیسے ہیڈ لیس ٹولز کو براؤزر کے سیاق و سباق کے اندر تبادلوں کے فنکشن کا جائزہ لینا چاہیے اور نتیجے میں آنے والے بائٹس کو Node.js (یا ازگر) پر سیریلائز کرنا چاہیے:
+    </p>
+
+    <pre style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 16px 20px; overflow-x: auto; margin-bottom: 20px; color: #e2e8f0; font-size: 13.5px; line-height: 1.6;"><code>const files = await page.evaluate(async () =&gt; {
+  const results = [];
+  for (const img of document.querySelectorAll('img[src^="blob:"]')) {
+    const res = await fetch(img.src);
+    const buf = await res.arrayBuffer();
+    results.push({
+      type: res.headers.get('content-type') || 'image/png',
+      bytes: Array.from(new Uint8Array(buf))
+    });
+  }
+  return results;
+});
+// Write each entry's Buffer.from(item.bytes) to disk in Node.js</code></pre>
+
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      تصاویر کے ساتھ فونٹ، اسٹائل شیٹ، اور میڈیا کا احاطہ کرنے والے وسیع تر اثاثوں کی کٹائی کے ورک فلوز کے لیے، ہماری تکنیکی واک تھرو دیکھیں <a href="/ur/blog/how-to-download-assets-from-websites" style="color: #38bdf8; text-decoration: underline;">ویب سائٹس سے اثاثے ڈاؤن لوڈ کرنے کا طریقہ</a>.
+    </p>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. موازنہ: صحیح ایکسٹریکشن ورک فلو کا انتخاب کرنا۔</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      مختلف صفحات کو نکالنے کی مختلف تہوں کی ضرورت ہوتی ہے۔ اپنے منظر نامے کو تیز ترین قابل اعتماد طریقہ سے ملنے کے لیے نیچے دیے گئے میٹرکس کا استعمال کریں:
+    </p>
+
+    <div style="overflow-x: auto; margin-top: 20px; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">طریقہ کار</th>
+            <th style="padding: 14px 16px;">ہینڈل۔ <code>blob:</code></th>
+            <th style="padding: 14px 16px;">ہینڈل۔ <code>data:</code></th>
+            <th style="padding: 14px 16px;">منسوخ شدہ بلب فکس</th>
+            <th style="padding: 14px 16px;">کے لیے بہترین</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ڈیو ٹولز نیٹ ورک/عناصر</td>
+            <td style="padding: 12px 16px;">اپ اسٹریم رسپانس کے ذریعے</td>
+            <td style="padding: 12px 16px;">ہاں (دستی)</td>
+            <td style="padding: 12px 16px;">ہاں (اگر لاگ ان ہے)</td>
+            <td style="padding: 12px 16px;">1-5 محفوظ یا متحرک فائلیں</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ڈیو ٹولز کنسول جے ایس</td>
+            <td style="padding: 12px 16px;">ہاں (فعال یو آر ایل)</td>
+            <td style="padding: 12px 16px;">ہاں (بیچ)</td>
+            <td style="padding: 12px 16px;">کے ساتھ <code>createObjectURL</code> ہک</td>
+            <td style="padding: 12px 16px;">ڈویلپرز کو صفر انسٹال کی ضرورت ہے</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">براؤزر ایکسٹینشن</td>
+            <td style="padding: 12px 16px;">ہاں (ٹیب میں سیاق و سباق)</td>
+            <td style="padding: 12px 16px;">ہاں (فلٹر شدہ)</td>
+            <td style="padding: 12px 16px;">جزوی (کینوس/نیٹ ورک)</td>
+            <td style="padding: 12px 16px;">بلک زپ ڈاؤن لوڈ اور فلٹرنگ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ڈرامہ نگار/کٹھ پتلی</td>
+            <td style="padding: 12px 16px;">ہاں (<code>page.evaluate</code>)</td>
+            <td style="padding: 12px 16px;">ہاں۔</td>
+            <td style="padding: 12px 16px;">ہاں (<code>addInitScript</code> ہک)</td>
+            <td style="padding: 12px 16px;">خودکار پائپ لائنز اور سی آئی</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">cURL/پلین HTTP سکریپر</td>
+            <td style="padding: 12px 16px;">نہیں۔</td>
+            <td style="padding: 12px 16px;">ہاں (ایچ ٹی ایم ایل پارس)</td>
+            <td style="padding: 12px 16px;">نہیں۔</td>
+            <td style="padding: 12px 16px;">صرف جامد ایچ ٹی ایم ایل بیس 64 اثاثے</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="troubleshooting-edge-cases" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. خرابیوں کا سراغ لگانا منسوخ شدہ بلابز، داغدار کینوس اور بیچ کی حدود</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      بلب اور بیس 64 نکالنے کے دوران چار سب سے عام ناکامی کے طریقوں کو حل کرنے کا طریقہ یہ ہے:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong><code>net::ERR_FILE_NOT_FOUND</code> پر <code>fetch(blobUrl)</code>:</strong> اس سائٹ کا نام ہے <code>URL.revokeObjectURL()</code> پیش کرنے کے بعد۔ انجکشن کریں <code>createObjectURL</code> ڈیو ٹولز یا پلے رائٹس کے ذریعے ہک کریں <code>page.addInitScript()</code> بنیادی کو برقرار رکھنے کے لیے لوڈ کرنے سے پہلے <code>Blob</code>.</li>
+      <li><strong><code>SecurityError: Tainted canvases may not be exported</code>:</strong> سی او آر ایس ہیڈر کے بغیر کراس اوریجن امیجز داغدار <code>&lt;canvas&gt;</code> اور بلاک کریں <code>toBlob()</code>اس کے بجائے نیٹ ورک ٹیب یا ایکسٹینشن سے اپ اسٹریم رسپانس کھینچیں۔</li>
+      <li><strong>کروم 10 فائلوں کے بعد ڈاؤن لوڈ کو روکتا ہے:</strong> درمیان میں 250 ایم ایس تاخیر شامل کریں <code>a.click()</code> بچت سے پہلے ایک زپ میں بلب کو متحرک یا بنڈل کریں۔</li>
+      <li><strong>بدعنوان <code>data:image/svg+xml</code> تار:</strong> خام کے ساتھ غیر انکوڈ شدہ UTF-8 SVGs <code>#</code> رنگ ناکام ہو جاتے ہیں جب تک کہ اس کے ذریعے ڈی کوڈ نہ کیا جائے <code>decodeURIComponent()</code> کب <code>;base64,</code> غیر حاضر ہے۔</li>
+    </ul>
+
+    <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 10px; padding: 18px 22px;">
+      <strong style="color: #fbbf24; display: block; margin-bottom: 6px;">ذمہ دار نکالنے کا نوٹ</strong>
+      <p style="margin: 0; color: #d1d5db; font-size: 14.5px; line-height: 1.6;">
+        نکالے گئے اثاثوں کو دوبارہ تقسیم کرنے سے پہلے کاپی رائٹ، لائسنسنگ، اور سائٹ کی شرائط کی تصدیق کریں۔ ان ورک فلوز کو اپنے میڈیا، کیو اے آڈٹ، اور لائسنس یافتہ بصریوں کے لیے استعمال کریں۔
+      </p>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. اکثر پوچھے جانے والے سوالات</h2>
+    <div class="faq-accordion">
+      
+      <details>
+        <summary>میں کرل یا نئے براؤزر ٹیب کا استعمال کرتے ہوئے بلب: امیج یو آر ایل کیوں ڈاؤن لوڈ نہیں کر سکتا؟</summary>
+        <p>بلب: یو آر ایل ایک اوریجن اسکوپڈ پوائنٹر ہے جسے URL.createObjectURL () نے بنایا ہے جو فعال ٹیب کی میموری میں بائنری ڈیٹا کا حوالہ دیتا ہے۔ اس عین براؤزر سیشن اور اوریجن کے باہر، پوائنٹر کچھ بھی حل نہیں کرتا ہے۔</p>
+      </details>
+      <details>
+        <summary>بلب: یو آر ایل اور ڈیٹا: یو آر ایل امیج میں کیا فرق ہے؟</summary>
+        <p>ڈیٹا: یو آر ایل امیج پے لوڈ کو براہ راست ایچ ٹی ایم ایل یا سی ایس ایس (عام طور پر بیس 64 یا یو ٹی ایف-8 ایس وی جی ٹیکسٹ) کے اندر سرایت کرتا ہے۔ ایک بلب: یو آر ایل ایک مختصر پوائنٹر ہے جو موجودہ دستاویز کی ملکیت میں موجود میموری بلب یا فائل آبجیکٹ کا حوالہ دیتا ہے۔</p>
+      </details>
+      <details>
+        <summary>میں نیٹ کو کیسے ٹھیک کروں:: ERR _ FILE _ NOT _ FOUND جب بلب: URL لاتا ہوں؟</summary>
+        <p>اس غلطی کا مطلب ہے کہ پیش کرنے کے بعد صفحہ جسے URL.revokeObjectURL () کہا جاتا ہے۔ اصل ردعمل کو ڈیو ٹولز نیٹ ورک ٹیب میں پکڑو، یا امیج لوڈ کو متحرک کرنے سے پہلے ہک URL.createObjectURL کریں۔</p>
+      </details>
+      <details>
+        <summary>کیا براؤزر ایکسٹینشنز بلب اور ڈیٹا یو آر ایل امیجز کو بلک میں ڈاؤن لوڈ کر سکتی ہیں؟</summary>
+        <p>جی ہاں۔ مواد کے اسکرپٹ فعال ٹیب کے اصل کے اندر چلتے ہیں، جس سے ایکسٹینشنز کو ڈیٹا پڑھنے کی اجازت ملتی ہے: یو آر آئی، فعال بلب: یو آر ایل کو بفر میں لائیں، اور نکالی گئی فائلوں کو زپ آرکائیو میں پیک کریں۔</p>
+      </details>
+      <details>
+        <summary>canvas.toBlob () کچھ ویب سائٹس پر سیکیورٹی ایرر کیوں ڈالتا ہے؟</summary>
+        <p>سی او آر ایس ہیڈرز کے بغیر کراس اوریجن امیج کھینچنا ایچ ٹی ایم ایل 5 کینوس کو داغدار کرتا ہے۔ ایک ہی اوریجن پالیسی بلوب () اور ٹو ڈیٹا یو آر ایل () پکسل ریڈز کو بلاک کرتی ہے، اس لیے اس کے بجائے نیٹ ورک ٹیب سے اصل اثاثہ نکال لیں۔</p>
+      </details>
+      <details>
+        <summary>کیا بیس 64 ڈیٹا یو آر ایل امیجز معیاری امیج فائلوں کے مقابلے میں نقصان سے پاک ہیں؟</summary>
+        <p>جی ہاں۔ بیس 64 ایک بائنری ٹو ٹیکسٹ انکوڈنگ اسکیم ہے، نقصان دہ کمپریشن نہیں۔ بیس 64 ڈیٹا کو ڈی کوڈ کرنا: امیج/پی این جی یا ڈیٹا: امیج/ویب پی سٹرنگ صحیح اصل بائٹس کو بحال کرتا ہے۔</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">سینکڑوں یو آر ایل سے بلک ڈاؤن لوڈ کرنے کی ضرورت ہے؟</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">مکمل ریزولوشن والی تصاویر نکالیں، رائٹ کلک کو بائی پاس کریں، اور سیکنڈوں میں ہزاروں تصاویر کو صاف زپ فائلوں کے طور پر ڈاؤن لوڈ کریں۔</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ur/" class="btn btn-primary" style="padding: 12px 28px;">مفت آن لائن ٹول استعمال کریں</a>
+          <a href="/ur/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">کروم ایکسٹینشن انسٹال کریں</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ur/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ایک مفت امیج ڈاؤنلوڈر ہے-ایک ویب ٹول اور براؤزر ایکسٹینشن جو ڈیزائنرز، ڈویلپرز، اور محققین کے لیے کسی بھی ویب سائٹ سے بڑی تعداد میں امیجز ڈاؤن لوڈ کرنے کے لیے ہے۔ کنورٹر ورڈ ٹو پی ڈی ایف لیبز کے ذریعے بنایا گیا۔</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="گوگل پلے پر امیج ڈاؤنلوڈر ڈاؤن لوڈ کریں">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="اسے گوگل پلے پر حاصل کریں" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">توسیعات</div>
+          <ul>
+            <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+            <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+            <li><a href="/ur/edge-extension">کنارے کی توسیع</a></li>
+            <li><a href="/ur/brave-extension">بہادر توسیع</a></li>
+            <li><a href="/ur/opera-extension">اوپیرا ایکسٹینشن</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">قانونی</div>
+          <ul>
+            <li><a href="/ur/privacy-policy">پرائیویسی پالیسی</a></li>
+            <li><a href="/ur/terms-of-service">سروس کی شرائط</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">سپورٹ</div>
+          <ul>
+            <li><a href="/ur/about">ہمارے بارے میں</a></li>
+            <li><a href="/ur/contact">رابطہ سپورٹ</a></li>
+            <li><a href="/ur/pricing">پرو پرائسنگ</a></li>
+            <li><a href="/install">ایکسٹینشن نصب کی گئی</a></li>
+            <li><a href="/uninstall">ایکسٹینشن غیر انسٹال شدہ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org۔ تمام حقوق محفوظ ہیں۔</p>
+        <p>پرائیویسی کو ذہن میں رکھتے ہوئے بنایا گیا۔ کوئی ٹریکر نہیں۔</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
