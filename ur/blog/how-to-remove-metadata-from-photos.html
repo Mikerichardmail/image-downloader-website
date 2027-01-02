@@ -209,7 +209,7 @@
         <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
         <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
         <li><a href="/ur/pricing">قیمتوں کا تعین</a></li>
-        <li><a href="/blog">بلاگ</a></li>
+        <li><a href="/ur/blog">بلاگ</a></li>
       </ul>
       <div class="header-actions">
         <!-- I18N_SWITCHER_START -->
@@ -282,10 +282,10 @@
   <section id="what-metadata-lives-inside-photos" style="margin-bottom: 40px;">
     <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">تصاویر کے اندر کیا میٹا ڈیٹا رہتا ہے (EXIF، IPTC، XMP اور ICC)</h2>
     <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
-      ہر ڈیجیٹل تصویر ایک بائنری کنٹینر ہے جس میں وضاحتی ہیڈرز کے ساتھ پکسل بٹ اسٹریمز ہوتے ہیں۔ جاننا <strong>تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</strong> پرائیویسی سے لیک ہونے والے بلاکس کو رینڈرنگ ٹیگز سے الگ کرنے سے شروع ہوتا ہے۔ فائلوں کو صاف کرنے سے پہلے، ہمارے ٹیگز کا استعمال کرتے ہوئے بے نقاب ہیڈرز کا معائنہ کریں۔ <a href="/blog/how-to-view-exif-data" style="color: #38bdf8;">EXIF ڈیٹا کو دیکھنے کے بارے میں گائیڈ</a>.
+      ہر ڈیجیٹل تصویر ایک بائنری کنٹینر ہے جس میں وضاحتی ہیڈرز کے ساتھ پکسل بٹ اسٹریمز ہوتے ہیں۔ جاننا <strong>تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</strong> پرائیویسی سے لیک ہونے والے بلاکس کو رینڈرنگ ٹیگز سے الگ کرنے سے شروع ہوتا ہے۔ فائلوں کو صاف کرنے سے پہلے، ہمارے ٹیگز کا استعمال کرتے ہوئے بے نقاب ہیڈرز کا معائنہ کریں۔ <a href="/ur/blog/how-to-view-exif-data" style="color: #38bdf8;">EXIF ڈیٹا کو دیکھنے کے بارے میں گائیڈ</a>.
     </p>
     <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
-      جے پی ای جی، پی این جی، ویب پی، اور ایچ ای آئی سی کے پار (دیکھیں <a href="/blog/image-file-formats-explained" style="color: #38bdf8;">تصویری فائل فارمیٹس کی وضاحت کی گئی</a>)، میٹا ڈیٹا الگ الگ مارکر میں رہتا ہے:
+      جے پی ای جی، پی این جی، ویب پی، اور ایچ ای آئی سی کے پار (دیکھیں <a href="/ur/blog/image-file-formats-explained" style="color: #38bdf8;">تصویری فائل فارمیٹس کی وضاحت کی گئی</a>)، میٹا ڈیٹا الگ الگ مارکر میں رہتا ہے:
     </p>
     <ul style="color: #d1d5db; line-height: 1.8; margin-bottom: 0; padding-left: 24px;">
       <li><strong>EXIF (<code>APP1</code> جے پی ای جی میں، <code>eXIf</code> پی این جی میں، <code>EXIF</code> ویب پی میں):</strong> اسٹور کیمرہ میک/ماڈل، لینس سیریل، شٹر سپیڈ، آئی ایس او، ٹائم اسٹیمپ، سرایت شدہ 160 × 120 <code>ThumbnailImage</code> پیش نظارہ، اور درست <code>GPSLatitude</code>/<code>GPSLongitude</code> کوآرڈینیٹ۔</li>
@@ -450,7 +450,7 @@ with Image.open("input.jpg") as im:
       <li><strong>مسنگ اورینٹیشن ٹیگز سے سائیڈ ویز فوٹوز:</strong> فونز زمین کی تزئین کے سینسر کی ترتیب میں پکسلز کو محفوظ کرتے ہیں اور ان پر انحصار کرتے ہیں <code>EXIF:Orientation</code> (مثال کے طور پر، <code>6</code> = 90 سی ڈبلیو گھماؤ)۔ حذف کیا جا رہا ہے <code>Orientation</code> گھومنے والے پکسلز کے بغیر (<code>jpegtran -copy none -perfect -rotate</code> یا <code>magick -auto-orient</code>) پورٹریٹ شاٹس کو ایک طرف پلٹ دیتا ہے۔</li>
       <li><strong>دھوئے ہوئے آؤٹ ڈسپلے P3 رنگ:</strong> جدید فون وسیع گیموٹ ڈسپلے پی 3 کی تصاویر کھینچتے ہیں۔ سٹرپنگ <code>ICC_Profile</code> ایس آر جی بی میں تبدیل کیے بغیر رنگ کے زیر انتظام براؤزرز میں سرخ اور سبز رنگ کو کم کر دیتا ہے۔</li>
       <li><strong>میسجنگ ایپ "دستاویز" ٹریپ:</strong> انسٹاگرام، ایکس، اور معیاری وٹس ایپ فوٹو ای میل، ایئر ڈراپ، یا وٹس ایپ/ٹیلیگرام کے ذریعے فائلیں بھیجتے ہوئے پٹی EXIF بھیجتی ہے۔ <em>ایک دستاویز کے طور پر</em> جی پی ایس کے ساتھ خام فائلیں فراہم کرتا ہے۔</li>
-      <li><strong>کاپی رائٹ اور انتساب احتیاط:</strong> ملکیت چھپانے کے لیے آئی پی ٹی سی کریڈٹ میٹا ڈیٹا کو کبھی بھی تیسرے فریق کی تصاویر سے نہ نکالیں۔ <a href="/blog/is-it-legal-to-download-images-from-websites" style="color: #38bdf8;">کیا ویب سائٹس سے تصاویر ڈاؤن لوڈ کرنا قانونی ہے</a> بیرونی میڈیا کو دوبارہ استعمال کرنے سے پہلے۔</li>
+      <li><strong>کاپی رائٹ اور انتساب احتیاط:</strong> ملکیت چھپانے کے لیے آئی پی ٹی سی کریڈٹ میٹا ڈیٹا کو کبھی بھی تیسرے فریق کی تصاویر سے نہ نکالیں۔ <a href="/ur/blog/is-it-legal-to-download-images-from-websites" style="color: #38bdf8;">کیا ویب سائٹس سے تصاویر ڈاؤن لوڈ کرنا قانونی ہے</a> بیرونی میڈیا کو دوبارہ استعمال کرنے سے پہلے۔</li>
     </ul>
   </section>
 

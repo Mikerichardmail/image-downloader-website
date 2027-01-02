@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<!-- Machine-translated to Urdu (ur) | status: needs_review | humanReviewed: false -->
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- PRIMARY SEO -->
+  <title>کسی بھی ڈیوائس (ونڈوز، میک، موبائل اور سی ایل آئی) پر EXIF ڈیٹا کو کیسے دیکھا جائے۔ imagedownloader.org</title>
+  <meta name="description" content="ونڈوز، میک، آئی فون، اینڈرائڈ، اور ایگزف ٹول سی ایل آئی پر ایگزف ڈیٹا کو دیکھنے کا طریقہ سیکھیں۔ آج ہی کیمرے کی ترتیبات، جی پی ایس ٹیگز، اور پوشیدہ میٹا ڈیٹا کا محفوظ طریقے سے معائنہ کریں۔" />
+  <meta name="keywords" content="ایگزف ڈیٹا کیسے دیکھیں، ایگزف میٹا ڈیٹا دیکھیں، امیج میٹا ڈیٹا چیک کریں، ایگزفٹول کمانڈز، فوٹو جی پی ایس ڈیٹا کا معائنہ کریں، جے پی ای جی ایگزف پڑھیں" />
+  <link rel="canonical" href="https://imagedownloader.org/ur/blog/how-to-view-exif-data" />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="کسی بھی ڈیوائس (ونڈوز، میک، موبائل اور سی ایل آئی) پر EXIF ڈیٹا کو کیسے دیکھا جائے" />
+  <meta property="og:description" content="ونڈوز، میک، آئی فون، اینڈرائڈ، اور ایگزف ٹول سی ایل آئی پر ایگزف ڈیٹا کو دیکھنے کا طریقہ سیکھیں۔ آج ہی کیمرے کی ترتیبات، جی پی ایس ٹیگز، اور پوشیدہ میٹا ڈیٹا کا محفوظ طریقے سے معائنہ کریں۔" />
+  <meta property="og:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta property="og:url" content="https://imagedownloader.org/ur/blog/how-to-view-exif-data" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="imagedownloader.org" />
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="کسی بھی ڈیوائس (ونڈوز، میک، موبائل اور سی ایل آئی) پر EXIF ڈیٹا کو کیسے دیکھا جائے" />
+  <meta name="twitter:description" content="ونڈوز، میک، آئی فون، اینڈرائڈ، اور ایگزف ٹول سی ایل آئی پر ایگزف ڈیٹا کو دیکھنے کا طریقہ سیکھیں۔ آج ہی کیمرے کی ترتیبات، جی پی ایس ٹیگز، اور پوشیدہ میٹا ڈیٹا کا محفوظ طریقے سے معائنہ کریں۔" />
+  <meta name="twitter:image" content="https://imagedownloader.org/og/how-to-view-exif-data.png" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <!-- CSS -->
+  <link rel="preload" href="/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/css/fonts.css" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- SCHEMA MARKUPS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "گھر",
+        "item": "https://imagedownloader.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "بلاگ",
+        "item": "https://imagedownloader.org/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "EXIF ڈیٹا کو کیسے دیکھا جائے",
+        "item": "https://imagedownloader.org/blog/how-to-view-exif-data"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "کسی بھی ڈیوائس (ونڈوز، میک، موبائل اور سی ایل آئی) پر EXIF ڈیٹا کو کیسے دیکھا جائے",
+    "description": "ونڈوز، میک، آئی فون، اینڈرائڈ، اور ایگزف ٹول سی ایل آئی پر ایگزف ڈیٹا کو دیکھنے کا طریقہ سیکھیں۔ آج ہی کیمرے کی ترتیبات، جی پی ایس ٹیگز، اور پوشیدہ میٹا ڈیٹا کا محفوظ طریقے سے معائنہ کریں۔",
+    "image": "https://imagedownloader.org/og/how-to-view-exif-data.png",
+    "author": {
+      "@type": "Organization",
+      "name": "imagedownloader.org"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "imagedownloader.org",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://imagedownloader.org/ur/logo.png"
+      }
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  }
+  </script>
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "ڈیسک ٹاپ، موبائل اور کمانڈ لائن پر EXIF ڈیٹا کو کیسے دیکھا جائے",
+    "description": "جے پی ای جی، پی این جی، ویب پی، ایچ ای آئی سی، اور را امیج فائلوں کے اندر کیمرہ، لینس، واقفیت، اور جی پی ایس میٹا ڈیٹا کا معائنہ کرنے کے لیے مرحلہ وار ہدایات۔",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "ڈیسک ٹاپ پر بلٹ ان او ایس میٹا ڈیٹا کا معائنہ کریں",
+        "text": "ونڈوز 11 پر، فائل پراپرٹیز کھولیں اور ڈیٹیلز ٹیب پر جائیں۔ میک او ایس پر، پری ویو میں تصویر کھولیں، کمانڈ + I دبائیں، اور ایگزف اور جی پی ایس ٹیبز کو منتخب کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "آئی فون یا اینڈرائڈ پر فوٹو کی معلومات چیک کریں",
+        "text": "ایپل فوٹوز یا گوگل فوٹوز میں تصویر کھولیں اور کیمرہ ماڈل، شٹر سپیڈ، آئی ایس او، ریزولوشن، اور جی پی ایس لوکیشن دیکھنے کے لیے (i) انفو بٹن کو سوائپ کریں یا ٹیپ کریں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "مکمل آئی ایف ڈی اور میکر نوٹ معائنہ کے لیے ایگزف ٹول چلائیں",
+        "text": "ہر معیاری EXIF، XMP، IPTC، ICC پروفائل، اور ملکیتی میکر نوٹ ٹیگ کو پڑھنے کے لیے اپنے ٹرمینل میں ایکزیفٹول-a-u-g1 photo.jpg چلائیں۔"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "آڈٹ ڈاؤن لوڈ کردہ ویب اثاثے سٹرپڈ ہیڈرز کے لیے",
+        "text": "imagedownloader.org یا براؤزر ایکسٹینشنز کے ذریعے مکمل ریزولوشن والی اصل فائلیں نکالیں، پھر تصدیق کریں کہ آیا سی ڈی این اسٹرپڈ ای ایکس آئی ایف ہیڈرز کو تبدیل کرتا ہے یا محفوظ شدہ اصل میٹا ڈیٹا۔"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "سافٹ ویئر انسٹال کیے بغیر EXIF ڈیٹا کو دیکھنے کا تیز ترین طریقہ کیا ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ونڈوز پر فائل پر رائٹ کلک کریں، پراپرٹیز کھولیں، اور ڈیٹیلز ٹیب چیک کریں۔ میک او ایس پر، پری ویو میں تصویر کھولیں اور ایگزف اور جی پی ایس ٹیبز کے لیے کمانڈ + I دبائیں۔ آئی فون یا اینڈرائڈ پر، فوٹوز میں تصویر کھولیں اور سوائپ اپ کریں یا انفارمیشن آئیکن کو ٹیپ کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ویب سائٹ سے ڈاؤن لوڈ کی گئی تصویر میں EXIF ڈیٹا کیوں نہیں ہوتا ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "زیادہ تر سی ڈی این، سوشل نیٹ ورک، اور میسجنگ ایپس پے لوڈ کو کم کرنے اور پرائیویسی کی حفاظت کے لیے اپ لوڈ یا ڈیلیوری کے دوران ایگزف اے پی پی 1 کے حصوں کو اتار دیتے ہیں۔ کیمرا میٹا ڈیٹا صرف اس وقت زندہ رہتا ہے جب آپ اصل سرور سے براہ راست غیر منقطع ماسٹر فائل ڈاؤن لوڈ کرتے ہیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا پی این جی، ویب پی، اور ایچ ای آئی سی فائلیں ایی ایکس آئی ایف میٹا ڈیٹا کو محفوظ کر سکتی ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "جی ہاں۔ ایچ ای آئی سی ای ایکس آئی ایف کو آئی ایس او بیس میڈیا ایگزف باکس کے اندر اسٹور کرتا ہے، ویب پی ایک آر آئی ایف ایف ایگزف چنک کا استعمال کرتا ہے، اور پی این جی میراث ٹی ای ایکس ٹی اور ایکس ایم پی پیکٹ کے ساتھ 2017 میں شامل کیے گئے معیاری ایگزف چنک کی حمایت کرتا ہے-حالانکہ اسکرین شاٹس اور ویب برآمدات عام طور پر کیمرہ ٹیگز کو چھوڑ دیتے ہیں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "میں پوشیدہ میکر نوٹس، لینس کے سیریل نمبر اور شٹر کاؤنٹ کو کیسے دیکھ سکتا ہوں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "بلٹ ان او ایس ناظرین ملکیتی میکر نوٹس کو چھپاتے ہیں۔ تمام گروپ شدہ ٹیگز کو ظاہر کرنے کے لیے ٹرمینل میں ایکزیفٹول-a-u-g1 image.jpg چلائیں، بشمول لینس آئی ڈیز، شٹر کاؤنٹس، اور سرایت شدہ تھمب نیلز۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "کیا EXIF ڈیٹا دیکھنے سے امیج فائل یا کوالٹی میں تبدیلی آتی ہے؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نہیں۔ EXIF پڑھنا فائل ہیڈرز اور IFD ڈائریکٹریز پر صرف پڑھنے کے لیے عمل ہے۔ کمپریسڈ پکسل پے لوڈ کو کبھی بھی ڈی کوڈ یا دوبارہ انکوڈ نہیں کیا جاتا جب تک کہ آپ واضح طور پر تصویر کو دوبارہ محفوظ نہ کریں۔"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "شیئر کرنے سے پہلے میں کیسے چیک کر سکتا ہوں کہ آیا کسی تصویر میں ابھی بھی جی پی ایس کوآرڈینیٹ موجود ہیں؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "میک او ایس پری ویو میں جی پی ایس ٹیب چیک کریں، نقشے کے پن کے لیے ایپل یا گوگل فوٹوز میں سوائپ کریں، یا ایکسفٹول-جی پی ایس: تمام image.jpg چلائیں۔ اگر نقاط ظاہر ہوتے ہیں تو، شائع کرنے سے پہلے انہیں اتار دیں۔"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:locale" content="ur_PK" />
+  <!-- I18N_SEO_START -->
+  <link rel="alternate" hreflang="en" href="https://imagedownloader.org/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="hi" href="https://imagedownloader.org/hi/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="bn" href="https://imagedownloader.org/bn/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="ta" href="https://imagedownloader.org/ta/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="te" href="https://imagedownloader.org/te/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="ml" href="https://imagedownloader.org/ml/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="gu" href="https://imagedownloader.org/gu/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="pa" href="https://imagedownloader.org/pa/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="ur" href="https://imagedownloader.org/ur/blog/how-to-view-exif-data" />
+  <link rel="alternate" hreflang="x-default" href="https://imagedownloader.org/blog/how-to-view-exif-data" />
+  <!-- I18N_SEO_END -->
+</head>
+<body>
+  <div class="bg-gradient-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="/ur/" class="logo">
+        <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+        <span>imagedownloader.org</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/ur/">گھر</a></li>
+        <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+        <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+        <li><a href="/ur/pricing">قیمتوں کا تعین</a></li>
+        <li><a href="/ur/blog">بلاگ</a></li>
+      </ul>
+      <div class="header-actions">
+        <!-- I18N_SWITCHER_START -->
+        <div class="dropdown lang-switcher">
+          <button type="button" class="btn btn-secondary dropdown-trigger lang-switcher-btn" aria-label="Select Language">
+            <span>UR</span>
+            <span class="chevron" aria-hidden="true">▼</span>
+          </button>
+          <ul class="dropdown-menu lang-switcher-menu">
+            <li><a href="/blog/how-to-view-exif-data" hreflang="en">English (EN)</a></li>
+            <li><a href="/hi/blog/how-to-view-exif-data" hreflang="hi">हिन्दी (HI)</a></li>
+            <li><a href="/bn/blog/how-to-view-exif-data" hreflang="bn">বাংলা (BN)</a></li>
+            <li><a href="/ta/blog/how-to-view-exif-data" hreflang="ta">தமிழ் (TA)</a></li>
+            <li><a href="/te/blog/how-to-view-exif-data" hreflang="te">తెలుగు (TE)</a></li>
+            <li><a href="/ml/blog/how-to-view-exif-data" hreflang="ml">മലയാളം (ML)</a></li>
+            <li><a href="/gu/blog/how-to-view-exif-data" hreflang="gu">ગુજરાતી (GU)</a></li>
+            <li><a href="/pa/blog/how-to-view-exif-data" hreflang="pa">ਪੰਜਾਬੀ (PA)</a></li>
+            <li><a href="/ur/blog/how-to-view-exif-data" hreflang="ur" class="active">اردو (UR)</a></li>
+          </ul>
+        </div>
+        <!-- I18N_SWITCHER_END -->
+        <a href="https://chromewebstore.google.com/detail/image-downloader-imagemas/hmghdknfmhfbbdedplpdakfbhflfikhm" class="btn btn-primary" target="_blank" rel="noopener">ایکسٹینشن انسٹال کریں</a>
+        <a href="/ur/pricing" class="btn btn-outline-cyan">پرو حاصل کریں</a>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-post-page">
+    <div class="container">
+      <article class="article-content">
+        
+  <header class="post-header" style="margin-bottom: 40px;">
+    <div class="post-category" style="color: #06b6d4; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">پرائیویسی اور میٹا ڈیٹا imagedownloader.org</div>
+    <h1 style="font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff;">کسی بھی ڈیوائس (ونڈوز، میک، موبائل اور سی ایل آئی) پر EXIF ڈیٹا کو کیسے دیکھا جائے</h1>
+    <div class="post-meta" style="color: #9ca3af; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+      <span>بذریعہ imagedownloader.org ٹیم</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>دسمبر 2026 کو اپ ڈیٹ کیا گیا</span>
+      <span>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span>
+      <span>9 منٹ پڑھیں</span>
+    </div>
+  </header>
+
+  <!-- QUICK ANSWER / FEATURED SNIPPET BOX -->
+  <div class="quick-answer-card" style="background: rgba(6, 182, 212, 0.08); border-left: 4px solid #06b6d4; padding: 24px; border-radius: 8px; margin-bottom: 36px;">
+    <h3 style="color: #06b6d4; margin-top: 0; margin-bottom: 8px; font-size: 18px;">فوری جواب: EXIF ڈیٹا کو کیسے دیکھا جائے</h3>
+    <p style="margin-bottom: 0; color: #e5e7eb; font-size: 15px; line-height: 1.7;">
+      سیکھنے کے لیے <strong>EXIF ڈیٹا کو کیسے دیکھا جائے</strong> اضافی سافٹ ویئر کے بغیر سیکنڈوں میں: آن <strong>ونڈوز</strong>، فائل پر دائیں کلک کریں → <em>خصوصیات</em> &rarr; <em>تفصیلات</em>پر ؛ پر <strong>میکوس</strong>اسے پری ویو میں کھولیں اور دبائیں <code>Cmd + I</code>پر ؛ پر <strong>آئی فون یا اینڈرائڈ</strong>فوٹوز میں سوائپ کریں۔ مکمل کیمرہ ٹیگز، جی پی ایس کوآرڈینیٹس، اور میکر نوٹس کے لیے چلائیں۔ <code>exiftool -a -u -g1 photo.jpg</code> ایک ٹرمینل میں۔
+    </p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc-container" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+    <h3 style="color: #fff; margin-top: 0; font-size: 18px; margin-bottom: 16px;">مشمولات کی میز</h3>
+    <ul style="list-style: none; padding-left: 0; margin-bottom: 0; line-height: 1.9;">
+      <li><a href="#what-is-exif-data" style="color: #06b6d4; text-decoration: none;">1. EXIF ڈیٹا کیا ہے اور یہ امیج کنٹینرز کے اندر کہاں رہتا ہے؟</a></li>
+      <li><a href="#how-to-view-exif-data-desktop" style="color: #06b6d4; text-decoration: none;">ونڈوز 11 اور میک او ایس پر EXIF ڈیٹا کو کیسے دیکھا جائے</a></li>
+      <li><a href="#how-to-view-exif-data-mobile" style="color: #06b6d4; text-decoration: none;">آئی فون (آئی او ایس) اور اینڈرائڈ پر EXIF ڈیٹا کو کیسے دیکھا جائے</a></li>
+      <li><a href="#command-line-exif-tools" style="color: #06b6d4; text-decoration: none;">4. ڈویلپر ورک فلوز: ایگزف ٹول، امیج میجک اور جاوا اسکرپٹ بائنری پارسنگ</a></li>
+      <li><a href="#view-exif-data-online-images" style="color: #06b6d4; text-decoration: none;">5. ڈاؤن لوڈ کی گئی ویب تصاویر پر EXIF ڈیٹا کی جانچ کرنا</a></li>
+      <li><a href="#exif-troubleshooting-and-privacy" style="color: #06b6d4; text-decoration: none;">6. گمشدہ ٹیگز، گردش کیڑے اور پرائیویسی کے خطرات کا ازالہ</a></li>
+      <li><a href="#comparison-table" style="color: #06b6d4; text-decoration: none;">7. EXIF ناظرین کا موازنہ ٹیبل</a></li>
+      <li><a href="#faqs" style="color: #06b6d4; text-decoration: none;">8. اکثر پوچھے جانے والے سوالات</a></li>
+    </ul>
+  </div>
+
+  <section id="what-is-exif-data" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">1. EXIF ڈیٹا کیا ہے اور یہ امیج کنٹینرز کے اندر کہاں رہتا ہے؟</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جاننا۔ <strong>EXIF ڈیٹا کو کیسے دیکھا جائے</strong> یہ سمجھنے سے شروع ہوتا ہے کہ پکسلز کے ساتھ ساتھ فائل میں کون سے کیمرے لکھتے ہیں۔ <strong>EXIF</strong> (ایکسچینج ایبل امیج فائل فارمیٹ) ایک جے ای آئی ٹی اے میٹا ڈیٹا معیار ہے جو کیمرہ ٹیلی میٹری، ٹائم اسٹیمپ، اور اختیاری جی پی ایس کوآرڈینیٹس کو براہ راست ہیڈر میں سرایت کرتا ہے۔
+    </p>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      چونکہ EXIF کمپریسڈ پکسل بٹ اسٹریم کے بجائے اسٹرکچرڈ ہیڈر کے حصوں میں رہتا ہے، اس لیے اسے پڑھنا نقصان سے پاک ہے۔ <a href="/ur/blog/image-file-formats-explained" style="color: #06b6d4; text-decoration: underline;">امیج فائل فارمیٹس گائیڈ</a>میٹا ڈیٹا ایک مخصوص بائنری لفافے میں رہتا ہے:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 20px; padding-left: 24px;">
+      <li><strong>جے پی ای جی/جے ایف آئی ایف:</strong> میں ذخیرہ کیا گیا <code>APP1</code> مارکر (<code>0xFFE1</code>) تصویر کے آغاز کے بعد (<code>0xFFD8</code>)، سے شروع ہوتا ہے <code>Exif\0\0</code> اور ایک TIFF امیج فائل ڈائرکٹری (IFD)۔</li>
+      <li><strong>ایچ ای آئی سی/ایچ ای آئی ایف اور اے وی آئی ایف:</strong> آئی ایس او بیس میڈیا میں منسلک <code>Exif</code> آئٹم باکس کے اندر <code>meta</code> کنٹینر۔</li>
+      <li><strong>ویب پی:</strong> ایک آر آئی ایف ایف کے اندر ذخیرہ کیا گیا <code>EXIF</code> اختیاری کے ساتھ ساتھ چکن <code>ICCP</code> اور <code>XMP</code> ٹکڑے ٹکڑے۔</li>
+      <li><strong>پی این جی:</strong> معیاری میں ذخیرہ کیا گیا <code>eXIf</code> چنک (2017 میں شامل کیا گیا) یا میراث <code>tEXt</code>/<code>iTXt</code> ایکس ایم پی پیکٹ۔</li>
+      <li><strong>را (سی آر 3، این ای ایف، اے آر ڈبلیو، ڈی این جی):</strong> بڑے وینڈر میکر نوٹ بلاکس کے ساتھ TIFF سے ماخوذ IFDs میں مقامی طور پر سرایت شدہ۔</li>
+    </ul>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">معیاری EXIF، GPS، IPTC، اور XMP بلاکس</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      چار الگ الگ میٹا ڈیٹا پرتیں اکثر ایک تصویر میں ایک ساتھ موجود ہوتی ہیں۔ <strong>EXIF IFD</strong> ٹیگز ریکارڈ نمائش (<code>ExposureTime</code>, <code>FNumber</code>, <code>ISOSpeedRatings</code>, <code>FocalLength</code>)، کیپچر ٹائم (<code>DateTimeOriginal</code>)، اور <code>Orientation</code> جھنڈے (<code>1</code>–<code>8</code>) دی۔ <strong>جی پی ایس آئی ایف ڈی</strong> عرض البلد، طول البلد اور اونچائی رکھتا ہے ؛ <strong>آئی پی ٹی سی/ایکس ایم پی</strong> پیکٹوں پر کاپی رائٹ اور لائٹ روم ایڈیٹ ہسٹری ہوتی ہے ؛ اور <strong>میکر نوٹس</strong> ملکیتی وینڈر فیلڈز جیسے شٹر کاؤنٹ اور لینس سیریل نمبر اسٹور کریں۔
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-desktop" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">ونڈوز 11 اور میک او ایس پر EXIF ڈیٹا کو کیسے دیکھا جائے</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      روزمرہ کے چیک کے لیے-کیمرے کی سیٹنگز کی تصدیق، کیپچر ڈیٹس، یا سرایت شدہ GPS کوآرڈینیٹس-آپ کے ڈیسک ٹاپ او ایس میں پہلے سے ہی قابل بلٹ ان انسپکٹرز شامل ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ونڈوز 11: فائل ایکسپلورر کی تفصیلات اور فوٹو ایپ</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>فائل ایکسپلورر میں تصویر پر رائٹ کلک کریں اور کلک کریں <strong>خصوصیات</strong> (یا دبائیں <code>Alt + Enter</code>).</li>
+      <li>کھولیں <strong>تفصیلات</strong> معائنہ کرنے کے لیے ٹیب <strong>اصل</strong> (تاریخ لی گئی)، <strong>تصویر</strong> (طول و عرض، تھوڑا گہرائی)، <strong>کیمرہ</strong> (ماڈل، ایف-اسٹاپ، ایکسپوزر، آئی ایس او، فوکل لینتھ)، اور <strong>جی پی ایس</strong> کوآرڈینیٹ۔</li>
+      <li>میں <strong>ونڈوز فوٹوز</strong> ایپ، دبائیں <code>Alt + Enter</code> یا کلک کریں <strong>(ا)</strong> کیپچر ٹائم، کیمرہ پروفائل، اور میپ پن کے ساتھ سائڈ بار دیکھنے کے لیے آئیکن۔</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      <strong>حد بندی:</strong> ونڈوز ایکسپلورر ملکیتی میکر نوٹس، تفصیلی آئی سی سی پروفائلز، اور ایکس ایم پی ایڈیٹ لاگ کو چھوڑ دیتا ہے، اور اکثر ویب پی یا اے وی آئی ایف کنٹینرز کے اندر ایی ایکس آئی ایف کو چھپاتا ہے۔ بیرونی بائنری کے بغیر ونڈوز پر اسکرپٹنگ کے لیے، پاور شیل اس کے ذریعے بنیادی پراپرٹی آئٹمز کو بھی پڑھ سکتا ہے۔ <code>System.Drawing.Image</code> یا ونڈوز امیج ایکوزیشن (ڈبلیو آئی اے) کام آبجیکٹ، حالانکہ ایگزف ٹول کہیں زیادہ مکمل ہے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">میکوس: پیش نظارہ انسپکٹر اور فائنڈر معلومات حاصل کریں</h3>
+    <ol style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li>تصویر کو اس میں کھولیں <strong>پیش نظارہ</strong> (یا دبائیں <code>Cmd + I</code> بنیادی کے لیے فائنڈر میں <em>مزید معلومات</em> ٹیگز)۔</li>
+      <li>پریس کریں <code>Cmd + I</code> پیش نظارہ کے اندر (<strong>ٹولز → انسپکٹر دکھائیں</strong>).</li>
+      <li>منتخب کریں <strong>(1) مزید معلومات</strong> الگ براؤز کرنے کے لیے ٹیب <strong>جنرل</strong>, <strong>Exif</strong>, <strong>جی پی ایس</strong> (ایک تعاملی نقشے کے ساتھ)، <strong>TIFF</strong>، اور <strong>آئی پی ٹی سی</strong> ذیلی ٹیب۔</li>
+    </ol>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      اگر پیش نظارہ کوئی ایگزف یا جی پی ایس ذیلی ٹیب بالکل نہیں دکھاتا ہے، تو فائل میں صفر سرایت شدہ ایگزف بلاکس ہوتے ہیں-اس بات کی تصدیق کرتے ہوئے کہ میٹا ڈیٹا پہلے ہی اوپر کی طرف چھین لیا گیا تھا یا کیمرہ سینسر کے ذریعے کبھی نہیں لکھا گیا تھا۔
+    </p>
+  </section>
+
+  <section id="how-to-view-exif-data-mobile" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">آئی فون (آئی او ایس) اور اینڈرائڈ پر EXIF ڈیٹا کو کیسے دیکھا جائے</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اسمارٹ فون کیمرے بھرپور EXIF ڈیٹا کو سرایت کرتے ہیں، بشمول کمپیوٹیشنل لینس IDs، مساوی فوکل لینتھ، اور میٹر درست GPS کوآرڈینیٹس۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">آئی فون اور آئی پیڈ (ایپل فوٹو اور فائلیں)</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کوئی بھی تصویر کھولیں <strong>ایپل فوٹوز</strong> اور اوپر سوائپ کریں یا ٹیپ کریں <strong>(ا)</strong> آئیکن۔ آئی او ایس کیپچر ٹائم، ڈیوائس ماڈل، لینس دکھاتا ہے (مثال کے طور پر، <em>مرکزی کیمرہ-24 ملی میٹر ایف/1. 78</em>)، آئی ایس او، شٹر سپیڈ، فارمیٹ (<code>HEIF</code>, <code>JPEG</code>، یا <code>DNG</code>)، اور ایک نقشہ پن۔ <strong>فائلیں</strong> ایپ، فائل کو لمبے وقت تک دبائیں → <strong>معلومات حاصل کریں</strong> &rarr; <strong>مزید دکھائیں</strong>.
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">اینڈرائیڈ (گوگل فوٹوز اور سام سنگ گیلری)</h3>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      میں <strong>گوگل فوٹوز</strong>یپرچر، ایکسپوزر، فوکل لینتھ، آئی ایس او، ریزولوشن، اور جی پی ایس میپ دیکھنے کے لیے اوپر سوائپ کریں (یا تھری ڈاٹ مینو کو ٹیپ کریں)۔ <strong>سام سنگ گیلری</strong>، اوپر سوائپ کریں اور ٹیپ کریں <strong>تفصیلات</strong>جہاں آپ لوکیشن ڈیٹا کو براہ راست ہٹا سکتے ہیں۔ وٹس ایپ یا انسٹاگرام سے محفوظ کی گئی تصاویر صرف طول و عرض اور ڈاؤن لوڈ کی تاریخ دکھاتی ہیں کیونکہ میسجنگ ایپس کیمرے کے ہیڈر کو ہٹا دیتی ہیں۔
+    </p>
+  </section>
+
+  <section id="command-line-exif-tools" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">4. ڈویلپر ورک فلوز: ایگزف ٹول، امیج میجک اور جاوا اسکرپٹ بائنری پارسنگ</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      جب او ایس ناظرین وینڈر ٹیگز کو چھپاتے ہیں یا آپ کو فولڈرز کو پروگرام کے طور پر آڈٹ کرنے کی ضرورت ہوتی ہے، تو کمانڈ لائن ٹولز اور بائنری اسکرپٹ ہر بائٹ کو بے نقاب کرتے ہیں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">ExifTool کے ساتھ ہر ٹیگ کا معائنہ کرنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      <strong>ExifTool</strong> فوٹو گرافی فارنکس اور ڈی اے ایم پائپ لائنز، ڈیکوڈنگ میکر نوٹس، ڈپلیکیٹ ٹیگز، آئی سی سی پروفائلز، اور ایمبیڈڈ پری ویو تھمب نیلز کے لیے معیار ہے:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># 1. Show ALL tags including duplicates (-a), unknown (-u), grouped by IFD (-g1)
+exiftool -a -u -g1 IMG_4821.HEIC
+
+# 2. Print decimal GPS coordinates and orientation flag (-n)
+exiftool -n -GPSLatitude -GPSLongitude -Orientation photo.jpg
+
+# 3. Export a folder audit to CSV
+exiftool -csv -r -FileName -MIMEType -ImageSize -Make -Model -GPSPosition ./downloads &gt; audit.csv
+
+# 4. Extract embedded EXIF thumbnail (check if uncropped!)
+exiftool -b -ThumbnailImage photo.jpg &gt; embedded-thumb.jpg</code></pre>
+    </div>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      کمانڈ #4 پر نظر رکھیں: کچھ ایڈیٹرز ایک غیر منقطع کمانڈ چھوڑ دیتے ہیں۔ <code>160&times;120</code> مرکزی تصویر کو کاٹنے کے بعد بھی EXIF بلاک کے اندر پیش نظارہ کریں۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">امیج میجک اور براؤزر جاوا اسکرپٹ چیک</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 14px;">
+      تیز شیل فلٹرنگ، یا صفر انحصار کے لیے امیج میجک کا استعمال کریں <code>DataView</code> جے پی ای جی کا پتہ لگانے کے لیے Node.js یا براؤزر ڈیو ٹولز میں تجزیہ کار <code>APP1</code> مقامی طور پر ایگزف ہیڈر:
+    </p>
+    <div style="background: #0f172a; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 20px; margin-bottom: 20px; overflow-x: auto;">
+      <pre style="margin: 0; color: #e2e8f0; font-family: monospace; font-size: 13.5px; line-height: 1.6;"><code># ImageMagick: print EXIF tags cleanly
+magick identify -format "%[EXIF:*]" photo.jpg
+
+# JS DataView: detect JPEG APP1 (0xFFE1) "Exif" marker without uploads
+async function hasJpegExifHeader(fileOrBlob) {
+  const buf = await fileOrBlob.slice(0, 65536).arrayBuffer();
+  const view = new DataView(buf);
+  if (view.getUint16(0) !== 0xffd8) return { isJpeg: false, hasExif: false };
+  let offset = 2;
+  while (offset + 4 &lt;= view.byteLength) {
+    const marker = view.getUint16(offset);
+    if (marker === 0xffe1 &amp;&amp; view.getUint32(offset + 4) === 0x45786966) {
+      return { isJpeg: true, hasExif: true, app1Offset: offset };
+    }
+    if ((marker &amp; 0xff00) !== 0xff00 || marker === 0xffda) break;
+    offset += 2 + view.getUint16(offset + 2);
+  }
+  return { isJpeg: true, hasExif: false };
+}</code></pre>
+    </div>
+  </section>
+
+  <section id="view-exif-data-online-images" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">5. ڈاؤن لوڈ کی گئی ویب تصاویر پر EXIF ڈیٹا کی جانچ کرنا</h2>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      اگر ڈاؤن لوڈ کی گئی ویب تصویر خالی کیمرہ فیلڈز دکھاتی ہے، تو سرور نے ڈیلیوری سے پہلے میٹا ڈیٹا چھین لیا:
+    </p>
+    <ul style="color: #d1d5db; line-height: 1.85; margin-bottom: 16px; padding-left: 24px;">
+      <li><strong>تصویری سی ڈی این:</strong> کلاؤڈ فلیئر، امجیکس، کلاؤڈینری، اور شاپائف ڈراپ اییکس آئی ایف کے حصے خود بخود اس طرح کے سائز تبدیل کرنے کے پیرامیٹرز کا اطلاق کرتے وقت ہوتے ہیں <code>?w=800</code>.</li>
+      <li><strong>سماجی پلیٹ فارم:</strong> انسٹاگرام، ایکس، فیس بک، اور ریڈڈیٹ اپ لوڈ کو دوبارہ انکوڈ کرتے ہیں اور ڈیفالٹ طور پر کیمرہ اور جی پی ایس ٹیگز کو مسح کرتے ہیں۔</li>
+      <li><strong>کینوس کی برآمدات:</strong> کوئی بھی براؤزر <code>canvas.toBlob()</code> کال غیر پکسل حصوں کو خارج کر دیتی ہے۔</li>
+    </ul>
+    <p style="color: #d1d5db; line-height: 1.75;">
+      مکمل ایی ایکس آئی ایف اور آئی پی ٹی سی ٹیگز اب بھی براہ راست اصل فائلوں-غیر تیار شدہ ورڈپریس اپ لوڈ، پریس کٹس، اور خام پر موجود ہیں۔ <code>srcset</code> ماسٹرز۔ سائز تبدیل شدہ سی ڈی این تھمب نیل کو محفوظ کرنے سے آپ کے پاس میٹا ڈیٹا غائب اور کم ریزولوشن دونوں رہ جاتے ہیں (دیکھیں <a href="/ur/blog/why-downloaded-images-look-blurry" style="color: #06b6d4; text-decoration: underline;">ڈاؤن لوڈ کی گئی تصاویر دھندلی کیوں نظر آتی ہیں</a>). ہمارے ساتھ یو آر ایل اسکین کریں <a href="/ur/image-downloader" style="color: #06b6d4; text-decoration: underline;">آن لائن تصویر ڈاؤنلوڈر</a>، یا استعمال کرتے ہوئے مکمل سائز کے اثاثے نکالیں <a href="/ur/chrome-extension" style="color: #06b6d4; text-decoration: underline;">کروم ایکسٹینشن</a> یا <a href="/ur/firefox-extension" style="color: #06b6d4; text-decoration: underline;">فائر فاکس ایڈ آن</a> (ہمارے پر بلک ایچ ڈی میچنگ کے ساتھ <a href="/ur/pricing" style="color: #06b6d4; text-decoration: underline;">پرو پلان</a>)۔ اگر آپ بعد میں اثاثوں کا سائز تبدیل کرتے ہیں، تو جائزہ لیں۔ <a href="/ur/blog/how-to-resize-an-image" style="color: #06b6d4; text-decoration: underline;">تصویر کا سائز تبدیل کرنے کا طریقہ</a> معیار کو برقرار رکھنے کے لیے۔
+    </p>
+  </section>
+
+  <section id="exif-troubleshooting-and-privacy" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">6. گمشدہ ٹیگز، گردش کیڑے اور پرائیویسی کے خطرات کا ازالہ</h2>
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">واقفیت ٹیگ کے ذریعے سائیڈ ویز کی تصاویر کو ٹھیک کرنا</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 16px;">
+      فون سینسر پکسلز کو افقی طور پر لکھتے ہیں اور ایک EXIF کو محفوظ کرتے ہیں <code>Orientation</code> جھنڈا (<code>1</code> = عام، <code>3</code> = گھمایا ہوا 180 &amp; ڈگری ؛، <code>6</code> = گھمایا ہوا 90 ڈگری سی ڈبلیو، <code>8</code> = گھمایا ہوا 90 ڈگری سی سی ڈبلیو)۔ پکسل میٹرکس پر اس گردش کو لاگو کرنے سے پہلے EXIF کو اتارنا میراث کے ناظرین میں سائیڈ وے اپ لوڈ کا سبب بنتا ہے-ہمیشہ معائنہ کرتا ہے <code>exiftool -Orientation</code> پہلے، یا آٹو اورینٹ پکسلز کے ساتھ <code>magick mogrify -auto-orient photo.jpg</code> ہیڈر اتارنے سے پہلے۔
+    </p>
+
+    <h3 style="font-size: 20px; color: #38bdf8; margin-bottom: 10px;">اشاعت سے پہلے آڈٹ پرائیویسی لیک</h3>
+    <p style="color: #d1d5db; line-height: 1.75; margin-bottom: 20px;">
+      اصل کیمرہ فائلیں ہوم جی پی ایس کوآرڈینیٹ، ٹائم اسٹیمپ اور سیریل نمبرز کو لیک کر سکتی ہیں۔ اگر آپ کے چیک سے حساس ٹیگز کا پتہ چلتا ہے تو ہماری گائیڈ پر عمل کریں۔ <a href="/ur/blog/how-to-remove-metadata-from-photos" style="color: #06b6d4; text-decoration: underline;">تصاویر سے میٹا ڈیٹا کو کیسے ہٹایا جائے</a> محفوظ طریقے سے۔
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 16px;">
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ٹپ 1: آئی سی سی پروفائلز رکھیں</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">دوڑنا۔ <code>exiftool -all= --icc_profile:all</code> تصاویر کی صفائی کرتے وقت ڈسپلے پی 3 کے رنگ تبدیل نہیں ہوتے ہیں۔</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ٹپ 2: آف لائن کا معائنہ کریں</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">بے ترتیب آن لائن EXIF ٹولز-OS ناظرین اور ExifTool مقامی طور پر چلنے والے 100% پر کبھی بھی نجی دستاویزات اپ لوڈ نہ کریں۔</p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #38bdf8; margin-top: 0; margin-bottom: 8px; font-size: 18px;">ٹپ 3: اصل یو آر ایل چیک کریں</h3>
+        <p style="color: #9ca3af; font-size: 14.5px; line-height: 1.65; margin-bottom: 0;">سی ڈی این استفسار پیرام کو ہٹا دیں یا اس کے ذریعے غیر کٹے ہوئے ماسٹر کو پکڑ لیں <a href="/ur/" style="color: #06b6d4; text-decoration: underline;">imagedownloader.org</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparison-table" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 16px;">7. EXIF ناظرین کا موازنہ ٹیبل</h2>
+    <div style="overflow-x: auto; margin-bottom: 24px;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; color: #e5e7eb;">
+        <thead>
+          <tr style="border-bottom: 2px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05);">
+            <th style="padding: 14px 16px; color: #06b6d4;">طریقہ/ٹول</th>
+            <th style="padding: 14px 16px;">پلیٹ فارم</th>
+            <th style="padding: 14px 16px;">میٹا ڈیٹا کی گہرائی</th>
+            <th style="padding: 14px 16px;">بیچ اور سی ایل آئی</th>
+            <th style="padding: 14px 16px;">بہترین استعمال کیس</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">فائل ایکسپلورر کی خصوصیات</td>
+            <td style="padding: 12px 16px;">ونڈوز 10/11</td>
+            <td style="padding: 12px 16px;">بنیادی EXIF اور GPS</td>
+            <td style="padding: 12px 16px;">سنگل/جی یو آئی</td>
+            <td style="padding: 12px 16px;">جے پی ای جی پر فوری نمائش یا جی پی ایس چیک کریں</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">پیش نظارہ انسپکٹر (<code>Cmd + I</code>)</td>
+            <td style="padding: 12px 16px;">میکوس</td>
+            <td style="padding: 12px 16px;">EXIF، GPS نقشہ، TIFF، IPTC</td>
+            <td style="padding: 12px 16px;">سنگل/جی یو آئی</td>
+            <td style="padding: 12px 16px;">جے پی ای جی، پی این جی، ایچ ای آئی سی، را میں ڈیسک ٹاپ آڈٹ</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ایپل/گوگل فوٹوز</td>
+            <td style="padding: 12px 16px;">آئی او ایس اور اینڈرائڈ</td>
+            <td style="padding: 12px 16px;">کیمرہ، لینس، فارمیٹ، نقشہ</td>
+            <td style="padding: 12px 16px;">سنگل/موبائل</td>
+            <td style="padding: 12px 16px;">اشتراک کرنے سے پہلے آن ڈیوائس چیک کریں</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">امیج میجک <code>identify</code></td>
+            <td style="padding: 12px 16px;">ون/میک/لینکس</td>
+            <td style="padding: 12px 16px;">معیاری EXIF اور ICC</td>
+            <td style="padding: 12px 16px;">ہاں (سی ایل آئی)</td>
+            <td style="padding: 12px 16px;">چیک کرنے والے طول و عرض + EXIF اسکرپٹ بنائیں</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">جاوا اسکرپٹ <code>DataView</code></td>
+            <td style="padding: 12px 16px;">براؤزر/Node.js</td>
+            <td style="padding: 12px 16px;">کسٹم اے پی پی 1/آئی ایف ڈی تجزیہ</td>
+            <td style="padding: 12px 16px;">ہاں (کوڈ)</td>
+            <td style="padding: 12px 16px;">زیرو اپ لوڈ براؤزر ہیڈر چیک</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+            <td style="padding: 12px 16px; font-weight: 600;">ExifTool (<code>exiftool</code>)</td>
+            <td style="padding: 12px 16px;">ون/میک/لینکس</td>
+            <td style="padding: 12px 16px;">مکمل EXIF، XMP، IPTC، میکر نوٹس</td>
+            <td style="padding: 12px 16px;">ہاں (سی ایس وی/جے ایس او این)</td>
+            <td style="padding: 12px 16px;">فارنکس، بیچ آڈٹ، سلیکٹو اسٹرپنگ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faqs" style="margin-bottom: 40px;">
+    <h2 style="font-size: 26px; color: #fff; margin-bottom: 20px;">8. اکثر پوچھے جانے والے سوالات</h2>
+    <div class="faq-accordion">
+      <details>
+        <summary>سافٹ ویئر انسٹال کیے بغیر EXIF ڈیٹا کو دیکھنے کا تیز ترین طریقہ کیا ہے؟</summary>
+        <p>ونڈوز پر فائل پر رائٹ کلک کریں، پراپرٹیز کھولیں، اور ڈیٹیلز ٹیب چیک کریں۔ میک او ایس پر، پری ویو میں تصویر کھولیں اور ایگزف اور جی پی ایس ٹیبز کے لیے کمانڈ + I دبائیں۔ آئی فون یا اینڈرائڈ پر، فوٹوز میں تصویر کھولیں اور سوائپ اپ کریں یا انفارمیشن آئیکن کو ٹیپ کریں۔</p>
+      </details>
+      <details>
+        <summary>ویب سائٹ سے ڈاؤن لوڈ کی گئی تصویر میں EXIF ڈیٹا کیوں نہیں ہوتا ہے؟</summary>
+        <p>زیادہ تر سی ڈی این، سوشل نیٹ ورک، اور میسجنگ ایپس پے لوڈ کو کم کرنے اور پرائیویسی کی حفاظت کے لیے اپ لوڈ یا ڈیلیوری کے دوران ایگزف اے پی پی 1 کے حصوں کو اتار دیتے ہیں۔ کیمرا میٹا ڈیٹا صرف اس وقت زندہ رہتا ہے جب آپ اصل سرور سے براہ راست غیر منقطع ماسٹر فائل ڈاؤن لوڈ کرتے ہیں۔</p>
+      </details>
+      <details>
+        <summary>کیا پی این جی، ویب پی، اور ایچ ای آئی سی فائلیں ایی ایکس آئی ایف میٹا ڈیٹا کو محفوظ کر سکتی ہیں؟</summary>
+        <p>جی ہاں۔ ایچ ای آئی سی ای ایکس آئی ایف کو آئی ایس او بیس میڈیا ایگزف باکس کے اندر اسٹور کرتا ہے، ویب پی ایک آر آئی ایف ایف ایگزف چنک کا استعمال کرتا ہے، اور پی این جی میراث ٹی ای ایکس ٹی اور ایکس ایم پی پیکٹ کے ساتھ 2017 میں شامل کیے گئے معیاری ایگزف چنک کی حمایت کرتا ہے-حالانکہ اسکرین شاٹس اور ویب برآمدات عام طور پر کیمرہ ٹیگز کو چھوڑ دیتے ہیں۔</p>
+      </details>
+      <details>
+        <summary>میں پوشیدہ میکر نوٹس، لینس کے سیریل نمبر اور شٹر کاؤنٹ کو کیسے دیکھ سکتا ہوں؟</summary>
+        <p>بلٹ ان او ایس ناظرین ملکیتی میکر نوٹس کو چھپاتے ہیں۔ تمام گروپ شدہ ٹیگز کو ظاہر کرنے کے لیے ٹرمینل میں ایکزیفٹول-a-u-g1 image.jpg چلائیں، بشمول لینس آئی ڈیز، شٹر کاؤنٹس، اور سرایت شدہ تھمب نیلز۔</p>
+      </details>
+      <details>
+        <summary>کیا EXIF ڈیٹا دیکھنے سے امیج فائل یا کوالٹی میں تبدیلی آتی ہے؟</summary>
+        <p>نہیں۔ EXIF پڑھنا فائل ہیڈرز اور IFD ڈائریکٹریز پر صرف پڑھنے کے لیے عمل ہے۔ کمپریسڈ پکسل پے لوڈ کو کبھی بھی ڈی کوڈ یا دوبارہ انکوڈ نہیں کیا جاتا جب تک کہ آپ واضح طور پر تصویر کو دوبارہ محفوظ نہ کریں۔</p>
+      </details>
+      <details>
+        <summary>شیئر کرنے سے پہلے میں کیسے چیک کر سکتا ہوں کہ آیا کسی تصویر میں ابھی بھی جی پی ایس کوآرڈینیٹ موجود ہیں؟</summary>
+        <p>میک او ایس پری ویو میں جی پی ایس ٹیب چیک کریں، نقشے کے پن کے لیے ایپل یا گوگل فوٹوز میں سوائپ کریں، یا ایکسفٹول-جی پی ایس: تمام image.jpg چلائیں۔ اگر نقاط ظاہر ہوتے ہیں تو، شائع کرنے سے پہلے انہیں اتار دیں۔</p>
+      </details>
+    </div>
+  </section>
+
+      </article>
+
+      <!-- BOTTOM CONVERSION CTA BANNER -->
+      <section class="cta-banner" style="margin: 60px 0; padding: 40px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 12px; color: #fff;">سینکڑوں یو آر ایل سے بلک ڈاؤن لوڈ کرنے کی ضرورت ہے؟</h2>
+        <p style="font-size: 16px; color: #9ca3af; max-width: 600px; margin: 0 auto 24px;">مکمل ریزولوشن والی تصاویر نکالیں، رائٹ کلک کو بائی پاس کریں، اور سیکنڈوں میں ہزاروں تصاویر کو صاف زپ فائلوں کے طور پر ڈاؤن لوڈ کریں۔</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="/ur/" class="btn btn-primary" style="padding: 12px 28px;">مفت آن لائن ٹول استعمال کریں</a>
+          <a href="/ur/chrome-extension" class="btn btn-outline-cyan" style="padding: 12px 28px;">کروم ایکسٹینشن انسٹال کریں</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ur/" class="logo">
+            <img src="/images/app-logo.webp" alt="imagedownloader.org لوگو" width="24" height="24" style="border-radius: 5px; object-fit: cover;" />
+            <span>imagedownloader.org</span>
+          </a>
+          <p>imagedownloader.org ایک مفت امیج ڈاؤنلوڈر ہے-ایک ویب ٹول اور براؤزر ایکسٹینشن جو ڈیزائنرز، ڈویلپرز، اور محققین کے لیے کسی بھی ویب سائٹ سے بڑی تعداد میں امیجز ڈاؤن لوڈ کرنے کے لیے ہے۔ کنورٹر ورڈ ٹو پی ڈی ایف لیبز کے ذریعے بنایا گیا۔</p>
+          <div class="footer-app-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.imagedownloader" id="google-play-link" target="_blank" rel="noopener" aria-label="گوگل پلے پر امیج ڈاؤنلوڈر ڈاؤن لوڈ کریں">
+              <img src="/images/GetItOnGooglePlay_Badge_Web_color_English.webp" alt="اسے گوگل پلے پر حاصل کریں" loading="lazy" width="185" height="55" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">توسیعات</div>
+          <ul>
+            <li><a href="/ur/chrome-extension">کروم ایکسٹینشن</a></li>
+            <li><a href="/ur/firefox-extension">فائر فاکس ایڈون</a></li>
+            <li><a href="/ur/edge-extension">کنارے کی توسیع</a></li>
+            <li><a href="/ur/brave-extension">بہادر توسیع</a></li>
+            <li><a href="/ur/opera-extension">اوپیرا ایکسٹینشن</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">قانونی</div>
+          <ul>
+            <li><a href="/ur/privacy-policy">پرائیویسی پالیسی</a></li>
+            <li><a href="/ur/terms-of-service">سروس کی شرائط</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <div class="footer-title">سپورٹ</div>
+          <ul>
+            <li><a href="/ur/about">ہمارے بارے میں</a></li>
+            <li><a href="/ur/contact">رابطہ سپورٹ</a></li>
+            <li><a href="/ur/pricing">پرو پرائسنگ</a></li>
+            <li><a href="/install">ایکسٹینشن نصب کی گئی</a></li>
+            <li><a href="/uninstall">ایکسٹینشن غیر انسٹال شدہ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 imagedownloader.org۔ تمام حقوق محفوظ ہیں۔</p>
+        <p>پرائیویسی کو ذہن میں رکھتے ہوئے بنایا گیا۔ کوئی ٹریکر نہیں۔</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
